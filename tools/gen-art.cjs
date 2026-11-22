@@ -7,7 +7,8 @@
 //   options: --model flux|sdxl   --force (regenerate even if the image exists)
 //
 // Scene prompts live in art/prompts.json: a shared "style" block plus one description per
-// scene name (the names used by [art: ...] lines in the stories). "priority" lists the scenes
+// scene name (the names used by [art: ...] lines in the stories). "styles" can give one story
+// its own style block, keyed by the story's file name; it applies to pictures only that story uses. "priority" lists the scenes
 // to draw first: covers, then one key scene per story, round-robin.
 //
 // Each image is cropped to 3:2 and written as art/<name>.webp; art/index.json lists every
@@ -105,10 +106,33 @@ async function callWorkersAi(model, prompt) {
   return Buffer.from(await res.arrayBuffer());
 }
 
-async function generate(name, prompts, model) {
+// Which stories use each picture, read from the [art: ...] and cover: lines in stories/*.txt.
+function storiesByPicture() {
+  const dir = path.join(ROOT, "stories");
+  const uses = {};
+  for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".txt"))) {
+    const story = f.slice(0, -4);
+    const text = fs.readFileSync(path.join(dir, f), "utf8");
+    for (const m of text.matchAll(/^\s*(?:\[art:\s*([\w-]+)|cover:\s*([\w-]+))/gm)) {
+      const name = m[1] || m[2];
+      (uses[name] ||= new Set()).add(story);
+    }
+  }
+  return uses;
+}
+
+// A story can have its own style in prompts.json "styles" (keyed by story file name). A picture
+// gets that style only when that one story is the only one that uses it.
+function styleFor(name, prompts, uses) {
+  const stories = [...(uses[name] || [])];
+  if (stories.length === 1 && prompts.styles?.[stories[0]]) return prompts.styles[stories[0]];
+  return prompts.style;
+}
+
+async function generate(name, prompts, model, uses) {
   const scene = prompts.scenes[name];
   if (!scene) throw new Error(`No prompt for "${name}" in art/prompts.json`);
-  const prompt = `${prompts.style} Scene: ${scene}`;
+  const prompt = `${styleFor(name, prompts, uses)} Scene: ${scene}`;
   const raw = await callWorkersAi(MODELS[model], prompt);
   const sharp = require("sharp");
   const out = path.join(ART, name + ".webp");
@@ -148,10 +172,11 @@ async function main() {
 
   console.log(`Model: ${args.model}. Generating ${queue.length}: ${queue.join(", ")}`);
   let made = 0;
+  const uses = storiesByPicture();
   for (const name of queue) {
     if (hasImage(name) && !args.force) { console.log(`  - ${name} already exists (use --force to redo)`); continue; }
     try {
-      await generate(name, prompts, args.model);
+      await generate(name, prompts, args.model, uses);
       made++;
     } catch (e) {
       if (e instanceof QuotaError) {

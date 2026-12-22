@@ -4,11 +4,10 @@
 //   POST /talk  The reader asks a character something. The character answers in voice, knowing
 //               only what the reader has read so far. Talking never changes the story.
 // Story text and characters are read from the site itself (env.SITE), so the Worker never
-// needs redeploying when a story changes.
+// needs redeploying when a story changes or a new one is added.
 import StoryParser from "../../story-parser.js";
 
 const MODEL = "@cf/meta/llama-3.1-8b-instruct-fast";
-const STORIES = ["gull-rock", "inkwold", "long-quiet"];
 const CACHE_MS = 10 * 60 * 1000;
 const RATE = { windowMs: 10 * 60 * 1000, max: 40 };
 const CONTEXT_WORDS = 3000;
@@ -106,7 +105,7 @@ function said(text, name) {
 
 async function readPosition(body, env) {
   const storyId = String(body.story || "");
-  if (!STORIES.includes(storyId)) throw bad("Unknown story");
+  if (!(await loadLibrary(env)).some((s) => s.id === storyId)) throw bad("Unknown story");
   const story = await loadStory(env, storyId);
   const path = Array.isArray(body.path) ? body.path.slice(0, 200).map(String) : [];
   if (!path.length || path[0] !== story.start) throw bad("The path must start at the beginning");
@@ -120,6 +119,11 @@ async function readPosition(body, env) {
 
 async function loadStory(env, id) {
   return cached(`story:${id}`, async () => StoryParser.parseStory(id, await fetchSite(env, `stories/${id}.txt`)));
+}
+
+// The published stories, so a new one works here as soon as it's on the site.
+async function loadLibrary(env) {
+  return cached("library", async () => JSON.parse(await fetchSite(env, "stories/index.json")));
 }
 
 async function loadCharacters(env) {

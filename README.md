@@ -80,6 +80,21 @@ node tools/check-stories.js
 
 The script reports broken links, unreachable passages, loops, dead ends, and illustrations with no prompt in `art/prompts.json`. It also prints the shortest and longest reading time for each story, and fails if either falls outside 15–60 minutes.
 
+Name a story to check one that isn't published yet: `node tools/check-stories.js <id>`.
+
+## The weekend story agent
+
+New stories are written by a scheduled Claude session that uses up leftover weekly credits. It starts on Saturday night, Pacific time, and stops before the credits reset on Sunday at 7:00. It follows `agent/STORY-AGENT.md` and takes its next story from the top of `agent/ideas.md`, which you can edit any time.
+
+A story in progress lives on its own branch, `claude/story-<id>`, and only reaches `main` when it's finished. To see how one is coming along:
+
+```bash
+git fetch && git checkout claude/story-<id>
+node tools/draft.js status <id>
+```
+
+The agent needs a cloud environment that allows `api.cloudflare.com` and has `CF_ACCOUNT_ID` and `CF_API_TOKEN` set, for the drawings.
+
 ## Drawings
 
 The illustrations are black-ink line art, generated with Cloudflare Workers AI (FLUX schnell). Each scene has a prompt in `art/prompts.json`, which also holds the shared line-art style and the order to draw scenes in. Generated images go in `art/<name>.webp`, with a small copy in `art/thumbs/` for the map, and `art/index.json` lists the scenes that have one. A scene with no image yet is simply shown without a picture.

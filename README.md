@@ -93,7 +93,7 @@ git fetch && git checkout claude/story-<id>
 node tools/draft.js status <id>
 ```
 
-The agent needs a cloud environment that allows `api.cloudflare.com` and has `CF_ACCOUNT_ID` and `CF_API_TOKEN` set, for the drawings.
+The agent needs a cloud environment that allows `api.cloudflare.com` and `ryangano.github.io`, and has `CF_ACCOUNT_ID` and `CF_API_TOKEN` set, for the drawings. Cloud runs can't delete branches, so a published story's branch stays until you delete it.
 
 ## Drawings
 

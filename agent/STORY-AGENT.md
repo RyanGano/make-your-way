@@ -153,7 +153,9 @@ Only when `status` says READY.
    ```
    If the push is rejected, run `git reset --hard origin/main` on `main`, merge main into the story
    branch, and start again from step 3.
-5. Confirm GitHub Pages built it: `gh api repos/RyanGano/make-your-way/pages/builds/latest --jq '.status, .commit'`.
+5. After two or three minutes, confirm it's live:
+   `curl -s https://ryangano.github.io/make-your-way/stories/index.json` should list the new id.
+   Leave the story's branch on GitHub: cloud runs aren't allowed to delete branches.
 6. Time left? Start the next story.
 
 ## End of a run

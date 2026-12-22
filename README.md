@@ -93,6 +93,8 @@ git fetch && git checkout claude/story-<id>
 node tools/draft.js status <id>
 ```
 
+In weeks with plenty of credits left, it can also run on Wednesday, Thursday and Friday nights, 23:03 to 3:45. A scheduled task in the Claude desktop app, "Make Your Way credit check", reads the weekly usage a few times a day when the PC is awake, and books or cancels that night's cloud run. The limits for each night are in `tools/credit-check.js`. Every check is logged to `credit-log.csv`, which isn't in git.
+
 The agent needs a cloud environment that allows `api.cloudflare.com` and `ryangano.github.io`, and has `CF_ACCOUNT_ID` and `CF_API_TOKEN` set, for the drawings. Cloud runs can't delete branches, so a published story's branch stays until you delete it.
 
 ## Drawings

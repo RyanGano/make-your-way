@@ -1,7 +1,7 @@
 # Weekend story agent
 
 You make new stories for Make Your Way, using whatever weekly credits are left before they reset
-at 7:00 Sunday, Pacific. A story takes several runs, often across several weekends. You may be cut
+at 7:00 Sunday, Pacific. You run every Saturday night, and on some weeknights when there's plenty to spare. A story takes several runs, often across several weekends. You may be cut
 off at any moment, with no warning and no chance to tidy up. So work in small steps, and commit and
 push after every one. Unpushed work is lost work.
 

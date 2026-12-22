@@ -2,7 +2,7 @@
 // (agent/STORY-AGENT.md), and works by hand too.
 //
 //   node tools/draft.js status <id>            what's done, what's left, and the next thing to do
-//   node tools/draft.js clock                  exit 0 inside the weekend window, 1 outside it
+//   node tools/draft.js clock                  exit 0 inside a working window, 1 outside them
 //   node tools/draft.js read <id> <passage>    one full route from the start to that passage
 //   node tools/draft.js seams <id>             both sides of every choice, for continuity checking
 //   node tools/draft.js picture-ok <id> <name> [note]   record that a picture was looked at and is fine
@@ -31,18 +31,29 @@ const REVIEWS = {
   prose: "the whole text has been proofread",
 };
 
-// ---------- the weekend window ----------
+// ---------- the working windows ----------
 
-// Saturday 21:00 to Sunday 06:45 Pacific. The weekly credits reset at 07:00, and work after
-// that would eat into the new week.
+// Pacific time. The weekend window ends before the weekly credits reset at Sunday 07:00, since
+// work after that would eat into the new week. The weeknight ones, used only when
+// tools/credit-check.js books a run, end before the other overnight tasks start.
+const WINDOWS = [
+  { day: "Wed", from: 23 * 60, next: "Thu", to: 3 * 60 + 45 },
+  { day: "Thu", from: 23 * 60, next: "Fri", to: 3 * 60 + 45 },
+  { day: "Fri", from: 23 * 60, next: "Sat", to: 3 * 60 + 45 },
+  { day: "Sat", from: 21 * 60, next: "Sun", to: 6 * 60 + 45 },
+];
+const WINDOW_TEXT = "Wed, Thu and Fri 23:00 to 03:45, Sat 21:00 to Sun 06:45";
+
 function clock(now = new Date()) {
   const parts = Object.fromEntries(new Intl.DateTimeFormat("en-US", {
     timeZone: "America/Los_Angeles", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23",
   }).formatToParts(now).map((p) => [p.type, p.value]));
   const mins = Number(parts.hour) * 60 + Number(parts.minute);
-  const end = 6 * 60 + 45;
-  const left = parts.weekday === "Sat" && mins >= 21 * 60 ? 24 * 60 - mins + end
-    : parts.weekday === "Sun" && mins < end ? end - mins : 0;
+  let left = 0;
+  for (const w of WINDOWS) {
+    if (parts.weekday === w.day && mins >= w.from) left = 24 * 60 - mins + w.to;
+    if (parts.weekday === w.next && mins < w.to) left = w.to - mins;
+  }
   return { open: left > 0, left, label: `${parts.weekday} ${parts.hour}:${parts.minute} Pacific` };
 }
 
@@ -173,7 +184,7 @@ function status(id) {
     console.log(`  pictures drawn:   ${names.filter((n) => fs.existsSync(at("art", n + ".webp"))).length} of ${names.length}`);
   }
   const t = clock();
-  console.log(`  clock:            ${t.label}, ${t.open ? `${t.left} minutes left in the window` : "OUTSIDE the weekend window"}`);
+  console.log(`  clock:            ${t.label}, ${t.open ? `${t.left} minutes left in the window` : "OUTSIDE the working windows"}`);
   if (!todo.length) return console.log(`\nREADY: node tools/draft.js publish ${id}`);
   console.log(`\nNEXT: ${todo[0].text}\n\nEverything left:`);
   for (const x of todo) console.log(`  [${x.stage}] ${x.text}`);
@@ -260,7 +271,7 @@ function main([command, id, ...rest]) {
   if (command === "publish") return publish(id);
   if (command === "clock") {
     const t = clock();
-    console.log(t.open ? `OK: ${t.label}, ${t.left} minutes left.` : `STOP: ${t.label} is outside the weekend window (Sat 21:00 to Sun 06:45).`);
+    console.log(t.open ? `OK: ${t.label}, ${t.left} minutes left.` : `STOP: ${t.label} is outside the working windows (${WINDOW_TEXT}).`);
     process.exitCode = t.open ? 0 : 1;
     return;
   }

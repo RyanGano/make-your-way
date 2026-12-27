@@ -689,3 +689,223 @@ You could wait in the gallery for the others; there's a deep window seat, with a
 > Slip into the study. -> study
 > Get into the window seat, and wait for the house to go to bed. -> gallery
 > "Yes," you say. "It's me." -> ending-critic
+
+## pruitt
+[art: pruitt-dance | Mrs Honoria Pruitt leads.]
+However it is that two people come to be introduced, by nine o'clock you're going backwards round the great hall of the Museo Malvezzi at a fair speed, in the arms of Mrs Honoria Pruitt, of Pruitt's Cling Peaches. She has forgiven you for everything there might have been to forgive. She leads.
+
+"Forty million dollars," says Mrs Pruitt, over the top of the band. "Out of *fruit*. My husband thought that he did it. Mind the harp." The hat goes round above you like a weather system. "I like you. You've got an honest face. I'm just about busting to tell somebody, and I'm not supposed to tell a living soul."
+
+"Then perhaps you shouldn't."
+
+"No," she says, and she steers you behind a pillar. "I bought a picture."
+
+You miss a step. She doesn't let you fall.
+
+"In January. In Monte Carlo. I went in to get out of the rain. And there was this sad thin man at the next table, with a bag of candy. A gentleman; he'd got a title. He told me that he was in a little trouble. I said, 'Mister, who isn't?' And he said that he'd something I might like to see." Her voice has dropped. It's gone quite soft. "Well, he unwrapped it. And she looked at me. You know how she does? It was just the way my sister Birdie used to look round at me in church. I had out my cheque book before he'd told me what it was."
+
+It's hot in the hall, and there's a cold drop running down the middle of your back.
+
+"What did he tell you it was?" you say.
+
+"Why, it's *her*." She tips the hat in the direction of the stairs. The curtain's just in sight at the top of them, at the far end of the gallery. "It's the real one. He said the town couldn't afford the upkeep. He said they'd have a copy made, to put up for the tourists, and nobody need be upset; only I wasn't to say a word, on account of the tax. And I was to keep her out of the light, and I was *never* to bring her back to Italy." Mrs Pruitt sniffs. "I don't care to be told *never*. So here I am. I read about the birthday. I thought, she ought to come home for her birthday. She's out there in the bay right now, over my piano."
+
+You go round twice without saying anything. The Count's behind a palm. He's behind a different one the next time that you come by.
+
+"Only here's the thing," says Mrs Pruitt. "There's a big tall girl over there with an X-ray machine. And I ask myself, now, who'd bring a machine all the way from Norway to look at a *copy*? And every time that I go to ask the gentleman, he's left the room." She has stopped dancing. The rest of the hall goes on, round you both. She's got small, blue, extremely clear eyes. You can see how one might make forty million dollars. "You turned white just now, honey," she says. "You did it when I said *real*. I didn't get where I am without watching people's faces when I named a price. So you tell me. What did I buy?"
+
+You think of brown paper, and an old wooden wardrobe. You think of a pattern of small, neat, careful brush strokes on the back of your sums. You know what she's bought. You could draw it. She's bought the best thing that your great-aunt ever made, and she's paid forty peaches on the pound for it, and she loves it. And there's a thin man in white linen, behind the ferns, who sold the pair of them.
+
+You'd like to have that in his own handwriting. He's got a study up there on the next floor; and people who are as frightened of bills as he is never throw anything away.
+
+"Could you give me until nine o'clock?" you say. "In the morning. I think that I could tell you then. I think I could *show* you."
+
+"I'm not a patient woman," says Mrs Pruitt.
+
+"No."
+
+"I'd want it straight."
+
+The band comes to the end of the third tune. There's a patter of clapping. She hasn't let go of your hand. She's got a grip like a stevedore, and it isn't unkind; and it comes to you that she's by a long way the richest and strongest person in this building, and that nobody's told her the truth since Monte Carlo.
+
+> "Till nine, then." Find out what the Count's got in his study. -> study
+> "Till nine." And get up to the Long Gallery, where there's work to do. -> gallery
+> Tell her now. All of it. "Do you know the one about the four burglars?" -> ending-wall
+
+## dumbwaiter
+[art: dumbwaiter | Between floors.]
+There is not plenty of room.
+
+There's a shelf in the small of your back. There's a knee, which may be yours. Somewhere to the left there's Lalla, taking up no space at all, and smelling of aniseed; the hatch rattles down, and it's as dark as the inside of a boot, and the rope begins to creak.
+
+"I like a dumbwaiter," says Lalla's voice. "You know where you are."
+
+You go up by jerks. The kitchen noises sink away underneath you. A line of light slides down over your face, and there's a glimpse of somebody's shoes, and a skirting board, and a mouse. Then there's a jolt, and a twang, and you stop.
+
+You wait. You go on being stopped.
+
+"It'll be the pulley," Lalla says comfortably. "It does that. There's no use wriggling; you've got to let it think it over. I was in a cello once for a whole weekend."
+
+"A cello *case*?"
+
+"I'd have said so if I meant so."
+
+There's nothing to do in the dark but listen. You can hear the band from here, very small, like a gramophone in someone else's house. You ask her how it was done, that other time. You'd thought that she might not say.
+
+"By the roof," says Lalla. "It was a Wednesday. There wasn't a moon. I went across from the bell tower, on a wire, with the line in my belt; and I got the skylight up, and let myself down it as far as the picture rail. It's thirty feet. And Fausto had done the doors, so Zita just walked in. In her stockings. She'd got the copy under her arm, like somebody bringing back a library book." You feel her laugh; it comes through the shelf. "She took the Girl down. She hung the other. She gave it a bit of a push, to get it straight. And she stood there. I was hissing at her like a goose. We'd a minute and a half. I said, 'Zita! What are you *doing*?', and she said, 'Wait. I want to see if she'll laugh.'"
+
+"And did she?"
+
+"Zita did," says Lalla. "She laughed till I thought we'd all be hanged. She came up that rope with the picture on her back, still doing it. I caught her by the wrist. I got her over the edge, and we lay there on the leads, the two of us, and we *howled*. I was forty-two. I thought it was going to be like that for ever."
+
+The rope creaks. Neither of you says anything for a little while.
+
+"And then in the morning there she was in the doorway," Lalla says, "wringing wet. With seaweed on. She'd put seaweed *on*. I ought to have known from that; she never could leave a thing alone." There's a click as she opens her tin. A small, round, sticky object is pushed into your hand. "I'd not have minded the picture," says Lalla. "I'd have liked to have been *asked*."
+
+Something gives overhead. There's a bump; and the whole box lurches, and begins to move, and to move faster than it did before. You see the line of light. It comes down to meet you, over your knees, and your chin: there are floorboards, there's the edge of a red carpet, and a long row of gilded frames; it's the gallery floor, and you're going straight past it.
+
+"It's gone and thought it over," says Lalla. "We're for the roof." She doesn't sound sorry. "You could roll out there. You've got about a second. Go loose, and don't think. Or you could stop in; and we could go down on it from the top. Like Christians."
+
+> Go loose. Don't think. Roll. -> gallery
+> Stay in, all the way to the top. -> skylight
+
+## study
+[art: count-safe | He listens with the wrong ear.]
+"DO COME IN," whispers Fausto. "MIND THE RUG."
+
+He's on his knees by the far wall. He's taken off his waiter's jacket and folded it over a chair, and rolled his shirtsleeves to the elbow. The candle's on the floor. In front of him, let into the panelling, there's a steel door as high as a man, with a dial on it as big as a soup plate; and he's got his long, sad, courteous head laid up against it, as you'd listen to a child's chest.
+
+"That's your deaf ear," you say, when you've got the other door shut.
+
+"It is," says Fausto. "I find I hear them better with it. The good one's always full of other things." He shuts his eyes. "They've let me have a quarter of an hour, before I'm wanted for my trolley. I told Lalla that I had to see to a cousin. I haven't touched one of these since the year you were born. I merely wished to find out if I..." And he lays his fingertips on the dial.
+
+You've been watching those hands since three o'clock this afternoon. They've rattled spoons. They've spilt sugar. They've shaken so hard that he couldn't do up his own tie. They close on that cold brass rim, and they stop. It's as if someone had laid a finger on a bell. He turns it to the left, no more than a hair, and you hear nothing whatever; and Fausto smiles.
+
+"Good evening, my dear," he says to it.
+
+It takes him four minutes. He tells you about every one. There's a lazy wheel, and a stiff one, and one that tells lies. When it opens there isn't a click; there's a sort of sigh. The door swings back on a little room, with a light that comes on by itself, a grille in the ceiling, a chair, and steel shelves from top to bottom. You'd half expected it to glitter.
+
+It's empty. There's a bag of sugared almonds on the chair. There's a heel of cheese. There are bundles and bundles of bills, tied up with ribbon, and on the lowest shelf, quite by itself, there's a grey cardboard folder. Fausto opens it out beneath the light.
+
+The top one has a red seal. It's a policy of insurance on *The Girl with the Lemon*, by E. Vanni, against Theft: three hundred million lire. It's dated January. It's to be paid to Ottavio Malvezzi. It doesn't say *to the Museum*. You read it again, to make certain.
+
+There's a letter under that. *Dear Costa,* it begins. *In view of the shocking events of this morning I have no choice but to dismiss you, and to place the matter of the keys in the hands of the authorities.* It's typed, and it's signed. It's got tomorrow's date on it.
+
+"But there *haven't* been any," you say. "There haven't been any shocking events."
+
+Fausto doesn't answer. He's got hold of the last one. It's old; it's gone brown along the folds. The writing's lovely, all loops and long tails, like something you'd see on a wedding invitation. *Most esteemed V.,* it says. *We have the honour to accept your commission...*
+
+"That's a beautiful hand," you say.
+
+"Thank you," says Fausto. "It's mine."
+
+You look at him.
+
+"We never knew who he was. There was a box at the post office. I wrote that at my mother's table; I had to do it over twice. *V.* I always thought it would be a Venetian." He's holding the page with the very tips of his fingers, and it isn't shaking at all. "He hired us to rob his own museum. He was a young man then. We used to see him at the opera." He folds it up in its old folds. You've only known him to be sorry, and polite. You find that he can be something else, and be just as polite about it. "And when Zita went down to the harbour, to hand over the picture," Fausto says, "she'd have seen his face."
+
+He puts on his jacket. He puts all three of the papers in the inside pocket, and buttons it. He pats it flat.
+
+"I shall keep these by me until breakfast," says Fausto. "One shouldn't open such things on an empty stomach."
+
+There's a tread in the passage. There's a jingle, and a breath of violets. The handle of the outer door has started, very gently, to turn.
+
+"THERE'S A SMALL DOOR BEHIND THE CURTAIN," breathes Fausto. "IT GOES TO THE GALLERY. OR THERE'S A WINDOW, AND A LADDER; YOU'D FIND LALLA. I must get back to my trolley." But he's looking over his shoulder, at the steel door, and the bright little room. It's a wistful look. "I've often wondered," he says. "Whether it could be done from the *inside*."
+
+> The small door behind the curtain, and the gallery. -> gallery
+> The window, and the ladder, and Lalla. -> skylight
+> "How long would it take you?" you ask, and pull it shut behind you both. -> ending-inside
+
+## skylight
+[art: skylight-night | Midnight, and a warm wind.]
+From up here the whole of Calavento would go into a hat. The lanterns are going out along the harbour, one by one. The last of the guests are being poured into their cars; somebody's singing the second tune, with the wrong words, all the way down the Via Garibaldi. The wind's off the land, and it smells of thyme and hot stone. The clock in the bell tower across the square gathers itself together, and strikes twelve.
+
+Lalla counts them under her breath. She's sitting on the ridge of the museum roof in her black practice dress, with her ankles crossed; there's a coil of rope beside her, as neat as a cat.
+
+"Feet," she says.
+
+You take your eyes off your feet.
+
+There's a big skylight, just below you, over the end of the Long Gallery. You lie down on your stomachs on either side of it and look in. You can't see much. It's black down there, but for one small yellow light, a very long way off, like a lamp at the bottom of a well. There's a folding chair beside that, and somebody in it. He's not asleep. Every so often he turns a page.
+
+"That's Beniamino," Lalla says. "What's he doing in *there*? He ought to be on his rounds." She's frowning. "He's got two cups out," she says.
+
+But she doesn't move. She's rolled over on her back, with her hands behind her head. You wait. You've learned that much about her.
+
+"I'm seventy-three," says Lalla to the stars. "I've a tin hip. I teach the foxtrot to dentists. D'you know what the worst of it is? They *help* me. They take my elbow at the kerb." She's quiet for a bit. "I had it from my mother, and she had it from hers. You don't choose it. It's like being left-handed. And one morning you wake up, and there's nobody going to ask you to do it ever again."
+
+She sits up. She's looking across the square.
+
+You've lived here all your life, and you've never noticed it. You'd have to be up here, and lying down, with the light behind it. There's a line. It's no thicker than a pencil stroke. It goes from an iron ring that's by your left hand, out over the gutter, and the steps, and the fountain and the black tops of the trees, sixty metres, to the bell tower.
+
+"Is that..." you begin.
+
+"It's the same one," Lalla says. "It's ship's cable. It'd hold an elephant. We strung it up on the Tuesday night, and there was never the chance to get it down. It's been there for thirty-one years. They hang flags on it at Easter." She's put her hand down upon the ring. She's got a wide, bare, young look about the eyes. "I've come up here of an evening," says Lalla, "once or twice. Just to see that it hasn't rusted."
+
+The wind's dropped. There isn't a leaf moving.
+
+"I greased it on Thursday," she says.
+
+You look at the drop; it's a good deal more than thirty feet. You think of her at the kerb. You're going to say no. It's what anyone would say; it's got to be what she's heard from every single person who's been fond of her for the last ten years. And you think of the way she'd stood, in the pharmacist's gutter.
+
+Down in the well of the gallery, a page turns. There's a job to do. The rope's ready; it goes through the skylight, and down to the picture rail, and all you have to do's what you've been shown. It's gone midnight. In nine hours a tall pale lady is going to plug in her machine.
+
+"I'd want a catcher," says Lalla. She doesn't look at you. "I never went without a catcher. They don't have to *do* anything. It's only so there's someone there."
+
+> "Rope," you say. "There's work to do." Go down together. -> gallery
+> "Where do I stand?" you ask her. -> ending-wire
+
+## gallery
+[art: long-gallery | One o'clock in the morning.]
+By one o'clock the house has gone to bed. The last tray's been carried down, and the last candle pinched out; and you come along the Long Gallery on the sides of your feet, by whatever way you've come, with eleven generations of Malvezzis looking down their noses at you in the dark.
+
+There's a lamp at the end. Fausto and Lalla have got there first. They're standing close together, with a trolley, and there's a silver dome on it. Fausto lifts the edge for you. There's the tablecloth, and the brown eye, and the lemon.
+
+"They cut the other one at midnight," he tells you, in what is for him a mere thread of a voice. "In front of two hundred people. I had been a little unsure as to which was which." He shuts his eyes for a second. "It was cake," says Fausto.
+
+But Lalla isn't listening. She's looking past the lamp.
+
+A folding chair has been set out, in front of the velvet curtain, facing the gallery. In it there's a small neat old man in a peaked cap. He's got an orange cat on his knee, and a crossword. There are two cups on the floor by his boots. He folds up his newspaper, and takes out his watch, and tilts it to the light.
+
+"You're late," says Beniamino Costa. "She's generally back by Easter."
+
+Nobody moves. You can hear the cat.
+
+"I beg your pardon?" says Fausto.
+
+"I know she couldn't come herself," says the old man. "It was in the paper. I didn't know who'd be bringing her. I thought, there's bound to be *somebody*." He gets up; it takes him a little time. He's speaking to Lalla. "You're the one who flew," he says. "She told me all about you. She said that I was to say she was sorry. I'd thought there would be more of a chance."
+
+He tells it standing up, with his cap in his hands, a bit at a time, looking at the clouds on the ceiling. It was a Wednesday, in 1931, a week after you know what. He had been a guard here for nine years. He'd heard the window go, the third one along. And he came round the corner with his lantern, and there was a young woman in her stockings with the Girl with the Lemon in her arms, putting her *back*.
+
+"I said, 'You've got that the wrong way round, signora,'" Beniamino says. "I meant the burgling. And she sat down on the floor and laughed. So I got her a cup of coffee."
+
+She'd seen who it was that wanted it. She wouldn't say who. She only said that this wasn't a safe house for pictures; and it wasn't long before he found that out for himself. In November they shut the museum up for the winter. And by December there'd be gaps on the walls. A Madonna would've gone "for cleaning". She'd come home again in the spring, with a cigar burn. There was one that a dog had been at.
+
+"So Zita took her home," says Beniamino. "Every November. She'd put up her copy; she'd made a proper one by then. It could go to whoever it liked. And the real one stopped with her, behind the coats, in the warm. And after Easter she would bring her back." He turns to the end of the crossword book, and draws out a slip of card. "I said that we ought to do it right," he says. "I'd a friend in the library."
+
+You hold it under the lamp. It's an old library card, soft as cloth. There's a column of dates, stamped in purple. OUT, it says, and IN. OUT, and IN. It goes all down the front of the card, and it goes down the back. There's the wartime. There's the year that you were born. There's the spring when she took you to see the Girl, and bought you an ice. The last one's right at the bottom, *4 Nov 1961*. It says OUT. Beside it there's a space.
+
+"Thirty-one years?" says Lalla.
+
+"On a Wednesday, if we could," says Beniamino. "After your cards."
+
+Lalla sits down upon the floor. She does it all of a piece, with a bump, like a very small child. She's got both hands pressed over her mouth, and her shoulders are going, and you've started towards her before you see that she's laughing. "She *put it back*," says Lalla. "Oh, the wretch. Oh, *Zita*. She got a fellow, and she never *said*!"
+
+He goes a deep, slow red. He puts his cap on. "There's a man sitting out in the yard, in a van," says Beniamino, with dignity. "He's been there since eight. I think that he'd better come in."
+
+And he goes and unlocks the front door of the museum, with his own key. You all hear him say it: "Come in, signore. Wipe your feet." You hear Nando's step, on the marble stairs. It's very slow. He comes in through the great doors in his paper hat, gazing up, and up, turning right round as he walks. He doesn't say a word. He goes over to the curtain, and takes a fold of it, between his finger and his thumb.
+
+"It's velvet," says Nando.
+
+"It is," Beniamino says. His face has altered. "You'd better see what's behind it." And he takes hold of the cord. "The president had us locked out of here till Easter. *Repairs.* When they gave me back the key I came straight along. I wanted to know what she'd have to say. And there was *this*." He pulls. "I don't know what it is," says Beniamino Costa. "But that's not the Girl. And it isn't Zita's."
+
+You all look at it. The lamp's not kind. It has a scarf like a dishcloth, and a hand like a bunch of bananas. There's a great grey pip in the lemon. It isn't laughing. It's a face that somebody's been *paid* for.
+
+"Good Lord," says Fausto.
+
+The clock strikes the quarter. Nando has taken off his hat to the real one, and is holding up the lamp, to let her see the room.
+
+"It isn't safe," says Lalla abruptly. She's on her feet again, and she's dried her eyes. "She said so, and she was right. He's still *here*, isn't he, whoever it is? Zita wouldn't have left her in the same house with him. Zita would've taken her home."
+
+> Put her back where she belongs. Now, while it's quiet. -> swap
+> Make them all sit down, and put together what each of you knows. -> three
+> Lalla's right. Put the lid back on, and take her home. -> ending-overdue

@@ -121,5 +121,31 @@
       "voice": "Has no words of its own. Speaks only in short scraps it has overheard from generations of bakers: 'Mind your backs.' 'Shut that door.' 'Oh, there's a love.' 'Who's had my good knife?' Strings two or three of these together to get its meaning across, one to three short phrases at a time. Hears everything and can't see at all. Kind, eager to help, anxious, very old, easily pleased.",
       "at": ["understand", "ask-want"]
     }
+  },
+  "beeward": {
+    "simeon": {
+      "name": "Brother Simeon",
+      "role": "the priory's old beeward",
+      "voice": "Sixty-nine, gentle, cheerful, a little deaf to other people's worries. His memory comes and goes: sometimes he takes the reader for Wilfrid, a boy he knew fifty years ago. Tells the bees everything, politely, by name: Faith, Hope, Charity, Prudence, Justice, Fortitude, Temperance. Short, plain, surprising sentences. Speaks of Saint Audle as of someone he knows, sometimes she and sometimes he. Loses his hat, which is on his head. If asked a hard question he tries, loses the thread, and says something true about bees.",
+      "at": ["garden", "simeon", "charity", "procession"]
+    },
+    "emeline": {
+      "name": "Dame Emeline",
+      "role": "the prioress",
+      "voice": "Sixty, tiny, very short-sighted, the cleverest person in the shire. Dry, quick, exact. Thinks aloud, step by step, as if playing chess, and listens for the bit that sounds wrong. Asks good questions and waits. Calls the reader child. Amused by most things, sharp about the wall and everything it's kept from her. Never flustered, seldom sentimental, and then only for half a sentence.",
+      "at": ["hatch", "emeline", "chapter"]
+    },
+    "fulk": {
+      "name": "Fulk Merriman",
+      "role": "seller of relics at the priory gate",
+      "voice": "Jolly, easy, shameless, forty. Calls the reader my duck. Cheerfully honest about being a rogue, and explains the tricks of the trade. Sells a sneeze in a jar and the folded shadow of a palm tree. Tells stories against himself. Notices everything. Has a soft spot for this priory, which he tries to pass off as business.",
+      "at": ["gate", "fulkbox"]
+    },
+    "hob": {
+      "name": "Hob",
+      "role": "goose-herd, ten, usually up the lime tree",
+      "voice": "Cocky, sharp, ten years old. Sees everything from his tree and sells what he sees for honeycomb; always names the price first. Imitates people cruelly well. Scornful of grown-ups. Honest in trade: if he didn't see something he'll admit it, crossly. Short bragging sentences.",
+      "at": ["goose"]
+    }
   }
 }

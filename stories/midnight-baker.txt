@@ -1,0 +1,434 @@
+title: The Midnight Baker
+genre: Comedy · Small town
+blurb: The bread at Pask's has started granting wishes, exactly as worded and mostly regretted by teatime. Tonight you're minding the bakery alone, the queue is already forming, and something in the crock by the oven would like a word.
+cover: midnight-baker-cover
+start: shop
+
+## shop
+[art: dorrit-coat | Dorrit Pask, on her way out.]
+"Midnight," says Dorrit Pask. "What happens at midnight?"
+
+"I feed the Lodger."
+
+"Two scoops flour, one water, and stir it with the wooden spoon, not the metal one, it doesn't care for metal. Then?"
+
+"I make the dough. Sixty loaves."
+
+"Then?"
+
+"Ovens lit by three. Doors open at six."
+
+"And what don't you do?"
+
+You've been the new help at Pask's for a month, and you've learned that when Dorrit asks a question she already has the answer in her other hand, like a rolling pin. "I don't talk to the Lodger," you say. "And I don't eat the bread."
+
+"That'll do," says Dorrit.
+
+She's a short, square woman of sixty-eight with her hair in a net and forty-one years of flour in the creases of her knuckles, and in all that time she has never had a night off. She has announced this one the way other people announce an operation. She's going to her sister Connie's in Little Snedding, on the last bus, and she'll be back when she's back, and it's all on the list. The list is pinned up by the telephone. It's written on the back of a flour bag, and she has read it to you twice.
+
+The Lodger is a sourdough starter. It lives in a brown stoneware crock with a chipped lid, on a shelf of its own beside the ovens where the bricks stay warm, and it has been alive for a hundred and forty years, which makes it the oldest resident of Great Snedding by some distance. It's pale and slow and smells of apples and beer. Every loaf Pask's has ever sold has had a bit of the Lodger in it. For most of that time this was of interest only to people who like bread.
+
+Then, three weeks ago, the wishes started.
+
+"Tell me the rules again," Dorrit says, hunting for her other glove.
+
+You count them off on your fingers. Break the crust, take a bite, and the first wish you say out loud is the one you get. One wish to a loaf. It does what you *said*, not what you meant. Small wishes only; ask it for something big and you get a small piece of it. It lasts as long as the loaf stays fresh, which with one of Dorrit's big loaves can be a fortnight, and then it wears off.
+
+"And?"
+
+"And never finish one. Not to the last crumb. If you do, you've got it for good."
+
+"Tell them that at the counter. Every one of them. They don't listen, but you tell them."
+
+They don't listen. You've stood behind that counter and watched them not do it. The Mayor, Bartle Gudgeon, wished to be looked up to, and has spent the last nine days floating at the height of a first-floor window, on a string that somebody else has to hold. Constable Lumb wished for a bit of peace and quiet, and hasn't made a sound since, not her boots, not her whistle; she writes everything down in her notebook. Old Mrs Farthing, who lost her husband in the spring, wished for one more word with Arthur. She got it. One. She won't tell anybody what it was.
+
+And still they come. Yesterday the queue went right round the square and met itself outside the Town Hall. Tomorrow's Saturday.
+
+"There's a gentleman coming at nine," says Dorrit. She says it to the glove. "Mr Lisle, from Lisle's Loaves. If I'm not down, be civil to him."
+
+Everyone knows Lisle's Loaves. They come ready sliced, in waxed paper, in forty towns, and the slogan is *The Loaf That Never Changes*. You've heard Dorrit use it as a swear word.
+
+"What does he want?"
+
+"To come at nine," says Dorrit.
+
+She has got herself into a man's overcoat that reaches almost to her ankles, and now she stands with her back half turned and is busy with the top button. She's busy with it for a long time. You can hear the clock. You watch her fingers go at the button, and slide off it, and go at it again, and it comes to you that they aren't closing properly. The knuckles are the size of walnuts. She did the shaping sitting down on Tuesday. You'd thought she was tired.
+
+You don't say anything. You go round the table and do the buttons up for her, all five, top to bottom, as if it were something on the list.
+
+Dorrit looks over your head at the shelf of tins.
+
+"It's a stiff coat," she says.
+
+"It looks it."
+
+"Right." She picks up her bag, and a tartan flask that seems a large one for a five-mile bus ride. At the door to the shop she stops, and looks back across the bakehouse at the long scrubbed table, and the two brick ovens with their iron doors, and the dough trough like a small wooden boat. She looks at everything except the crock. You notice that because she seems to be taking such care over it.
+
+Then the bell over the shop door jangles on its spring, and she's gone, and through the big front window you see her cross the square under the lamp, a small overcoat walking by itself.
+
+It's ten o'clock, by the bakehouse clock. The Town Hall opposite says four minutes to, but the Town Hall always does. It's late October and there's going to be a frost. For the first time in forty-one years, Pask's is in the hands of somebody who isn't one.
+
+You roll up your sleeves. You read the list. You find that you've already done the first thing on it, which is *Dont fuss*.
+
+Then, all more or less at once, three things happen.
+
+Somebody taps at the back door, the one to the yard. Three taps, very polite, and then a scrape, higher up, as if something had bumped along the gutter.
+
+Down in the cellar, where there's nobody, something starts going *tink, tink, tink*, like a very small hammer.
+
+And on its shelf by the ovens the Lodger lifts its chipped lid half an inch, and lets out a long, slow bubble of a sigh, and puts the lid down again.
+
+> Answer the back door. -> knock
+> Go down and see what's in the cellar. -> cellar
+> Ask the Lodger what's the matter. You know what the list says. -> lodger
+
+## knock
+[art: mayor-on-string | The Mayor, being looked up to.]
+Constable Hettie Lumb is standing in the yard with a string in her hand. She's a large, calm woman of forty, and she's stamping her feet against the cold, and it's like watching somebody stamp behind thick glass. Her boots come down on the cobbles and there's nothing there at all.
+
+You follow the string up. It goes past the drainpipe and the bathroom window, and at the end of it, wedged under the gutter, is the Mayor.
+
+"Good evening!" calls Bartle Gudgeon. He's a round man in a sash and a gold chain, and he's lying on the air with one hand on the guttering, trying to look as if he'd chosen it. "Don't trouble to come up!"
+
+The Constable has her notebook out. She writes, tears off the page and passes it to you.
+
+*22.06 hrs. Proceeding home with His Worship. His Worship is cold. Is there soup.*
+
+"There's soup," you say. There's always soup; it's on the list. *Soup in blue pan. For you not for the cat.* There isn't a cat. You think of it as a standing warning.
+
+You warm the blue pan and work out the delivery. In the end you tie a jug to the hook on the long pole that opens the high shutters, and the Constable stands on an upturned bucket and raises it, hand over hand, while you hold the string. It has a gentle, steady pull, like a kite that has got its feelings under control. The jug wobbles past the bathroom window. A round pink hand comes down and takes it.
+
+"Leek!" says the Mayor, from above. "Oh, well done."
+
+"Can't you just let the loaf go stale?" you call. "It'd wear off."
+
+There's a pause, full of leek.
+
+"The matter has been before the Council," says the Mayor.
+
+The Constable is already writing. She writes a good deal faster than most people talk. *His loaf is in the ice cabinet at the Town Hall. Keeps it fresh. Council voted 7 to 4 not to let it go stale until after the photograph.*
+
+"What photograph?"
+
+*Official portrait. For the stairs. Photographer can't come till Thursday.* She considers, and adds: *They want him over the clock with his arm out. Like an angel but Rates and Drains.*
+
+"I didn't *mean* this," says the Mayor. He's talking to the jug, more than to you. "One stands up at a meeting and they all go on eating their sandwiches. I only thought, just once, I should like to walk into a room and be looked up to. That was the whole of it." A drip of soup comes down and lands in the bucket. "I can see right into the gutters from here, you know. The state of them. I've made a list."
+
+You look at the Constable, and she looks at you. There's quite a lot in it, for a look. She closes the notebook, thinks better of it, opens it again, and writes something small near the bottom of the page.
+
+*He held my string for me when I had a cold. Before all this I mean. In a manner of speaking.*
+
+It occurs to you to wonder about her own loaf. Three weeks is a long time for bread, even Dorrit's.
+
+"And yours, Constable? Hasn't yours gone off by now?"
+
+Constable Lumb turns a little pink. She looks up at the stars, which are out in force, sharp as tacks over the chimneys. The whole yard is very still. She has five brothers, somebody told you, all of them talkers, and she lives over the ironmonger's, next door to the bells.
+
+*Got it in a biscuit tin,* she writes. And then, underlined: *It's rather nice.*
+
+From overhead comes the sound of a Mayor scraping the bottom of a jug, and then a sneeze, which moves him about four feet to the left and wraps the string round the chimney of the wash-house.
+
+It takes some time to get him down off that. When you have, you're all three out of breath, one of you silently, and you can see how blue his ears are. He's nine days cold. He'll have to be walked home and tied to the bedpost, and somebody will need to pass him a hot-water bottle on a stick.
+
+Behind you the bakehouse is warm and yellow, and the kettle's on the hob, and the Constable is looking at it over your shoulder without writing anything down. She has the air of someone with three weeks of things to say and a new pencil.
+
+You think about midnight. It isn't close, exactly. But it's the sort of thing that gets closer when you put a kettle on.
+
+> Heat two bricks for the Mayor's pockets, wish them goodnight, and get back to your list. -> midnight
+> Put the kettle on. She's got a whole notebook, and midnight's ages off. -> late
+
+## cellar
+[art: mouse-parlour | Behind the flour bins.]
+The cellar stairs go down from the corner of the bakehouse, and the third step from the top rocks. Dorrit warned you about it on your first day. ("Third step rocks." That was the warning. That was also, more or less, the whole of your first day.) You take the torch off its nail, put your weight on the third step, feel it tip under you with a hollow sort of *clop*, and go on down.
+
+*Tink, tink, tink.*
+
+It's cold down here and it smells of stone and sacking. There are the flour bins, five of them, tall as you are. There's a mangle. There's a bicycle that must have belonged to a Pask with a much longer leg. The tinking is coming from behind the last bin on the left, and there's a light there too: a tiny one, yellow, low down against the skirting.
+
+You get on your hands and knees, and put your cheek on the floor, and look.
+
+There's a sitting room behind the flour bin. It's about the size of a shoebox. It has a rug. It has a lamp, lit, with a pleated shade, and a very small armchair in what looks like green velvet, with a dent in the seat. In front of the armchair is a footstool. And at the far end, standing on the footstool's twin with a hammer no longer than a pin, a brown mouse is trying to hang a picture.
+
+It turns round. The two of you look at each other.
+
+You've no idea what your face is doing, down there. The mouse's face is doing what yours would, if a head the size of a church had come up over the end of the hearthrug.
+
+"Sorry," you whisper. "I heard the hammering."
+
+The mouse looks at the hammer, and then holds it slightly behind its back.
+
+Then you see the crust. It's on a saucer by the armchair, under a thimble, the way you'd put a cheese under a dome: a corner of one of Dorrit's big whites, nibbled along one side. And you think it through. A mouse gets at a loaf. The mouse breaks the crust and takes a bite. And then the mouse says something, out loud, in mouse.
+
+What on earth had it asked for? A bit of comfort, you suppose. Somewhere to put its feet up. You imagine the Lodger, upstairs in its crock, listening to that small squeak with all its might, and not understanding one word of it, and doing its best.
+
+It has done rather well, you think. The lampshade has a fringe.
+
+The mouse seems to decide you aren't going to do anything sudden. It climbs down, takes hold of the picture, which is a postage stamp in a frame made from a hairpin, and leans it against the footstool. It looks at the wall. It looks at the picture. It lets out a breath that moves its whiskers. You know that look. You've seen it on every person who has ever tried to hang a picture alone and needed somebody else to stand back and say *left a bit*.
+
+"It wants to come up at the right-hand side," you say, before you can help it.
+
+The mouse stares. Then it tips its head and considers the wall again, and you can see it thinking that you have a point.
+
+There isn't much of the crust left. You notice that as well. It's gone hard and grey along the edge, and when it goes altogether the lamp and the rug and the armchair will go too, and there'll be a mouse on a stone floor behind a flour bin, wondering. Perhaps it knows. It has pushed the armchair very close to the lamp.
+
+You shuffle backwards, get up and brush off your knees. When you sweep the torch round to the stairs the beam goes in under the third step, and you stop.
+
+All the other steps are stone, right through. The third one is a slab of slate laid across a gap, like the lid of a box, and that's why it rocks. The dust on the edges of it has been rubbed away. Somebody's had their fingers under there, and not long ago.
+
+You stand with the torch in your hand. Upstairs, the clock is ticking along towards midnight with nobody watching it. Behind you, faintly, the hammering starts again, stops, and is followed by a tiny crash.
+
+> Go back up and get on with the list. Midnight won't wait. -> midnight
+> Go and hold the other end of the picture. It can't take *that* long. -> late
+> Get your fingers under the third step and lift. -> cellar-step
+
+## lodger
+[art: lodger-crock | The Lodger, at home.]
+*Do not talk to the Lodger.* It's the only thing on the list she's underlined.
+
+You stand in front of the shelf with your hands behind you, like somebody at a museum. The crock is about the size of a coal scuttle. The lid has a chip out of it the shape of a thumbnail, and through the chip you can see something pale, moving slightly, as if it were breathing.
+
+"Is something the matter?" you say.
+
+The effect is remarkable. The lid goes straight up. The Lodger comes up underneath it like a cat that has heard a tin being opened, two inches clear of the rim, smooth and domed and quivering, with the lid sitting on top at an angle like a small brown hat. The smell of apples fills the bakehouse. And then the whole surface breaks into tiny bubbles, hundreds of them, all at once, and it takes you a moment to understand that you're looking at joy.
+
+"Oh dear," you say. "Has nobody been talking to you?"
+
+It leans towards you, over the edge of the shelf. *Pop,* it goes. *Pop.*
+
+You try to think how one goes about this. "Suppose we say one pop for yes," you suggest, "and two for no. Do you understand me?"
+
+*Pop.*
+
+"Are you too hot there, by the oven?"
+
+*Pop, pop.*
+
+"Are you hungry?"
+
+A pause. The dome tilts from side to side. *Pop,* it says, but in a small way, and you gather that it's always a bit hungry and wouldn't want to make a thing of it.
+
+You pull up the stool. You'd like to be able to say that you considered the list again at this point.
+
+It turns out that the Lodger likes to be told things. It isn't particular. You tell it about your lodgings, and your landlady's views on hot water, and it hangs on every word. You tell it about the Mayor on his string, and it goes flat and wide with interest. When you do the Mayor's voice it shakes so hard the lid falls off. You put the lid back. You find you're enjoying yourself. It's an excellent listener; it's the best listener you've ever met. It has, you realise, sat on this shelf for a hundred and forty years with bakers working away in front of it, night after night, and bakers talk. What else is there to do at three in the morning? Dorrit must have talked. She'd have told it everything.
+
+And then you remember her at the door tonight, looking at the oven, and the trough, and the table.
+
+"Does Dorrit talk to you?" you ask.
+
+The bubbles stop.
+
+It takes a long time to answer. *Pop,* it says. And then, very low, *pop.*
+
+"No? Not ever?"
+
+*Pop, pop.*
+
+"She used to, though."
+
+*Pop.* That one's so quick it's almost on top of your words.
+
+"And then she stopped. When was it? Was it... has it been about three weeks?"
+
+*Pop.*
+
+Three weeks. You look at the crock, and you look through the doorway at the dark shop, with its empty shelves, where three weeks ago Mr Tench the choirmaster bit into a cob and wished for a bigger voice, and broke two windows saying thank you.
+
+You're not sure what you've just been told. You're sure it's important. You lean in.
+
+"Are you unhappy?"
+
+*Pop,* says the Lodger.
+
+"Is she cross with you, do you think?"
+
+You wait for it. The clock ticks. A coal shifts in the grate. The Lodger has sunk down until it's just a rim of white showing at the chip in the lid, and it doesn't pop once, and it doesn't pop twice. It has no idea. It has been sitting up there in the warm for three weeks, not knowing, and there was nobody it could ask.
+
+You put your hand flat on the side of the crock. You don't know if it can feel that. It comes up a little way on that side.
+
+Well, you've done it now. You've broken the one rule with a line under it. You could stop here, and say goodnight, and go and measure out flour like a sensible person and be standing ready with the wooden spoon when the clock strikes. Midnight matters; Dorrit asked you about it first and last.
+
+But the lid has begun to lift again, hopefully, on the side nearest you. It would like to know how the business with the hot water ended.
+
+> Tell it you'll be back at midnight, on the dot, and go and weigh the flour. -> midnight
+> One more story. It's had three weeks of nothing. -> late
+
+## midnight
+[art: bakery-telephone | A quarter of a pie, long distance.]
+Midnight strikes twice in Great Snedding: once in the bakehouse, and four minutes later at the Town Hall, for anybody who missed it.
+
+You're ready. You've been ready since ten to. The flour is weighed and the water is just warm, and you're holding the wooden spoon like a conductor. On the first stroke you lift off the chipped lid.
+
+The Lodger looks up at you. It has no face, and you couldn't explain to anyone how it does it. It's pale and flat and full of small sleepy bubbles. Two scoops of flour. One of water. You stir, and it's like stirring a cold pond with something alive at the bottom, and then the spoon begins to pull. The dough climbs an inch, and another inch. It turns glossy. It rises to exactly the rim of the crock, stops there, and gives a small contented *pop*.
+
+"There," you say, and shut your mouth again, because of the list. You put the lid back. It really does feel like a rudeness, not saying goodnight.
+
+So that's done. You did it on time and nothing went wrong, and you allow yourself a biscuit.
+
+The telephone rings.
+
+It's so loud in the empty bakehouse that you nearly put the biscuit in your ear. Nobody rings a bakery at midnight. You unhook the receiver and say, "Pask's?"
+
+"Is she there?" says a voice. It's a large voice, with something in its mouth. "It's Connie. Put her on. I shan't keep her, I know she's got her bread, it's only that I've done my back and I want to know what Mother used to put on it."
+
+You look at the receiver, and then you put it to your ear again. "Mrs... Connie. Isn't she with you?"
+
+"With me? What would she be doing with me?"
+
+"She's come to stay the night. She got the last bus."
+
+There's some chewing. "She never said. She's not been here since September, and then she only stopped to tell me my scones were wet." More chewing, slower. "Last bus gets in at quarter to eleven. I'm opposite the stop. I've been sat in the window since ten with a pie. Nobody got off it but the driver."
+
+Neither of you says anything for a moment. The line hums, five miles of it, over the dark fields.
+
+"She'll have had a reason," says Connie, not very certainly. "She's never done a thing in her life without a reason. You'll ring me, won't you, if she turns up? I'll be awake. I can't lie down." And then, when you think she's gone: "Is it her hands? She won't have told you. She won't tell me. Are they worse?"
+
+You say that you did her coat up for her.
+
+"Oh, Dorrit," says Connie, to somebody who isn't on the line, and hangs up.
+
+You stand there with the receiver in your hand. You think of the overcoat crossing the square, and that very large flask.
+
+It's when you go through to the shop, to look out, that you see the queue.
+
+It's midnight, six hours before the doors open, and there's a queue. There are deckchairs. There are travelling rugs, and a primus stove with a kettle on it, and a family with a card table. Someone's brought a standard lamp and stood it on the cobbles, attached to nothing, for the look of the thing. They go back past the horse trough and into the dark, and there must be fifty of them already. When they see you at the window, they wave.
+
+You wave back. You think about sixty loaves, and fifty people, and what they'll have thought up by morning, sitting out there all night with nothing to do but think.
+
+One man isn't in the queue. He's standing by himself beside the lamp post, very upright, in a dark coat and grey gloves, with a flat leather case held against his chest. He's quite thin. He isn't stamping his feet or blowing on his fingers. He's just looking at the lighted window with *PASK* on it, the way you'd look at the house you used to live in. He sees you, and lifts his hat about an inch.
+
+The bakehouse clock says ten past. The dough has to be started now, whoever makes it and whatever goes in it; bread doesn't care who's missing. The Lodger is ready and waiting, fed and warm. But you find you're also looking at the top shelf, behind the cochineal, where there's a dusty tin of ordinary baker's yeast that Dorrit keeps for emergencies and never mentions. Nobody ever got a wish out of a tin of yeast.
+
+And somewhere out in all that cold is Dorrit Pask, who didn't get on the bus.
+
+> It's on the list. Make the dough with the Lodger, sixty loaves, the same as every night. -> dough
+> Reach down the tin of yeast. One morning of plain bread would do this town good. -> plain
+> The bread can wait ten minutes. Take a coat and go and look for Dorrit. -> search
+> Let the man by the lamp post in, before he freezes to it. -> gentleman
+
+## late
+[art: dough-escape | Looking for its supper.]
+You always mean to keep an eye on the clock. Everybody who has ever been late meant to.
+
+It says a quarter past twelve.
+
+You say a word that isn't on the list. Whatever company you've been keeping, you've none now, and the bakehouse is quiet, and that's the first thing wrong with it, because there ought to be a crock on the shelf going *blip* now and then. You turn round.
+
+The lid's on the floor. It hasn't broken. It's been put there, right way up, quite carefully, out of the way.
+
+The Lodger has come out to look for its supper.
+
+It has come over the rim of the crock and down off the shelf in one long, pale, unhurried fold. It has been along the table. It has gone over the scales and under the rolling pins, and the rolling pins are now some way off the wood and going gently round. It has found the flour sack that you were supposed to give it two scoops from, and has got into that, as far as you can see, bodily, and come out of the other end bigger. It's the size of a sofa. While you stand there with your mouth open it becomes the size of a sofa with somebody on it.
+
+"Oh, no," you say. "No, no. I'm sorry. I'm here. Look, I've got the spoon."
+
+The spoon seems very small.
+
+The front edge of it lifts, and feels about in the air, and pats the edge of the table, and the back of a chair, and then, before you can step away, your sleeve. It's warm. It isn't rough. It goes up as far as your elbow, and stops, and you've the clear impression of somebody in a dark house who has put out a hand and found the wrong person. It lets you go and pats its way on, along the wall.
+
+It pats the telephone, and the telephone rings.
+
+The Lodger shoots back about a yard. You climb over a corner of it, apologising, and dig the receiver out.
+
+"Is she there?" says a large voice, with something in its mouth. "It's Connie. Put her on. I shan't keep her, I know she's got her bread, it's only that I've done my back and I want to know what Mother used to put on it."
+
+"She's with you," you say. There's dough on your shoe. "Isn't she? She's stopping the night with you. She got the last bus."
+
+"She never did. I'm opposite the stop. I've been sat in the window since ten with a pie, and nobody got off it but the driver." Chewing. "She's not been near me since September. What d'you mean, stopping the night? Who's doing the bread?"
+
+"I am," you say.
+
+There's a long, thoughtful silence from Little Snedding.
+
+"Well, you ring me if she turns up," says Connie. "I'm not happy about this. Dorrit doesn't go places. Is it her hands? You can tell me. Are they worse?"
+
+And you'd answer that, but you've noticed something. When Connie said the name, the bubbling stopped. All of it, all along the table, at once. The Lodger is listening. The whole great soft bulk of it is leaning in towards the telephone like a family round a wireless.
+
+You try it. You hold the receiver against your chest and say, quietly, "Dorrit?"
+
+It goes up like a wave. It lifts right off the table, and a tin of currants goes over, and you're pressed back against the wall with your arms out; and then it drops, turns, and starts for the shop. It doesn't hurry. It flows under the counter flap and out over the black and white tiles, feeling ahead of itself with that soft blunt edge, along the skirting, up the shop door as far as the letter box. It pushes at the flap. It goes *pop*, out through the slot, into the cold.
+
+There's a shriek from the other side. You look out of the window, and there's a queue out there, at a quarter past midnight, fifty people if there's one, with deckchairs and rugs and a primus stove; and the people at the front of it have all got to their feet and are looking at the letter box.
+
+"Hello?" the telephone is saying, faintly, from the end of its cord. "Hello? Have you got a dog in there?"
+
+You could stop this. There's a shovel, and there's the trough, and when all's said and done it's dough: get it in there, get flour on it, and by six o'clock it'll be sixty loaves, the way it is every other morning. Or you could try asking it nicely. You haven't got much practice, but you don't think anyone's asked it nicely for a while.
+
+Or there's the door. It's only a bolt. It seems so very sure that there's someone out there.
+
+> Shovel it into the trough and get to work. It's bread. You're the baker. -> dough
+> Fetch the best flour, sit down on the tiles, and talk to it. -> coax
+> Draw the bolt, open the door, and see where it goes. -> chase
+
+## dough
+[art: flour-boy | The third sack from the left.]
+You'd thought it would be harder. You'd thought it would be easier, too, and it turns out to be both.
+
+There's a hundredweight of flour to go into the trough, and salt, and water in buckets, and then the Lodger, great cool armfuls of it. What you don't need goes back into its crock and pulls the lid on after itself, as if it were glad to be out of the way. And then you take your watch off and put your arms in to the shoulder, and you push.
+
+You've seen Dorrit do this. She does it as if she were having a quiet word with someone. You do it as if you were trying to get a drowned cow out of a canal. The dough sticks to you. It climbs. You lose a cufflink you weren't aware of owning. You push and fold and turn it, and push, and for ten minutes nothing changes but your opinion of bakers, and then all at once, under your hands, it stops being a mess. It comes away from the wood. It goes smooth, and springs back, and has a skin on it like a shoulder. You stand there puffing, with your hair stuck to your forehead. You'd like somebody to have seen that.
+
+"That's not bad," says a voice.
+
+You look round. There's nobody there. There are eleven sacks of flour against the wall, and the third from the left sneezes.
+
+It takes him a while to get out from behind it. He's a small boy in a large cap, with a canvas bag across him that comes down past his knees, and he's white from head to foot apart from two eyes.
+
+"I came in by the coal hole," he says rapidly. "I didn't touch anything. I'm Wilf Oddie, I do your papers. I'm ten. I'm not in the queue, because there's fifty-three in the queue, I counted, and you do sixty loaves, only Mrs Pask always holds four back for the hospital, so that's fifty-six, and there's a lot of people get in with their aunties. So I thought I'd be early. I've got the money."
+
+He has. He's got it in his fist, and he opens the fist to show you. It's mostly halfpennies.
+
+"It's one in the morning," you say. "Does somebody know where you are?"
+
+"My gran knows I get up early," says Wilf, and you can see him checking that sentence for lies and finding that it'll just about pass. "She's deaf," he adds.
+
+You ought to say something responsible. What you say is, "Mind out," because behind him the small iron door at the bottom of the right-hand oven, where Dorrit keeps a bit of heat in overnight, has swung open by itself, and there's a smell coming out of it that makes both of you stop talking.
+
+It's a pan of rolls. You remember pinching off six bits of dough, to test it, and leaving them on the ledge to prove. That was twenty minutes ago. It ought to have taken till breakfast. You look at the crock, and the crock has the air of somebody who happens to be looking the other way.
+
+You get the pan out with a cloth. Six small rolls, round and brown, with a shine on them. The crusts are ticking as they cool.
+
+"Are those..." says Wilf.
+
+"They'll be the same as the big ones. Only it won't last. An hour or two, a thing that size."
+
+"But it'd count."
+
+"It'd count."
+
+He's looking at them the way the entire queue would look at them, if the queue were four foot three. There's a wish in there, you think. It isn't a small one, either; it's been carried a long way in the cold, in the bottom of that bag. He keeps opening his mouth and closing it again.
+
+Behind you, sixty loaves' worth of dough settles down in the trough under its cloth, with a sigh. It'll want an hour before you shape it. The ovens want lighting. There's a pan of hot rolls on the table, and nobody in Great Snedding who's in a position to tell you off.
+
+> "Go on, then. What is it you're after?" -> wilf
+> Send Wilf to the station to fetch his papers, and have a quiet look at those rolls yourself. -> own-wish
+> Give the boy an apron. Wishes later; you've two ovens to light. -> ovens
+
+## plain
+[art: yeast-tin | For emergencies.]
+The tin's at the very back. You have to stand on the stool to get it, and when you blow on the lid the dust goes in your eyes, as if it had been waiting years to do that to somebody.
+
+You'd been afraid the Lodger would say something. It doesn't. You carry the tin past its shelf with your body in the way, like someone hiding a present, or the opposite of a present.
+
+Yeast from a tin is grey and gritty and does what it says on the back. You mix it with warm water and a pinch of sugar, and it froths for exactly as long as it's supposed to. You put it to the flour. You push and fold and turn, and it all comes together without a word of complaint, and sits in the trough under its cloth like a guest who doesn't want to be any trouble.
+
+And it's good dough! You pinch a bit off and stretch it to the light, the way Dorrit does, and there's nothing in the world the matter with it. There'll be sixty loaves at six o'clock. They'll be brown on the outside and white on the inside, and people will take them home and put butter on them. And the wishes that are going about the town now, hoarded in biscuit tins and larders, will go stale one at a time and wear off, and that'll be that. The Mayor can come down. No one will be able to ask for anything tomorrow that they'll be sorry about on Sunday.
+
+You find that you're explaining all this out loud, to the scales.
+
+By half past two it's risen just as far as the line. You shape it. Sixty loaves, in rows, all the same size. Out in the square the queue's gone quiet, except for someone with a mouth organ who only knows the one tune. The frost is creeping in from the corners of the window. You keep looking for the overcoat, crossing under the lamp, and it keeps not being there.
+
+You've still not looked at the shelf. You've been careful about it. You've looked at the ovens, and at the trough and the table.
+
+It strikes you that you've seen somebody else do exactly that, tonight.
+
+So you look.
+
+The crock's lid is shut. No bubbles, no *blip*. When you lift the lid, you think for a moment that it's empty. It has gone right down to the bottom. It was white, and it's grey now, with a skin on it, and there's a little clear water standing on the top. It has gone as flat as a plate. It fed at midnight, you saw it, and it was well up to the rim. It hasn't gone hungry. This is something else.
+
+It isn't angry, you think. You could manage angry. It heard the lid come off a tin, and it's been a baker's lodger for a hundred and forty years, and it knows what's in tins. It has just quietly drawn the conclusion.
+
+You stand there with the lid in your hand. The bread's ready to go in. It's going to be perfectly nice.
+
+> Bake it. It's the kindest thing for everyone, and somebody has to be sensible. -> ending-plain
+> "I'm sorry," you tell the crock. "That was badly done." Give it a proper supper: the whole tame batch, if it likes. -> coax
+

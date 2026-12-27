@@ -298,14 +298,14 @@
       "summary": "You take Pip on. She can't tell a lie, or see a fire without asking what started it. The claim's withdrawn, in her own handwriting, with diagrams. Within five years the pair of you are the terror of Quill Street.",
       "words": 430,
       "art": "wings",
-      "end": "Junior Junior Assessor"
+      "end": "Premium Rates"
     },
     {
       "id": "ending-fineprint",
       "summary": "You read the footnote. It has a footnote. You're found on Friday, very happy, on volume nineteen. You've missed noon, so the claim's suspended until the assessor has finished reading, under Note 4. You never do. You're the librarian. Something coughs beneath you, and one day answers a question you'd thought you'd asked yourself.",
       "words": 420,
       "art": "castle-library",
-      "end": "See Note 4"
+      "end": "P.T.O."
     },
     {
       "id": "ending-certificate",
@@ -326,7 +326,7 @@
       "summary": "You run. It's in the handbook: page one. You tick Yes, with feeling. You tell the whole coach. By the weekend there are forty slayers in the drive, and the cellar's empty; she's gone, in the night, with a shawl and a carpet bag, and you see her once, from the back of a carrier's cart, in a field, in the rain, looking for somewhere to put down the bag.",
       "words": 400,
       "art": "dragon-cellar",
-      "end": "Terms of Employment"
+      "end": "Page One"
     },
     {
       "id": "ending-tea",

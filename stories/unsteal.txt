@@ -535,7 +535,7 @@ And underneath the lamp, glancing back at you over her shoulder, is the Girl wit
 
 You sit down on the piano stool.
 
-You left her on shore. She's in the back of Nando's van; you'd swear to it. For a moment you honestly wonder if she's followed you. She has the scarf, and the brown neck. She's got that look, just the one half-second before the laugh. It isn't like the thing they've got up in the museum, behind the rope, that's all anybody's been saying of *that* is how sad she looks tonight. This one's alive. If you had never seen the other, you'd have put your hand in the fire for her.
+You left her on shore. She's in the back of Nando's van; you'd swear to it. For a moment you honestly wonder if she's followed you. She has the scarf, and the brown neck. She's got that look, just the one half-second before the laugh. This isn't something off a biscuit tin. This one's alive. If you had never seen the other, you'd have put your hand in the fire for her.
 
 You get up, and go close, and look at her as Quaglia taught you to.
 
@@ -556,3 +556,136 @@ There's a step on the deck outside, and it isn't Nando's cousin. It's heavy, and
 > Stand up straight, and wait to be introduced. -> pruitt
 > Out by the porthole, and have him row you round to the museum's water stairs. -> launch
 > Get under the piano. -> ending-sail
+
+## launch
+[art: water-stairs | The way in for people with boats.]
+The museum was built by people who expected to arrive by water, and to be looked at while they did it. There's an arch at the back, on the harbour side, with a stone Neptune over it who has lost his nose. Nando's cousin slides you in underneath. It's green in there, and cool, and it slops. The light goes wobbling over the vault.
+
+There's an iron grating across the steps, rusted half away. And in front of the grating, up to his knees in the harbour, with his arms round two of the bars, stands an ice-cream seller.
+
+"I can explain," says Nando.
+
+He's gone in under the grating as far as his chest will let him, and there he's stopped. He can't go on, and he can't go back. The paper hat's still on. He's been there since a quarter to eight.
+
+"I'd given in the cake," he says. "They were all in there. I could hear the band. And I sat in the van and I thought, *I'm seventy. That's it, then. I'm going to have waited in the car for the whole of my life.*" A small wave breaks against his trousers. "I thought I'd only have a look," says Nando. "I'd see what the stairs were like."
+
+You get him out. It takes all the ice man's butter, and you with your foot on Neptune's trident, heaving. He comes free with a noise like a cork, and sits down in the water. It comes up as far as his second button.
+
+You sit on the steps, to get your breath; and there it is, and it's no use keeping it to yourself. You tell him what you've seen: the yacht, and the white piano, and the picture. You tell him about the pip. He listens to all of it, with his big wet hands hanging down between his knees.
+
+"That's a Zita," Nando says at last. "She always put in a pip. She did me a bowl of them for my name day. She said, 'That's so you'll know it's me.'" He's frowning. He isn't quick, but he's extremely thorough. "But we hung the one she did in the museum. In '31. So that one, that's on the boat... And ours was behind her coats..." You watch him set them all out in a row, and count them, and get to the end, and count again. "I don't follow it," says Nando. "Do you?"
+
+"Not all of it."
+
+"No."
+
+He looks about him, then, at the green water, and the arch. You can see through it to the harbour steps, a stone's throw away, all covered with weed. They go down and down, and the last one's as plain as day, with a starfish on it.
+
+"Those are the ones," Nando says slowly. "That's where she said she'd slipped."
+
+He stands up. He wades out through the arch, in the last of the light, in his white coat, with his arms held away from his sides. He goes past the first boat. He goes on, as far as the middle, where the fishermen turn. And he stops there and looks back at you. It comes up to about his belt.
+
+"It's only four feet *deep*," says Nando.
+
+You don't say anything. The bells are ringing for nine o'clock.
+
+"You couldn't lose a *spoon* in here," he says. His voice booms round the vault. "I'd have found it. I would've gone in and got it out. I said to her that I'd go in, that same night, and she told me, 'No, Nando, it's very deep.' And I never *looked*. I've lived here all my life. I drove past it every day." He comes wading back. There are tears running down his face, but there often are; and it takes you a moment to understand that he's smiling. "She never dropped it," Nando says. "She never dropped it at all. Do you know, I'm so *glad*?"
+
+He won't come in with you. He isn't the shape for it, he says, he's found that out; and there's Gina, by herself in the yard, with the key in. He gives you the paper hat to hold, and wrings himself out like a bath mat. "You go and see it," he says. "You can tell me what the curtains are like."
+
+You're a good deal narrower than Nando. You go in under the grating, with half an inch to spare. The steps come up in a stone lobby that smells of cats. There's a wide stair that goes up to a lot of steam, and shouting, and the clash of pans. There's another one, in the corner. It's no wider than a cupboard, and it goes round and round into the dark; somebody small has worn the middle of each step to a shine.
+
+> Up towards the pans. -> kitchen
+> Up the narrow one. -> gallery
+
+## kitchen
+[art: two-domes | One of these is a cake.]
+"You!" shouts the chef. "Hands!"
+
+You show him your hands.
+
+"*Those* are hands," says the chef; and he puts a piping bag in one of them and an apron over your head. "I asked them for a pastry cook at five o'clock. What time do you call this? Rosettes! All round the bottom tier! I want four hundred!"
+
+The kitchens of the Museo Malvezzi haven't been so full since the last Malvezzi with any money. There are eleven cooks. There's a lobster loose. And in the midst of it, on a marble table, with a clear space round them, as if they were holy, are two enormous silver domes, both alike down to the acorn on the lid.
+
+Fausto's standing over them. He has a waiter's jacket on that stops well short of his wrists. His face is the colour of the dough.
+
+"THANK HEAVEN," he whispers; and a pan goes over. You bend close, and he gets it down to something like a mutter. "The matter is perfectly simple. In one of them there's the cake. In the other, there's the young lady. I brought them up on the trolley, side by side, just as we said, with the cake upon the right. She's to go up to the gallery now, quietly, and the cake at midnight."
+
+"So she's the one on the left."
+
+"There was a lobster," says Fausto. "I was obliged to turn the trolley round."
+
+You both look at the domes.
+
+"Lift one up," you say.
+
+"In front of eleven cooks?"
+
+You pipe a rosette. You find, a little to your surprise, that it's a good one. It's just like laying a bead of gesso into the corner of a frame, it's all in the wrist. You do another. You work your way along the marble, dabbing at the tier that's nearest to the domes, till your nose is an inch from the silver; and you sniff.
+
+*Lemon,* you think. You try the other. It's lemon. The whole kitchen's lemon. There are lemons in the *lobster*.
+
+"I am nearly certain," Fausto says. "I'd say that I was more certain than not." His hands have begun to shake. He sees you see, and he puts them behind him. "I should tell you," he says, in a very low voice indeed, "that it's been getting worse since the spring. It stops, if I've got hold of a lock. It's only everything else. I haven't mentioned it to Lalla. I believe she thinks I'm cold."
+
+You don't know what to say to him. You give him the piping bag to hold; and as soon as he's holding it, seriously, with both hands, with his eye on the nozzle, they're a good deal better.
+
+"ORDER!" bellows the chef. "Who's for upstairs? You, with the moustache! Take that up to the gallery floor, and *don't* tilt it!"
+
+And it's gone. It all happens in the time that it takes you to turn round. A waiter whom you've never seen in your life, a real one, with a real moustache, has swept up one of the domes on the flat of his hand, and gone out by the service door with it.
+
+"Was that the left?" you say.
+
+"It was *my* left," says Fausto.
+
+There's a rattle from the wall behind you, and a small square hatch flies up. It's the dumbwaiter. It's meant for soup. Lalla's in it, all in black, folded up like a deckchair, with her chin on her knees. She takes it all in: you, and Fausto, and the table, and the one dome.
+
+"What have you two *done*?" says Lalla. "Well? Get in. We'll beat him to it. There's plenty of room, if you don't need your elbows."
+
+There's a back stair, too. You can still hear his shoes on it. There's a clean napkin on the rail, and with one of those over your arm you could follow anybody anywhere. You wipe your fingers. The chef has come up on your other side. He's bending down, with his hands on his knees; he's looking along your row of rosettes, one after the other, with his eyes growing slowly wet.
+
+"Tell me," says the chef hoarsely. "Have you ever thought of doing this for a *living*?"
+
+> Get into the dumbwaiter. -> dumbwaiter
+> Napkin over the arm, and up the back stairs after that dome. -> gallery
+> "Not until now," you say. -> ending-staff
+
+## count
+[art: count-tour | Eleven generations, and one nose.]
+"That," says the Count, "is my great-uncle Ippolito, who bet the vineyards on a tortoise."
+
+The corner's coming off the frame, as he says. You press it back, and hold it. He's in no hurry. He has got you up by a side stair, behind the palms, looking over his shoulder, and now that he's out of sight of the punch bowl he appears to be enjoying himself, in a sour sort of way. He eats an almond. He takes his own pulse, and shakes his head over it, and leads you on to the next.
+
+"Cosimo. He built the lighthouse. It's in the wrong place. That's Ottavia, she eloped with the man who came to measure her for a carpet. This one was a general. Do you see how he's holding his hat? It's covering up where he was bitten." They all have the nose. They gaze down it at you, out of the dusk, the whole length of the upper hall. "One is born into it," Count Malvezzi says. "Like a chin. People suppose that there must be money. They come up to one at parties, and they look at one's cuffs." He tucks his cuffs in. "Do you suppose you'll be wanting to be *paid* for that corner?"
+
+You say that it can go on the bill.
+
+"Everything does," says the Count.
+
+You've come out at the end of the Long Gallery. The sounds of the party have sunk to a hum; there are candles, and a smell of floor wax. The velvet curtain hangs across the end wall. He stops in front of it. He seems to have forgotten that you're there; and then it seems that he hasn't.
+
+"You people look at pictures," he says. "I'll show you something. I oughtn't to." And he gets hold of the edge of the curtain and draws it back, with one finger, about as far as you'd open a door to a salesman.
+
+It's the Girl with the Lemon, and she's horrible.
+
+You hadn't been ready for it. The scarf's a dishcloth. The hand is a bunch of bananas. The lemon's as yellow as a road sign, with a big grey pip in it like a tooth. She isn't laughing at anything; she looks as if someone had told her to. It can't be Zita's. Your great-aunt once spent a week matching the thread on a button. You open your mouth, and shut it. The Count isn't looking at the picture at all. He's looking at you, sideways, along that nose.
+
+"Well?" says he.
+
+"She's not herself," you say carefully.
+
+"No," says the Count. "No. I don't think that she is." He lets the curtain drop. You'd have expected him to be angry, or alarmed. If you had to put a name to it, you'd say that he was satisfied; and beneath that there was something else, that wasn't satisfied at all. "It'll be a dreadful shock to everybody," he says, "tomorrow. At nine. A dreadful, *dreadful* shock." He gets out another almond, and regards it, and puts it back in the bag.
+
+"My father used to bring me here," he says. "On Sundays. We had her to ourselves. He used to say, 'Now, then, Otto. What's she laughing at today?'" It's a different voice. It's younger. "I'd lie awake on Saturday nights, thinking of something good."
+
+You hear it before he does: a rustling, and a firm tread, and somebody humming, coming up the great staircase. There's a glimpse of a hat.
+
+"I'm not at home," hisses Count Malvezzi. He's got his hand on his heart. "I've a temperature!" And he's gone, on the tips of his toes, through a door in the panelling that you hadn't known was there. There's a jingle. In his haste he has left his watch chain swinging from the lock of another door, just beside it, with the key still in. It says *STUDY*. It's open by about an inch, and there's a light moving about in there, quite low down, and somebody breathing.
+
+You could wait in the gallery for the others; there's a deep window seat, with a curtain. It would only be a few hours.
+
+"Excuse me," says a man at your elbow. He's got a pencil behind each ear, and he's out of breath. "Was that the Count? Did he say *shock*? They told me that there'd be somebody up here from the newspaper. I'm the printer. I'm holding the front page. Is it you?"
+
+> Slip into the study. -> study
+> Get into the window seat, and wait for the house to go to bed. -> gallery
+> "Yes," you say. "It's me." -> ending-critic

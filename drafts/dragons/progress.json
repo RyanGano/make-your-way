@@ -1,1 +1,1 @@
-{ "reviews": { "plan": true } }
+{ "reviews": { "plan": true, "continuity": true, "prose": true } }

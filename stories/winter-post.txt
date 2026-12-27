@@ -1,0 +1,288 @@
+title: The Winter Post
+genre: Adventure · Arctic
+blurb: The sun won't be up for nine weeks and the old carrier has broken her leg. You've seven dogs, seven letters and a hundred and forty miles of ice. One of the letters must not be delivered. The wire went down before it could say which.
+cover: winter-post-cover
+start: skarra
+
+## skarra
+[art: skarra-hut | Skarra, the second week of the dark.]
+The sled came down on Aud Renning's leg at four in the afternoon. You heard the bone go from across the yard.
+
+By six you have her on the table in the hut, with the leg between two lengths of harness wood. She hasn't made a sound. She has bitten through the stem of her pipe. She's sixty-six years old and has driven the Winter Post for thirty of them, a hundred and forty miles out along the Skarra Coast and a hundred and forty back, in the nine weeks when the sun doesn't rise and nothing else moves. She has never lost a letter. She lies there looking at the roof beams with sweat running into her ears.
+
+"What time is it?" she says.
+
+"Gone six."
+
+"Are they fed?"
+
+"They're fed."
+
+"Then you'd better get your coat on," says Aud.
+
+You have been her stable hand since the summer. You chop fish. You mend harness, and break ice off the water trough, and sleep in the loft over the dogs for the warmth. You've taken the sled as far as the headland and back, eleven times. You say all this.
+
+"I know what you've done. I was there." She turns her head. Her eyes are pale, and there's nothing soft in them. "There's a throat fever at Kettle. Eleven children down with it, in one room. The serum came in on the last boat before the ice, and it's been sitting on that shelf for two days, waiting on the weather. The weather's here. Give me the bag."
+
+It hangs on its own nail by the door. It's sealskin, black with age, and there's a brass plate on the flap, rubbed blank. You put it on her chest. She undoes the buckle by feel.
+
+"Seven," says Aud. "It's a light bag. Listen, because I'll say it once."
+
+She holds up each letter before she puts it in your hand.
+
+"Pieter Lund, at Halfway House." It's a thick cream envelope, written in violet ink. It smells of something, even in here, over the dogs and the liniment. "Dr Vann, at Kettle. That's the serum." A flat parcel, corded, with red wax on the knots. "It mustn't freeze. You don't carry that in the bag, you carry it against your skin. If you're warm, it's warm. Halvard Brekke, Keeper of the light, Cape Sorrow." A long buff one, from the Harbour Office, with a crest. "Nettle Bay. Osk and Daughter, that's the Company again, wanting its money. Mrs Marit Osk." She stops.
+
+This one is small, and stiff, and has a black edge a quarter of an inch wide.
+
+She doesn't say anything about it. She puts it in your hand, face down.
+
+"And there's this for the same house. It's been all round the world, by the look of it." The sixth is grubby, and soft at the corners. The first address has been struck out in red, and *Osk, Nettle Bay* written in above. There's a stamp on the back, so smudged that it's only a purple bruise.
+
+"That's six," you say.
+
+Aud holds on to the seventh for some time. It's old. The paper's gone brown along the folds. There is no stamp and no address, only two words, in the same square black hand that labels the feed bins. *The Post.*
+
+"Never you mind that one," she says. She pushes it down to the bottom, under all the rest. "It lives in there."
+
+That's when the telegraph starts.
+
+The key's on the desk under the window. It has been dead for two days; there's been green fire all over the sky since Tuesday, and when the lights are up the wire's no good to anybody. Now it gives a jump, and rattles. Aud comes up on her elbows. You've got thirty words of code, that she taught you over the washing-up, and you're nowhere near quick enough. She says it aloud as it comes.
+
+"*Post, Skarra,*" says Aud. "*Most urgent. One letter in your bag written in error. Do not deliver. Repeat not. He is...*"
+
+It stops.
+
+You both stare at it. Outside the window the whole sky moves, like a curtain when somebody walks behind it. Green runs along the wire from pole to pole, as far as you can see. The key doesn't so much as twitch.
+
+"He is *what?*" you say.
+
+"Eleven seconds," says Aud. "It'll not come up again tonight." She lies back. All the colour has left her face. You can see her going over it, and there's nothing there to go over. *One letter.* It doesn't say whose. It doesn't say who's asking.
+
+Somebody clears his throat. There's a man in the doorway, in a very good fur coat, with snow on his shoulders. You don't know how long he has been standing there. "I beg your pardon," he says stiffly. "I had been told that the Post was about to leave." He looks at the leg, and he looks at you. He bows an inch, and goes out again. You hear bells.
+
+"Harbour Office," says Aud, with her eyes shut. "Hask. Never mind him, either." She feels about on the table until she's found your sleeve. She has a grip like a trap. "Eleven bairns," she says. "Whatever else. You understand me? The rest of it, I can't tell you. I've not got it to tell. You're the Post."
+
+She lets go. You're standing there with a bag in your arms.
+
+Down in the yard all seven dogs have started to howl.
+
+> Take ten minutes. Lay the letters out under the lamp, and look at them properly. -> sort
+> Ask Aud. She's done this for thirty years. What would she do? -> aud
+> Go. The shore ice is hard now, and it won't be by morning. -> shore
+
+## sort
+[art: seven-letters | Seven.]
+You put them down in a row on the desk and pull the lamp across.
+
+You don't open them. You don't so much as hold one to the light. You learned that in your first week, when you picked up a postcard and Aud took it out of your fingers without a word. But there's nothing in the rules against looking at the outsides. Somebody had to look at the outsides, or they'd never get anywhere.
+
+*He is.* So it's about a man.
+
+You start with the buff one. *H. Brekke, Keeper.* That's a man. The Harbour Office wrote it; and offices make mistakes, and find them out, and send wires. It could be this. You put it to the left.
+
+The violet one goes to a man. But it's from somebody who dots her *i*s with a small circle, and used her best paper, and a ruler. You can't see a person like that writing it *in error*. She'd have done it out in rough. On the other hand, she's the kind who might lie awake afterwards.
+
+The black edge you leave where it is for the moment.
+
+The Company's bill has a window in it, and a red *3* in the corner. If there's a mistake in that, no one would call it urgent.
+
+The one that's been round the world is addressed to a ship. You can just read it under the red. *S.S. Fulmar.* That's a sealer; you saw her go by in September, low in the water, with a man on the foredeck playing a squeezebox. It never caught up with her. It's been redirected by three different hands, and the last one's neat and small and clerkly. You turn it over. You tilt the purple bruise towards the lamp. It's one word. It begins with a *D*. That's all you can get.
+
+Then there's *The Post*. That's thirty years old if it's a day. Whatever went wrong in there, nobody's sending a wire about it now.
+
+So you come back to the small stiff one. You make yourself pick it up. Everyone on this coast knows what a black edge means. They've a way of handling them, at the doors. They wipe their hands first. *Mrs M. Osk.* It's the same neat, small, clerkly writing, or it's very like it.
+
+If that's the one, then *he is* might go on in the kindest way in the world.
+
+And if it isn't, and you've kept it back, and she finds out from someone on the quay in spring?
+
+You've got six guesses there, and not one that you'd stake a dog on. You put them back into the bag in the order Aud had them.
+
+The parcel goes inside your shirt. You wind a scarf round and round to hold it there. It's as cold as a plate, and then after a time it isn't.
+
+"Well?" says Aud, from the table.
+
+"I don't know," you say.
+
+"No," she says. "Good. Keep not knowing. It's when you think you do."
+
+They're screaming in the yard. You go along the line and put them in, one by one, with your breath freezing on the buckles. Nuisance has already eaten a strap. At the front there's Magistrate, grey as a gravestone, with one ear; he lost the other to a bear and has never forgiven either of them. He looks past your shoulder for Aud. He waits. Then he looks at you, for about as long as it takes to read a label, and faces front.
+
+You kick the brake off, and the hut's gone.
+
+It's black, and blue, and then your eyes come round to it and it's silver. Skarra Head goes by on the left. The runners hiss. You're warm from the ribs up and there's no wind at all, and for the first four miles you're as happy as you've ever been in your life.
+
+Then you hear bells.
+
+They're behind you, and they're gaining. You look over your arm. There's a long low sled, back there on the shore ice, with a lamp at its prow, and nine dogs running like one animal. He must have waited for you to break the trail. Ahead, a good two miles on, there's a small yellow square of window. That's Halfway House.
+
+> Keep going. Let him catch you if he can. -> halfway
+> Pull over, and let him come up. You'd like to know what he wants. -> hask
+
+## aud
+[art: aud-chair | Thirty years.]
+"What would I do?" says Aud. "I'd get on my sled."
+
+"With all seven?"
+
+"There's seven in the bag."
+
+You've got her propped up in the big chair by this time, with the leg out on a barrel. You've given her the last of the brandy. She holds the glass in both hands and doesn't drink it. "I'll tell you what it is," she says. "It isn't paper. There's folk along that coast who don't speak to each other. There's a family at Kettle that hasn't said good morning to the family next door since my father's time. There's the Company, that none of them trusts, and the Harbour Office, that trusts none of them. And in the dark there's not one of them can see another's light. But they all hear those dogs." She looks at you hard. "They know that if it was given to the Post, it comes. It could be good or bad. It's not for us to say. It's put in the hand that it's written to. That's all there is. I've never failed of that."
+
+You wait. The stove ticks.
+
+"I've never failed of it but once," says Aud.
+
+She has said that to the glass. You've lived over her stable for five months, and it's more than she's told you in all of them.
+
+"It was the winter of 'eighty-two," she says. "I'd had the lines two years. There was one letter for a man; and I knew the hand on it, and I knew what she'd say, or thought I did. I'd seen his face when I went by with nothing. I thought, *I'll not give him that before midwinter. I'll let him have his feast.* I was being kind." She does drink, then. She puts it all down in one. "I'd guessed wrong," says Aud Renning.
+
+"What was in it?"
+
+"It's in the bag. It's all in the bag." She won't look at you. "So don't come to me and ask what I'd do. I've been asking for thirty years. But I'll tell you this for nothing. It wasn't the bad news that did the harm. It was me, thinking that I could read it through the envelope."
+
+She pulls off her mittens. They're wolfskin, to the elbow, black on the palms from the lines. She holds them out.
+
+"Put those on. Yours are no good."
+
+You put them on. They're still warm.
+
+"Go on," says Aud. "You're letting the heat out."
+
+The dogs have stopped howling when you come into the yard. They're watching the door behind you. You go down the line and buckle them in, Soot and Cinder, and Bosun, who leans on you, and Pepper, who can't keep his feet still. Old Tam lifts up each paw for you like a horse. At the front Magistrate waits for Aud. He's got one ear, and it's pointed at the hut. He keeps it there for a long minute; then it swings round to you.
+
+You've got the serum inside your shirt, bound on with a scarf. It's cold as a plate. You've got the bag at your back. You take hold of the handlebar, and say the word, and it comes out half the size that she makes it.
+
+They go anyhow.
+
+Skarra Head slides by on your left hand, with the snow blowing off it like smoke. The shore ice is as good as a road. Nobody has ever told you how quiet it is, once they've settled; it's only the runners, and fourteen, twenty, twenty-eight feet. You do four miles without a thought in your head.
+
+Then you hear bells.
+
+They're behind you. You look back. There's a long low sled on the ice, with a lamp on its prow, and nine dogs matched like a set of spoons; it's coming up fast in your track. It'll be the man with the fur coat. Two miles ahead a small yellow window has come up out of the dark. That's Halfway House.
+
+> Keep going. Let him catch you if he can. -> halfway
+> Pull over, and let him come up. You'd like to know what he wants. -> hask
+
+## shore
+[art: shore-ice | Shore ice.]
+You go.
+
+You've got the serum bound against your ribs, and it's like wearing a slab of the sea. You have the bag on your back. Behind you in the lit door there's a chair, with Aud in it, that you had to carry out there because she wouldn't be told. She doesn't wave. She watches how you take the corner.
+
+Skarra Head goes by with the snow smoking off the top. Then it's the shore ice, and nothing in front of you but blue.
+
+You've got to learn them all over again. In the yard they're seven dogs. Out here they're a sentence. Soot and Cinder are the first word, two black sisters who've never put a foot down separately in their lives. Then there's Bosun, who is as big as a calf and pulls like one, when he's going downhill. There's Pepper beside him; he's a year old and he's brilliant, and he thinks this is for him. There's Old Tam, who ought to be by a fire. There's Nuisance. And right out at the front of the long line, on his own, goes Magistrate. He's grey. He has one ear. In all the time you've known him he hasn't once looked pleased.
+
+"Watch the ear," Aud used to say. You'd thought it was a joke.
+
+You're three miles out when it goes flat.
+
+He swings left. You can't see a reason. The ice ahead is as smooth as a table, it's better than what you're on, and there's serum going cold; you lean on the bar and call him right. He won't come. You shout it. The line bends. Pepper, who's young, and wants to be good, goes where you told him to.
+
+He takes two bounds out on to that beautiful ice, and there isn't any.
+
+He doesn't yelp. He's in to the chest, with his front paws up on the edge, looking surprised. A black stain comes spreading out through the snow all round him. The trace has gone tight as a wire, and Bosun, for once in his life, has sat straight down and is holding the lot. You're on your belly. You don't remember lying down. You get a fist into Pepper's harness, and another, and you pull, and the ice bends under your elbows like a floorboard. He comes out all at once and knocks you flat.
+
+You lie there with your arms full of wet dog. The sky is green from end to end.
+
+When you've rubbed him down with snow, and got him running to keep warm, you walk up the line. You take off your mitten. You hold out your hand to Magistrate, palm up, the way you would to a person.
+
+"I'm sorry," you tell him. "I'll look at the ear."
+
+He considers it. He puts his nose in your hand, very briefly, as though he were stamping it.
+
+After that you do better. You stop driving, and start listening. He goes left, you go left. The ear comes up, and you let them run; and they *run*, with their backs all going together, and the runners singing one long note. The cold's got into your teeth. You've never felt so awake.
+
+You're grinning like a skull when you hear the bells.
+
+They're behind you, and gaining. You look over your arm. There's a long low sled on the ice, with a lamp at its prow and nine matched dogs, running in the track that you've just made. It'll be the man with the fur coat. A good two miles ahead there's a yellow window, about as big as a grain of rice. Halfway House.
+
+> Keep going. Let him catch you if he can. -> halfway
+> Pull over, and let him come up. You'd like to know what he wants. -> hask
+
+## halfway
+[art: halfway-house | Halfway House.]
+The door opens before you've got the brake down.
+
+"That's not Aud," says the man in it.
+
+"She's broken her leg."
+
+"Is it bad?"
+
+"She's cross," you say; and he breathes out, and holds the door wide.
+
+Pieter Lund has kept Halfway House for twelve years. It's a turf hut with one room, and a byre on the side for the dogs. The Harbour Office pays him to keep the stove in and the window lit, in case. He's forty-five, thin and tidy, with flour on his forearms. He's got nobody to talk to from one post to the next, and he's fallen into the way of talking to the stove. "It's the new one," he tells it. "Put yourself out a bit." It roars. He puts a bowl in your hands before you've got your mittens off.
+
+There's bread. You'd smelled it from a mile out. You had no idea that you were hungry until you see that you've eaten half a loaf.
+
+"There was another sled," says Pieter. "It went by with bells on. He never stopped. They always stop." He looks quite hurt about it. "I'd got the good cups down."
+
+You see to the dogs; you check their feet, all twenty-eight, and give them their fish. When you come back in, he has wiped the table, and he's sitting on the far side of it with his hands folded. He isn't looking at the bag. He's looking everywhere else in that small room so hard that it might as well be on fire.
+
+"I don't ask," he says. "I never ask Aud. She'd tell me, if there was anything."
+
+He has gone still. His nose has lifted.
+
+You'd forgotten that. You've been carrying it for hours, and you've stopped noticing; but it's warm in here, and the bag's by the stove. It's faint. It's violets. It's as out of place as a piano.
+
+You see him recognise it. It takes no time whatever. All the blood goes up into his face, and then every drop of it comes down.
+
+"Eleven years," says Pieter Lund.
+
+He puts his hand out to the edge of the table, and takes hold.
+
+You've got the bag on your knees. You can feel them through the skin of it, all the corners. *One letter in your bag, written in error.* It was a man, wasn't it? *He is.* And here's a man; and if this was the one, if she'd posted it on a bad night and run to the telegraph in the morning with her hair down, then what you've got here isn't a letter, it's a trap with a bow on it. He'd be the one who had to sit here afterwards. It's six weeks to the next post. There's only the stove.
+
+But it's got his name on. You know that he knows. And Aud's voice says, *It isn't paper.*
+
+"Is it bad news?" he asks you. He's trying to make it sound like nothing. "Only, I'd like to sit down first."
+
+"You are sitting down," you tell him.
+
+"So I am," says Pieter.
+
+It's a little after midnight. The serum has got to be at Kettle by tomorrow night; you're a third of the way. The dogs could do with three hours, and so could you. You could hand it to him. You could tell him straight what the wire said, and why you're keeping it. Or you could say that you're dropping where you stand, and it would be true, and leave the whole thing until you've slept.
+
+> It's his. Put it in his hand. -> pieter-reads
+> Tell him about the wire. You'll bring it back to him the moment you know. Then get on to the fork. -> fork
+> "Can I have a corner of your byre, for three hours?" Sleep on it. Literally. -> camp
+
+## hask
+[art: hask-sled | Mr Hask, of the Harbour Office.]
+He stops his nine dogs with a single word. They sit down, all together. Yours stand there with their tongues hanging out, and look at them the way that people look at a brass band.
+
+"You are the Post," says the man in the fur coat. It isn't a compliment, and it isn't an insult either. He's just getting it straight. He is fifty, perhaps, clean-shaven, with ice on his eyebrows. He takes off one glove to shake your hand, and puts it back on. "Hask. I am the Agent of the Harbour Office for this district. I've an interest in one of your letters."
+
+"Which?"
+
+"The one with our crest on it. It goes to the Keeper at Cape Sorrow." He's got a watch out. He tilts it to the lamp. "That light is to be put out, on receipt. It's in the regulations that I witness it. It's nothing to do with me. It costs four hundred a year in oil, and there are nine ships." He says this quite evenly, as if he were reading it off the snow. "I would have taken it to him myself. But it was given to the Post. So I have to follow you."
+
+You think of the light at Cape Sorrow. You've never been out as far as that. But you've seen it; everybody has. On a clear night in Skarra, if you go up on the byre roof, there's a spark, far down in the north-east. It comes and goes like something breathing.
+
+"Does he know?" you ask. "The Keeper?"
+
+"He'll know when he's read it."
+
+You don't like him, and it annoys you that you can't find anything to get hold of. He's been out here four hours in the same cold as you. His lips are split. He's looking at your dogs, one after another, right down the line, and you see that he's checking their feet.
+
+"I heard the wire," says Hask. "I was in the door. I didn't mean to listen." He shuts the watch. "I've been thinking about it. You'll have been thinking about it yourself. I'd advise you not to. There's been a mistake; and in due course there will be another wire, or a letter of correction, through the proper channel. Until then you have seven items. If you begin to guess, you'll have done something, do you see? It will be yours. If you deliver them, then it's just a thing that happened." He says it with a queer sort of kindness. "No one is ever thanked for guessing."
+
+"What if it's yours?" you say. "The mistake. What if it's the light?"
+
+He's silent for a moment. It has plainly not come into his head.
+
+"It isn't," says Hask. "I wrote it."
+
+He whistles. The nine get up. He's got his foot on the runner, when he turns round again. "You could give it to me," he says. "I could put it in his hand. It'd save you going round by the Cape, it's twenty miles. No one would say a word." And then, as you don't answer, he nods. He almost looks relieved. "No," says Hask. "Quite right. I shouldn't have asked."
+
+He takes his bells off along the shore, fast and straight. He goes right by Halfway House without slackening. You watch his lamp get small.
+
+It's coming up to midnight, by the stars. You're cold, now that you've stopped; there's a wind getting up from somewhere inland, and Pepper's shivering. There's the window, a mile ahead. It would mean bread. It'd mean Pieter Lund, too, and an envelope in violet ink. Or you could swing wide of it, and drive on through the night, and be at the fork by three.
+
+You put your hand inside your coat. The parcel's as warm as you are.
+
+> Go in at Halfway House. The dogs need an hour, and he's owed a letter. -> halfway
+> Drive on to the fork. The children first, then everybody else. -> fork
+

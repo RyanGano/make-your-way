@@ -461,3 +461,203 @@ You wonder if they'd had the rope last night.
 > Get on the mule and catch them up. -> mob
 > She knows these people, and you don't. Go in to supper. -> parlor
 
+## church
+[art: empty-church | The board of 1741.]
+There's a floor, as she said. There are also swallows. They go in and out over your head by a hole in the roof, and the last of the sun comes through it and lies on the wall in a long red patch.
+
+"There," says Inés Baca.
+
+It's a wooden board, as long as a wagon. The paint has cracked like mud. You have to stand close, and then you have to stand back again. On the right there's a red hill, with a rock on it and a blue spot under the rock. On the left there are seven houses, and a goat. And all the way across from one to the other, beneath the ground, goes a thin blue line. It isn't quite level. You put your hand up against it, and you can see it lean.
+
+Seven shafts come down to it, like seven strings. At the top of each somebody has painted a small brown bell. There's a name by every one of them. *Baca* is the first. She doesn't point it out; but she's put her thumb on it so many times that it's nearly gone.
+
+"Who had the fifth?" you say.
+
+"The Oteros. They went to California." She sniffs. "He was lazy. It always stuck."
+
+You take a long look, the way you would at any road. The first four are close in, shallow, all inside of a couple of miles. The Fifth is farther on, and it's a good deal deeper. After that the ground rises. The Sixth and Seventh are up close under the hills.
+
+She's gone behind the altar. She comes out again with something wrapped in a dishcloth.
+
+"The railroad woman left this with me," says Inés. "It was the day before she went. She said, 'Mrs Baca, I believe that someone is reading my papers. Would you put this with the candlesticks?' So I put it with the candlesticks."
+
+It's a field book, with an oilcloth cover. You take it over to the light. It's all figures, column after column, in an upright hand. You've worked for surveyors, and you can follow some of it. She'd walked the line, shaft by shaft, and let down a weight in each one, to get the depth, and set it all out against the fall. She'd done sums down the margin. You turn to the end, where the answer ought to be.
+
+There isn't any last page. Somebody has cut it out.
+
+It isn't torn. You tilt it. The edge goes along in tiny, sharp, even bites, *snip, snip, snip,* right against the stitching, by someone who couldn't bear to spoil a book.
+
+"Did you do this?" you ask.
+
+"With what? I have a broom," says the old woman. But she's come up to look; and you see her go still.
+
+"Who's been in here, since?"
+
+"On Sunday. We have no priest, but we come on Sunday and sit. Everybody was here. Mrs Pruitt came in early to do the flowers. They're paper; she makes them." She has put her finger on that edge, very lightly, and she moves it along. "She had her workbag with her," says Inés Baca. She says it in a flat kind of voice, like somebody reading off a stone.
+
+The swallows go out, all together, and come in again.
+
+"She paid for my sister's coffin," says the old woman. "I'm only telling you, so you'll know that too."
+
+She goes away into a corner, and you hear her moving things. When she comes back she's got a coil of rope over her arm. It's old, but it's good, it's four-strand, and somebody has kept it oiled. She hangs it on your shoulder. You wait for her to say something. You've noticed that people generally wish you luck around about now.
+
+"It'll be dark in the shafts," she says. "Don't look. *Listen.* If you put your head down in there and hear nothing at all, then there's nothing. But water isn't quiet. Even when it's standing still."
+
+Outside, somebody's beating on a triangle, up at the hotel. It's supper time.
+
+It will keep, you suppose; the line's been there for a hundred and fifty years. You could go in and sit down at that table, and see for yourself what sort of scissors she has.
+
+Or you could go while there's nobody looking.
+
+> Get Senator, and ride the line. -> shafts
+> Go to supper first, and take a look at who sews. -> parlor
+
+## parlor
+[art: hotel-supper | Supper for two.]
+There's nobody else at the table. She has had it laid at one end, with two plates, and a lamp. It's beans, with onions, and a very small piece of ham that she puts on your plate and says she doesn't care for.
+
+You'd come in there meaning to dislike her. You may as well admit that it doesn't take.
+
+She asks about the mule. She wants to know what you do when a load slips on a bad grade; and she listens to the answer. She's funny, in a dry sort of way. She tells you about a drummer who got into the wrong bed. When she laughs, she puts the back of her wrist up against her mouth. Her hands are never still. She has a workbasket on the chair by her, a wooden box, with a lid, and when she's finished eating she takes out some child's stocking, and starts in to darn the heel.
+
+"I came here in 'fifty-nine," Odessa Pruitt says. "Mr Pruitt was going to raise sheep. We had a boy and a girl." She draws the thread through. "You won't have heard about the dry year. Folks don't talk about it. It wasn't like this. The well held up, but it was low, and there was a fever with it, and the ones that were sick wanted so *much*. They wanted it all the time. Everybody had somebody sick. They'd only so much that they could draw, and they'd shut their doors." The needle goes in. "I went around with a cup," she says. "I went to every house on the street. I don't blame them. They had their own. I've thought about it, and I believe that I'd have done the same."
+
+The clock ticks. She bites off the thread.
+
+"It was all three of them, inside of the week," says Mrs Pruitt. "And I made up my mind that if there was ever another time, it was going to be me that had the water. I'd be the one holding the cup. And I'd *fill* it." She looks up, and gives you that kind, tired smile. "So I do," she says.
+
+You can't find anything to say. You eat your ham. It's very good.
+
+"You're not a talker," she says. "I like that. I'm going to be plain with you. There'll be some hard feeling in the morning. There always is. They'll sign, and be glad of the money, and then they'll get to the end of the street and look back. It'd be a help to me if there was somebody standing there with a star on. Just to witness it, and say it was all done right. I'd pay for that. I'd pay a thousand dollars." She lets you hear it. "And there's a house. It's the Dunns', on the corner, with the good roof. You could have that. I'd think you'd be about ready to stop someplace."
+
+You are. That's the worst of it. You've been cold for four nights, and before that you were cold for eleven years. You'd have a door.
+
+"What would I do with a house in a town that's got no water?" you say.
+
+It's only a joke, or it's nearly one. But the needle stops. It stops for just as long as it takes to think, *That was careless.* And then she laughs, with her wrist to her mouth.
+
+"Well, you never know," says Odessa Pruitt. "It might rain."
+
+She folds up the stocking. She lifts the lid of the workbasket to put it by; and you lean over, to pass her the scissors. They're on the cloth next to your plate. They're a lovely little pair, steel, shaped like a crane, with blades that aren't any longer than your thumbnail. She takes them out of your hand, and she shuts the lid down, and lays her palm on top of it. She does it without any hurry at all.
+
+"I'm up late, as a rule," she says. "But I'll say goodnight, Marshal. You must be worn out."
+
+You'd seen something. It was only for a second. Under the wools there was paper, a good thick stack, with a red seal on it. There was a long envelope. And there was one page that was smaller than the others, with figures in columns down it, and one crooked edge.
+
+> Say goodnight, and go up. Come down again at two in the morning, in your socks. -> box
+> A thousand dollars, and a door. Shake hands on it. -> ending-cup
+> Say goodnight, and go straight out by the back, and saddle the mule. There's a moon. -> shafts
+
+## mob
+[art: rope-lanterns | At Dace's gate.]
+You get there ahead of them, barely. You leave Senator by the engine house, and walk out to the gate, and stand in it. It's two posts with a chain across. There's a moon coming up, and all that salt has started to shine.
+
+They come on along the road, with their lanterns, thirty or so. They slow down when they see you. It's one thing to walk a mile in the dark with your neighbors, and it's another to get to the end of it. They bunch up. The ones at the back keep on walking for a bit, and the ones in front get pushed; and right behind them there's a jingle, and a snort, and a big wagon rolls up, with barrels on it. It's the water, coming in from Ransom. The road isn't wide, and there's soft salt on either side. The teamster stands up on his box, and swears, and sits down again. He can't get by.
+
+"We only want to talk to him, Marshal," says Tully Marsh.
+
+He has the rope over his shoulder. By lantern light it looks very new.
+
+"That's fine," you say. "Go ahead."
+
+Nobody does. A child has come along with them, a boy, up on somebody's back. You can hear the lanterns hiss.
+
+"WHO'S THERE?" shouts a voice, back of you.
+
+It would have to be then. Harlan Dace has come out of the bunkhouse, with no hat on, and his white hair standing up. He's still got the shovel. "WHAT DO THEY WANT?"
+
+"You know what we want!" yells Tully. "Where's our water?"
+
+"WHAT?"
+
+"*Our water!* What've you done with that woman?"
+
+"SPEAK UP!" says Dace. He's turned his head, and he's got his hand cupped around his ear; but in this light, from out there, you can see how it'd look. It looks as if he's laughing at them. "I CAN'T HEAR YOU! YOU'LL HAVE TO COME CLOSER!"
+
+There's a noise from the crowd that you don't care for. They move. It's just a step, all together, and the chain creaks against the posts. A man that you don't know has got hold of the end of Tully's rope. You don't think that he meant to. He's just found it in his hand. He looks at it, and he looks around to see what the others are going to do; and every one of them is looking around to see what the others will do. There isn't one there who wants to be the first. That's all right. But there's not one that wants to be first to go home, either.
+
+You've seen a string of twenty mules on a ledge get like this. They'll stand there and shiver. They'll stand for an hour. And then a pebble falls.
+
+You are the pebble, you guess. You've got the star on. There's a gun, too, in the pocket of the coat. It was his. You had forgotten about that until now, and it's knocking against your leg.
+
+"Marshal," says Tully Marsh. His big slow face is running with sweat. He's begging you, that's what it is, he's begging you to do something, one thing or the other, so that he can stop. "You going to do your job?" says Tully. "Or do we have to?"
+
+"WHAT DID HE SAY?" bawls Dace.
+
+> Take out the gun, point it at the moon, and fire. That ought to stop them. -> ending-rope
+> "Mr Dace, how about you show these people your well." -> ending-boss
+> "Harlan Dace, you're under arrest," you shout, in his good ear. -> ending-custody
+
+## shafts
+[art: bell-frame | The line.]
+You don't need a map for it. Senator does it by himself. As soon as you let the rope go slack he sets off due north like a mule that's been trying to explain something for days, and has finally gotten through.
+
+You come to the Second Bell half a mile out. It's two posts and a beam, gray as driftwood, with the bell hung between them, and under it is a ring of stone, and a hole. A rod goes from the bell down into the dark. You get off and kneel, and put your head over. There's a breath of cold, and that's all. You drop a pebble in it, and hear it land on something dry.
+
+You can see the next from there. It's just as she'd be if you were threading beads. The Third's like the Second. There's a bird's nest in the Fourth. You put your hand on every one of the bells as you go by, you couldn't say why; they're all of them still a little warm. *One,* you say, for the one that's in the square. *Two. Three. Four.* There isn't a sound anywhere, apart from Senator's feet. You've been in some quiet places. But this is different. It's like being in a house where a clock has stopped.
+
+After that it's a long way. The ground starts to climb. The light's going, and it turns cold. You button up the coat. It's three miles from town, or it feels like it, when you make out the posts of the Fifth against the sky.
+
+Senator stops short. He blows through his nose.
+
+Somebody has been here. The sand's all tramped, around the stone ring. There are wheel marks. There are a lot of boot tracks, and they're all of them the same boots, some of them old and blurred, and some that have still got their edges. You squat down. There's a crust of bread there, and some ants. You pick it up. It isn't a day old.
+
+This shaft had a ladder. You can see the iron pins that it hung from. It isn't there now. It takes you a while to find it; it has been pulled up, all sixty feet, in lengths, and laid out in the brush, with some greasewood thrown over it. It must have been a lot of work. It was done by somebody who was careful, for they'd coiled up the lashings.
+
+You lie down on your stomach and put your head over the edge.
+
+"Hello?" you say.
+
+It goes down a long way, and comes back. There's no light down there. Nobody answers. But you go on lying there, for you've a feeling about it; it's what you have when you walk into a barn, and you know there's an animal in the back stall, being very careful not to move. You hold your breath. And you think that perhaps, under your own heart going, you can hear something else. It's low, hardly even a sound. It's a kind of hum. It might be the wind in the rod.
+
+*Water isn't quiet,* somebody ought to have told you that. You'd have thought it was foolishness.
+
+You get up and brush off the coat. A little farther on, against the red of the hills, you can see the frame of the Sixth. The rod has been taken off it. There's an end of rope there, hanging loose from the bell, and it's swinging, and it's been cut through clean.
+
+Up here the wind has some smell to it. You can't place it. Senator can. He's got his ears up so stiff that they are shaking; and he leans into the halter, toward the hills, and looks around at you, and leans again. He's never been so polite about it.
+
+You have rope enough. You've a mule who can hold a ton. And you've got a crust of bread in your hand, which somebody dropped here yesterday, and they'd been here the night before that, and the night before. You don't see why they wouldn't be here again tonight. There are some rocks, up there on the left, where a person could lie and watch.
+
+> Tie the rope to Senator, and go down the Fifth. -> down
+> Hide the mule as well as you can, get up in those rocks, and see who comes. -> camp
+> Take off the halter, and tell Senator all right, all *right*. Show me. -> spring
+
+## box
+[art: sewing-box | Two in the morning.]
+The third stair creaks. You found that out on the way up. You come down on the outside edge of it, with your boots in your hand, and it doesn't say a word.
+
+She's left the lamp in the dining room, turned low. The box is on its chair. It's walnut, with a brass catch; she hasn't even locked it. It gives you a bad moment. You've known people who left a thing unlocked because they trusted you, and you've known some who did it so they'd find out.
+
+You lift the lid. You take out the stocking, and the wools, and put them to one side in the order they came. And there's the paper.
+
+The deeds are on top. There are thirty-one of them. *Dunn. Alvarez. Marsh.* So Tully has signed already, and not said. She's paid them forty dollars, and fifty, and one of them sixty-five, because there's a new baby; she's written that in the margin. You look at every sheet. It's all perfectly legal. They've put their names at the bottom, or some of them a cross.
+
+The envelope comes next. It's from the railroad, on heavy paper, with an engraving of a train. You hold it down near the lamp.
+
+*...for title to the entire townsite, with supply of water to be assured, being the only such in ninety miles, the Company will pay on completion the sum of forty thousand dollars...*
+
+You read the sum again. You have to put the paper down on the table for a minute.
+
+It's dated in March. That's before the well stopped. It's a good long while before.
+
+And here's a page from a field book. One edge has been nibbled along with a small sharp pair of scissors. It is covered in a surveyor's figures, and at the bottom there's a sentence underlined twice. *There is nothing whatever the matter with this well. Something has been put in the way of it, between No. 5 and No. 6, and by hand.*
+
+So there it is. *It isn't dry.* You think about a big man, sitting against a rock with his coat buttoned up, and what it cost him to get that far with it.
+
+You're about to put it all back when you see there's something else in there. It's at the very bottom, in a twist of tissue. You ought to leave it alone. You undo one end. It's a shoe; it's a baby's, or not much more than that, white kid, with the toe scuffed gray. There's only the one.
+
+You do it up again as well as you can. You've got big hands for that sort of work.
+
+Then the stair creaks. It's the third one down.
+
+You stand perfectly still. It's quiet. But there's a line of yellow under the hall door that wasn't there before; it moves along slowly, from left to right. It goes past. You hear the front door open, and the screen, and the boards of the porch; and then a rocking chair takes somebody's weight. It rocks twice, and it stops.
+
+She knows you're here. You're as sure of it as you are of your own name. She has walked right by, and she's gone and sat down out there in the dark; and she's waiting to see what kind of a person you are.
+
+You look at the stove, in the corner. It's banked for the night, and there's a red eye showing in the door. There are thirty-one deeds here. They'd burn in about a minute; and nobody would have sold anybody anything.
+
+Or there's the letter. It's only a sheet of paper. You could walk out there with that in your hand.
+
+> Open the stove, and put the deeds in it, every one. -> ending-ash
+> Take the letter, and go out to her. -> porch
+

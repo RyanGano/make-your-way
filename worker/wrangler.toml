@@ -8,5 +8,5 @@ preview_urls = false
 binding = "AI"
 
 [vars]
-SITE = "https://ryangano.github.io/make-your-way/"
+SITE = "https://make-your-way.ryangano.com/"
 ALLOWED_ORIGINS = "https://make-your-way.ryangano.com,https://ryangano.github.io"

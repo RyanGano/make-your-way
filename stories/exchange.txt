@@ -80,7 +80,7 @@ They've finished. You pull out the cords. And before you've even let go of them 
 
 "Exchange," he says, "I'm so glad that it's you."
 
-He's got a beautiful voice, it's a brown sort of voice, like a good chair. He's never been anything other than kind.
+He's got a beautiful voice, it's brown, like a good chair. He's never been anything other than kind.
 
 "I expect you couldn't help hearing. Miss Dray does a splendid job. But it's lonely, you know, up there. It gets so that every bit of dust's a catastrophe. We've been burning off a few tree-heads behind Number Two, that's all; it's perfectly in hand. What I shouldn't like is for it to get about. If people hear the word *fire* on a day like this they'll be out on the roads with their mattresses." He laughs a little. "So if anybody should ask, I'd take it as a kindness. For an hour, say. Can you do that for me?"
 
@@ -394,7 +394,7 @@ Neither of you touches it.
 
 It's nine miles to Sugarloaf.
 
-You've no idea how long you stand there. He puts out a finger, in the end. It isn't even hot. It goes to nothing, to a sort of a grey thumbprint.
+You've no idea how long you stand there. He puts out a finger, in the end. It isn't even hot. It goes to nothing, to a grey thumbprint.
 
 "I'd better get up there," says Garnet Voss. He says it as if someone had just woken him. "I'd better see about..." He goes to the door, not very straight. The bell goes *ting*. You hear the car start, and turn round in the road, and it isn't until the noise has died away that you see he's left his hat.
 
@@ -755,9 +755,9 @@ They come from all over the dark. You write them down as fast as you can. You sa
 
 "I'm not deaf," says a voice. "You needn't *ring* like that."
 
-It's Abel Finch. And there's a sound on the wire that you've never heard before, and you can't think what it is; it's a sort of rustle. It runs all along the valley from the one end to the other. They're laughing. It isn't much of a laugh. But then you hear a chair go back, and a door; and then a lot of doors. They've started.
+It's Abel Finch. And there's a sound on the wire that you've never heard before, and you can't think what it is; it's a rustle, and it runs all along the valley from the one end to the other. They're laughing. It isn't much of a laugh. But then you hear a chair go back, and a door; and then a lot of doors. They've started.
 
-The clicks go by like rain. *Click, click, click.* When it's over there's just one cord that's still lit up and humming, and it's the trunk.
+The clicks go by like rain. *Click, click, click.* When it's over there's just one cord that's still humming, and it's the trunk.
 
 "Mundy's Creek," says Mrs Cope.
 
@@ -793,7 +793,7 @@ He is a fool. He's got the train; he can see it from his window. There are nine 
 
 "What's his number?" says Mrs Cope.
 
-You've never seen her at it before. You're only hearing it. She goes up that railway like a cat up a curtain. She's got a voice for porters, and one for wives. She gets you the superintendent, with his mouth full, and he's very sorry about it, and he couldn't take the responsibility. She gets you *his* superintendent, who's in bed. Each time there's the click, and the hum, and her voice says, "I have Mundy's Creek for you. It's urgent," and there you are again, in the dark, starting from the beginning. There's a fire. There are two hundred and eleven of us. There's a train. You find that it's getting shorter. By the fourth one you've got it down to eleven seconds.
+You've never seen her at it before. You're only hearing it. She goes up that railway like a cat up a curtain. She's got a voice for porters, and one for wives. She gets you the superintendent, with his mouth full, and he's very sorry about it, and he couldn't take the responsibility. She gets you *his* superintendent, who's in bed. Each time there's the click, and the hum, and her voice says, "I have Mundy's Creek for you. It's urgent," and there you are again, in the dark, starting from the beginning. There's a fire. There are two hundred and eleven of us. There's a train. You find that it's getting shorter. By the fourth one you've got it down to nine seconds.
 
 "There's only the Commissioner," says the man in bed. He's joking. "You'd have to ask the *Commissioner*."
 
@@ -894,3 +894,265 @@ And there's another thing. You think it while you're looking at the pencilled li
 > Stay with Dot, siding by siding. -> trolley
 > Get Alby to see to the points, and find out about this guard. -> guard
 > Leave the points as they are. -> ending-pond
+
+## hall
+[art: hall-blankets | The hall, seven o'clock.]
+"I have a hundred and four people," says Mrs Pruett, "one piano, and a cow."
+
+"Why have you got a cow?"
+
+"It was with Mr Dunn," says Mrs Pruett. "He was asked to leave it outside. He said that he'd be outside as well, then." She's taught everyone in the valley under fifty to read. You can hear them all behind her: benches scraping, a baby, the bucket chain slapping along from the tank. "I've got wet blankets up on all of the west windows. I've got the men on the roof, with mops. Now, what am I to tell them? I'd like it to be something true. They can always tell."
+
+"It's going to go past," you say. "It'll be loud."
+
+"How loud?"
+
+You turn your head. You've been thinking that it was the headphones.
+
+It's in the wall. It's the noise that a shell makes when you hold it to your ear, only that somebody's got the shell, and it's as long as the valley. It's coming through the boards at your left shoulder; and it's coming down the wire too, a half a second later, out of the hall. All of Main Street's between the two. The glass of water's started to shake.
+
+"Ah," says Mrs Pruett. "Yes. I see." And then she's speaking to the room. She hasn't raised her voice. "We are going to sing," she says. "Heads down, please, those by the windows. Maureen, get up on that stool. 'Click Go the Shears.' I want to hear the *back* row."
+
+You'll never be able to hear that song again. It starts out thin. It's got a piano under it that hasn't been tuned since the Armistice, and somebody who's only got the one note. And then the roar comes up behind it like a wave coming up behind a swimmer. The singing gets louder. So does the other thing. You've got both your hands flat on the headphones. You can't tell which of them's winning. *Click, click, click.* The light round the door goes orange, and red, and there's a noise from the roof as if handfuls of gravel had been thrown at it; and it's hot, it's so hot that the sealing wax has begun to lean over in its tray, and somebody's yelling the chorus at the top of his voice, all by himself, and it's you.
+
+And it goes on by.
+
+You're not sure when. It's the way it is with a train. There's a moment when it's still as loud as anything, and you know that it's got its back to you.
+
+They've noticed as well. The song breaks up into bits, and coughing. Somebody starts laughing and can't stop. "All here," Mrs Pruett's saying. "Stand still, I'm *counting*. All here. And the cow. Take that thing off your head now, Mr Dunn, it's a tablecloth." When she comes back to you she's quite calm, but you hear the pencil rattle when she puts it down. "It has gone by," she says. "Mr Reece has been up the tower of the church. It passed on the far side of the station. There's not a tree standing over there. He says that the paddocks are as black as my shoe. He says that it's still going, south, as hard as it can, and it can have what it likes that way. It's all sheep." She blows her nose. "Well. I think that we may say it's over."
+
+It's what they're all saying. You can hear it going round the hall behind her. *It's over. It's gone by. We're all right.* They've opened up a door. There's a man telling somebody that he'd never been worried. There's someone else who can smell it on the air, he says, he can always smell it, there's a cool change coming. It'll be through by the morning. There might even be a drop of rain.
+
+You put your head back against the wall. You'd like to lie down on the floor.
+
+"They want to go home," says Mrs Pruett. "They've got chooks to see to. Or there's some who'd like to go off after the others, along Low Road, where it's fresher. I've told them they'll do nothing of the kind till I say so. But I'd like to have a time to give them. They're better with a time. When's this change of theirs going to come?"
+
+"I don't know," you say.
+
+"Doesn't anybody?"
+
+It's a perfectly simple question. There must be somebody whose job it is. It's just that you've been at this since two o'clock in the afternoon, and you've talked to a man with nine fires, or a man with a mill, and to half the valley, and it hadn't occurred to you, or to one of them, to ring up and ask.
+
+It bothers you. You don't know why it should. It's that old man, perhaps, on the end of Low Road, who keeps going on about the year '08, and his dog.
+
+There's the big window at the hall that looks down over the cricket ground. It's been nothing but dust since Christmas. There isn't a blade on it. You think of it now for no particular reason: all that nice bare dirt.
+
+> "I'll find out." Ask Mrs Cope to get you the Weather Bureau. -> bureau
+> "Nobody goes home. Take them all out, and sit them down in the middle of the cricket ground." -> ending-oval
+
+## lowroad
+[art: low-road-cars | Low Road, going away.]
+You can't see them. You've got to do it by ear, from one house to the next.
+
+"That's nine," shouts Abel Finch. He's got his telephone out through the window, on to the verandah. He won't go himself, but he doesn't mind counting. "That's nine, and a cart. That's young Dunn. He's got a wardrobe on the roof. What's he want with a *wardrobe?*"
+
+They come on past the Tuttles. Miss Enid's at her gate, with a notebook. She's taking the numbers of the cars. Nobody asked her to. Miss Olive's at the other gate, two yards farther on, with a bucket and a dipper. "Twelve," says Miss Enid, coming on the line. "I have a blue Chevrolet, going too fast." "They're to have some water, and *like* it," says Miss Olive, on the same breath. You've got a pencil in each hand.
+
+At Marsh's nobody picks up. You ring it twice. They'll have gone by now, with Mrs Hallam and the float.
+
+And there's nothing much at Hallam's either, only the farm boy, who's been left behind to mind the pump, and he's out of breath. "They're going by," he keeps saying. "They're all going by. There's a *steamroller!*"
+
+There is, too. It belongs to the shire. It's been parked behind the hall since the road gang went home for Christmas, and Mr Pym, who drives it, had never been told that he could leave it. It does four miles an hour. It's got a family of six sitting up on the coal.
+
+It's gone seven. Beyond your left-hand wall there's a noise going by like the sea, and the light at the edges of the door's gone from orange to red. The bakery's window breaks. There's gravel hitting the roof, or that's what it sounds like. You keep your head down. *Fourteen. Fifteen, and a dray.* They're all on the right-hand side of the page. They're going the other way. You say it to yourself each time you make a mark.
+
+It takes a long time to go past. And then it's not as loud as it was, and then you can hear your own pencil.
+
+"It's gone by," says Constable Reece. He's got in from the back somehow; he's hanging on to the door. There's no eyebrow on one side of his face. "It went on the other side of the station. It's taken everything, right down to the dirt. But it's past, it's going south. I've just been up the church." He sits down on the floor. "I think we did it," he says to the wastepaper basket.
+
+*Click.* It's Low Road. It's the boy at Hallam's again.
+
+"They've stopped," he says.
+
+"Who have?"
+
+"All of them. There's a man come back on a horse. There's a tree over the road at Ferny Ford. He says it's one of the big ones, it's as high as a house, lying down. They can't get round it. They're all stood there in a line, with their lamps on."
+
+You put it down on your map. That's five miles beyond Hallam's. There's nothing up there except for trees: they grow right in over the road, like the roof of a church. Thirty of them, you've got, on your list. Thirty cars and carts, and ninety people, and a wardrobe. But the fire's down on the left-hand side, and it's leaving. It couldn't be any farther off from them if it tried.
+
+"Are they all right?"
+
+"They're having a picnic," says the boy. "He says it's nice. The wind's dropped. They can see the glow, and it's going down. He says that some of them've got blankets out. They want to know if it's safe to stop there for the night, and see about the tree in the morning."
+
+You look at Constable Reece. He's got his eyes shut.
+
+It sounds all right. It's a good deal more than all right, after the day you've had: a creek, and ferns, and people with sandwiches. You'd like to be there. You can't think what it is that you don't care for.
+
+*The wind's dropped.*
+
+It's been blowing straight out of the north ever since breakfast. It's what you've been drawing with, on your bit of paper; you'd put down your pencil, and there it was. If it isn't going to blow like that any more, then you'd want to know what it was going to do instead. And you've talked today with every soul in this valley who thinks that he knows about the wind, and it's only just struck you that there must be a person somewhere who's paid to.
+
+The other thing is that they've got saws. They're timber people. It's a tree. If they started now, and went at it, they'd be out on the far side of that ford by ten, where it's open grass right the way to the plain. They won't want to. They've got the tea made.
+
+> "Tell them I'll find out." Get Mrs Cope to try the Weather Bureau. -> bureau
+> "Tell them to start sawing. Now. Tell them it's an order." -> ending-ford
+
+## guard
+[art: guards-van | Mr Lovelock, at every halt.]
+"Good evening," says the train.
+
+You'd thought that he'd shout. Everybody's shouted at you since half past five. It's a big, soft, rolling voice, with a tune in the bottom of it.
+
+"Lovelock," it says. "Guard. I'm at Two Mile Halt, out of Warrigal. I've nine cattle trucks, and Mr Spry on the engine, and I'm told that there's a young person who's going to tell me what I'm going to run into."
+
+"That's me," you say.
+
+"Then I'm very glad to make your acquaintance," says Mr Lovelock.
+
+There's a telephone at every halt, in a little green box, for the use of guards. Mrs Cope hands him on. You hear her do it, *click*, and *click*, as if she was passing a baby along a pew. In between he's got to get down from his van, with a lamp, and walk up the line, and look at what's in front of him, and he tells you all about it when he gets to the next one. Four Mile's clear. There's smoke at Six. At Seven there were some sleepers alight, and they'd put them out with the hose from the engine, and Mr Spry had asked him if he knew "Rock of Ages".
+
+"What does he want it for?"
+
+"It gives him the speed," Mr Lovelock says. "It's about right for sleepers. When we get to the bridges I'll give him 'Abide with Me'."
+
+You tell him what you've got. It's not a great deal. It's going down the west side of the valley, and he's coming up the middle; and there's going to be a place where the two of you pass. You can hear it going by yourself. It's in the left-hand wall. There's a roar like a weir, and your glass of water's walking along the shelf. The street's gone red under the door. You put your mouth up close to the mouthpiece, so as not to have to raise your voice. "It ought to be past the station in ten minutes," you're saying. "It ought to be opposite you by a quarter to eight. If you waited at Nine Mile, there's a cutting."
+
+"That's a very sensible idea," says Mr Lovelock. "We'll sit in the cutting."
+
+He sits in the cutting. You sit with your head down on your arms. It's hot enough to make the sealing wax lean over. *Click*, go the shutters, *click*, and you say yes; yes, it's going past; hold on. There's a bit where you can't hear anything at all but the one great noise. You find you're humming "Rock of Ages".
+
+And then it isn't as loud. And then Constable Reece is standing in the doorway, with one eyebrow. "It's gone," he says. "It's gone by, on the other side of the station. It's burnt right down to the dirt. It's going south." He looks round for somewhere to sit, and there's only the floor.
+
+*Click.*
+
+"Well, *that* was a warm one," says Mr Lovelock. "It took the paint off my van. We've come on a bit. I'm at Eleven Mile." He's a shade out of breath. "Now, there's a trestle here, and I don't like her. She's been burning underneath. I've been down with my lamp. There's a leg gone, and there's another two that I could put my fist through. She'd take us over once. I think that she'd take us the once. I wouldn't care to have to ask her a second time."
+
+You look at the calendar. That's only half of the way.
+
+"If we come over," he says, "then I'm your side, with no way back. That'd be all right, if that's the end of it. Everyone down here says that it is. It's gone very still. You could light a pipe. But I've been on the railways a long time, and I've got a nose for when a thing's finished, and it's itching." You hear him breathe in through it. "I don't suppose you'd know what the wind's going to do?"
+
+"It's been in the north all day," you say.
+
+"It has. It's not there now. I've wetted my finger, and it's not anywhere." There's a pause, with an engine sighing in it. "I'll tell you what I'll do. I'll give it a quarter of an hour. You find out about that wind for me. If I don't hear anything, or if I don't care for the sound of it, I'll have to take her back to Warrigal, and sorry I'd be to do it. Or if you say come, and say it like you mean it, then I'll come now."
+
+You've got a hundred people over at the hall. You've got a street that thinks it's over. Everybody's got their doors open, and they're laughing too much.
+
+*It's not anywhere.* You don't like that. You couldn't say why.
+
+There must be a person whose job it is to know.
+
+> "Give me the quarter of an hour." Ask Mrs Cope for the Weather Bureau. -> bureau
+> "Come. Come now." -> ending-train
+
+## trolley
+[art: tramway-tunnel | The tunnel, four miles out.]
+"THAT'S IT SAWN!" says Dot. "WE'RE OFF AGAIN! WHAT'S NEXT?"
+
+"The Horseshoe. It's a big bend, right round to the left, and then back. Con's there, up the tree. Take it slowly!"
+
+"HARRY'S ON A NEW POST!"
+
+The wire starts to sing. You put your finger on the calendar.
+
+You're getting better at it. You've got the sound of the thing by now, the way that you'd get a voice: there's a hum on the straights, and a kind of a growl on the bends; and where it goes over a gully on trestles there's a hollow note, like someone running across a verandah. She rings from the Horseshoe. She rings from a box with no name on it, that's just called *Box*. In between, they sing. It's to stop the girls from listening. You can hear it coming down the wire before they do, all seventeen, and Harry Sable's bass. It's "Click Go the Shears." They've done it four times.
+
+"There goes the old girl," says Con Doyle, from his tree. "By golly! They've got a ham."
+
+It's gone seven, and it's in the wall. You can hear it going by on the other side of the town, like the sea, like a hundred Number Twos, all at once. The light round the door's gone red. There's gravel on the roof. *Click, click*, go the shutters, and you say, yes, it's going past, hold on; and all the time you've got your finger moving down that pencilled line. They're a ridge away from it. They're the right side of the ridge. You keep on saying so.
+
+*Ring.*
+
+"There's a HOLE," says Dot.
+
+"That's the tunnel. It's a hundred yards. It's cut through the rock. Is it clear?"
+
+"IT'S LOVELY! IT'S DRIPPING! IT'S LIKE A CHURCH!" She's gone. You count. You let out a bit of breath. There's just the one more trestle after that, and the long hill.
+
+*Ring.*
+
+It's much too soon.
+
+"It's me," says Dot. She isn't shouting. There's an echo on it. "There's a box just inside the mouth, here. We've come out the other end, and we've gone back in again. The trestle's alight. It's not much. It's burning quite pretty, like a cake. But I wouldn't put Joanie on it."
+
+"Are you all in the tunnel?"
+
+"All seventeen. We've got the trolley pulled across, and some wet sacks. There's water running down the walls. You could keep butter in here. Peg's named an echo."
+
+You've put your head down on the shelf, just for a second. It's brass, and it's hot. They're in a hole, in a rock, with water in it. If you'd had all the maps in the world, and a month to do it in, you couldn't have found them a better place.
+
+And then the noise in the wall isn't as loud as it had been.
+
+You lift up your head. It's going. It's past the station. There's somebody running, out in the street, and it's a glad sort of running. Constable Reece puts his face round the door, with an eyebrow gone. "It's gone by!" he says. "It's taken the lot, on the other side, right down to the dirt. It's going south!" And he's off again, to tell the bank.
+
+"It's gone past us, Dot," you say.
+
+"I know, love. We can see. The whole of the sky's going down, over there. It's quite sad, really." You can hear drips. You can hear the men laughing. "Harry's wanting to walk it. He says that it's four miles, and it's nice and clear, and we could go round underneath by the creek. We'd be with you for a late tea. It's turned out quite pleasant. There's not a breath. It was like standing in front of a grate, and now it's... Is it like that where you are? Has it gone cool?"
+
+You look at the blanket, where it's lying on the floor. You look at the corner of the telegram form. All day long it's been lifting and flapping, and you've had to put the ink bottle on it. It's lying down.
+
+"The wind's dropped," you say.
+
+"That's what I'm saying! Harry says there'll be a change through. He says he can feel it in his bad knee. That'd be a mercy, wouldn't it? A drop of rain."
+
+It would. You can't think of anything that you'd like more. So you don't know why it is that you've got hold of the pencil, and that you're looking at the fire on your bit of paper; it's a long, thin, black mark by this time, it goes from the top nearly down to the bottom. It's got a pointed end. That's the end which has been doing all of the running. The side of it's just been standing there.
+
+"Dot," you say. "How long would it take you? To walk?"
+
+"With the girls? Two hours. Bit more. Why?"
+
+> "Hold on a bit. I just want to ask someone about that wind." -> bureau
+> "Don't. Stop in that tunnel. All night. I don't care what Harry's knee says." -> ending-tunnel
+
+## bureau
+[art: weather-man | The Weather Bureau, by himself.]
+It's a quarter past eight. The town's got its doors open. There's somebody playing a mouth organ, outside on the step.
+
+"The Weather Bureau?" says Mrs Cope. "In the *city?*" You hear her go away up the line. *Click*, and *click*. It gets fainter each time, like someone going down into a cellar.
+
+"Bureau," says a young man, with his mouth full. "I'm so sorry. It's a biscuit. Nobody ever rings up at night."
+
+His name's Mr Lamb. He's a junior. He's all by himself up there, with a chart and a lamp, and he's simply delighted.
+
+"The *change?*" he says. "Oh, it's a beauty! I've been watching it come up all day. I've just inked it in. It's been through Cape Otway already. Terrific drop, twenty-five degrees in ten minutes. It'll be with you tonight! I couldn't give you the minute. Not before half past nine. Not later than eleven. And you'll know all about it, you'll have it from the south-west, forty miles an hour. You'll be able to sleep!" He's waiting for you to be pleased. "Has it been very hot, where you are?"
+
+"South-west," you say.
+
+"Swings right round. Bang. Like a door."
+
+"There's a fire here, Mr Lamb."
+
+There's a very small sound. It's a biscuit being put down on a saucer.
+
+"Nobody said," says Mr Lamb.
+
+"It came from the north-west. It's gone past us on the west side. It's going south."
+
+"I see. How..." He's got to start again. "How *long* is it? I don't mean, since when. I mean from one end to the other."
+
+You look at your bit of paper. You measure it off, with your thumb. "Ten miles," you say.
+
+You can hear him pulling the chart towards him. When he talks again he's gone very quiet, and rather quick. "I'm only the junior," he says. "I might have it wrong. You see, it's been running with the wind behind it. So it's got a narrow little front; and it's got a long, long side. That's been burning away quite gently, I expect. Nobody'd have been worrying about the side. But if the wind goes round to the south-west, all in one go, then it'll be blowing *across* it. Then the whole of the side's... It isn't the side any more. Do you see? It's all front. It's ten miles wide. And it'd go north-east." He swallows. "What have you got, to the north-east?"
+
+You don't answer him. You've got your pencil laid down across the page, flat, the whole length of it. You push it, with one finger, up to the right.
+
+It goes over the town. It goes up the creek. It goes over Low Road, and the five farms, and on; and it stops at Mount Barrow, since that's where the paper does.
+
+*And then it came back*, he'd said, old Abel Finch.
+
+"Thank you, Mr Lamb," you say. "Could you stay by the telephone?"
+
+"I'll stay all *night*," he says. He sounds about twelve.
+
+"I have heard all that," says Mrs Cope. She has pulled every other cord out of her board; you can tell by the silence. "What is the position?"
+
+You tell her. It comes out as if you were reading it. There are a hundred in the hall, and in the street. There are ninety on Low Road, thirty cars and carts, stopped at Ferny Ford by a tree that's as thick as a man's high, and there's nothing there but forest; it'd take them until eleven to cut it. The seventeen from Number Two are in the tramway tunnel, with a trestle burnt in front of them. The train's at Eleven Mile, and the bridge won't bear it.
+
+"That goes back," says Mrs Cope. "I'll see to it. Your seventeen are to stop exactly where they are. Mr Reece must get his hundred out of that hall, and down into the creek, and on to that cricket ground. Has he got a watch? Then that leaves the cars. They must be brought back, to where it's burnt already. And there's the tower."
+
+*Nell.* You'd forgotten. She's right at the top of the page.
+
+"Two hours," says Mrs Cope. "Perhaps not so much. We'll have to divide it up between us. We shall reach all of them. But you can't talk to more than one person *properly* at a time, whatever they may tell you. So who..."
+
+*Click.*
+
+It's Low Road. You put in the cord, without looking, and say what you always say.
+
+"What time is it, please?" says Billy Marsh.
+
+Nobody breathes; not you, nor Mrs Cope.
+
+"Only it's a quarter past eight, I think," says Billy. "And it was dark, and I'd got June in her basket, like she said. And I waited at the gate. There were lots of cars. But Mrs Hallam didn't come. I think she thought that somebody else had." He considers it. "The frogs are all right," he says.
+
+> Mrs Cope can take the others. You'll bring back the cars. -> turnback
+> Mrs Cope can take the others. You'll stay with Nell. -> towerlast
+> Mrs Cope can take the others. "It's sixteen minutes past, Billy. I'm here." -> child

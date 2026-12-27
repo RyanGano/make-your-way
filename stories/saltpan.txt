@@ -634,7 +634,7 @@ The deeds are on top. There are thirty-one of them. *Dunn. Alvarez. Marsh.* So T
 
 The envelope comes next. It's from the railroad, on heavy paper, with an engraving of a train. You hold it down near the lamp.
 
-*...for title to the entire townsite, with supply of water to be assured, being the only such in ninety miles, the Company will pay on completion the sum of forty thousand dollars...*
+*...for title to the entire townsite, with supply of water to be assured, being the only such on ninety miles of line, the Company will pay on completion the sum of forty thousand dollars...*
 
 You read the sum again. You have to put the paper down on the table for a minute.
 
@@ -646,7 +646,7 @@ So there it is. *It isn't dry.* You think about a big man, sitting against a roc
 
 You're about to put it all back when you see there's something else in there. It's at the very bottom, in a twist of tissue. You ought to leave it alone. You undo one end. It's a shoe; it's a baby's, or not much more than that, white kid, with the toe scuffed gray. There's only the one.
 
-You do it up again as well as you can. You've got big hands for that sort of work.
+You do it up again as well as you can. Your hands aren't made for that sort of work.
 
 Then the stair creaks. It's the third one down.
 
@@ -660,4 +660,198 @@ Or there's the letter. It's only a sheet of paper. You could walk out there with
 
 > Open the stove, and put the deeds in it, every one. -> ending-ash
 > Take the letter, and go out to her. -> porch
+
+## porch
+[art: hotel-porch | Three in the morning.]
+"I thought it'd be the stove," says Mrs Pruitt.
+
+She has a shawl around her, and her hair's in a braid. There's a lantern by her foot. There are two rocking chairs. She nods at the other one, and you come out and sit down in it, with the letter on your knee.
+
+The square's all blue and black. You can see the roof of the well, and the cottonwood; a leaf comes down through the moonlight as you watch it. Across the way, in the houses, there isn't a light.
+
+"You've read it," she says.
+
+"I've read all of it. Where's the surveyor?"
+
+"She's at the bottom of the Fifth shaft. She's got a lamp, and blankets. She has a bad ankle. She did that herself, she would climb." Odessa Pruitt tucks in the end of the shawl. "She's been fed every night. She had chicken on Sunday. She's to come up at noon, as soon as it's signed, and I'll beg her pardon. I shall mean it, too. I expect she'll have some things to say."
+
+"And the well?"
+
+"There's a dam. It's a quarter mile on from where she is. It's good work. Cal did it; it took him two weeks of nights. He's always been clever with his hands." She tells you all of this as though you'd asked for a receipt. "It can come out in a morning. I'd planned for Tuesday. There'd be a lot of rejoicing, I should think; I'd have hired some of them back."
+
+It's a funny thing to be scared of. She isn't raising her voice. She hasn't got a gun. It's only that you keep on waiting to come to the place where she stops, and she doesn't.
+
+"They think you've been *saving* them," you say.
+
+"I have been. Who's gone thirsty?" says Mrs Pruitt. "You find me one. You find me one child in that street that's gone to bed dry." And for the first time there's an edge on it. "I came here in 'fifty-nine. We had a boy and a girl. There was a dry year; and a fever. I went down this street with a cup, to every door you can see from here. They told me through the wood that they were sorry. It was all three of them inside the week. And I went to church with those people on Sunday, and I've gone every Sunday since. It's nineteen years. Nobody ever said a thing about it. They thought I'd forgotten." The chair creaks. "I thought to myself, *It'll come around again. And next time I'll be the one that's got it, and I'll be good to them. I'll be so good to them they won't know what to do.*"
+
+The leaf has landed on the well roof. Another starts down.
+
+"I saw you out there today, with that mule," she says. "They'd all have shut their doors on you. You know it. You're not from here, you don't owe them one thing. You could be in that house on the corner."
+
+"There was a man," you say. "In this coat."
+
+She doesn't answer right away. When you look around, you see that she's gotten old. You'd thought it was the moon.
+
+"I told Cal to turn him back," says Odessa Pruitt. "That was all. He was to say that the well had come in again, and there wasn't any need. He came home at sunup, and went and sat in the barn. He wouldn't tell me. I had to look at him, all through breakfast, and know it." She has her hands in her lap, and they're not doing anything. "I would give the money back, for that one," she says. "I'd give back all of it. But you don't get to. Do you? They don't let you give back just the one piece." She rocks once. "I didn't know if you knew," she says.
+
+You hadn't. You do now. You think about the freckles, and those marks under his eyes.
+
+It'll start to get light in an hour or so. You've got the railroad's letter there on your knee, with a train on it. It's quite enough to wake up forty houses with. You could go down that street this minute, hammering on the doors.
+
+You could do what you ought to. There's a woman in a hole in the ground, three miles from here, and you've known about it for five whole minutes. You could get her up, and be back for noon.
+
+Or there's something else. You had it in your hand, back there, in tissue paper. It's nineteen years; and nobody ever said a thing.
+
+> Stand up with the letter, and go and wake the street. -> ending-caught
+> "What were they called?" you ask her. "The boy and the girl." -> ending-quiet
+> "I'm going to fetch Miss Abney. Then I'll see you at noon, in front of everybody." -> noon
+
+## spring
+[art: red-spring | The Seventh Bell.]
+You take off the halter, and you hang it on the horn. Then you just walk along behind, with a hand on his tail.
+
+He doesn't once stop to think. He goes up through the greasewood, and past the frame of the Sixth, where the rope's been cut. You stop there long enough to lie down and look in, and it nearly makes you yell. There's a face right there. It's yours. The water's up to the last course of stone, black and flat, with stars in it. You put your arm in it to the elbow.
+
+You've got to run to catch up with that mule.
+
+There's a red cliff, and a crack in it, and he goes into the crack as if he had an appointment. It's dark, and then it opens out. You smell it before anything. It's the smell of rain on a hot road. It's mint, and mud. You'd forgotten that there was such a thing as mud.
+
+Under the rock is a pool. It's as big as a church, and there's a moon in it. There's a frame at one end with a bell on it, and the rope's been cut there too; and below that is a stone arch, low down, very old, with a cross scratched over it. That's the beginning of the tunnel. You can see where the water used to go in there. It's got a lip, worn as smooth as a saddle. But it's full to the roof of the arch now, and not going anywhere. It's come up over the old lip, and up over the grass. It's running away down the far side, in a sheet, over the stones and into the sand. There's enough there for a hundred towns. It's making a sound like people talking in the next room.
+
+There must be fifty doves. They get up, and they go around, and settle.
+
+Senator walks in up to his knees. He puts down his head, and he drinks. He takes a very long time over it. When he's through, he lifts up his chin with the water running off it, and turns around, and looks at you. You've been looked at by that mule for eleven years, and never like that.
+
+"I know," you tell him. "You said."
+
+You lie down on your face at the edge, and you put your whole head in.
+
+It's a while before you do any thinking. You sit there with your back against the rock and your hat full. *It isn't dry.* No. The spring's all right, and so's the tunnel from here down to the Sixth, full right up. And the Fifth hasn't a drop in it. So it's stopped, somewhere in between those two. It's no cave-in, or there'd be a dip in the ground, and nobody goes around cutting the ropes for a cave-in. That's been done by somebody. It's because the bells would have kept on ringing up here, and somebody would have heard.
+
+And he'd been coming all this way to tell them so. He never even saw it.
+
+You ought to go back. You know what there is to do; it's to go down in that hole. There was bread up there, and something down at the bottom that held its breath.
+
+But you fill the skins first. You've two, good big ones. You tie them on. You stand there with your hand on the saddle. It's a beautiful night. You can see the trail from here; it goes on up over the shoulder of the hill, and north, the way that the horse went. You've plenty of water, and a mule, and forty pounds of beans. Nobody would ever know you had been up here. You were only bringing back a coat.
+
+> Turn around. Go back down to the Fifth, and see what's at the bottom of it. -> down
+> Take the trail over the hill. You're a packer, and this isn't your freight. -> ending-spring
+
+## down
+[art: deep-shaft | Sixty feet.]
+You tie on to Senator with the knot that you would use for a piano. "Stand," you tell him. It's the one order that he's never minded.
+
+It's sixty feet. You go down it with your boots against the stones and the coat bunched up around you. The sky turns into a plate, and then a saucer. There's no light under you, and you don't like that; you like it still less when you smell lamp oil. It's fresh. Somebody has just blown one out.
+
+Your foot touches. You turn around, with your hand on the rope.
+
+"I should tell you," says a voice in the dark, "that I have a rock."
+
+It's a woman's voice, hoarse and very precise.
+
+"I'm not going to hurt you," you say.
+
+"No. You're not. It's quite a large rock." There's a scratch, and a match flares; and there she is. She's sitting on a heap of blankets, with her back to the wall, and her arm drawn back over her shoulder. She's thirty-five or so. Her face is gray with dirt, and her spectacles have been mended across the nose with wire. She takes a look at your boots, and at the coat. She takes a good long look at the star. "Oh, thank God," says Constance Abney. "You're late." She puts down the rock, and then she puts her hand over her eyes.
+
+You give her a minute. You light the lamp for her.
+
+"I beg your pardon," she says. "I heard somebody call. I thought it was *him*. I've stopped answering; he only cries." She blows her nose. "I was looking at the wheel. I felt the rope go slack, and I looked up, and he was winding it in. I shouted. He said, 'I'm awful sorry, ma'am.' I tried to climb after it, and that's how I did this." She's got one boot off, and that ankle's strapped up, very neatly, with a surveyor's tape. "There's a basket every night, about one in the morning. It comes down on a string. There's a cloth in it, with a *napkin*. I have had six days of extremely good chicken, and I'd like to kill somebody."
+
+"Do you know who it is?" you ask.
+
+"It's the deputy. It's the freckled one. But he didn't think of it." She hitches herself up straighter. It does her good to have something to explain; you see the color come into her face. "It's quite simple. The well isn't a well. It's the end of a tunnel; you are standing in it. The spring's up there, four miles from town, and it's as good as ever it was. I measured. There's something in the way. It's about a quarter of a mile along, *that* side." She points past you, into the black. There's an arch there, as high as your chest, and a dry gutter in the floor. "It's timber and clay. I got that far on my hands and knees, the first day. I put my ear on it. There is a *lake* back of that, Marshal. And tomorrow at noon the whole of that town is to be sold, to a kind lady, at forty dollars a house, because it's dry. The railroad's going to pay her a thousand apiece. I know, because I wrote the estimate. I said, 'subject to an assured supply.'" She gives a short laugh, with no breath in it. "I wrote to you about it. I thought that I'd been so discreet."
+
+"I got the message," you say. You guess that's true.
+
+You turn up the lamp and look about you. There's a small wooden wheel, at the side, with its paddles split from the dry. There's a rod going up, along the wall, to the bell. There are six chicken legs lined up on a stone, in order of size.
+
+And she's right. Now that you know what it is, you can hear it. It's in the rock. It's that same low hum, and it never takes a breath.
+
+"What time is it?" says Miss Abney. "What *day* is it? You had better get me out of here. No; you'd better go and look at that thing first. No..." She takes off her glasses and wipes them on her cuff, and it makes them worse. "I've had a great deal of time to plan this," she says, "and I find that I can't think of anything but a bath."
+
+> "Up you go," you say, and start tying her a seat. -> haul
+> Leave her your canteen, take the lamp, and go and look at the dam. -> tunnel
+> "One in the morning, you said." You blow the lamp out, and sit down beside her. "Have you got another rock?" -> ending-wait
+
+## camp
+[art: night-camp | About one in the morning.]
+You put Senator behind the biggest of the rocks and tell him to be a rock. You lie down flat on the top with the coat over you. The stars come out until there isn't room for any more. It gets so cold you've got to put your hands inside your shirt.
+
+You sleep, a little. You dream about a bell.
+
+It's a wheel that wakes you. There's a light coming up along the line from the south, low down, stopping, and coming on again. It's a buckboard with a lantern on it. It pulls up by the Fifth. Somebody gets down, stiffly, and stands there for a while with his hand on the horse's neck.
+
+It's Cal Pruitt.
+
+He's got a basket. He has a ball of string. He goes up to the stone ring, and he gets down on his knees beside it, and leans over; and he talks. He's whispering. But it's so still that you can hear every word.
+
+"Ma'am?" says Cal. "It's me. It's only until noon, ma'am. It's nearly over. She says you're to come up right after, and there's a room ready, with a bath." He waits. There's nothing. "I brought pie," he says. "It's apricot. It's only dried ones. I know you're mad. I'd be mad." He starts letting out the string. "I wish you'd say something, though," he says. "You used to holler. I liked it better when you hollered."
+
+And up from under the ground there comes a woman's voice, thin and hoarse. It's as clear as a bell.
+
+"*Is there a fork?*" it says.
+
+"Yes, ma'am!" says Cal. He's crying. He wipes his nose on his shoulder, since both of his hands are busy. "Yes, ma'am, it's right there in the napkin!"
+
+You let your forehead down on the rock.
+
+So that's where she is; and that's who it is. You'd known it for a good while, you think. It was the clay on his boots. You lie there and try to be angry. It's no good. He's lowering it so carefully. He's got his tongue between his teeth.
+
+He ties off the string. He sits back on his heels. He seems to be about done, he's got his hand on the lantern; and then he goes still. He's looking at the sand. He's looking at a set of tracks, small and round and neat, that go right up to the stone ring and off again to the left. There's only one mule in the whole of Saltpan.
+
+"Who's there?" says Cal.
+
+He has stood up. He's got a gun out. You don't believe he knows it. It's hanging at the end of his arm, and it's shaking so that it catches the light. He's looking straight at the rock you're lying on, and he can't see you.
+
+"I don't want to," he says, in a high voice. "Please. Don't let's do this. I don't *want* to."
+
+There's one in your pocket, too. It was the marshal's. You've been lying on it for four hours.
+
+He is twenty-two years old, and he hasn't slept in a week. He's about thirty feet off. You could stand up, slowly, with your hands out; and the moon's behind you. He'd see a hat and a long pale coat.
+
+You wonder what that would look like, to him.
+
+> Stand up, with your hands empty. -> cal-talk
+> Take out the gun, cock it so he'll hear it, and tell him to drop his. -> ending-shot
+
+## cal-talk
+[art: night-camp | A long pale coat.]
+He makes a noise like something stepped on. The gun falls down in the sand. He goes back, one step, and then another, and he sits down, hard, on the stones at the edge of the shaft.
+
+"I'm sorry," says Cal. "I'm sorry. I'm sorry. I didn't mean it. I told you I didn't. I *told* you."
+
+He isn't talking to you.
+
+You take off the hat. You come down off that rock, with your hands where he can see them. You walk up into the lantern light, until he's able to see your face; and he looks at it, and at the coat, and all the air goes out of him.
+
+"It's just you," says the boy.
+
+"It's just me," you say. You sit down on the ring next to him. You kick the gun off into the brush. "He was a decent sort of man," you tell him. "I sat with him."
+
+It takes some time. He's got to be sick first. Then he tells you, looking at his hands.
+
+He was only supposed to turn him back. He'd caught him up, two days out. He had it all by heart: the well's come in again, Marshal, we don't need you, thank you kindly. And the man had listened to it, sitting there on his horse, and then he'd said, "Son, how'd you get that clay on you?" That was all he said. He said it nicely. And Cal had looked down at his boots, and when he looked up, he'd got the gun in his hand. "I don't know how it got there," he says. "I keep trying to think. I only had it out so he'd *stop looking* at me. And it went off." He's rocking, a little, back and forth. "He looked so *surprised*. He said, 'Oh, now, don't do that.' And his horse took off with him."
+
+An owl goes over. You don't say anything. There isn't anything for you to say, and he doesn't seem to be waiting for it.
+
+"I built it," says Cal. "The dam. It's just along there. It's a tunnel, you know, all the way up to the hills; it's the prettiest thing you ever saw, it's got their *hands* in the plaster. She said it'd be three weeks, and nobody would be hurt. She had it all figured. She's been so good to me. I did it right," he says. "I did a really good job."
+
+"*I can hear you, you know!*" calls a voice from down in the ground. "*Both of you! Who IS that?*"
+
+You look at one another.
+
+It takes the two of you an hour. He knows where all the pins are. He puts the ladder back, length by length, sixty feet, and he goes down and brings her up on his own back; and when Constance Abney's got her one good foot on the sand, and has straightened her spectacles, she hauls off and slaps him so hard that his hat goes. And then she has to hang on to him by the shirt, or she'd fall down. They stand there like that.
+
+"It was very good pie," she says, through her teeth.
+
+There's a gray line along the east. You can see the hills. The whole thing's as plain as a map now, and it's four miles long, and it's seven hours to noon.
+
+Cal's picked up his hat. He looks about fifteen. "I'll do whatever you tell me," he says. "I don't care what it is. I'd sort of like to be told."
+
+His horse is standing there, with its reins down. It's a good one. It's a bay.
+
+> "Then you can hold a rope. I'm going down there to take that thing out." -> dam
+> "Get on that horse, and go north. Don't stop." -> ending-run
+> "You're coming in with me, for noon." -> noon
 

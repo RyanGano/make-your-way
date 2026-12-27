@@ -208,3 +208,253 @@ You wrap the thing in your spare shirt, and put it at the bottom of your satchel
 > Walk down to the village. Somebody must sell them all that flour. -> villagers
 > Go in to dinner. Say nothing about teaspoons. -> dinner
 
+## rake
+[art: garden-rake | Five teeth.]
+It is a very tidy shed. Every tool hangs on its own nail, with its outline painted round it on the wall, so that a trowel that went missing would leave a trowel-shaped reproach.
+
+The rake hangs at the end. It has five teeth.
+
+You take it down. You get out the official tape. From the first tooth to the second is four inches. You go along it, to be fair to the rake. Somebody has washed it, and oiled the handle, and hung it up with care; but whoever did that was in a hurry, or getting on in years, or crying, for they'd missed the roots of the teeth. There's stone dust there. There's a little crumb of mortar. You tip it into an envelope and write on the front, *Claw.*
+
+So there it is. Fraud, Form 16, in triplicate. The handbook has a whole chapter on how it feels. *The assessor may be conscious of a certain elation.* You wait for that. The rain drums on the roof.
+
+You think of an old woman in a ballgown, at the top of a ladder, in the dark, with a rake.
+
+You look round, in case there's any more to be found, since the handbook's also very firm about that. *The first answer is only the nearest.* There are seed trays, and a bench. There are eleven balls of string in order of size. On the bench are some cans of lamp oil, a great many, all empty, and a pair of goggles; and beside the goggles somebody has written on the wood in pencil, *NEVER AGAIN*, and under that, in the same hand, *unless better valve*.
+
+And there's the doorpost.
+
+You'd gone straight past it. It's covered in marks. They're the kind you get in any house, a pencil line, and a name, and a date. *Philippa, aged 3. Philippa, 4. Philippa, 5½ (on toes).* It goes up as high as your chin. There are older ones underneath: *George. Little Augusta.* It must go back a hundred years. You like it. You find you've got your hand flat against the wood.
+
+But there's another. It's a long way over your head. You hold up the lantern. It's just the one mark, in chalk, on the beam that goes across the top; someone would've had to stand on the bench. They'd only had room for one letter. *O.*
+
+It has a date, like the rest of them. It has a good many dates. They go along the beam in a row, one after another, in different hands: 1st May, 1st May, 1st May. It doesn't seem to have grown at all.
+
+You measure. It's eleven feet and two inches from the floor.
+
+You write that down. You look at it, and then you write next to it, *Who is O?*; and then, since you're an honest person and it's an honest notebook, *Stooping?*
+
+It's getting on for six o'clock. You've got a rake in one hand. If you took that up to the house this minute, and laid it down in front of the Countess, then you would have her; there isn't a thing that she could say. It would all be over by dinner. Or you could hang it back in its outline. There'll be a library in that house. There'll be the original policy, in the original ink, with nothing cut out of it. You'd like to have a look at that before you say the word *fraud* to somebody of eighty. You'd like to know what they thought it meant, when they signed.
+
+> Take the rake up to the house, and lay it in front of the Countess. -> terrace
+> Hang it up. Say nothing, and find the original policy. -> library
+
+## pip
+[art: roof-pip | On the leads.]
+The stair comes out through a trapdoor, among chimneys. It has almost stopped raining. The whole roof of Castle Thrupple is spread out in front of you in the last of the light, and it's nearly all holes.
+
+She's sitting on the ridge with her back against a gargoyle. She has a pair of canvas wings on.
+
+"I'm not going to jump," she says at once. "People always think that. It would be stupid. There isn't nearly enough wind."
+
+"What are they for, then?"
+
+"I'm letting them dry." She's got a thin, sharp, sooty face. Without any eyebrows it has a look of permanent astonishment. "I'm Philippa. It's Lady Philippa, but if you say it everyone laughs. It's Pip. I'm fourteen. You found my wing nuts, didn't you? I saw you put one in an envelope. Do you put everything in an envelope?"
+
+"If it fits," you say. You sit down on the ridge, at a respectful distance. You're not very good with heights, but then nor's the roof.
+
+She's looking at you sideways. She's so full of something that it's making her hum. You've seen a kettle do it.
+
+"Can I ask you a thing?" says Pip. "It isn't about anything. It's only a question. Is it a *crime*, if a person did something, by accident, and nobody was hurt, and then somebody else is getting the blame; only they've said that they don't mind? They said that it was perfectly all right. They were jolly nice about it. They said that it'd be a *pleasure*."
+
+"It might depend who's asking," you say, "and what for."
+
+"It's for a friend."
+
+"Does your friend have any eyebrows?"
+
+She claps both hands to her forehead. Then she sees your face, and goes scarlet, and laughs, and looks as though she's about to be sick; all of that takes about a second. You've never met anybody whose thoughts were so near the surface. It must be like living in a glass house.
+
+"I can't tell lies," she says miserably. "I've tried and tried. It's a *thing*. Granny's no good at it, either, but she does it with her hands and it sort of carries you along. I just go purple. She said that I'd better stay on the roof until you'd gone."
+
+You look at the wings, so as to give her time. You'd taken them for a toy. They aren't. They're spruce, and piano wire, and oiled silk, and every joint's been bound, and glued, and bound again. There's a kind of hand-pump between them, a brass thing, with a scorched tank. You worked for a fortnight, once, on a claim for a windmill; you know good work. There are figures pencilled down the main spar. You find that you've begun to check them.
+
+"You've dropped a two," you say. "Just there."
+
+"I have *not*," says Pip. She scrambles along the ridge on her hands and knees. "Where? Oh. *Oh!* Oh, *that's* why it..." And she stops, with her mouth open. She shuts it with a snap.
+
+A gong is being beaten, somewhere down there under the slates. The clouds have a long yellow crack in them, over in the west. She's got hold of the end of your sleeve.
+
+"Are you going to ask me?" says Pip. "Because if you ask me, I'll have to tell you. I won't be able to help it." She doesn't sound frightened. She sounds like somebody standing outside the dentist's who would really just like it to be over with. "Or you could ask me about the wings."
+
+> "Did you burn down that tower?" -> confession
+> "Tell me about the wings." -> flight
+
+## villagers
+[art: village-inn | The Slain Worm, Nether Thrupple.]
+There's a price list. It is chalked on a board behind the bar.
+
+*Saw it: 2d. Saw it close to: 4d. Was carried off by it (short way): 1s.*
+
+"That's just for visitors," says the landlord, and turns it round. On the back it says *Pies*.
+
+You take eleven statements. You buy eleven halves of cider, and don't drink them. By nine o'clock your notebook has a very thorough account of the night in question. It was a dark night, with a full moon. The beast was red, or black, or a tasteful fawn. It had two legs; it had four; it had, according to a shepherd with his eyes closed, "a leg at each corner, and one for luck". A Mrs Tibbs had heard it speak. It said, "Good evening." An old man undid his shirt and showed you a scar. It was shaped like an appendix.
+
+They're enjoying themselves. You don't grudge it to them. But there's something underneath it, and it takes you a while to put a name to that. It isn't greed. They aren't doing it for the twopences. Each time that you write something down, there's one or another of them who glances across at the rest, quickly, over the top of a mug. You have a cousin who's a schoolmaster, and he told you once what it's like, to walk into a classroom where every single child is being good.
+
+It's the baker who gives it away. She's a broad, quiet, floury woman, and she's been sitting by herself, at the end of the settle. She hasn't told you anything at all.
+
+"I didn't see it," she says when you get to her. "I was in bed."
+
+You could shake her hand. "Do you do the bread for the castle?" you ask, for something to say.
+
+"I do the flour. Mr Crake does his own baking. He's a lovely light hand." She looks into her cider. "It's forty scones a day," says the baker. "It's forty, and it's fifty on a Sunday. It was the same in my mother's time. It was the same in *her* mother's. We've got it in the book. There's three of them up there; and Lady Philippa doesn't like scones." She turns her mug round by the handle, a quarter of a turn. "I expect it's mice," she says. She lifts her eyes, and gives you a look, very level and rather anxious, straight across the table. "We're all of us that fond of them," says the baker. "Of the mice. We shouldn't like anything to happen."
+
+The whole of the bar's gone silent. The shepherd has opened his eyes.
+
+You close your notebook. You hadn't written that down. You don't think that you're going to.
+
+There's a clatter in the yard, and a jingling, and a voice crying out, "*Mind* my back! No, no, take the *helmet*, man, I can manage the legs!" The door's flung open. There's nobody in it, for a moment, but the rain; and then, sideways, a bit at a time, there's a very large elderly gentleman in a full suit of plate armour. He's stuck. Two ostlers push. He comes in with a noise like a dropped kitchen.
+
+"Good evening!" he says. He's got a big pink friendly face, and a moustache. "Halloway. Sir Bors. I believe there's a *dragon?*"
+
+You'd never have thought that so many people could look at the ceiling at once.
+
+"I've got a carriage," the big man goes on. He's lowering himself on to a bench, with his eyes shut. The bench complains. "I'm on my way up there now. It's a beast of a hill. If anybody would care for a lift."
+
+> "I would, thank you. I'm from the Mutual." See what he wants. -> bors
+> Slip out by the back, and walk. You want to see the original of that policy before anybody else gets to it. -> library
+
+## dinner
+[art: castle-dinner | Turnip, four ways.]
+The table is forty feet long, and there are three of you at it, all up at one end, like people in a very large boat.
+
+There's turnip soup. There's a turnip in a sauce. Mr Crake lifts a silver dome off a silver dish, with an air of quiet pride, and beneath it there's a turnip that's been carved to look like a duck. It's an excellent dinner, considering. You begin to think you know what they've been spending the money on, and that it wasn't dinner.
+
+The Countess is wonderful company. She tells you about the time that the Archbishop fell in the moat. She does the Archbishop, and she does the moat. She has shed the gardening gloves and put on some long white ones, with a hole in the thumb. She's asked you about your work, and about Quill Street; she's even asked about the man with the cow. "And was he?" she says. "Was he *really* struck by it?" You admit that he was. It had fallen out of a loft. "There, you see!" cries the Countess. "One should always *look*!" And she gives a sort of a start, and has some more turnip.
+
+Lady Philippa doesn't say a word. She's not saying it as loudly as she can. She has turned a slow deep pink, from the collar up, and she's staring at the salt. Whenever anyone says "dragon", she eats something.
+
+You've put your notebook away. You're looking at the table, as an assessor should. There are eleven different kinds of fork. There are knives for things that you've never even eaten. But you've had to stir your coffee with a pencil. There isn't a teaspoon within sight.
+
+"Do you find the castle a trouble to keep up?" you ask.
+
+"One *manages*," says the Countess. A piece of the ceiling about as big as a hat comes down into the duck.
+
+And then someone coughs.
+
+It isn't anybody at the table. It's low. It's a long way down. It comes up through the soles of your boots, and it goes on for some time; it's a deep, wet, rattling sort of a cough, and at the end there's a wheeze, like the wind in an organ. All of the glasses ring. In your bowl the soup has made a pattern of rings, perfectly round.
+
+"*What very mild weather we've been having!*" says the Countess of Thrupple, at the top of her voice.
+
+"*Yes!*" shouts Pip. She's purple. "*Hasn't it! For the time of year!*"
+
+"More coffee?" says Mr Crake; and you look round, and it's the first time you've seen anything at all in that ironed face. It's only there for an instant. He's looking at the floor. He's worried half out of his mind.
+
+Nobody can think of anything else to say about the weather. They all three sit there and listen, with their heads bent, so hard that it hurts you to see it. It doesn't come again.
+
+There's a bang. It's from the other direction. Someone's hammering on the front gate with what sounds like a coal scuttle. "I say!" a voice is calling, out there in the rain. "Hello! Is this the place with the *dragon?*"
+
+The Countess has shut her eyes.
+
+"I'm so sorry," she says to you. "It's never usually like this on a Tuesday."
+
+Mr Crake has gone to see to the door. Pip has got her face in her napkin. You could go with him, and find out who it is that's come so far, on such a night, and wants a dragon. You could say that you've some reading to do, and ask to be shown to the library. Or you could wait till their backs are turned. That cough had come from the kitchen side. There'd be a stair.
+
+> Say goodnight, and ask for a candle and the library. -> library
+> Follow the cough. -> cellar
+> Go out to the hall, and see who's at the gate. -> bors
+
+## terrace
+[art: garden-rake | "I did rather hope."]
+She is at her writing desk, in a very small room with only two buckets. You put the rake down in front of her, on top of the bills.
+
+The Countess looks at it for some time. She doesn't throw up her hands. She takes off the tiara, and rubs the place where it pinches, and she's just an old woman in a good light.
+
+"It took me until three in the morning," she says. "I'd no idea that stone was so *hard*. I did the first two, and I thought, well, that will do, nobody's going to count. And then I thought, no, Augusta. If a thing's worth doing." She turns the rake over. She sees the mortar in its teeth. "Bother," says the Countess.
+
+"I've got to put it in the report," you say.
+
+"Of course you have." She sounds almost cheerful. "How long were you here before you knew? I was watching the clock. The last one never knew at all. That was for the west wing, in 'forty-six; he'd a cold. The one before him wouldn't get out of his carriage. They both of them wrote down whatever I told them, and stamped it, and went home." She has folded her hands on the bills. "I did rather hope," she says, "that you'd be the sort who *looked*."
+
+You've stopped with your pencil in the air. In eleven weeks of claims nobody has ever been *pleased*. "You wanted to be found out?"
+
+"Well, not for the *money*. I should have liked the money." A drop falls into the nearer bucket. "I'm eighty-one," says the Dowager Countess of Thrupple. "I've looked after this house for sixty years, and it's coming down round my ears. I can bear that. It's only a house. But there's something in it that I can't mend, and I can't move, and it isn't well. And I couldn't think of who to *tell*. One can't put it in the newspaper. I've lain awake, and gone through everyone I know. There's the Bishop. There's my cousin the Admiral. They'd every one of them do something stupid, and brave." She looks up at you; she has the bluest eyes. "And then I thought, *there's the Mutual*," she says. "It's in the name, you see. I thought, if there was a big enough claim, then they'd have to send a person. And if it was a stupid enough claim, they might send a *careful* person. It was a bit of a gamble. You might have been the man with the cold."
+
+You don't know what to say. It's not in the handbook.
+
+She gets up. She goes to a cupboard, and comes back with a lantern, and lights it; she has to try three matches, they're damp. She holds it out to you by its ring.
+
+"You go down through the kitchens," says the Countess. "It's the lower cellar. You'll want to wipe your feet. I shan't come with you, I'd only talk." Her hand isn't quite steady. "I can't make you. You've got what you came for. It's on your form, there's a little box; you could tick it now, and be home by the end of the week, and you'd be perfectly right. I shouldn't say a word."
+
+It's all quite true. The rake's lying there. You've got the pen in your top pocket. There's nobody in Quill Street who'd ever ask you if there had been anything more.
+
+> Take the lantern. -> cellar
+> You've what you came for. Tick No, and saddle Dobbin. -> ending-no
+
+## confession
+[art: roof-pip | It just comes out.]
+"*Yes*," says Pip.
+
+It goes off like a cork. She's gone purple, and now she goes white, and then she takes a huge breath, as if it was the first for a week.
+
+"It was me. It was all me. It was the Mark Four. You can't get enough lift just by flapping, everybody's tried that, you've got to have a push; so I thought, if you had a little pump, and it squirted, and you *lit* it. And it did work! It worked for about four seconds! I went right up to the rafters! And then it sort of didn't stop." She's waving her arms. The wings creak. "I got out by the window. I didn't even feel my eyebrows. I sat down there on the grass, and I watched it, and I thought, that's *it*. That's four hundred years old, and I've burned it down with *lamp oil*. And Granny came out in her nightie. D'you know what she said?"
+
+"What did she say?"
+
+"She said, 'Did it *fly*?'" says Pip. Her chin's trembling.
+
+You look out across the roofs. You think it might be a good idea to look at something for a bit.
+
+"So then there wasn't any money for the roof," she goes on, more slowly. "There never is. And if it was a fire, you don't pay. It's in the clause. Granny found it. And she said, what a pity it hadn't been a dragon, and we were all in the kitchen; and there was a kind of a silence. And then somebody said, that if it would be of any assistance, she'd be perfectly happy to..." She stops.
+
+"Who did?"
+
+"Nobody."
+
+"Who'd be perfectly happy?"
+
+"It isn't *fair*!" Pip bursts out. "She never did *anything*! She hasn't even done it in the grate since April, it makes her chest hurt. She's never burned down a thing in her life, she says that it's *showy*! And there'll be people going about saying that she did, for ever and ever, it'll be in *history*, and she only said, 'My dear, one is always blamed for something.' And I can't *bear* it. It ought to be me who..." She has clapped both her hands across her mouth. Her eyes are perfectly round, above them. You can hear it echoing off the chimneys. *She. She. She.*
+
+It has started to rain again.
+
+You've got your notebook out. You hadn't noticed yourself doing it. There's the page, and you've written *Lamp oil*, and *P.*, and *four seconds*. That's the case. That's all of it, in three lines. It's excluded; howsoever caused.
+
+"Are you going to put me in prison?" asks Pip through her fingers. She's quite interested.
+
+You look at her. She's fourteen. She has told you the truth, the whole of it, and a good deal more than that, for no better reason than that you asked her. You've sat in an office for eleven weeks. You hadn't known that they still made them.
+
+You could ask the next thing. It's hanging there. You could leave it alone; you could go down, and tick Yes, and say nothing to anybody. They'd get their forty thousand crowns. It wouldn't hurt a soul. Or you could think about what the Mutual most conspicuously hasn't got, on any one of its four floors. It hasn't got a single person who can't tell a lie.
+
+> "Who's *she*, Pip?" -> cellar
+> Shut the notebook. "It was a dragon, then," you say. Tick Yes. -> ending-yes
+> "What are you doing for the next five years?" -> ending-apprentice
+
+## library
+[art: castle-library | The original.]
+It takes you until past ten to find the library, and until midnight to find the shelf. The house has gone to bed. You can hear it dripping in its sleep.
+
+It must have been a beautiful room. There's a gallery, and a ladder on wheels. The books nearest to the windows have grown together. But there's a corner by the hearth that's bone dry, and somebody has moved all of the best ones into that, and labelled them, in a small neat sloping hand that you don't recognise. *Law. More Law. Verse (fair). Verse (poor).* At the end, in a tin box, is *Insurance*.
+
+You put your candle on the floor and sit down next to it.
+
+There's the Countess's policy, on real vellum. There are the two clauses; *Schedule 4*, it says, *see attached*. There's nothing attached. There are four little holes, where there was once a ribbon. You turn it over. Somebody's put a note on the back, in the same sloping hand: *Sch. 4 is hanging up. I do not care for the frame.*
+
+You read it three times. It doesn't get any better.
+
+And then there's another, underneath. It's bigger. It's a good deal older. You lift it out, and it crackles; there's a seal hanging from it that's as large as a saucer. It's got a crest on it that you know. It's a hand, holding an umbrella over another hand. It's on your buttons.
+
+*The Prudent Mutual Assurance Society,* you read. *This being Policy Number*
+
+You hold the candle nearer.
+
+*One.*
+
+You've gone cold all the way up your back. Every clerk knows about Policy Number One. There's a sort of joke about it. It's been lost for ever; there's a gap for it, in the first ledger, on the first line; when a junior's been there a week, they send him down to Records to ask if it's come in. Nobody's ever known who took it out.
+
+*...upon the Life and Goods of Miss O. Prudence, of the Lower Cellar, Castle Thrupple. Occupation: Retired. Premium, one crown the month.* There's a table on the back, for payments. It's been ruled by hand. It goes on to a second sheet, and to a third. There are three thousand, six hundred and eleven of them. They're all paid. It's been on the first of the month, every month, for three hundred years.
+
+The last one's dated on Friday. The ink's still a little blue.
+
+You put it down, very gently, on your knee.
+
+You go through it in order; you try to be sensible. It could be a family. It'd be Miss O. Prudence, and then her niece, and her niece's niece. It could be a clerical error of a rather thorough kind. You look at that signature on the first page. You look at the one from Friday. It has a loop on the *P* like the handle of a teapot.
+
+It's three in the morning. You've got pins and needles. Outside, on the gravel, there's a crunch, and a light goes sliding across the ceiling. It's a carriage lamp. Somebody has come, who drives up to other people's houses in the middle of the night.
+
+And there's a footnote. You've only just seen it. It's right down at the bottom of Clause 13, and it's about as big as a row of ants. *See note 2,* it says.
+
+> Go down to the lower cellar. You'd like to meet a lady who pays so promptly. -> cellar
+> Put out the candle, and find out who's in that carriage. -> stamp
+> See note 2. -> footnote
+

@@ -909,3 +909,233 @@ The clock strikes the quarter. Nando has taken off his hat to the real one, and 
 > Put her back where she belongs. Now, while it's quiet. -> swap
 > Make them all sit down, and put together what each of you knows. -> three
 > Lalla's right. Put the lid back on, and take her home. -> ending-overdue
+
+## swap
+[art: frame-hands | It's what you do for a living.]
+It ought to be the simplest job in the world. You take one picture off a hook, and you put up another.
+
+"Rule one," Nando whispers happily. "*Never touch a hook until you've looked behind it.*"
+
+"Rule eleven," says Lalla.
+
+You look behind it. You hold the lamp close to the wall, and squint along the plaster, and there's a wire. It's thin, and new, and it goes into a small brass box, with a button on it that's being held in by the weight of the frame.
+
+"That wasn't there in Zita's time," says Beniamino. "He had a man in at Easter. It's electric. He told me that it was for the *damp*."
+
+Fausto puts on his other spectacles. "Ah," he says presently. He sounds like a man who's been introduced to somebody's very rude nephew. "It would be a bell, I think. A number of bells. If the hook should be empty for, let us say, one minute." He has never met an electric one. He'd rather that they'd been introduced in daylight.
+
+So you do it in a rush. Nando lifts; he takes down the horror as if it were a full tray. Lalla counts. Beniamino, who has been a night guard for forty years, and never once had to think quickly, unhooks the coffee flask from his belt, and hangs it up by its strap.
+
+You all stand and wait for the bells.
+
+The flask swings to and fro. It comes to rest. Nothing rings.
+
+"She'd have liked that," says Beniamino.
+
+You've got them on a trestle now, side by side, face down on a blanket. The Girl is only a canvas on her old wooden stretcher; the frame's never left the building. It's the horror that's wearing it. It's a lovely thing, all lemon leaves, carved from one length of pear wood in 1612; and somebody has packed the inside out, to make that daub fit, with strips of orange box. You can read the grower's name. They're held with carpet tacks. You run your thumb along it, and you hear yourself growl.
+
+"Can you get it off?" says Fausto.
+
+"Yes. It wants doing properly. I'd need an hour." You pick up the chisel. It's good to have hold of something you understand. You ease out the first tack, and the second. The daub's loose; you slide it out, on to the blanket. You've just laid the two of them edge to edge, to compare, when Vasari the cat jumps down off a Malvezzi and walks across both.
+
+And he stops, with one foot up. His ears have gone round.
+
+You smell it before you hear it. It's violets.
+
+"Lamp," breathes Lalla.
+
+It goes out. You've never known anything so black. There's the creak of a stair, and then another. Someone's coming along the upper hall, in slippers, taking his time; there's a glimmer on the ceiling, that's got the shadow of a banister in it, going round like the spokes of a wheel. You don't breathe. You can feel Nando on your right, not breathing on a much larger scale.
+
+The candle stops, at the far end of the gallery. You can see a nightcap, and a nose.
+
+"Papa?" says Count Malvezzi.
+
+There's no answer. He stands and listens to that, for what seems like a very long time. You hear a little dry rattle: he's got the bag with him. He sighs. It's the sort of sigh you'd only give if you were quite sure that you were alone. And the light wavers, and turns, and goes slowly back along the wall, and round the corner; and there's a door.
+
+"He walks," says Beniamino's voice, in the dark. "Most nights. He's sometimes back again directly. He sometimes isn't."
+
+Nobody dares to strike a match. You put out your hands. There are the two pictures, just where you left them; only there's been a cat, and somebody's elbow, and you all jumped. There's one under your left hand, and there's one beneath your right. You can feel canvas, and tacks. They're the same size, to a finger's breadth. There's the hook, over there, with a flask on it. There's the frame, half stripped.
+
+You could wait it out; you could give him ten minutes, light the lamp again, and do it all as it ought to be done. You could go to the hook this minute, and have the Girl up on that wall, frame or no frame, before he's got his slippers off, if you're quick with the flask. Or you could trust your hands. They've never let you down.
+
+> Wait. Then light the lamp, and do it properly. -> frame
+> Whip the flask off, get her up on the hook, and worry about the frame afterwards. -> alarm
+> Pick one by touch, hang it, draw the curtain, and run. -> ending-wrong
+
+## three
+[art: three-girls | A committee.]
+You all sit down on the floor, in a ring, with the lamp in the middle. It takes some time. There are four hundred years sitting there, not counting the cat, and most of their knees go off like pistols.
+
+"There's the Girl," says Fausto. He has her propped up on the trolley against the dome. "She is not in question."
+
+"There's *that*," says Lalla. You've stood the horror on the floor with its face to the skirting board, by general agreement.
+
+"And there was Zita's," says Beniamino. "The good one. It was up there on the wall in November. I said good night to it on the Friday before Epiphany. It had a pip in the lemon; that was how she told them apart. It was just the one. It was tiny. You'd never have noticed."
+
+Nando gets up on his hands and knees, and turns the horror round, and has a look. He turns it back. "This has got a pip," he reports. "It's as big as a tooth."
+
+"Then it was copied from Zita's," says Lalla. "And not from the real one. By somebody with a *trowel*."
+
+They think about that. You've got the horror's frame across your knees. It's been bothering you ever since the curtain was drawn, and you may as well be working. It's pear wood, all carved with lemon leaves; it's the Girl's own, that she's had since 1612, and somebody's packed out the inside with bits of orange box, to make the daub fit. You ease out a carpet tack. There'd been a moment of alarm about the hook. There's a switch behind it, and a wire, that wasn't there in Zita's day; Fausto had looked it over like a man meeting somebody's rude nephew, and called for one of Lalla's aniseed balls, and wedged it.
+
+"Go back," Lalla says. "You said Friday, before Epiphany. What happened on the Saturday?"
+
+"I had the flu," says Beniamino.
+
+"For how long?"
+
+"It was a week. I've never missed a night, before or since. I'd a temperature; I didn't like to leave her. But the president was very good about it. He came round to my rooms, with a lemon. He said that I wasn't to think of it. He said he'd sit up *himself*." He's stopped. He's a slow man, but he has done a great many crosswords; you can see the letters going in. "That was kind," says Beniamino, in a changed voice. "I thought that was so kind."
+
+It's gone very quiet.
+
+"He's always hard up," says Lalla.
+
+"He's sold her," says Fausto. "He believed that it was the real one. He's sold Zita's."
+
+"To an American," says Nando.
+
+They all turn round. He's gone red. "It's only what my cousin said," he says. "He takes the ice out. There's an American lady, on a yacht, called Mrs Pruitt, and she's got a picture over the piano that *looks* at you. She tells everybody that she's not to tell anybody about it."
+
+You ease out another tack. It has all come to pieces, very neatly, just like the frame. There's what the thing was; and there's what's been packed round it to make you think that it fitted. The Count's got money for a picture that he hadn't any right to sell. He's got a daub up in its place, on the very day that an expert comes with an X-ray machine; and he has invited the whole town to watch. "He *wants* them to find out," you say. "He wants it to have been stolen. Then nobody'll ask him where it went."
+
+"They'll ask who had the keys," says Beniamino. He's looking at his own two hands.
+
+Nando puts an arm round him. It more or less blots him out.
+
+"It'd be proof," says Lalla. "If we had it here. If there was somebody at nine o'clock who could stand up with Zita's under one arm. It's only out in the bay." She has a glint. "It would be *borrowing*," she says. "It's a tradition."
+
+"First things first," Fausto says. "The Girl goes home."
+
+"I could row," says Nando. He says it to the floor. "I've got my cousin's boat. I'm only saying. If someone was going."
+
+The last of the orange box comes away in your hand. There's the frame, clean, and open, and just the right size, and it's been waiting for her since November. A competent person could take it from here. There are four of them. They've all begun to look at the horror again, sidelong, with a sort of horrible fascination; you can't help it. If you set that down beside the real one, a child could see.
+
+And that's a thought as well.
+
+> Finish what you've started. Nobody's going to put her in that frame but you. -> frame
+> Leave them the frame, and go out with Nando to the yacht. -> rowing
+> Hang the pair of them, side by side, and let the town make up its own mind. -> ending-row
+
+## frame
+[art: letter-frame | Whoever is doing this now.]
+They hold the lamp for you. They hold it all wrong, and too close, and nobody says a word about rules.
+
+You've got it down on the blanket in front of you: the Girl's own frame, a hand's breadth deep, carved out of one length of pear wood with all its leaves. You've borrowed the chisel that Beniamino keeps for the windows. The switch behind the hook's being held down; you needn't think about that. You needn't think of anything. There's only the wood.
+
+This is the thing you can do. You hadn't seen it, till now. You've been running after the lot of them since three o'clock yesterday like a small dog after a parade, and they can walk up walls, and hear through steel; and there's not a single one of them who could do this. You take out the last of the tacks. You scrape off a dribble of somebody's cheap glue. There's a groove that runs along the inside, where a picture sits, and it's choked with dirt and matchwood; you clean it out with your thumbnail and a hairpin of Lalla's until it's as sweet as the day it was cut.
+
+"Look at that," says Nando, under his breath. "Look at the *hands*."
+
+"She used to go quiet, too," says Beniamino. "Just there. At the corners."
+
+It comes to you that he's held this lamp before. He's the only one who isn't getting it in your eyes.
+
+You've got the lining still to do. It's a strip of old blue paper, pasted down along the bottom, to keep the dust out. It must have been there for longer than you've been alive; but the end's come up, and when you smooth it down, it crackles.
+
+You stop.
+
+You work the chisel in, flat, a hair at a time. The paper lifts. There's an envelope beneath it, folded small. It's thin, and cheap, and it's from the stationer's in the Via Garibaldi. You turn it to the light. There's a hand that you'd know anywhere. It used to write *See me* at the bottom of your sums.
+
+*To whoever is doing this now*, it says.
+
+No one speaks. Lalla has put out a finger, and drawn it back.
+
+"She'd have written that in November," says Beniamino. "She hadn't been well. She asked me to go and see if there was a light on in the yard. I *thought* she'd been a long time over it."
+
+You lay it down upon the blanket, on one side, where you can see it. You've got something to finish first. You think that she'd say the same. You take the Girl by her edges, and turn her, and let her down into the frame; and she goes in with a small, soft, definite sound, like someone sitting down in their own chair. There are four clips. You do them up one by one, in the old worn holes. You put your thumb where the thumb goes.
+
+It takes two to lift her. You carry her across to the wall, you and Beniamino, walking sideways. Fausto draws out whatever it is that's been holding the switch, with his eyes shut, and Lalla counts; and there's a click, and that's all.
+
+You step back.
+
+She looks round over her shoulder at the five of you. There's Fausto, with glue on his bow tie. There's an ice-cream man, in tears. She's got leaves all round her, and there's a bit of real light, just beginning, grey and pink, in the tall windows, that slides along the wall and touches the lemon. You'd known she was beautiful. You'd forgotten that she was so *pleased*.
+
+"Hello, love," says Beniamino Costa.
+
+You stand there, for a minute and a half. It's twice as long as you can afford. It'll be five o'clock; there'll be cleaners. There's a horror to be got out of sight, and orange box all over the floor. And there's an envelope, on a blanket.
+
+They're all being careful not to look at it.
+
+> Give it to Lalla. It's hers to open, when she wants to. -> dawn
+> Sit down, all of you, on the floor, and read it aloud. -> ending-letter
+
+## rowing
+[art: rowing-night | Three in the morning.]
+"I'm on the job," says Nando.
+
+He's said it four times. He is rowing with great long quiet strokes, in his white coat, with his face turned up to the stars. The harbour's as flat as a plate. You left them in the gallery, with the frame all cleaned and ready, and Beniamino holding the lamp; you'd told Fausto twice about the clips. They'll have her up by now. You find you mind a good deal about not having been the one.
+
+"What do I do when we get there?" Nando says.
+
+"You wait in the..." you begin, and you see his face. "You hold the ladder," you say.
+
+There's water in the bottom of the boat. It's always done that, he tells you.
+
+The *Cling Peach* has only the one light on, at the stern. You go up the ladder in your socks. There's a white passage, and glass doors, and then a carpet so deep that it's like wading. You've got Beniamino's lantern with a handkerchief over it. You move it slowly along the wall. There's a piano, and a bowl of peaches; and there, over the top of that, glancing round at you as though she'd heard you come in, is the Girl with the Lemon.
+
+You left her in the museum, and you still very nearly say good evening.
+
+So that's Zita's. You'd thought you knew what to expect. You hold the light up close. There's the scarf, and the brown neck; there's the bite, and there in the wettest part is one pale pip, no longer than a grain of rice. When you were six you did your sums on the backs of old drawings, at her kitchen table. There were lemons on them. And if you got one right, she'd put in the pip.
+
+"I paid four hundred thousand dollars for that," says a voice, "so I hope that you've washed your hands."
+
+The lights come on.
+
+Mrs Honoria Pruitt's sitting in a white armchair, in a peach-coloured dressing gown, with her hair in curlers. There's a small sharp knife in her hand, and there's a half-peeled peach in the other. She looks you over, from the head down to the socks. She isn't frightened. You'd say that she was the least frightened person you had met all day.
+
+"I don't sleep," says Mrs Pruitt. "Not since my husband passed. I heard you come up the side. I thought, well, there's *somebody* else who can't." She cuts a slice, and eats it off the knife. "Sit. Talk. You've got till I finish this peach."
+
+So you sit down on the piano stool, and tell her. There's nothing else for it. You tell her about four burglars, and a wardrobe, and an old man with a library card. You tell her who painted it. She goes on peeling, round and round, in one long curl; it's only when you come to the thin sad gentleman with his bag of almonds that the knife stops.
+
+"He said it was the *real* one," says Mrs Pruitt.
+
+"He thought it was."
+
+"Well, I'll be." She gets up, and she comes across, and stands there beside you with her hands on her hips. You wait. She's got every right to scream. She looks at it for so long that you hear the clock on shore strike the half-hour. "The lady who did this," Mrs Pruitt says. "She was sweet on somebody. Wasn't she?"
+
+"Yes."
+
+"You can always tell. I said so in January. I said, 'Whoever made *that* wasn't thinking about the money.'" She blows her nose. She's thinking; it's a thing you can almost hear, like a very large and well-oiled till. "Nine o'clock, you said. In front of everyone. And he'll be sitting there."
+
+There's a bump, down below, and a hollow voice comes up the side of the ship. "It's got a bit deeper," says Nando. "In the boat. I'm only mentioning it."
+
+"I'll be there," says Mrs Pruitt. "You've my word on it. And you can take the picture along with you now, if that'd help you any; or you can leave it up there, and I'll come and say my piece without. You're in the business. What would *she* have done?"
+
+> Leave it over the piano. Her word's worth more than any picture. -> dawn
+> "She'd have borrowed it." Lift it down, and pass it to Nando. -> ending-harbour
+
+## alarm
+[art: alarm-pyjamas | The entire police force.]
+You very nearly do it.
+
+The flask's off. The Girl's up; you've got her by the edges, you've got the hook in one hand and the wire in your teeth, you can feel the button go in under your thumb. It's in. It's *held*. And your thumb, which has been up since seven o'clock yesterday morning, slips.
+
+You had wondered what it would sound like. It's as if someone had thrown a fire engine down a well.
+
+"NINETY SECONDS," shouts Fausto; it's the first time that it's been the right volume. Nobody runs. It's a rule. Lalla walks very fast up the curtain, and does something to a bell with her shoe. Nando puts his paper hat over another. You've got the Girl's weight on your shoulder; you've got a handkerchief, and you've got two nails, and you never drove a nail so straight in your life. The third bell stops of its own accord, on a falling note, as though it had lost interest.
+
+It's quiet. She's up. She's crooked, and she hasn't any frame on. All round the square, one after another, the shutters are banging open.
+
+Then you hear slippers on the marble stairs.
+
+It's a round man, in blue striped pyjamas, buttoned up wrong. He's got his cap on, quite straight. He's brought his notebook. Maresciallo Tombolo comes along the whole length of the Long Gallery at his usual pace, and he stops, and gets his breath. He looks at the wall. He looks at three people whom he plays cards with, at a night guard, and at you, with a hammer.
+
+"Good morning," he says.
+
+"Good morning, Gaspare," says Lalla.
+
+Somebody's yelling up from the fountain, to know if it's a fire. The maresciallo holds up one finger to the five of you, for patience. He goes over to the third window along, that sticks, and gives it the heel of his hand; and he puts out his head. "It was the cat!" shouts Maresciallo Tombolo. "Go to *bed*!" There's some laughter, and a few remarks about cats. The shutters begin to close.
+
+"What about the Count?" Beniamino whispers.
+
+"He sleeps in earplugs. And drops." Tombolo's got out his pencil. He's looking at the point. "This wants sharpening," he says. "I'm slow at it. It'll take me, what, about half an hour?" He finds himself a chair, and lowers himself down, and turns it round to face the other way.
+
+So you do it properly. You have her down again, with the flask back on the hook. You clean out the frame by the light of four candles, and lay her in, and do up the clips one by one; and behind you, all that while, there's the small sound of a knife on a pencil. When she's up, she's straight. There's a click as the button goes in. The five of you stand in front of her in a row, like children who've been told to wash their hands.
+
+The maresciallo turns his chair round. He looks at her for a very long time.
+
+"There," he says at last. "*That's* the one that likes me." He blows the dust from the pencil. "I've been in the force for forty years. On Monday they're giving me a barometer. I've had one alarm, in all that time. I must put something down." He opens the book on his knee, and wets the lead. His eyes are brown, and mild; they go along the row, from one face to the next, and they come to a stop at yours. "I've got the date," says Maresciallo Tombolo. "What shall I say *happened*?"
+
+> "It was the cat." -> dawn
+> Hold out both your wrists. -> ending-arrest
+> "Why don't I help you with that?" you say. "What's the word for the opposite of stolen?" -> ending-false

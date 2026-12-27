@@ -56,7 +56,7 @@ It takes some time to come out, and they all tell it at once. There were four of
 
 It goes quiet. Down in the square the band begins on the third tune.
 
-"We thought that they would notice at breakfast," says Fausto slowly. "Then we thought, by the end of the week. Nobody ever noticed. It was an extremely good copy." He passes a hand over his eyes. "For thirty-one years this town has been queueing to look at your aunt's." He turns to the window. There's a poster on the wall across the street; there's one on every wall this week. You've stopped seeing them. *350 YEARS OF THE GIRL! Grand Gala, tonight at eight. And on Sunday at 9 a.m., before the public, the celebrated Dr Signe Halvorsen of Oslo will examine our beloved painting by X-RAY!*
+"We thought that they would notice at breakfast," says Fausto slowly. "Then we thought, by the end of the week. Nobody ever noticed. It was an extremely good copy." He passes a hand over his eyes. "For thirty-one years this town has been queueing to look at your aunt's." He turns to the window. There's a poster on the wall across the street; there's one on every wall this week. You've stopped seeing them. *350 YEARS OF THE GIRL! Grand Gala, tonight at eight, by invitation of the President, Count Ottavio Malvezzi. And on Sunday at 9 a.m., before the public, the celebrated Dr Signe Halvorsen of Oslo will examine our beloved painting by X-RAY!*
 
 You all read it together.
 
@@ -76,7 +76,7 @@ Three old faces turn round. The years haven't dropped off them, or anything of t
 
 "I have a plan," says Fausto.
 
-"He has a plan from 1931," says Lalla. "Don't sit down with him, you'll be there till Christmas. Go and see what's on that wall. Somebody ought to know what we're up against."
+"He has a plan from 1931," says Lalla. "Don't sit down with him, you'll be there till Christmas. Go and see what's on that wall. Somebody ought to know what we're up against. Then come round to the yard behind my dancing school."
 
 "You frame pictures," says Nando to you, in a low voice. "You'd know, wouldn't you? If you looked at her properly. Before we go and break into a museum. You'd know for certain that she's her."
 
@@ -110,7 +110,7 @@ She has been behind a wardrobe since 1931, or so three people believe who've jus
 
 Why would you keep taking her in and out of a *frame*?
 
-There's nobody to ask. You wind her up in Zita's second-best tablecloth, with the blanket round that, and tie it with framer's knots. It makes a flat, square parcel, about the size of a tea tray. It couldn't look more like a stolen painting if you'd written it on the outside.
+There's nobody to ask. You wind her up in the blanket, with Zita's second-best tablecloth round that, and tie it with framer's knots. It makes a flat, square parcel, about the size of a tea tray. It couldn't look more like a stolen painting if you'd written it on the outside.
 
 The telephone rings, and you nearly go through the ceiling.
 
@@ -161,7 +161,7 @@ It's the guard. There's a folding chair in the corner by the tapestry, and he's 
 
 You'd swear that he was asking you something. But just at that moment another voice comes round the corner, thin and high and cross. There's a door there marked PRIVATE, and it's standing open by about a hand's breadth.
 
-"No," says the voice. "No, I can't, I've a temperature. You'll have your money on Monday. I tell you there won't be the least difficulty after nine o'clock tomorrow." There's the crackle of a paper bag. "Because after nine o'clock tomorrow," says the voice, "my dear fellow, I shall have been *robbed*."
+"No," says the voice. "No, I can't, I've a temperature. You'll have your money on Monday. I tell you there won't be the least difficulty after nine o'clock tomorrow." There's the crackle of a paper bag. "Because after nine o'clock tomorrow," says the voice, "my dear fellow, I shall be a *rich man*."
 
 A receiver goes down. The guard has closed his eyes, like a man with a headache. The cat gets up, stretches, one leg at a time, and looks from him to the door and then to you, as if it were waiting to see what you're made of.
 
@@ -265,7 +265,7 @@ You don't remember the rest of the square. The next thing you know, you're in th
 
 "What was it like?" he says wistfully.
 
-It's getting on for six. He's to drive her up to the kitchen door of the museum at half past seven, with the cake, and there's a seat going, if you don't mind sharing it with the cones. But there's a card, too, that came to the workshop, with a gilt edge: *Bottega Quaglia, admit one.* You could go home and wash. You could walk up those marble stairs tonight as if you'd every right to, and be there already when she comes.
+It's getting on for six. He's to drive her up to the kitchen door of the museum at half past seven, along with the birthday cake for the gala, and there's a seat going, if you don't mind sharing it with the cones. But there's a card, too, that came to the workshop, with a gilt edge: *Bottega Quaglia, admit one.* You could go home and wash. You could walk up those marble stairs tonight as if you'd every right to, and be there already when she comes.
 
 > Get in next to Nando. -> van
 > Go home and dress. You've been invited, after all. -> gala
@@ -304,7 +304,7 @@ Down in the square, the band strikes up. You can see all of them from here, as s
 
 The dancing school has a skylight, and the skylight has a rope. Behind it, there's a yard, and a pink ice-cream van with three wheels. Nando has been sitting in it, he says, just to keep his hand in. He takes the parcel from you as though it were a baby. The chest at the back hasn't kept anything cold since June; he's lined it with a quilt, and he lays her down in there among the empty tubs, and shuts the lid on her.
 
-He's to have her at the kitchen door of the museum by half past seven, with the cake. There's a seat up in front, if you don't mind sharing it with the cones. But Lalla's got you by the chin. She turns your face to the light, one way and then the other.
+He's to have her at the kitchen door of the museum by half past seven, along with the birthday cake for the gala. There's a seat up in front, if you don't mind sharing it with the cones. But Lalla's got you by the chin. She turns your face to the light, one way and then the other.
 
 "Or it could go in at the front," she says thoughtfully. "Quaglia's sure to have been sent a card. It'd have to have a wash." She lets go. "A duchess," says Lalla. "Not a plumber. Or you can stop up here with me till it's dark, and go in through the roof, like a Christian."
 
@@ -483,7 +483,7 @@ He says it very softly. You don't think he meant to do it aloud.
 [art: gala-dance | The band knows three tunes.]
 Everything that you have on belonged to somebody who's dead, and it all smells of camphor. But the shoulders fit; and when you give your gilt-edged card to the man at the top of the steps, he bows.
 
-Lalla's right. It's only a matter of the laundry list. *Two sheets,* you think, going through the great doors, *four pillowcases*, and you're in.
+Think of something dull, Lalla says, and nobody will look at you twice. She does the laundry list. *Two sheets,* you think, going through the great doors, *four pillowcases*, and you're in.
 
 They've done it beautifully. There are paper lemons all the way up the marble staircase, with candles in, and two hundred people underneath them, being hot in silk. The band has got its jackets on. It's playing the second tune as a waltz. You take a glass of something from a tray, and get your back against a pillar, and look for the birthday cake.
 
@@ -511,7 +511,7 @@ You find that you've finished your drink.
 
 It comes home to you then. It isn't a game with sugar lumps. There's a woman here who's never been wrong. There's an old man in a peaked cap, by himself, at the top of those stairs, straightening a rope. It's half past eight; it's twelve hours and a half. You put your glass down on somebody's harp.
 
-"Framer!" The Count's got as far as the potted palms. He's snapping his fingers in your direction, and keeping a palm between himself and the punch. "You're the person from Quaglia's, are you? Good. There's a corner coming off my great-uncle. Come up, come *up*. This way. Not past the *bowl*."
+"Framer!" The Count's got as far as the potted palms. He's snapping his fingers in your direction, and keeping a palm between himself and the punch. "You're the person from Quaglia's. Good. There's a corner coming off my great-uncle. Come up, come *up*. This way. Not past the *bowl*."
 
 At the same time there's a tap on your arm. The peach-coloured hat has come up on your other side, like the sun. "Honey," says the American lady, "you're the only soul in here who isn't sweating. Do you dance?"
 
@@ -583,7 +583,7 @@ He looks about him, then, at the green water, and the arch. You can see through 
 
 "Those are the ones," Nando says slowly. "That's where she said she'd slipped."
 
-He stands up. He wades out through the arch, in the last of the light, in his white coat, with his arms held away from his sides. He goes past the first boat. He goes on, as far as the middle, where the fishermen turn. And he stops there and looks back at you. It comes up to about his belt.
+He stands up. He wades out through the arch, into the light of the boat lanterns, in his white coat, with his arms held away from his sides. He goes past the first boat. He goes on, as far as the middle, where the fishermen turn. And he stops there and looks back at you. It comes up to about his belt.
 
 "It's only four feet *deep*," says Nando.
 
@@ -591,7 +591,7 @@ You don't say anything. The bells are ringing for nine o'clock.
 
 "You couldn't lose a *spoon* in here," he says. His voice booms round the vault. "I'd have found it. I would've gone in and got it out. I said to her that I'd go in, that same night, and she told me, 'No, Nando, it's very deep.' And I never *looked*. I've lived here all my life. I drove past it every day." He comes wading back. There are tears running down his face, but there often are; and it takes you a moment to understand that he's smiling. "She never dropped it," Nando says. "She never dropped it at all. Do you know, I'm so *glad*?"
 
-He won't come in with you. He isn't the shape for it, he says, he's found that out; and there's Gina, by herself in the yard, with the key in. He gives you the paper hat to hold, and wrings himself out like a bath mat. "You go and see it," he says. "You can tell me what the curtains are like."
+He won't come in with you. He isn't the shape for it, he says, he's found that out; and there's Gina, by herself in the yard, with the key in. He gives you the paper hat to hold, and wrings himself out like a bath mat, and puts it on again. "You go and see it," he says. "You can tell me what the curtains are like."
 
 You're a good deal narrower than Nando. You go in under the grating, with half an inch to spare. The steps come up in a stone lobby that smells of cats. There's a wide stair that goes up to a lot of steam, and shouting, and the clash of pans. There's another one, in the corner. It's no wider than a cupboard, and it goes round and round into the dark; somebody small has worn the middle of each step to a shine.
 
@@ -604,7 +604,7 @@ You're a good deal narrower than Nando. You go in under the grating, with half a
 
 You show him your hands.
 
-"*Those* are hands," says the chef; and he puts a piping bag in one of them and an apron over your head. "I asked them for a pastry cook at five o'clock. What time do you call this? Rosettes! All round the bottom tier! I want four hundred!"
+"*Those* are hands," says the chef; and he puts a piping bag in one of them and an apron over your head. "I asked them for a pastry cook at five o'clock. What time do you call this? Rosettes! One on every tartlet! I want four hundred!"
 
 The kitchens of the Museo Malvezzi haven't been so full since the last Malvezzi with any money. There are eleven cooks. There's a lobster loose. And in the midst of it, on a marble table, with a clear space round them, as if they were holy, are two enormous silver domes, both alike down to the acorn on the lid.
 
@@ -622,7 +622,7 @@ You both look at the domes.
 
 "In front of eleven cooks?"
 
-You pipe a rosette. You find, a little to your surprise, that it's a good one. It's just like laying a bead of gesso into the corner of a frame, it's all in the wrist. You do another. You work your way along the marble, dabbing at the tier that's nearest to the domes, till your nose is an inch from the silver; and you sniff.
+You pipe a rosette. You find, a little to your surprise, that it's a good one. It's just like laying a bead of gesso into the corner of a frame, it's all in the wrist. You do another. You work your way along the marble, dabbing at the tray that's nearest to the domes, till your nose is an inch from the silver; and you sniff.
 
 *Lemon,* you think. You try the other. It's lemon. The whole kitchen's lemon. There are lemons in the *lobster*.
 
@@ -668,7 +668,7 @@ You've come out at the end of the Long Gallery. The sounds of the party have sun
 
 It's the Girl with the Lemon, and she's horrible.
 
-You hadn't been ready for it. The scarf's a dishcloth. The hand is a bunch of bananas. The lemon's as yellow as a road sign, with a big grey pip in it like a tooth. She isn't laughing at anything; she looks as if someone had told her to. It can't be Zita's. Your great-aunt once spent a week matching the thread on a button. You open your mouth, and shut it. The Count isn't looking at the picture at all. He's looking at you, sideways, along that nose.
+You couldn't be ready for it, however often you'd looked. The scarf's a dishcloth. The hand is a bunch of bananas. The lemon's as yellow as a road sign, with a big grey pip in it like a tooth. She isn't laughing at anything; she looks as if someone had told her to. It can't be Zita's. Your great-aunt would unpick a whole hem for one bad stitch. You open your mouth, and shut it. The Count isn't looking at the picture at all. He's looking at you, sideways, along that nose.
 
 "Well?" says he.
 
@@ -710,11 +710,11 @@ It's hot in the hall, and there's a cold drop running down the middle of your ba
 
 "Why, it's *her*." She tips the hat in the direction of the stairs. The curtain's just in sight at the top of them, at the far end of the gallery. "It's the real one. He said the town couldn't afford the upkeep. He said they'd have a copy made, to put up for the tourists, and nobody need be upset; only I wasn't to say a word, on account of the tax. And I was to keep her out of the light, and I was *never* to bring her back to Italy." Mrs Pruitt sniffs. "I don't care to be told *never*. So here I am. I read about the birthday. I thought, she ought to come home for her birthday. She's out there in the bay right now, over my piano."
 
-You go round twice without saying anything. The Count's behind a palm. He's behind a different one the next time that you come by.
+You go round twice without saying anything. Count Malvezzi's behind a palm, looking thin, and sad, with a paper bag in his hand. He's behind a different one the next time that you come by.
 
 "Only here's the thing," says Mrs Pruitt. "There's a big tall girl over there with an X-ray machine. And I ask myself, now, who'd bring a machine all the way from Norway to look at a *copy*? And every time that I go to ask the gentleman, he's left the room." She has stopped dancing. The rest of the hall goes on, round you both. She's got small, blue, extremely clear eyes. You can see how one might make forty million dollars. "You turned white just now, honey," she says. "You did it when I said *real*. I didn't get where I am without watching people's faces when I named a price. So you tell me. What did I buy?"
 
-You think of brown paper, and an old wooden wardrobe. You think of a pattern of small, neat, careful brush strokes on the back of your sums. You know what she's bought. You could draw it. She's bought the best thing that your great-aunt ever made, and she's paid forty peaches on the pound for it, and she loves it. And there's a thin man in white linen, behind the ferns, who sold the pair of them.
+You think of brown paper, and an old wooden wardrobe. You think of the scrap paper that Zita used to give you for your sums, with small, neat, careful brush strokes on the back. You know what she's bought. You could draw it. She's bought the best thing that your great-aunt ever made, and she's paid forty peaches on the pound for it, and she loves it. And there's a thin man in white linen, behind the ferns, who sold the pair of them.
 
 You'd like to have that in his own handwriting. He's got a study up there on the next floor; and people who are as frightened of bills as he is never throw anything away.
 
@@ -777,9 +777,9 @@ He's on his knees by the far wall. He's taken off his waiter's jacket and folded
 
 "That's your deaf ear," you say, when you've got the other door shut.
 
-"It is," says Fausto. "I find I hear them better with it. The good one's always full of other things." He shuts his eyes. "They've let me have a quarter of an hour, before I'm wanted for my trolley. I told Lalla that I had to see to a cousin. I haven't touched one of these since the year you were born. I merely wished to find out if I..." And he lays his fingertips on the dial.
+"It is," says Fausto. "I find I hear them better with it. The good one's always full of other things." He shuts his eyes. "They've let me have a quarter of an hour, before I'm wanted for my trolley. I told Lalla that I had to see to a cousin. I haven't touched one of these since 1931. I merely wished to find out if I..." And he lays his fingertips on the dial.
 
-You've been watching those hands since three o'clock this afternoon. They've rattled spoons. They've spilt sugar. They've shaken so hard that he couldn't do up his own tie. They close on that cold brass rim, and they stop. It's as if someone had laid a finger on a bell. He turns it to the left, no more than a hair, and you hear nothing whatever; and Fausto smiles.
+You noticed those hands at three o'clock this afternoon. They shook when he took off his hat. They shook so hard that you wondered who did up his tie. They close on that cold brass rim, and they stop. It's as if someone had laid a finger on a bell. He turns it to the left, no more than a hair, and you hear nothing whatever; and Fausto smiles.
 
 "Good evening, my dear," he says to it.
 
@@ -801,7 +801,7 @@ Fausto doesn't answer. He's got hold of the last one. It's old; it's gone brown 
 
 You look at him.
 
-"We never knew who he was. There was a box at the post office. I wrote that at my mother's table; I had to do it over twice. *V.* I always thought it would be a Venetian." He's holding the page with the very tips of his fingers, and it isn't shaking at all. "He hired us to rob his own museum. He was a young man then. We used to see him at the opera." He folds it up in its old folds. You've only known him to be sorry, and polite. You find that he can be something else, and be just as polite about it. "And when Zita went down to the harbour, to hand over the picture," Fausto says, "she'd have seen his face."
+"We never knew who he was. There was a box at the post office. I wrote that at my mother's table; I had to do it over twice. *V.* I always thought it would be a Venetian." He's holding the page with the very tips of his fingers, and it isn't shaking at all. "He hired us to rob his own museum. He was a younger man then. We used to see him at the opera." He folds it up in its old folds. You've only known him to be sorry, and polite. You find that he can be something else, and be just as polite about it. "And when Zita went down to the harbour, to hand over the picture," Fausto says, "she'd have seen his face."
 
 He puts on his jacket. He puts all three of the papers in the inside pocket, and buttons it. He pats it flat.
 
@@ -845,9 +845,9 @@ The wind's dropped. There isn't a leaf moving.
 
 "I greased it on Thursday," she says.
 
-You look at the drop; it's a good deal more than thirty feet. You think of her at the kerb. You're going to say no. It's what anyone would say; it's got to be what she's heard from every single person who's been fond of her for the last ten years. And you think of the way she'd stood, in the pharmacist's gutter.
+You look at the drop; it's a good deal more than thirty feet. You think of her at the kerb. You're going to say no. It's what anyone would say; it's got to be what she's heard from every single person who's been fond of her for the last ten years. And you look at the way she's sitting, on the ridge of a roof, as other people sit on a park bench.
 
-Down in the well of the gallery, a page turns. There's a job to do. The rope's ready; it goes through the skylight, and down to the picture rail, and all you have to do's what you've been shown. It's gone midnight. In nine hours a tall pale lady is going to plug in her machine.
+Down in the well of the gallery, a page turns. There's a job to do. The rope's ready; it goes through the skylight, and down to the picture rail, and all you have to do is hold on to it. It's gone midnight. In nine hours a tall pale lady is going to plug in her machine.
 
 "I'd want a catcher," says Lalla. She doesn't look at you. "I never went without a catcher. They don't have to *do* anything. It's only so there's someone there."
 
@@ -856,11 +856,11 @@ Down in the well of the gallery, a page turns. There's a job to do. The rope's r
 
 ## gallery
 [art: long-gallery | One o'clock in the morning.]
-By one o'clock the house has gone to bed. The last tray's been carried down, and the last candle pinched out; and you come along the Long Gallery on the sides of your feet, by whatever way you've come, with eleven generations of Malvezzis looking down their noses at you in the dark.
+By one o'clock the house has gone to bed, and anyone who's been lying low can stir. The last tray's been carried down, and the last candle pinched out; and you come along the Long Gallery on the sides of your feet, by whatever way you've come, with eleven generations of Malvezzis looking down their noses at you in the dark.
 
-There's a lamp at the end. Fausto and Lalla have got there first. They're standing close together, with a trolley, and there's a silver dome on it. Fausto lifts the edge for you. There's the tablecloth, and the brown eye, and the lemon.
+There's a lamp at the end. Fausto and Lalla are standing close together beside it, with a trolley, and there's a silver dome on it. Fausto lifts the edge for you. There's the tablecloth, and the brown eye, and the lemon.
 
-"They cut the other one at midnight," he tells you, in what is for him a mere thread of a voice. "In front of two hundred people. I had been a little unsure as to which was which." He shuts his eyes for a second. "It was cake," says Fausto.
+"There were two of these, and one was the birthday cake," he tells you, in what is for him a mere thread of a voice. "They cut the other one at midnight. In front of two hundred people. I had been a little unsure as to which was which." He shuts his eyes for a second. "It was cake," says Fausto.
 
 But Lalla isn't listening. She's looking past the lamp.
 
@@ -874,15 +874,15 @@ Nobody moves. You can hear the cat.
 
 "I know she couldn't come herself," says the old man. "It was in the paper. I didn't know who'd be bringing her. I thought, there's bound to be *somebody*." He gets up; it takes him a little time. He's speaking to Lalla. "You're the one who flew," he says. "She told me all about you. She said that I was to say she was sorry. I'd thought there would be more of a chance."
 
-He tells it standing up, with his cap in his hands, a bit at a time, looking at the clouds on the ceiling. It was a Wednesday, in 1931, a week after you know what. He had been a guard here for nine years. He'd heard the window go, the third one along. And he came round the corner with his lantern, and there was a young woman in her stockings with the Girl with the Lemon in her arms, putting her *back*.
+He tells it standing up, with his cap in his hands, a bit at a time, looking at the clouds on the ceiling. It was a Wednesday, in 1931, a week after you know what. He had been a guard here for nine years. He'd heard the window go, the third one along. And he came round the corner with his lantern, and there was a small woman in her stockings with the Girl with the Lemon in her arms, putting her *back*.
 
 "I said, 'You've got that the wrong way round, signora,'" Beniamino says. "I meant the burgling. And she sat down on the floor and laughed. So I got her a cup of coffee."
 
 She'd seen who it was that wanted it. She wouldn't say who. She only said that this wasn't a safe house for pictures; and it wasn't long before he found that out for himself. In November they shut the museum up for the winter. And by December there'd be gaps on the walls. A Madonna would've gone "for cleaning". She'd come home again in the spring, with a cigar burn. There was one that a dog had been at.
 
-"So Zita took her home," says Beniamino. "Every November. She'd put up her copy; she'd made a proper one by then. It could go to whoever it liked. And the real one stopped with her, behind the coats, in the warm. And after Easter she would bring her back." He turns to the end of the crossword book, and draws out a slip of card. "I said that we ought to do it right," he says. "I'd a friend in the library."
+"So Zita took her home," says Beniamino. "Every November. She'd put up her copy; she'd made a proper one by then. It could go to whoever it liked. And the real one stopped with her, behind the coats, in the warm. And in the spring she would bring her back." He turns to the end of the crossword book, and draws out a slip of card. "I said that we ought to do it right," he says. "I'd a friend in the library."
 
-You hold it under the lamp. It's an old library card, soft as cloth. There's a column of dates, stamped in purple. OUT, it says, and IN. OUT, and IN. It goes all down the front of the card, and it goes down the back. There's the wartime. There's the year that you were born. There's the spring when she took you to see the Girl, and bought you an ice. The last one's right at the bottom, *4 Nov 1961*. It says OUT. Beside it there's a space.
+You hold it under the lamp. It's an old library card, soft as cloth. There's a column of dates, stamped in purple. OUT, it says, and IN. OUT, and IN. It goes all down the front of the card, and it goes down the back. There's the wartime. There's the winter of the big snow. There's the spring when she took you to see the Girl, and bought you an ice. The last one's right at the bottom, *4 Nov 1961*. It says OUT. Beside it there's a space.
 
 "Thirty-one years?" says Lalla.
 
@@ -890,7 +890,7 @@ You hold it under the lamp. It's an old library card, soft as cloth. There's a c
 
 Lalla sits down upon the floor. She does it all of a piece, with a bump, like a very small child. She's got both hands pressed over her mouth, and her shoulders are going, and you've started towards her before you see that she's laughing. "She *put it back*," says Lalla. "Oh, the wretch. Oh, *Zita*. She got a fellow, and she never *said*!"
 
-He goes a deep, slow red. He puts his cap on. "There's a man sitting out in the yard, in a van," says Beniamino, with dignity. "He's been there since eight. I think that he'd better come in."
+He goes a deep, slow red. He puts his cap on. "There's a man sitting out in the yard, in a van," says Beniamino, with dignity. "He's been there half the night. I think that he'd better come in."
 
 And he goes and unlocks the front door of the museum, with his own key. You all hear him say it: "Come in, signore. Wipe your feet." You hear Nando's step, on the marble stairs. It's very slow. He comes in through the great doors in his paper hat, gazing up, and up, turning right round as he walks. He doesn't say a word. He goes over to the curtain, and takes a fold of it, between his finger and his thumb.
 
@@ -946,7 +946,7 @@ You smell it before you hear it. It's violets.
 
 It goes out. You've never known anything so black. There's the creak of a stair, and then another. Someone's coming along the upper hall, in slippers, taking his time; there's a glimmer on the ceiling, that's got the shadow of a banister in it, going round like the spokes of a wheel. You don't breathe. You can feel Nando on your right, not breathing on a much larger scale.
 
-The candle stops, at the far end of the gallery. You can see a nightcap, and a nose.
+The candle stops, at the far end of the gallery. You can see a white linen sleeve, and a nose.
 
 "Papa?" says Count Malvezzi.
 
@@ -1081,11 +1081,11 @@ So that's Zita's. You'd thought you knew what to expect. You hold the light up c
 
 The lights come on.
 
-Mrs Honoria Pruitt's sitting in a white armchair, in a peach-coloured dressing gown, with her hair in curlers. There's a small sharp knife in her hand, and there's a half-peeled peach in the other. She looks you over, from the head down to the socks. She isn't frightened. You'd say that she was the least frightened person you had met all day.
+Mrs Honoria Pruitt's sitting in a white armchair, in a peach-coloured dressing gown, with her hair in curlers. There's a small sharp knife in her hand, and there's a half-peeled peach in the other. She looks you over, from the head down to the socks. If she knows your face from anywhere, she keeps it to herself. She isn't frightened. You'd say that she was the least frightened person you had met all day.
 
 "I don't sleep," says Mrs Pruitt. "Not since my husband passed. I heard you come up the side. I thought, well, there's *somebody* else who can't." She cuts a slice, and eats it off the knife. "Sit. Talk. You've got till I finish this peach."
 
-So you sit down on the piano stool, and tell her. There's nothing else for it. You tell her about four burglars, and a wardrobe, and an old man with a library card. You tell her who painted it. She goes on peeling, round and round, in one long curl; it's only when you come to the thin sad gentleman with his bag of almonds that the knife stops.
+So you sit down on the piano stool, and tell her. There's nothing else for it. You tell her about four burglars, and a wardrobe, and an old man with a library card. You tell her who painted it. She goes on peeling, round and round, in one long curl; it's only when you come to the president of the museum, who's thin, and sad, and always hard up, that the knife stops.
 
 "He said it was the *real* one," says Mrs Pruitt.
 
@@ -1164,7 +1164,7 @@ There's a policy of insurance on the Girl with the Lemon, against theft. It's fo
 
 It takes about as long as it takes to stir a cup of coffee.
 
-They put it together between them, passing the papers from hand to hand. It was the Count who hired them, in 1931, to rob his own museum. That was whose face Zita saw. He's never stopped being short of money. And last January, when Beniamino was ill for a week, he'd sat up here by himself, with what he took to be the real Girl hanging on the wall; and he'd sold her, to that American lady with the yacht, Mrs Pruitt. It was Zita's copy. He never knew. And he'd had the horror slapped together, to fill up the hook. He *wanted* it to be found out. He was going to sit there at nine o'clock, in the front row, and cry *Thief!* There'd be three hundred million lire. And there would be Beniamino, with his bunch of keys, going down those steps between two carabinieri from the city.
+They put it together between them, passing the papers from hand to hand. It was the Count who hired them, in 1931, to rob his own museum. That was whose face Zita saw. He's never stopped being short of money. And last January, when Beniamino was ill for a week, he'd sat up here by himself, with what he took to be the real Girl hanging on the wall; and he'd sold her, to that American lady with the yacht, Mrs Pruitt. Nando's cousin takes out her ice, and he's seen a Girl over the piano. It was Zita's copy. He never knew. And he'd had the horror slapped together, to fill up the hook. He *wanted* it to be found out. He was going to sit there at nine o'clock, in the front row, and cry *Thief!* There'd be three hundred million lire. And there would be Beniamino, with his bunch of keys, going down those steps between two carabinieri from the city.
 
 Beniamino has picked up the letter. He reads it through. He folds it, along the same creases, and puts it back on the table exactly where it was.
 
@@ -1196,7 +1196,7 @@ He doesn't look round. You sit down on the same step, a little way along. The st
 
 "There were a few of us."
 
-He nods. He hasn't shaved. The violets have worn off, and he smells just like anybody would who had sat up all night in his clothes. "I walk about," he says. "I don't sleep. I went in there at five o'clock with my candle, to look at that *object*, and make sure that it was as bad as I remembered. I drew the curtain." His throat moves. "I thought that I'd died," the Count says. "I really did. I took my pulse."
+He nods. He hasn't shaved. His violet scent has worn off, and he smells just like anybody would who had sat up all night in his clothes. "I walk about," he says. "I don't sleep. I went in there at half past five with my candle, to look at that *object*, and make sure that it was as bad as I remembered. I drew the curtain." His throat moves. "I thought that I'd died," the Count says. "I really did. I took my pulse."
 
 You wait.
 
@@ -1212,11 +1212,11 @@ It's a dreadful thing to be told, and he says it as if he were giving you his ad
 
 You see it go in. He doesn't put up his hand.
 
-"Yes," says the Count. "I had it typed." His mouth's trembling, and he's cross with it. "He's been here for forty years. He says, 'Good evening, Excellency,' to me, every evening; he's the only one who does it as though it were just a thing that you'd say to a person. I couldn't look at him. I've had him moved on to nights for the whole of the summer, so that I shouldn't have to pass him on the stairs. I took him a lemon." He can't look at you, either. He looks at the boat. "I'd have done it," he says. "I want to be quite clear. I'd have sat there in the front row, and I should have done it very well."
+"Yes," says the Count. "I had it typed." His mouth's trembling, and he's cross with it. "He's been here for forty years. He says, 'Good evening, Excellency,' to me, every evening; he's the only one who does it as though it were just a thing that you'd say to a person. I couldn't look at him. I've gone up by the back way for the whole of the summer, so that I shouldn't have to pass him on the stairs. I took him a lemon." He can't look at you, either. He looks at the boat. "I'd have done it," he says. "I want to be quite clear. I'd have sat there in the front row, and I should have done it very well."
 
 The clock strikes seven. Behind you, through the open doors, you can hear people dragging chairs about, and a calm, pale voice asking someone to be careful, please, of Olaf.
 
-And the Count holds something out to you, without turning his head. It's the bag. There are about six left. They're pink and white, and a bit dusty. You've an idea that it's the first time in his life he's done that; he doesn't seem to be sure how far you're meant to stretch out your arm.
+And the Count holds something out to you, without turning his head. It's the bag. There are about six sugared almonds left. They're pink and white, and a bit dusty. You've an idea that it's the first time in his life he's done that; he doesn't seem to be sure how far you're meant to stretch out your arm.
 
 You take one.
 
@@ -1230,7 +1230,7 @@ You take one.
 [art: xray-olaf | Dr Halvorsen, and Olaf.]
 Olaf hums.
 
-He stands in front of the end wall of the Long Gallery, on four rubber feet, all black iron and brass and thick cloth cables, like a sewing machine that's gone to the bad. Every gilt chair in the place is full. There are people along the walls, and on the window sills. The small boys have got up on the shoulders of the general. It's nine o'clock on Sunday morning, and already so hot that the varnish smells.
+He stands in front of the end wall of the Long Gallery, on four rubber feet, all black iron and brass and thick cloth cables, like a sewing machine that's gone to the bad. Every gilt chair in the place is full. There are people along the walls, and on the window sills. The small boys have got up on the shoulders of a marble Malvezzi. It's nine o'clock on Sunday morning, and already so hot that the varnish smells.
 
 You've got Beniamino on one side of you, with his cap on, exactly straight. Fausto, Lalla and Nando are on the other. Maresciallo Tombolo's by the door, in his good uniform. And in the front row sits the Count. He's as white as his suit. There's a paper bag on his knee, and he's got both hands folded on top of it, and he hasn't said one word to anybody.
 
@@ -1275,7 +1275,7 @@ You get to the corner, and there's a lorry behind you, so it has to be the next 
 
 "We'll turn round at Santa Marta," says Nando.
 
-The road runs along the top of the cliff, with the sea lying underneath it like hammered brass. He's got the windows down. He's changed up a gear; you hadn't known that Gina had another. The wind comes in, warm, and full of rosemary, and somewhere around the lighthouse he starts to sing. You've fetched the Girl out of the chest, since it seems unkind. She sits up between you with the seat belt on.
+The road runs along the top of the cliff, with the sea lying underneath it like hammered brass. He's got the windows down. He's changed up a gear; you hadn't known that Gina had another. The wind comes in, warm, and full of rosemary, and somewhere around the lighthouse he starts to sing. You've fetched the Girl out of the chest, since it seems unkind. She sits up between you with Nando's spare apron tucked round her.
 
 They're having a feast day at Santa Marta. There's a queue before you've stopped. You prop her on the counter, up against the wafers, while you find the change.
 
@@ -1316,7 +1316,7 @@ They did it, naturally. They did it without a hitch, in eleven minutes, and were
 
 You read it on the quay, in the sun, with no shoes on. You've missed the whole thing.
 
-The *Cling Peach* sits there behind you, with her brass winking. Mrs Pruitt's coming by the train. She has cabled to say that she's laughed herself into a stitch; and that she's got eleven other pictures that all hang crooked, in a house in Pittsburgh, and could you be got to go and look?
+The *Cling Peach* sits there behind you, with her brass winking. Her owner, a Mrs Pruitt, is coming by the train. She has cabled to say that she's laughed herself into a stitch; and that she's got eleven other pictures that all hang crooked, in a house in Pittsburgh, and could you be got to go and look?
 
 You turn the card over. There's no stamp on it. They'd *given* it to someone.
 
@@ -1325,11 +1325,11 @@ You hear them before you see them. It's five notes, on a horn, and then it think
 ## ending-staff
 [art: two-domes]
 [end: Permanent Staff]
-You do the top tier in shells. You do a border of lemon leaves, out of your own head. Somewhere behind you somebody seems to be going up in a dumbwaiter, and somebody else is whispering at the top of his voice; but you've got the nozzle at just the proper angle, and you can't look round.
+You do the next tray in shells. You do one in lemon leaves, out of your own head. Somewhere behind you somebody seems to be going up in a dumbwaiter, and somebody else is whispering at the top of his voice; but you've got the nozzle at just the proper angle, and you can't look round.
 
 "I've waited nineteen years," says the chef, "for a wrist like that."
 
-At midnight they put on the dome, and they send you up with it. It's an honour. You walk behind the trolley in a tall white hat. All the lights go down; there's a roll on the drum, and there are two hundred faces in the candlelight, going *aah*. The Count has the knife. You take hold of the silver acorn, and lift.
+At midnight they send for the other dome, and they send you up with it. It's an honour. You walk behind the trolley in a tall white hat. All the lights go down; there's a roll on the drum, and there are two hundred faces in the candlelight, going *aah*. The Count has the knife. You take hold of the silver acorn, and lift.
 
 It's the Girl with the Lemon.
 
@@ -1349,7 +1349,7 @@ You've a shop of your own now, on the corner of the square, with a striped blind
 
 There's just the one in the window. It took you two years to get it right. It's sugar, and almonds, and a very little egg. The scarf's good. The hands are good. She's looking over her shoulder at the street.
 
-There's a tiny pip in the lemon. No one's allowed to touch it.
+There's a tiny pip in the lemon, the way Zita used to paint it. No one's allowed to touch it.
 
 ## ending-critic
 [art: count-tour]
@@ -1381,7 +1381,7 @@ The Count takes it. He's cancelled it nine times. He writes you long letters, in
 ## ending-wall
 [art: pruitt-dance]
 [end: The Other Wall]
-You tell it going round. It lasts for three waltzes and a tango. She doesn't interrupt. When you've got as far as the old lady with a paintbrush in her teeth, and the pip, she makes a noise; and you look up, in alarm, and Mrs Pruitt's laughing. She laughs till the hat comes off. She laughs so hard that the band loses its place.
+You tell it going round. It lasts for three waltzes and a tango. She doesn't interrupt. When you've got as far as your great-aunt, with a paintbrush in her teeth, putting a pip in the lemon every time you got a sum right, she makes a noise; and you look up, in alarm, and Mrs Pruitt's laughing. She laughs till the hat comes off. She laughs so hard that the band loses its place.
 
 And she stops. She stands there in the middle of the floor, getting her breath, and dabbing at her eyes; and they're as blue and clear as gas.
 
@@ -1443,7 +1443,7 @@ It's the trombone who sees her. He's asleep on a bench, on his back; he opens hi
 
 She's stopped halfway. She's standing on the one leg. She is seventy-three years old, and she's put up her *parasol*.
 
-You find you're not frightened, not any more. You know precisely where she is. You couldn't have said how. There's a line that goes from her to you, and it isn't the wire. *That's where you are,* she'd said. *You're only late.*
+You find you're not frightened, not any more. You know precisely where she is. You couldn't have said how. There's a line that goes from her to you, and it isn't the wire. *They don't have to do anything,* she'd said. *It's only so there's someone there.*
 
 She comes home at a run. She jumps down off the ring, and she takes hold of your wrists, both of them, hard. She's as light as a bird, and she's blazing. "*There*," says Lalla. "There! Did you see that? Did you *see*? I wobbled at the tower." And she puts her forehead down against your chest, and stays there. It sounds as though they're pulling the town down, underneath.
 
@@ -1456,15 +1456,15 @@ He'd hung her up himself, had Beniamino. There wasn't anybody looking. He'd take
 ## ending-overdue
 [art: library-card]
 [end: Overdue]
-You carry her home under the dome. It's nearly light. You slide her in behind the winter coats, and you nail up the back; it's what Zita would have done.
+You carry her home under the dome, through the dark. You slide her in behind the winter coats, and you nail up the back; it's what Zita would have done.
 
-You're there for it, at nine. You'd thought that you ought to be. They draw the curtain on that dreadful thing, and Olaf hums, and Dr Halvorsen goes very white. "This was painted in the spring," she says. "I can still smell it." And you watch the Count put his hand to his heart. He's magnificent. "Robbed!" he cries. "*Robbed!* And there's only one man in this building who has the keys!"
+You're there for it, at nine. You'd thought that you ought to be. They draw the curtain on that dreadful thing, and the X-ray machine hums, and Dr Halvorsen goes very white. "This was painted in the spring," she says. "I can still smell it." And you watch the Count put his hand to his heart. He's magnificent. "Robbed!" he cries. "*Robbed!* And there's only one man in this building who has the keys!"
 
 They're two very young carabinieri, sent from the city. They're quite polite. Beniamino puts his cap on straight. They ask him if he knows where it is. He looks at the ceiling. "I'm not supposed to discuss the pictures," he says; and he goes down the marble steps between the pair of them, with one bad knee, and then the other.
 
 He doesn't look at you. He's very careful not to.
 
-You sit on Zita's bed. It's hot. The band has packed up and gone home. You've got the library card in your hand; he'd slipped it to you, on his way by. OUT, it says, and IN. OUT, and IN. You go right down the column with your finger. She never missed. There was a war on, and she never missed. She hadn't been hiding the Girl from him. It wasn't that. It was only ever a *loan*.
+You sit on Zita's bed, all that day, and most of the night. It's hot. The band has packed up and gone home. You've got the library card in your hand; he'd slipped it to you, on his way by. OUT, it says, and IN. OUT, and IN. You go right down the column with your finger. She never missed. There was a war on, and she never missed. She hadn't been hiding the Girl from him. It wasn't that. It was only ever a *loan*.
 
 You had got hold of the wrong half of it.
 
@@ -1478,7 +1478,7 @@ Maresciallo Tombolo reads it. He reads both of the sides. He looks at his watch:
 
 "I know," you say. "I'm sorry. It's my fault. It wasn't him."
 
-"There'll be a fine." He's already reached for his cap. He pulls open a drawer and gets out a form; it's gone quite yellow, it's one that he has been saving. "You'd better tell me all of it," says Gaspare Tombolo. "We'll telephone to the city first. We can start with who it was that sold the other one. And then I should think it's two lire a week."
+"There'll be a fine." He's already reached for his cap. He pulls open a drawer and gets out a form; it's gone quite yellow, it's one that he has been saving. "You'd better tell me all of it," says Gaspare Tombolo. "We'll telephone to the city first. We can start with who it was that hung up the other one. And then I should think it's two lire a week."
 
 You're still paying it off. You take it up on Wednesdays. Beniamino gives you a receipt.
 
@@ -1495,7 +1495,7 @@ It has a hand like a bunch of bananas.
 
 You can't move. You can feel Lalla turning her head, very slowly, on your left.
 
-"This," says Dr Halvorsen, "is not by Vanni." Olaf hums. The plate comes up in its tray, and she holds it to the light. There's writing underneath. You can read it from here. "It says HOT SHAVES," says Dr Halvorsen, "and there is a picture of a pair of scissors."
+"This," says Dr Halvorsen, "is not by Vanni." The X-ray machine hums. The plate comes up in its tray, and she holds it to the light. There's writing underneath. You can read it from here. "It says HOT SHAVES," says Dr Halvorsen, "and there is a picture of a pair of scissors."
 
 "*Robbed!*" cries the Count, bounding up. "We've been *robbed*! It's an outrage! It'll have been someone with a key!"
 
@@ -1507,7 +1507,7 @@ It's eleven steps from the front row to the wall. You've gone over it since. You
 
 You could've heard a pin drop. You look at the Count. His mouth's open; he has got his whole speech still in it. "I was only bringing it *back*," you say. And, because it's true, and since nobody seems to be going to help you, "I got them mixed up in the dark."
 
-It's the boy who starts it, the one on his father's shoulders. He's got a laugh like a drain. It takes the front row, and the second. The bishop has to be held up. You look at Dr Halvorsen, who's never made a joke; she has her notebook over her face. And you turn round, scarlet to the ears, and there's the Girl, where you've propped her, on the chair.
+It's a small boy who starts it, up on his father's shoulders. He's got a laugh like a drain. It takes the front row, and the second. The bishop has to be held up. You look at Dr Halvorsen, who can't have laughed since Oslo; she has her notebook over her face. And you turn round, scarlet to the ears, and there's the Girl, where you've propped her, on the chair.
 
 You'd always wondered what it was that she was laughing at.
 
@@ -1528,7 +1528,7 @@ The children do it in a second. "That one," they say, and point. You ask a very 
 
 "Because she likes me," she says, as if you weren't bright.
 
-It's four hundred and six to eleven. The eleven are all Malvezzis. Dr Halvorsen counts the slips, twice, and folds up her spectacles. Olaf's still in his crates. "I have never been so unnecessary," she says. She doesn't seem to mind it. She'd voted; you saw her; she had gone up in the queue with everyone else, and she'd been pink.
+It's four hundred and six to eleven. The eleven are all Malvezzis. Dr Halvorsen counts the slips, twice, and folds up her spectacles. The X-ray machine's still in its crates. "I have never been so unnecessary," she says. She doesn't seem to mind it. She'd voted; you saw her; she had gone up in the queue with everyone else, and she'd been pink.
 
 "But where did *that* one come from?" somebody says. "Who was it put that up?" And there's a pause, and it goes on. One after another they all turn and look at the president of the museum.
 
@@ -1586,7 +1586,7 @@ You come up into the air. You're standing in the harbour of Calavento with the w
 
 He looks at the water. He looks down through it at his own shoes.
 
-"But it's four feet *deep*," says Nando.
+"Four feet *deep*," says Nando.
 
 It's all quite quiet. There's a line of pink along the sea. From the rail of the yacht there comes a noise like someone trying to start a car; it's Mrs Pruitt. She's got a curler in her mouth. And now that you've got your ears clear you can hear that there's a voice from the other side, as well.
 
@@ -1594,7 +1594,7 @@ It's all quite quiet. There's a line of pink along the sea. From the rail of the
 
 Maresciallo Tombolo's sitting on the quay, on an iron bollard, with his feet hanging. He's got a cup of coffee. It seems he often comes down here at this time. He watches you wade in. It's a long way. He puts down the cup, and stoops, and takes the pillowcase out of your hands, and he lifts up a corner.
 
-"Ah," says the maresciallo. He's silent for a good while. "I was told I'd find that there," he says. "It was in 1931. Somebody sent me a note. *It's at the bottom of the harbour, so don't trouble to look.* It was a very small, neat hand. I said to my wife, 'If that's so, then why would she tell me?' I've come here every morning. I thought that I'd just keep an eye on it."
+"Ah," says the maresciallo. He's silent for a good while. "I was told I'd find that there," he says. "It was in 1931. Somebody sent me a note. *It's at the bottom of the harbour, so don't trouble to look.* It was a very small, neat hand. I said to my mother, 'If that's so, then why would she tell me?' I've come here every morning. I thought that I'd just keep an eye on it."
 
 He's got out his notebook. He turns back the pages, a great many of them, till he comes to one that has gone quite brown. There's a single line there. There's a gap beside it.
 
@@ -1675,7 +1675,7 @@ The square fills up, a chair at a time. The bells go for Mass. At a quarter to n
 
 That's all.
 
-It's on page six of Monday's paper, under a man who's grown a marrow. *PAINTING IS PAINTING, SAYS EXPERT.* The Count hasn't been robbed. He can't very well complain about it. He goes about with a dazed look, like somebody who's put his foot out for a stair that isn't there; he'll stop in the gallery, on his way past, and stand looking, till someone comes. The gap between the Madonnas has been filled. There don't seem to be so many things go for cleaning.
+It's on page six of Monday's paper, under a man who's grown a marrow. *PAINTING IS PAINTING, SAYS EXPERT.* The Count hasn't been robbed. He can't very well complain about it. He goes about with a dazed look, like somebody who's put his foot out for a stair that isn't there; he'll stop in the gallery, on his way past, and stand looking, till someone comes. The gap between the Madonnas has been filled. There don't seem to be so many things go for cleaning. Mrs Pruitt had a quiet word with him, and sailed on the Sunday night; she's keeping hers.
 
 There's a letter comes for Beniamino Costa. It isn't typed. It just says that the president has reconsidered, and hopes that he'll be good enough to stay. There's a bag with it, with one almond in.
 
@@ -1687,7 +1687,7 @@ So nobody's ever going to know. There were three hundred and fifty years, and el
 
 He thinks. "It hasn't yet," he says.
 
-They've all got their faces up to the sun. Beniamino's asleep. The pigeons are walking about in the crumbs. You'll have to open up the shop tomorrow, and sweep. Nobody will look at you twice. You're a person who makes frames.
+They've all got their faces up to the sun. Beniamino's asleep. The pigeons are walking about in the crumbs. You'll have to open up the shop in September, and sweep. Nobody will look at you twice. You're a person who makes frames.
 
 There's a nudge at your elbow. It's the plate. Nando's pushed it across to you, all the way from the far side of the table. There's one left, an apricot, the big one. He isn't looking at you; he's looking up, over the roofs, at a tall yellow house with all its doors standing open.
 
@@ -1735,7 +1735,7 @@ He'd meant it, you've always thought. He'd have gone in there with every intenti
 
 They'd drawn the curtain at nine, on that dreadful daub. The president couldn't be found. There were two carabinieri, up from the city. "I'm not supposed to discuss the pictures," said Beniamino, to the clouds; and they had taken him away.
 
-It's just till the Tuesday. Fausto's papers do that much. But it's a long two days, and he comes out of it an old man. You carry his flask for him. He never says one word to you about it. You'd give a good deal if he would.
+It's just till the Tuesday. Fausto's papers do that much, and Mrs Pruitt does the rest. But it's a long two days, and he comes out of it an old man. You carry his flask for him. He never says one word to you about it. You'd give a good deal if he would.
 
 "A thin man," you say to the ticket clerk. "In white. He'd got a flat parcel." The fellow scratches his ear. He remembers the violets.
 
@@ -1756,7 +1756,7 @@ She doesn't seem to be surprised. You'd say she had been wondering what kept you
 ## ending-attribution
 [art: two-girls]
 [end: Attribution]
-You've never made a speech. You get up on your legs, and there are four hundred people looking at you. *The laundry list*, you think. But that's for when you don't want to be seen.
+You've never made a speech. You get up on your legs, and there are four hundred people looking at you. You've become rather good, since yesterday, at not being noticed. It's no help at all now.
 
 "It was my great-aunt," you say. "She was called Zita Orlandi. Some of you'll have known her. She took up your hems."
 
@@ -1799,7 +1799,7 @@ You sneak a look. She's standing there with her arms folded. She's got a face li
 
 She's got the Count by the arm before he's out of the row. She's taking him for a stroll. "I'd just love to see your *accounts*," you hear her telling him, as they go off down the marble stairs. He looks back once. You're almost sorry for him.
 
-It's all over by eleven. They've stacked up the gilt chairs. You're helping to carry Olaf. You've got the end with the cables on; and Dr Halvorsen's walking along next to you, with her olives, looking straight ahead.
+It's all over by eleven. They've stacked up the gilt chairs. You're helping to carry Olaf. You've got the end with the cables on; and Dr Halvorsen's walking along next to you, eating olives out of a paper, looking straight ahead.
 
 "It's sixty-one times," she remarks. "And there was never a scratch. I've known great museums that couldn't move a picture once." She thinks. "I would like to have met her," says Dr Halvorsen.
 

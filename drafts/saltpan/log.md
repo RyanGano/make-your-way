@@ -6,3 +6,5 @@
 picture has been tried. Tips on what the model does wrong are in drafts/marrowby/log.md on that story's branch.
 Marrowby and Saltpan both add to the ends of stories/characters.json and art/prompts.json, so whichever is published second will
 have a merge conflict there: keep both blocks. The same goes for agent/ideas.md.
+
+2026-12-26: Both text reviews done. Calendar: ride in Friday, sign Saturday noon, burial the Monday before. Only the pictures are left.

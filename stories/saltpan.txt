@@ -22,7 +22,7 @@ He looked at you as if you were slow. "Count them," he said.
 
 You buried him under the rock with your drill and your shovel. It took all night. The desert gets cold as iron once the sun's off it, and your blanket was around him. In the morning his coat was hanging on the saddle horn, where you'd put it, and you were shaking so hard you couldn't tie a hitch. So you put it on. That was all. It came down to your boots. The horse wouldn't be caught, and went off north by itself, and you let it.
 
-It was noon before you put your hand in the pocket and found the star.
+It was noon before you put your hand in the pocket and found the star, with *Coyle* scratched on the back.
 
 You've had four days to think what to do about that. You've thought you'd hand it to somebody. The nearest somebody is Saltpan, and here is Saltpan now.
 
@@ -52,12 +52,12 @@ In front of a tall white house with a porch, there's a woman in gray silk with t
 
 And next to her there's a young man, twenty-one or -two, with freckles, and a deputy's badge pinned on crooked. He's the only one in that street who isn't glad. He has gone as white as the salt. He's looking at your left side, just under the arm, where there's a hole in the canvas about the size of a dime.
 
-Senator has stopped. You're in the middle of the street, with forty houses on either hand, and it's so still you can hear a leaf come down.
+Senator has stopped. You're in the middle of the street, with the whole town on either hand, and it's so still you can hear a leaf come down.
 
 They're waiting for you to say something.
 
 > Say nothing, get down, and take the glass of water. -> star
-> "I'm not him. He's dead. I buried him Thursday." -> truth
+> "I'm not him. He's dead. I buried him Monday." -> truth
 > "The mule comes first," you say, and lead him to the well. -> well
 
 ## star
@@ -66,29 +66,29 @@ You drink it. You mean to go slowly. It's gone in three swallows, and you stand 
 
 Nobody has a word to say about it. But a boy about six lets out his breath, and you understand what you've just done. You've drunk a glass of water in front of two hundred people who haven't.
 
-"You'll have had a long ride, Marshal," says the woman in gray silk. She takes the glass from you as if it was nothing. "I'm Odessa Pruitt. This is my house. Cal, see to that mule." The young man with the freckles doesn't move. "Cal," she says, no louder; and he comes down off the porch and takes Senator's rope. He goes around the long way so as not to pass on your left.
+"You've had a long ride, Marshal," says the woman in gray silk. She takes the glass from you as if it was nothing. "I'm Odessa Pruitt. This is my house. Cal, see to that mule." The young man with the freckles doesn't move. "Cal," she says, no louder; and he comes down off the porch and takes Senator's rope. He goes around the long way so as not to pass on your left.
 
 You could say it now. You've got your mouth open to. But they have started coming up to you, one after another, and shaking your hand. They have hard dry hands, and they don't say much. "Glad you've come," they say. "Glad you're here." There's a girl with a rag doll who only wants to touch the coat. And each time, it gets a little harder; and by the time you've got to the end of the line you're holding a marshal's hat somebody found for you, and it fits.
 
 She gives you a chair in the dining room, out of the sun. It's a fine room, with a long table and a clock. You notice that the flowers are paper.
 
-"I'll tell it quick," says Mrs Pruitt. "You'll want to start." She has a tin cup of beans for you, and she sits across the corner of the table with her hands folded. "It's seventeen days since the well went. It didn't sink. It just stopped, between supper and breakfast. It's never done that, not in a hundred and fifty years. I've been hauling from Ransom by the wagon, a barrel at a time. That's thirty miles. I don't charge for the children." She says it as a plain fact. "There's enough in the yard to last until noon tomorrow. And I can't keep on with it; there isn't a mule in town that will stand the trip again."
+"I'll tell it quick," says Mrs. Pruitt. "You'll want to start." She has a tin cup of beans for you, and she sits across the corner of the table with her hands folded. "It's seventeen days since the well went. It didn't sink. It just stopped, between supper and breakfast. It's never done that, not in a hundred and fifty years. I've been hauling from Ransom by the wagon, a barrel at a time. That's thirty miles. I don't charge for the children." She says it as a plain fact. "There's enough in the yard to last until noon tomorrow. And I can't keep on with it; there isn't a mule in town that will stand the trip again."
 
 "And then what?"
 
-"Then they'll go," she says. "They'll have to. I've been buying the houses, those that want to sell. It isn't much. But it's something to leave with. We've most of them signed. The rest are to sign tomorrow, noon, out in the square, where everybody can see that it's fair."
+"Then they'll go," she says. "They'll have to. I've been buying the houses, those that want to sell. It isn't much. But it's something to leave with. Most of them have signed. The rest will sign tomorrow, noon, out in the square, where everybody can see that it's fair."
 
 "There was a surveyor," says a voice from the door. It's a thin man in sleeve garters, with ink on his nose. Half a dozen of them have followed you in, and are standing along the wall. "Miss Abney, from the railroad. She's been gone six days. She took a rope and a lantern, and never came in to supper."
 
 "It's Dace," says the man in the leather apron. He has a voice like a barn door. "Everybody knows it's Dace. He's got three steam pumps down there on the salt. He's drunk us dry, and he's done away with that woman because she found out, and I say..."
 
-"Tully," says Mrs Pruitt.
+"Tully," says Mrs. Pruitt.
 
 He stops. He looks at his boots.
 
 "The marshal will want to look into it," she says.
 
-They all turn and look at you. It's a terrible thing, to be looked at like that. You put your hand in your pocket to have something to do with it, and the star's in there, with its five points.
+They all turn and look at you. It's a terrible thing, to be looked at like that. You put your hand in your pocket to have something to do with it, and the star's in there; and with all of them watching, you pin it on.
 
 The one with the freckles has come back. He's standing in the doorway behind the others, and he's staring at your side.
 
@@ -98,7 +98,7 @@ The one with the freckles has come back. He's standing in the doorway behind the
 
 He waits. You wait. Nobody else in the room seems to think it's a strange sort of talk. *It isn't dry,* you think. *You tell them.* But that was only a sick man with the sun in his eyes; and here's a town with a dead tree.
 
-"Well," says Odessa Pruitt, and gets up. "You'll have your own way of going about it. Miss Abney's room is at the top of the stairs. I haven't let anyone touch it. Cal can show you around, he's deputy, for want of a better. And Linus here will be wanting to send off to Ransom that you've got in safe."
+"Well," says Odessa Pruitt, and gets up. "You'll have your own way of going about it. Miss Abney's room is at the top of the stairs. I haven't let anyone touch it. Cal can show you around, he's deputy, for want of a better. And Linus here will be wanting to send off to Ransom that you've gotten in safe."
 
 "I've got the key open now," says the thin man eagerly. "I could do it this minute. It wouldn't take but a second to describe you."
 
@@ -118,7 +118,7 @@ Nobody moves. They look like people who have been told the price of something.
 
 "I was cold," you say.
 
-There's a kind of a growl. It isn't against you, exactly. It's only that they've been scared for so long, and here at last is something to be scared at. The people at the back have begun to press up. Senator lays back his ears. And you notice the young deputy, the one with the freckles. You'd think he would step in. He's got hold of the porch rail with both hands. He looks like a man on a boat.
+A growl goes through them. It isn't against you, exactly. It's only that they've been scared for so long, and here at last is something to be scared at. The people at the back have begun to press up. Senator lays back his ears. And you notice the young deputy, the one with the freckles. You'd think he would step in. He's got hold of the porch rail with both hands. He looks like a man on a boat.
 
 "Tully Marsh," says the woman in gray silk, "how long would you have sat with him?"
 
@@ -128,15 +128,15 @@ She hasn't raised her voice. She has come down the steps with the glass of water
 
 You drink it. It's gone in three swallows. Every eye in the street goes up and down with it, and you understand, too late, what it was you were given.
 
-"That's all very well," says someone, an old man, shakily. "But we've got no marshal, then. They'd have to send to the capital. That's three weeks. We've got till *tomorrow*."
+"That's all well and good," says someone, an old man, shakily. "But we've got no marshal, then. They'd have to send to the capital. That's three weeks. We've got till *tomorrow*."
 
 "We've got the coat," says somebody else.
 
-It gets a kind of a laugh. But nobody quite stops looking at you. You've seen people look that way at a rope, when the bridge is out; wondering will it hold.
+It gets a laugh, or part of one. But nobody quite stops looking at you. You've seen people look that way at a rope, when the bridge is out; wondering will it hold.
 
 "I pack mules," you tell them.
 
-"Do you know anything about wells?" asks Mrs Pruitt.
+"Do you know anything about wells?" asks Mrs. Pruitt.
 
 "I know rock. Some."
 
@@ -150,7 +150,7 @@ There was a surveyor, too, from the railroad. A Miss Abney. She took a rope and 
 
 "It's Dace!" Tully Marsh calls out, behind you. "It's him and his pumps! Ask anybody!"
 
-"Harlan Dace has the saltworks," says Mrs Pruitt. "He isn't liked." She stops in front of the big white house. "Miss Abney's room is at the top of the stairs, if you care to look. Nobody's touched it. My nephew Cal can show you around. He's deputy, for want of a better."
+"Harlan Dace has the saltworks," says Mrs. Pruitt. "He isn't liked." She stops in front of the big white house. "Miss Abney's room is at the top of the stairs, if you care to look. Nobody's touched it. My nephew Cal can show you around. He's deputy, for want of a better."
 
 The boy with the freckles has followed along the whole way, about ten yards back. When you turn around he stops. He's looking at the hole.
 
@@ -184,23 +184,23 @@ The old woman looks at him with interest.
 
 "The marshal is shorter than I thought," she says.
 
-You don't say a word. She doesn't seem to need one. "I am Inés Baca," she tells you. "I keep the church. There's no priest, but there's a floor. I'll tell you how it is here, because they will all tell you at once, and you will not hear it." And she counts on the broom handle. "Seventeen days ago the water stopped. It didn't sink. It stopped, in the night. Mrs Pruitt brings us water from Ransom, thirty miles, in barrels. She doesn't charge for the children. There's enough until tomorrow at noon. She buys the houses, also, so the people will have something to go away with. Tomorrow at noon the last of them will sign, here, at this well." She moves down a finger. "There was a woman who measures for the railroad. Miss Abney. A good rude woman. Six days ago she took a rope and a lantern, and nobody has seen her. They say it's Harlan Dace, who has the salt. They say his pumps drank the water. They're going to do something stupid about it. That's all."
+You don't say a word. She doesn't seem to need one. "I am Inés Baca," she tells you. "I keep the church. There's no priest, but there's a floor. I'll tell you how it is here, because they will all tell you at once, and you will not hear it." And she counts on the broom handle. "Seventeen days ago the water stopped. It didn't sink. It stopped, in the night. Mrs. Pruitt brings us water from Ransom, thirty miles, in barrels. She doesn't charge for the children. There's enough until tomorrow at noon. She buys the houses, also, so the people will have something to go away with. Tomorrow at noon the last of them will sign, here, at this well." She moves down a finger. "There was a woman who measures for the railroad. Miss Abney. A good rude woman. Six days ago she took a rope and a lantern, and nobody has seen her. They say it's Harlan Dace, who has the salt. They say his pumps drank the water. They're going to do something stupid about it. That's all."
 
 "What do you say?" you ask her.
 
 "Nobody has asked me," says Inés Baca. She starts to sweep again.
 
-Behind you they've been talking it over. You hear it go back through the crowd, warm and low. *Did you see? He went right to it. She did. Didn't even stop to drink. That's a marshal.* A big man in a leather apron says that he'd knowed it as soon as he saw the coat. The woman in gray silk is still standing there on her porch, with the glass of water in her hand; and now she comes across the square, through all of them, and gives it to you herself.
+Behind you they've been talking it over. You hear it go back through the crowd, warm and low. *Did you see? He went right to it. She did. Didn't even stop to drink. That's a marshal.* A big man in a leather apron says he'd knowed it as soon as he saw the coat. The woman in gray silk is still standing there on her porch, with the glass of water in her hand; and now she comes across the square, through all of them, and gives it to you herself.
 
 "Marshal," says Odessa Pruitt. "We're glad you've come."
 
-So it's been settled. You drink the water. You don't see what else there is to do with it. When you give her the glass, you catch sight of the young deputy again, over her shoulder, by himself in the sun. He's got to where he's holding his own left side.
+So it's been settled. You get out the star and pin it on. You drink the water. You don't see what else there is to do with it. When you give her the glass, you catch sight of the young deputy again, over her shoulder, by himself in the sun. He's got to where he's holding his own left side.
 
-"My nephew Cal," says Mrs Pruitt. "He'll show you anything you want to see." She has a kind smile. "If it's Mr Dace you want, it's a mile, down the white road. I'd go before dark."
+"My nephew Cal," says Mrs. Pruitt. "He'll show you anything you want to see." She has a kind smile. "If it's Mr. Dace you want, it's a mile, down the white road. I'd go before dark."
 
 *Swish,* goes the broom. *Swish.* There's nobody asking her anything.
 
-> "Mrs Baca, what's the bell for?" -> bells
+> "Mrs. Baca, what's the bell for?" -> bells
 > Take the deputy up on it. There's something he'd like to say. -> deputy
 > Ride down the white road, and see this Dace for yourself. -> dace
 
@@ -212,27 +212,27 @@ She hadn't packed. There's a good wool traveling dress on a hook. Her nightgown'
 
 You sit down on the chair. You aren't a marshal. But you've gone after strayed mules most of your life, and it's not so different. You look at where they were, and think about what they wanted.
 
-There's a copybook. She drafted her letters in it before she wrote them fair, and she crossed out a good deal. Most are to the railroad. *Sirs: I cannot recommend a figure for the water at Saltpan as I am unable to find any at present.* You like that. You turn the page. And there he is.
+There's a copybook. She drafted her letters in it before she wrote them fair, and she crossed out a lot. Most are to the railroad. *Sirs: I cannot recommend a figure for the water at Saltpan as I am unable to find any at present.* You like that. You turn the page. And there he is.
 
 *To U.S. Marshal J. Coyle. Sir: I have a question about the well at Saltpan which is not a railroad question, and I would sooner put it to the law than to anyone here. I should be glad if you would come quietly. I should be gladder if you would come soon.*
 
-It's dated three weeks back. She must have mailed it in Ransom, or given it to somebody to mail.
+It's dated two weeks back. She must have mailed it in Ransom, or given it to somebody to mail.
 
 You read it a second time. He'd been coming, then, because she asked him to. He'd been coming quietly. And somebody met him.
 
-In the back of the copybook there's a list. It isn't words. It's just the numbers, one to seven, down the side of a page, in her upright hand; and next to each of them there's a tick, small and neat. One, tick. Two, tick. Three, four. At five the tick has been made and then rubbed out, and there's a question mark in place of it. She pressed so hard that it's gone through.
+In the back of the copybook there's a list. It isn't words. It's just the numbers, one to seven, down the side of a page, in her upright hand; and next to each of them there's a check mark, small and neat. One, check. Two, check. Three, four. At five the check has been made and then rubbed out, and there's a question mark in place of it. She pressed so hard that it's gone through.
 
 *Seven of what?* you think. There are more than seven houses. There are more than seven wells that somebody could dig.
 
-You hold the book up to the window, to see if there's anything pressed into the page below, and that's how you find the edge. There was another leaf there. It's been taken out. It wasn't torn, she's not a person who would tear a thing, but she's not a person who would do this, either; for the cut isn't straight. It goes along in tiny even bites. *Snip, snip, snip.* You've got a pair of clippers in your pack that you use for Senator's mane, and they leave an edge like that. But these were very small, and very sharp.
+You hold the book up to the window, to see if there's anything pressed into the page below, and that's how you find the edge. There was another leaf there. It's been taken out. It wasn't torn. She's not a person who would tear a thing. But she's not a person who would do this, either, because the cut isn't straight. It goes along in tiny even bites. *Snip, snip, snip.* You've got a pair of clippers in your pack that you use for Senator's mane, and they leave an edge like that. But these were very small, and very sharp.
 
 You look all over the room. There's no pair of scissors in it.
 
-The sun has moved around. You can see down into the yard from here. The barrels are standing in a row under a canvas, and there's Mrs Pruitt with a dipper, and a line of children, each one with a cup. She has something to say to every one of them. She bends down to do up a boy's button. When they've gone she stands by herself for a while with her hand flat on top of a barrel, the way you'd rest your hand on a horse.
+The sun has moved around. You can see down into the yard from here. The barrels are standing in a row under a canvas, and there's Mrs. Pruitt with a dipper, and a line of children, each one with a cup. She has something to say to every one of them. She bends down to do up a boy's button. When they've gone she stands by herself for a while with her hand flat on top of a barrel, the way you'd rest your hand on a horse.
 
 You put the copybook inside your coat. It makes a square shape there, on the right side. It balances the hole.
 
-Out in the hall there's a smell of frying onions. It's the first good thing you've smelled since Tuesday. "Marshal?" a girl calls up the stairs. "Mrs Pruitt says that supper's at six, and will you sit by her?"
+Out in the hall there's a smell of frying onions. It's the first good thing you've smelled since Tuesday. "Marshal?" a girl calls up the stairs. "Mrs. Pruitt says that supper's at sundown, and will you sit by her?"
 
 And down in the square, across from the hotel, you can hear a broom. It's been going the entire time. There's an old woman down there, sweeping leaves from around that dry well; and right above her head, under the tile roof, there's a bell. It's odd that you should notice it now. You'd have said it was only there for show.
 
@@ -275,11 +275,11 @@ You think about how to answer that. You could say most anything. In the end you 
 
 He walks off a few steps. When he comes back he's got a look on his face like somebody about to jump off a roof.
 
-"I've got a good horse," he says. "He's a bay, five years old. There's nothing wrong with him. And I've forty dollars. I'd let you have them. You could go on to Ransom tonight, and get, you know. Help. A real..." He stops. "*More* marshals," says Cal Pruitt. "You could be there by sunup. Nobody'd think any the less. You could just go." His eyes have filled right up. "I wish you would," he says. "I wish to God you'd just go, and take it with you."
+"I've got a good horse," he says. "He's a bay, five years old. There's nothing wrong with him. And I've got forty dollars. I'd let you have it all. You could go on to Ransom tonight, and get, you know. Help. A real..." He stops. "*More* marshals," says Cal Pruitt. "You could be there by sunup. Nobody'd think any the less. You could just go." His eyes have filled right up. "I wish you would," he says. "I wish to God you'd just go, and take it with you."
 
 He means the coat.
 
-You think that you've never seen a person so badly in need of being caught. But you don't know at what. And if you were to put your hand on him now, he'd bolt; you'd bet Senator on it.
+If ever a person was badly in need of being caught, it's this one. But you don't know at what. And if you were to put your hand on him now, he'd bolt; you'd bet Senator on it.
 
 "That's a kind offer," you tell him. "I'll think it over."
 
@@ -287,19 +287,19 @@ There's some noise coming from the square. It's voices, a lot of them, and one t
 
 > Leave him to it. Ride down the white road to the saltworks, and see the man they're all shouting about. -> dace
 > Go back to the square with him. -> square
-> Go and get the mule. You've a mind to look at some old iron. -> shafts
+> Go and get the mule. You've got a mind to look at some old iron. -> shafts
 
 ## wire
 [art: telegraph-key | Linus Teague, operator.]
 The telegraph office is a room with a stove, a calendar and a brass key on a table. Linus Teague dusts off a chair for you, and then dusts the key.
 
-"I'm not supposed to tell what comes over," he says. "It's a sacred trust. It's like a doctor." He sits. He straightens the garters on his sleeves. He holds out for about as long as it would take to say grace. "But if it was the *law* that was asking," says Mr Teague.
+"I'm not supposed to tell what comes over," he says. "It's a sacred trust. It's like a doctor." He sits. He straightens the garters on his sleeves. He holds out for about as long as it would take to say grace. "But if it was the *law* that was asking," says Mr. Teague.
 
 "What comes over?" you say.
 
-It turns out that a great deal does. He knows who owes money. He knows who's got a brother in jail, and he knows about the preacher who's coming, and why he left the last place. It's all in his head, and he's nobody to tell it to, and he's swelled up with it like a tick. You let him run. You're not a marshal, but you've sat in enough depots to know a man will get to it by himself, if you don't hurry him.
+Just about everything does, it turns out. He knows who owes money. He knows who's got a brother in jail, and he knows about the preacher who's coming, and why he left the last place. It's all in his head, and he's got nobody to tell it to, and he's swelled up with it like a tick. You let him run. You're not a marshal, but you've sat in enough depots to know a man will get to it by himself, if you don't hurry him.
 
-"And there's the railroad," he says. "They've been at it since spring. *Mrs O. Pruitt, Pruitt House.* One after another. They're long ones, too, they don't care what they spend." He's lowered his voice. "I thought it was for rooms. For the survey party, you know, for beds. But you wouldn't use the word *assured* about beds. Would you? 'Supply to be assured.' That's a funny way to put it."
+"And there's the railroad," he says. "They've been at it since spring. *Mrs. O. Pruitt, Pruitt House.* One after another. They're long ones, too, they don't care what they spend." He's lowered his voice. "I thought it was for rooms. For the survey party, you know, for beds. But you wouldn't use the word *assured* about beds. Would you? 'Supply to be assured.' That's a funny way to put it."
 
 "Supply of what?"
 
@@ -311,7 +311,7 @@ And then the sounder starts.
 
 It makes him jump, and it makes you jump. It goes off like a cricket in a can. He's got his pencil in his hand before you've turned your head, and he's writing, in a round clear hand, a word at a time; and he's so used to it that he reads it off aloud under his breath as it comes.
 
-"*Ransom. To Saltpan. Reply yours... no, that's to mine of Friday, I'd asked was he on his way... Marshal Coyle left here Sunday week alone. Should be with you. In case of doubt.*" He licks the pencil. "*Six foot two. Heavy built.*" The sounder clicks. The pencil moves. "*Red beard,*" says Linus Teague.
+"*Ransom. To Saltpan. Reply yours... no, that's to mine of Monday, I'd asked was he on his way... Marshal Coyle left here a week ago Friday, alone. Should be with you. In case of doubt.*" He licks the pencil. "*Six foot two. Heavy built.*" The sounder clicks. The pencil moves. "*Red beard,*" says Linus Teague.
 
 It goes on for a bit, and stops.
 
@@ -319,7 +319,7 @@ It's very warm in there. There's a fly walking on the calendar. He is looking at
 
 You think you'll probably remember this, the exact color of the wall.
 
-"I've been wrong before," says Mr Teague. He's gone quite pale. "I said that the Hendersons' boy was dead, and it was only his leg. There was a *funeral*. I've never got over that. I check everything now." He looks at the paper. "There's a lot of trouble on that wire. It's the heat. You'll get a word, and it's not the word at all. 'Red beard.' It could be anything. It could be..." You watch him hunt for it. "'Rode hard,'" says Linus Teague.
+"I've been wrong before," says Mr. Teague. He's turned pale. "I said that the Hendersons' boy was dead, and it was only his leg. There was a *funeral*. I've never got over that. I check everything now." He looks at the paper. "There's a lot of trouble on that wire. It's the heat. You'll get a word, and it's not the word at all. 'Red beard.' It could be anything. It could be..." You watch him hunt for it. "'Rode hard,'" says Linus Teague.
 
 "It could," you say.
 
@@ -327,17 +327,17 @@ You think you'll probably remember this, the exact color of the wall.
 
 There's a spike on the desk, with papers on it. He lifts up the whole stack and puts that one on the bottom. And then he sits with his inky hands between his knees, breathing like someone who has run up a flight of stairs.
 
-"They all came out," he says. "Did you see? They'd been in their houses for days. They'd got their good hats on." He doesn't look at you. "I don't know who you are," says Mr Teague. "I'd as soon not be told until I have to. But if you *could* do something, I'd be obliged."
+"They all came out," he says. "Did you see? They'd been in their houses for days. They had their good hats on." He doesn't look at you. "I don't know who you are," says Mr. Teague. "I'd as soon not be told until I have to. But if you *could* do something, I'd be obliged."
 
 You find you can't say anything to that. You put out your hand, and he shakes it. You'll have ink on your fingers for a week.
 
 "What do you know about bells?" you ask him.
 
-"There's the one," he says. "Over the well. I used to hear it when I was a boy. It'd go all night. You stopped noticing." He's frowning. "It's a funny thing. I couldn't have told you when it quit. You'd have to ask Mrs Baca, she looks after it. I don't believe that anybody has."
+"There's the one," he says. "Over the well. I used to hear it when I was a boy. It'd go all night. You stopped noticing." He's frowning. "It's a funny thing. I couldn't have told you when it quit. You'd have to ask Mrs. Baca, she looks after it. I don't believe that anybody has."
 
 From up the street someone starts beating a triangle. It's the hotel. That'll be supper; and she'll be sitting at the head of that long table, with her sleeves rolled up. *Supply to be assured.*
 
-> Go and find Mrs Baca, and ask about the bell. -> bells
+> Go and find Mrs. Baca, and ask about the bell. -> bells
 > Go to supper, and have another look at Odessa Pruitt. -> parlor
 
 ## dace
@@ -350,7 +350,7 @@ There are hills of the stuff, white and sharp, as high as houses. There's a chim
 
 He's sixty, and he's built like one of his own sheds. The salt has got into him. It's in the creases of his neck and in his eyebrows. He has on a pair of overalls, and he's holding a shovel.
 
-"I'm looking for Mr Dace," you say.
+"I'm looking for Mr. Dace," you say.
 
 "WHAT?"
 
@@ -362,7 +362,7 @@ You go around to the other side.
 
 "THAT'S BETTER," says Harlan Dace. He isn't any quieter. "YOU'RE THE MARSHAL. YOU TOOK YOUR TIME. YOU'VE COME TO SEE IF I ATE THAT WOMAN."
 
-He shows you everything. He doesn't wait to be asked; he just walks off, and you follow, with his voice bouncing ahead of you off the salt. He pulls open doors. He kicks at things. He shows you the pumps. He shuts them down himself the day after the well went, he says, to see if it would make any difference, and it made none. He'd sent his hands home, with a month's pay. "THEY'VE GOT KIDS," he bellows, as if that was something they had done to annoy him. He shows you his bunkhouse, with eleven beds made up, and one plate in the sink.
+He shows you everything. He doesn't wait to be asked; he just walks off, and you follow, with his voice bouncing ahead of you off the salt. He pulls open doors. He kicks at things. He shows you the pumps. He shut them down himself the day after the well went, he says, to see if it would make any difference, and it made none. He sent his hands home, with a month's pay. "THEY'VE GOT KIDS," he bellows, as if that was something they had done to annoy him. He shows you his bunkhouse, with eleven beds made up, and one plate in the sink.
 
 "Did you tell them that?" you say, in his good ear. "In town? That you'd shut down?"
 
@@ -370,7 +370,7 @@ He shows you everything. He doesn't wait to be asked; he just walks off, and you
 
 His own well is behind the engine house. He gives you a stone. You drop it in and you both listen, he with his good ear turned; and there's a long, long wait, and then a click.
 
-"FORTY FOOT," he says. "THAT WAS WATER. IT WENT DOWN SLOW, AFTER THEIRS. *AFTER.* YOU SEE? MINE'S BELOW THEM. I GET WHAT'S LEFT OVER. IF I'D DRUNK IT I'D HAVE IT." He's going red. "ANY FOOL WOULD LOOK *UPHILL!* I TOLD THAT WOMAN SO. SHE SAID, 'MR DACE, I HAVE COME TO THE SAME CONCLUSION, YOU NEEDN'T SHOUT.' I LIKED HER." He takes a breath. "I hope that she's all right," says Harlan Dace.
+"FORTY FOOT," he says. "THAT WAS WATER. IT WENT DOWN SLOW, AFTER THEIRS. *AFTER.* YOU SEE? MINE'S BELOW THEM. I GET WHAT'S LEFT OVER. IF I'D DRUNK IT I'D HAVE IT." He's going red. "ANY FOOL WOULD LOOK *UPHILL!* I TOLD THAT WOMAN SO. SHE SAID, 'MR. DACE, I HAVE COME TO THE SAME CONCLUSION, YOU NEEDN'T SHOUT.' I LIKED HER." He takes a breath. "I hope she's all right," says Harlan Dace.
 
 There's a bucket standing by the door. It's half full. He looks at that, and he looks at Senator, and he shoves it over with his foot, and stands with his back turned while the mule drinks, as if he'd been caught at something.
 
@@ -378,7 +378,7 @@ It's nearly dark by now. The salt has gone blue. You've got your hand on the sad
 
 There's a light on the road. There's another. They're coming out from town, a whole string of them, bobbing along; and very faint, over all that flat ground, you can hear men's voices. One is bigger than the rest.
 
-"THAT'S JUST TULLY," says Dace. He's seen the lanterns. "THEY COME EVERY NIGHT. THEY STAND AT THE GATE AND HOLLER. THEN THEY GO HOME." He spits. He's holding on to the shovel, though; and you notice he's moved around in front of his own door. "YOU GO ON, IF YOU'VE GOT PLACES TO BE. THERE'S A TRACK GOES OUT THE BACK, AND ROUND THE TOWN. IT'LL TAKE YOU UP NORTH." He looks at you from beneath those white eyebrows. "UPHILL," he says.
+"THAT'S JUST TULLY," says Dace. He's seen the lanterns. "THEY COME EVERY NIGHT. THEY STAND AT THE GATE AND HOLLER. THEN THEY GO HOME." He spits. He's holding on to the shovel, though; and you notice he's moved around in front of his own door. "YOU GO ON, IF YOU'VE GOT PLACES TO BE. THERE'S A TRACK GOES OUT THE BACK, AND AROUND THE TOWN. IT'LL TAKE YOU UP NORTH." He looks at you from beneath those white eyebrows. "UPHILL," he says.
 
 You count them. There are about thirty lanterns. You wonder how many there were last night.
 
@@ -389,13 +389,13 @@ You count them. There are about thirty lanterns. You wonder how many there were 
 [art: dry-well | "Seven."]
 The broom stops.
 
-"Ah," says Inés Baca. She leans it against the curb, and sits down on the edge of the well, and arranges her shawl. She pats the stone next to her. She has the air of someone whose train has come in. "Say it again," she says.
+"Ah," says Inés Baca. She leans it against the curb, and sits down on the edge of the well, and arranges her shawl. She pats the stone next to her. She has the air of someone who's finally been asked to dance. "Say it again," she says.
 
 "What's the bell for?"
 
 "I have lived here for seventy-four years. My mother kept it, and her mother. There've been two mayors, and a professor." She's looking straight ahead of her, with great satisfaction. "You're the first one," she says. "It isn't *for* anything. It's what the water says."
 
-She tells you, and she takes her time. A hundred and fifty years ago there were seven families, with their goats, and no water. But there's a spring, up in the red hills. It comes out under a rock and it ran away into the sand. So they dug. They didn't dig a well. They dug a *road*, for the water to walk on. It's a tunnel, as high as a man bent over; it starts up there, at the spring, deep in the ground, and comes down to here, where we're sitting, four miles. It's just steep enough. If it was any steeper it would wash out, and if it was less it would go to sleep. It took nineteen years.
+She tells you, and she takes her time. A hundred and fifty years ago there were seven families, with their goats, and no water. But there's a spring, up in the red hills. It came out under a rock, and it ran away into the sand. So they dug. They didn't dig a well. They dug a *road*, for the water to walk on. It's a tunnel, as high as a man bent over; it starts up there, at the spring, deep in the ground, and comes down to here, where we're sitting, four miles. It's just steep enough. If it was any steeper it would wash out, and if it was less it would go to sleep. It took nineteen years.
 
 "With *what?*" you say. You've driven a few tunnels. "What did they use for a level?"
 
@@ -409,7 +409,7 @@ You take your hat off. It seems like the only thing to do.
 
 "They heard it. They thought it was the wind, or that it was the church. New people come, and they say, what a pretty sound. Then they don't hear it. It's like your own heart; you'd only notice if..." She opens her hand.
 
-A leaf comes down off the cottonwood and lands in the dry trough. Senator puts his nose to it.
+A leaf comes down off the cottonwood and lands in the dry trough. She lets it lie there.
 
 "Seventeen days ago I woke up," she says. "It was a little after two. I didn't know why I was awake. I lay there. I thought, *Somebody has died.*" She's quiet for a while. "They all stopped together. That's not a wheel. I went to the deputy in the morning, and I told him, the bells have stopped, somebody should walk along and see. He was very polite. He wrote it down." She turns, and she looks you in the eye. "He has beautiful manners, that boy," says Inés Baca. "His hand was shaking so much that he broke the pencil."
 
@@ -426,7 +426,7 @@ You'd thought it was the sun.
 
 ## square
 [art: square-crowd | The ration.]
-They line up with their cups. It's a cup each, morning and evening, and the sun's just going. Nobody pushes. Mrs Pruitt does it with a dipper, from a barrel on the hotel steps, and she fills each one right up to the brim, so they all have to walk away slowly, with their eyes on it, like people in church.
+They line up with their cups. It's a cup each, morning and evening, and the sun's just going. Nobody pushes. Mrs. Pruitt does it with a dipper, from a barrel on the hotel steps, and she fills each one right up to the brim, so they all have to walk away slowly, with their eyes on it, like people in church.
 
 You stand there beside Cal. When it's your turn you shake your head. She doesn't argue. She only looks at you, and moves you up a place in her mind, and goes on to the next.
 
@@ -438,9 +438,9 @@ That's when you know you're not going to be riding on to Ransom.
 
 It's the man in the leather apron. Tully Marsh is the blacksmith, Cal tells you. He's got up on the edge of the trough. He's a big fellow, with a big slow face that isn't made for being angry, and it's taking him a lot of work. "He's sitting out there," says Tully. "Dace is. He's down there on that salt, this minute, with three pumps. And my kids are licking the *dew* off the *stovepipe!* And where's that surveyor? Huh? She went to look into it, and where's she at?" He's got a rope. It's over his shoulder, a new one. He keeps shifting it, as if he couldn't think how it came to be there. "I'm not saying that we do anything," he says. "I'm saying somebody ought to go down there and *talk* to him."
 
-A sort of a sigh goes through them. You've heard that sound before. It's the noise that a rockslide makes a good while before it moves.
+A long sigh goes through them. You've heard that sound before. It's the noise that a rockslide makes a good while before it moves.
 
-"Tully," says Mrs Pruitt.
+"Tully," says Mrs. Pruitt.
 
 She comes down the steps. She still has the dipper in her hand. They let her through, and she reaches up, and takes the rope off his shoulder, as you'd take a wet hat from a child. She coils it, over her elbow and her thumb. She does it neatly; she's got quick clever hands. And then she gives it back to him.
 
@@ -450,7 +450,7 @@ You think about that afterward. There's nothing you could point to. She'd spoken
 
 "I'm only going to talk to him," Tully mutters. He gets down off the trough. He's lit a lantern. Someone else has too; and somebody else. They're going off by the white road in twos and threes, not in any hurry, not looking at one another. By the time they get to the last house there must be thirty of them.
 
-"They go every night," Mrs Pruitt says, next to you. She sounds weary to death. "They stand there and shout, poor souls, and it does them good. They're home in an hour." She pushes back her hair with her wrist. "I've kept you some supper, Marshal. It isn't much. I'd be glad of someone to eat it with, who didn't want anything."
+"They go every night," Mrs. Pruitt says, next to you. She sounds weary to death. "They stand there and shout, poor souls, and it does them good. They're home in an hour." She pushes back her hair with her wrist. "I've kept you some supper, Marshal. It isn't much. I'd be glad of someone to eat it with, who didn't want anything."
 
 Cal has gone. You didn't see him go. The little girl with the doll is holding on to your coat. She isn't saying anything. She's just got hold of it.
 
@@ -458,7 +458,7 @@ You look down the white road. It's nearly dark. You can see the lanterns getting
 
 You wonder if they'd had the rope last night.
 
-> Get on the mule and catch them up. -> mob
+> Get on the mule and catch up with them. -> mob
 > She knows these people, and you don't. Go in to supper. -> parlor
 
 ## church
@@ -475,17 +475,17 @@ Seven shafts come down to it, like seven strings. At the top of each somebody ha
 
 "The Oteros. They went to California." She sniffs. "He was lazy. It always stuck."
 
-You take a long look, the way you would at any road. The first four are close in, shallow, all inside of a couple of miles. The Fifth is farther on, and it's a good deal deeper. After that the ground rises. The Sixth and Seventh are up close under the hills.
+You take a long look, the way you would at any road. The first four are close in, shallow, all inside of a couple of miles. The Fifth is farther on, and it's a lot deeper. After that the ground rises. The Sixth and Seventh are up close under the hills.
 
 She's gone behind the altar. She comes out again with something wrapped in a dishcloth.
 
-"The railroad woman left this with me," says Inés. "It was the day before she went. She said, 'Mrs Baca, I believe that someone is reading my papers. Would you put this with the candlesticks?' So I put it with the candlesticks."
+"The railroad woman left this with me," says Inés. "It was the day before she went. She said, 'Mrs. Baca, I believe that someone is reading my papers. Would you put this with the candlesticks?' So I put it with the candlesticks."
 
 It's a field book, with an oilcloth cover. You take it over to the light. It's all figures, column after column, in an upright hand. You've worked for surveyors, and you can follow some of it. She'd walked the line, shaft by shaft, and let down a weight in each one, to get the depth, and set it all out against the fall. She'd done sums down the margin. You turn to the end, where the answer ought to be.
 
 There isn't any last page. Somebody has cut it out.
 
-It isn't torn. You tilt it. The edge goes along in tiny, sharp, even bites, *snip, snip, snip,* right against the stitching, by someone who couldn't bear to spoil a book.
+It isn't torn. You tilt it. The edge goes along in tiny, sharp, even bites, right against the stitching. It was done by someone who couldn't bear to spoil a book.
 
 "Did you do this?" you ask.
 
@@ -493,13 +493,13 @@ It isn't torn. You tilt it. The edge goes along in tiny, sharp, even bites, *sni
 
 "Who's been in here, since?"
 
-"On Sunday. We have no priest, but we come on Sunday and sit. Everybody was here. Mrs Pruitt came in early to do the flowers. They're paper; she makes them." She has put her finger on that edge, very lightly, and she moves it along. "She had her workbag with her," says Inés Baca. She says it in a flat kind of voice, like somebody reading off a stone.
+"On Sunday. We have no priest, but we come on Sunday and sit. Everybody was here. Mrs. Pruitt came in early to do the flowers. They're paper; she makes them." She has put her finger on that edge, very lightly, and she moves it along. "She had her workbag with her," says Inés Baca. She says it in a flat kind of voice, like somebody reading off a stone.
 
 The swallows go out, all together, and come in again.
 
 "She paid for my sister's coffin," says the old woman. "I'm only telling you, so you'll know that too."
 
-She goes away into a corner, and you hear her moving things. When she comes back she's got a coil of rope over her arm. It's old, but it's good, it's four-strand, and somebody has kept it oiled. She hangs it on your shoulder. You wait for her to say something. You've noticed that people generally wish you luck around about now.
+She goes away into a corner, and you hear her moving things. When she comes back she's got a coil of rope over her arm. It's old, but it's good, it's four-strand, and somebody has kept it oiled. She hangs it on your shoulder. You wait for her to say something. You've noticed people generally wish you luck around about now.
 
 "It'll be dark in the shafts," she says. "Don't look. *Listen.* If you put your head down in there and hear nothing at all, then there's nothing. But water isn't quiet. Even when it's standing still."
 
@@ -518,17 +518,17 @@ There's nobody else at the table. She has had it laid at one end, with two plate
 
 You'd come in there meaning to dislike her. You may as well admit that it doesn't take.
 
-She asks about the mule. She wants to know what you do when a load slips on a bad grade; and she listens to the answer. She's funny, in a dry sort of way. She tells you about a drummer who got into the wrong bed. When she laughs, she puts the back of her wrist up against her mouth. Her hands are never still. She has a workbasket on the chair by her, a wooden box, with a lid, and when she's finished eating she takes out some child's stocking, and starts in to darn the heel.
+She asks about the mule. She wants to know what you do when a load slips on a bad grade; and she listens to the answer. She's funny, in a dry sort of way. She tells you about a drummer who sold the same clock twice to the same man. When she laughs, she puts the back of her wrist up against her mouth. Her hands are never still. She has a workbasket on the chair by her, a wooden box, with a lid, and when she's finished eating she takes out some child's stocking, and starts in to darn the heel.
 
-"I came here in 'fifty-nine," Odessa Pruitt says. "Mr Pruitt was going to raise sheep. We had a boy and a girl." She draws the thread through. "You won't have heard about the dry year. Folks don't talk about it. It wasn't like this. The well held up, but it was low, and there was a fever with it, and the ones that were sick wanted so *much*. They wanted it all the time. Everybody had somebody sick. They'd only so much that they could draw, and they'd shut their doors." The needle goes in. "I went around with a cup," she says. "I went to every house on the street. I don't blame them. They had their own. I've thought about it, and I believe that I'd have done the same."
+"I came here in 'fifty-nine," Odessa Pruitt says. "Mr. Pruitt was going to raise sheep. We had a boy and a girl." She draws the thread through. "You won't have heard about the dry year. Folks don't talk about it. It wasn't like this. The well held up, but it was low, and there was a fever with it, and the ones that were sick wanted so *much*. They wanted it all the time. Everybody had somebody sick. They could only draw so much in a day, and they shut their doors." The needle goes in. "I went around with a cup," she says. "I went to every house on the street. I don't blame them. They had their own. I've thought about it, and I believe I'd have done the same."
 
 The clock ticks. She bites off the thread.
 
-"It was all three of them, inside of the week," says Mrs Pruitt. "And I made up my mind that if there was ever another time, it was going to be me that had the water. I'd be the one holding the cup. And I'd *fill* it." She looks up, and gives you that kind, tired smile. "So I do," she says.
+"It was all three of them, inside of the week," says Mrs. Pruitt. "And I made up my mind that if there was ever another time, it was going to be me that had the water. I'd be the one holding the cup. And I'd *fill* it." She looks up, and gives you that kind, tired smile. "So I do," she says.
 
 You can't find anything to say. You eat your ham. It's very good.
 
-"You're not a talker," she says. "I like that. I'm going to be plain with you. There'll be some hard feeling in the morning. There always is. They'll sign, and be glad of the money, and then they'll get to the end of the street and look back. It'd be a help to me if there was somebody standing there with a star on. Just to witness it, and say it was all done right. I'd pay for that. I'd pay a thousand dollars." She lets you hear it. "And there's a house. It's the Dunns', on the corner, with the good roof. You could have that. I'd think you'd be about ready to stop someplace."
+"You're not a talker," she says. "I like that. I'm going to be plain with you. There'll be some hard feeling in the morning. There always is. They'll sign, and be glad of the money, and then they'll get to the end of the street and look back. It'd be a help to me if there was somebody standing there with a star on. Just to witness it, and say it was all done right. I'd pay for that. I'd pay a thousand dollars." She lets you hear it. "And there's a house. It's the Tates', on the corner, with the good roof. You could have that. I'd think you'd be about ready to stop someplace."
 
 You are. That's the worst of it. You've been cold for four nights, and before that you were cold for eleven years. You'd have a door.
 
@@ -538,11 +538,11 @@ It's only a joke, or it's nearly one. But the needle stops. It stops for just as
 
 "Well, you never know," says Odessa Pruitt. "It might rain."
 
-She folds up the stocking. She lifts the lid of the workbasket to put it by; and you lean over, to pass her the scissors. They're on the cloth next to your plate. They're a lovely little pair, steel, shaped like a crane, with blades that aren't any longer than your thumbnail. She takes them out of your hand, and she shuts the lid down, and lays her palm on top of it. She does it without any hurry at all.
+She folds up the stocking. She lifts the lid of the workbasket to put it away; and you lean over, to pass her the scissors. They're on the cloth next to your plate. They're a lovely little pair, steel, shaped like a crane, with blades that aren't any longer than your thumbnail. She takes them out of your hand, and she shuts the lid down, and lays her palm on top of it. She does it without any hurry at all.
 
 "I'm up late, as a rule," she says. "But I'll say goodnight, Marshal. You must be worn out."
 
-You'd seen something. It was only for a second. Under the wools there was paper, a good thick stack, with a red seal on it. There was a long envelope. And there was one page that was smaller than the others, with figures in columns down it, and one crooked edge.
+You saw something, though. It was only for a second. Under the yarn there was paper, a good thick stack, with a red seal on it. There was a long envelope. And there was one page that was smaller than the others, with figures in columns down it, and one crooked edge.
 
 > Say goodnight, and go up. Come down again at two in the morning, in your socks. -> box
 > A thousand dollars, and a door. Shake hands on it. -> ending-cup
@@ -550,7 +550,7 @@ You'd seen something. It was only for a second. Under the wools there was paper,
 
 ## mob
 [art: rope-lanterns | At Dace's gate.]
-You get there ahead of them, barely. You leave Senator by the engine house, and walk out to the gate, and stand in it. It's two posts with a chain across. There's a moon coming up, and all that salt has started to shine.
+You're at the gate ahead of them, barely. You've left Senator by the engine house, and you stand right in the middle of it. It's two posts with a chain across. There's a moon coming up, and all that salt has started to shine.
 
 They come on along the road, with their lanterns, thirty or so. They slow down when they see you. It's one thing to walk a mile in the dark with your neighbors, and it's another to get to the end of it. They bunch up. The ones at the back keep on walking for a bit, and the ones in front get pushed; and right behind them there's a jingle, and a snort, and a big wagon rolls up, with barrels on it. It's the water, coming in from Ransom. The road isn't wide, and there's soft salt on either side. The teamster stands up on his box, and swears, and sits down again. He can't get by.
 
@@ -560,7 +560,7 @@ He has the rope over his shoulder. By lantern light it looks very new.
 
 "That's fine," you say. "Go ahead."
 
-Nobody does. You look along the front of them. You've only been in Saltpan since this afternoon, but you know some of these faces. There's the old man who took off his hat to you. There's the one who said they had until tomorrow. There's a woman, in an apron, with flour on it; she can't have baked anything for a week, so she must have put it on out of habit. They aren't bad people. You'd have been glad to have any one of them on the other end of a rope. They're only thirsty, and it's dark, and somebody has told them whose fault it is. A child has come along with them, a boy, up on somebody's back. You can hear the lanterns hiss.
+Nobody does. You look along the front of them. You've only been in Saltpan since this afternoon, but you know some of these faces. There's the old man who took off his hat to you. There's one who was standing by the livery when you rode in. There's a woman, in an apron, with flour on it; she can't have baked anything for a week, so she must have put it on out of habit. They aren't bad people. You'd have been glad to have any one of them on the other end of a rope. They're only thirsty, and it's dark, and somebody has told them whose fault it is. A child has come along with them, a boy, up on somebody's back. You can hear the lanterns hiss.
 
 "WHO'S THERE?" shouts a voice, back of you.
 
@@ -574,7 +574,7 @@ It would have to be then. Harlan Dace has come out of the bunkhouse, with no hat
 
 "SPEAK UP!" says Dace. He's turned his head, and he's got his hand cupped around his ear; but in this light, from out there, you can see how it'd look. It looks as if he's laughing at them. "I CAN'T HEAR YOU! YOU'LL HAVE TO COME CLOSER!"
 
-There's a noise from the crowd that you don't care for. They move. It's just a step, all together, and the chain creaks against the posts. A man that you don't know has got hold of the end of Tully's rope. You don't think that he meant to. He's just found it in his hand. He looks at it, and he looks around to see what the others are going to do; and every one of them is looking around to see what the others will do. There isn't one there who wants to be the first. That's all right. But there's not one that wants to be first to go home, either.
+There's a noise from the crowd that you don't care for. They move. It's just a step, all together, and the chain creaks against the posts. A man that you don't know has got hold of the end of Tully's rope. You don't think he meant to. He's just found it in his hand. He looks at it, and he looks around to see what the others are going to do; and every one of them is looking around to see what the others will do. There isn't one there who wants to be the first. That's all right. But there's not one that wants to be first to go home, either.
 
 You've seen a string of twenty mules on a ledge get like this. They'll stand there and shiver. They'll stand for an hour. And then a pebble falls.
 
@@ -585,7 +585,7 @@ You are the pebble, you guess. You've got the star on. There's a gun, too, in th
 "WHAT DID HE SAY?" bawls Dace.
 
 > Take out the gun, point it at the moon, and fire. That ought to stop them. -> ending-rope
-> "Mr Dace, how about you show these people your well." -> ending-boss
+> "Mr. Dace, how about you show these people your well." -> ending-boss
 > "Harlan Dace, you're under arrest," you shout, in his good ear. -> ending-custody
 
 ## shafts
@@ -594,9 +594,9 @@ You don't need a map for it. Senator does it by himself. As soon as you let the 
 
 You come to the Second Bell half a mile out. It's two posts and a beam, gray as driftwood, with the bell hung between them, and under it is a ring of stone, and a hole. A rod goes from the bell down into the dark. You get off and kneel, and put your head over. There's a breath of cold, and that's all. You drop a pebble in it, and hear it land on something dry.
 
-You can see the next from there. It's just as she'd be if you were threading beads. The Third's like the Second. There's a bird's nest in the Fourth. You put your hand on every one of the bells as you go by, you couldn't say why; they're all of them still a little warm. *One,* you say, for the one that's in the square. *Two. Three. Four.* There isn't a sound anywhere, apart from Senator's feet. You've been in some quiet places. But this is different. It's like being in a house where a clock has stopped.
+You can see the next from there. It's like beads on a thread. The Third's like the Second. There's a bird's nest in the Fourth. You put your hand on every one of the bells as you go by, you couldn't say why; they're all of them still a little warm. There's one over the well, you'd seen it riding in. *One,* you say, for that. *Two. Three. Four.* There isn't a sound anywhere, apart from Senator's feet. You've been in some quiet places. But this is different. It's like being in a house where a clock has stopped.
 
-After that it's a long way. The ground starts to climb. The light's going, and it turns cold. You button up the coat. It's three miles from town, or it feels like it, when you make out the posts of the Fifth against the sky.
+After that it's a long way. The ground starts to climb. The last of the day's warmth goes, and it turns cold. You button up the coat. It's three miles from town, or it feels like it, when you make out the posts of the Fifth against the sky.
 
 Senator stops short. He blows through his nose.
 
@@ -608,15 +608,15 @@ You lie down on your stomach and put your head over the edge.
 
 "Hello?" you say.
 
-It goes down a long way, and comes back. There's no light down there. Nobody answers. But you go on lying there, for you've a feeling about it; it's what you have when you walk into a barn, and you know there's an animal in the back stall, being very careful not to move. You hold your breath. And you think that perhaps, under your own heart going, you can hear something else. It's low, hardly even a sound. It's a kind of hum. It might be the wind in the rod.
+It goes down a long way, and comes back. There's no light down there. Nobody answers. But you go on lying there, because you've got a feeling about it; it's what you have when you walk into a barn, and you know there's an animal in the back stall, being very careful not to move. You hold your breath. And you think that perhaps, under your own heart going, you can hear something else. It's low, hardly even a sound. It's a kind of hum. It might be the wind in the rod.
 
-*Water isn't quiet,* somebody ought to have told you that. You'd have thought it was foolishness.
+Water isn't quiet, not even when it's standing still. This morning you'd have thought that was foolishness.
 
-You get up and brush off the coat. A little farther on, against the red of the hills, you can see the frame of the Sixth. The rod has been taken off it. There's an end of rope there, hanging loose from the bell, and it's swinging, and it's been cut through clean.
+You get up and brush off the coat. A little farther on, against the black of the hills, you can see the frame of the Sixth. The rod has been taken off it. There's an end of rope there, hanging loose from the bell, and it's swinging, and it's been cut through clean.
 
 Up here the wind has some smell to it. You can't place it. Senator can. He's got his ears up so stiff that they are shaking; and he leans into the halter, toward the hills, and looks around at you, and leans again. He's never been so polite about it.
 
-You have rope enough. You've a mule who can hold a ton. And you've got a crust of bread in your hand, which somebody dropped here yesterday, and they'd been here the night before that, and the night before. You don't see why they wouldn't be here again tonight. There are some rocks, up there on the left, where a person could lie and watch.
+You have rope enough. You've got a mule who can hold a ton. And you've got a crust of bread in your hand, which somebody dropped here last night, and by the tracks they were here the night before that, and the night before. You don't see why they wouldn't be here again tonight. There are some rocks, up there on the left, where a person could lie and watch.
 
 > Tie the rope to Senator, and go down the Fifth. -> down
 > Hide the mule as well as you can, get up in those rocks, and see who comes. -> camp
@@ -628,9 +628,9 @@ The third stair creaks. You found that out on the way up. You come down on the o
 
 She's left the lamp in the dining room, turned low. The box is on its chair. It's walnut, with a brass catch; she hasn't even locked it. It gives you a bad moment. You've known people who left a thing unlocked because they trusted you, and you've known some who did it so they'd find out.
 
-You lift the lid. You take out the stocking, and the wools, and put them to one side in the order they came. And there's the paper.
+You lift the lid. You take out the stocking, and the yarn, and put them to one side in the order they came. And there's the paper.
 
-The deeds are on top. There are thirty-one of them. *Dunn. Alvarez. Marsh.* So Tully has signed already, and not said. She's paid them forty dollars, and fifty, and one of them sixty-five, because there's a new baby; she's written that in the margin. You look at every sheet. It's all perfectly legal. They've put their names at the bottom, or some of them a cross.
+The deeds are on top. There are thirty-one of them. *Tate. Alvarez. Marsh.* So Tully has signed already, and not said. She's paid them forty dollars, and fifty, and one of them sixty-five, because there's a new baby; she's written that in the margin. You look at every sheet. It's all perfectly legal. They've put their names at the bottom, or some of them a cross.
 
 The envelope comes next. It's from the railroad, on heavy paper, with an engraving of a train. You hold it down near the lamp.
 
@@ -663,7 +663,7 @@ Or there's the letter. It's only a sheet of paper. You could walk out there with
 
 ## porch
 [art: hotel-porch | Three in the morning.]
-"I thought it'd be the stove," says Mrs Pruitt.
+"I thought it'd be the stove," says Mrs. Pruitt.
 
 She has a shawl around her, and her hair's in a braid. There's a lantern by her foot. There are two rocking chairs. She nods at the other one, and you come out and sit down in it, with the letter on your knee.
 
@@ -673,17 +673,17 @@ The square's all blue and black. You can see the roof of the well, and the cotto
 
 "I've read all of it. Where's the surveyor?"
 
-"She's at the bottom of the Fifth shaft. She's got a lamp, and blankets. She has a bad ankle. She did that herself, she would climb." Odessa Pruitt tucks in the end of the shawl. "She's been fed every night. She had chicken on Sunday. She's to come up at noon, as soon as it's signed, and I'll beg her pardon. I shall mean it, too. I expect she'll have some things to say."
+"She's at the bottom of the Fifth shaft. She's got a lamp, and blankets. She has a bad ankle. She did that herself, trying to climb out." Odessa Pruitt tucks in the end of the shawl. "She's been fed every night. She had chicken on Sunday. She's to come up at noon, as soon as it's signed, and I'll beg her pardon. And I'll mean it, too. I expect she'll have some things to say."
 
 "And the well?"
 
-"There's a dam. It's a quarter mile on from where she is. It's good work. Cal did it; it took him two weeks of nights. He's always been clever with his hands." She tells you all of this as though you'd asked for a receipt. "It can come out in a morning. I'd planned for Tuesday. There'd be a lot of rejoicing, I should think; I'd have hired some of them back."
+"There's a dam. It's a quarter mile on from where she is. It's good work. Cal did it; it took him two weeks of nights. He's always been clever with his hands." She tells you all of this as though you'd asked for a receipt. "It can come out in a morning. I'd planned for Tuesday. There'd be a lot of rejoicing, I expect; I was going to hire some of them back."
 
 It's a funny thing to be scared of. She isn't raising her voice. She hasn't got a gun. It's only that you keep on waiting to come to the place where she stops, and she doesn't.
 
 "They think you've been *saving* them," you say.
 
-"I have been. Who's gone thirsty?" says Mrs Pruitt. "You find me one. You find me one child in that street that's gone to bed dry." And for the first time there's an edge on it. "I came here in 'fifty-nine. We had a boy and a girl. There was a dry year; and a fever. I went down this street with a cup, to every door you can see from here. They told me through the wood that they were sorry. It was all three of them inside the week. And I went to church with those people on Sunday, and I've gone every Sunday since. It's nineteen years. Nobody ever said a thing about it. They thought I'd forgotten." The chair creaks. "I thought to myself, *It'll come around again. And next time I'll be the one that's got it, and I'll be good to them. I'll be so good to them they won't know what to do.*"
+"I have been. Who's gone thirsty?" says Mrs. Pruitt. "You find me one. You find me one child in that street that's gone to bed dry." And for the first time there's an edge on it. "I told you about the dry year. I didn't tell you all of it. I went down this street with that cup, to every door you can see from here, and I knocked till my knuckles bled. They told me through the wood that they were sorry. I buried three that week. And on the Sunday after, I went to church with those people, and I've gone every Sunday since. It's nineteen years. Nobody ever said a thing about it. They thought I'd forgotten." The chair creaks. "I thought to myself, *It'll come around again. And next time I'll be the one that's got it, and I'll be good to them. I'll be so good to them they won't know what to do.*"
 
 The leaf has landed on the well roof. Another starts down.
 
@@ -695,9 +695,9 @@ She doesn't answer right away. When you look around, you see that she's gotten o
 
 "I told Cal to turn him back," says Odessa Pruitt. "That was all. He was to say that the well had come in again, and there wasn't any need. He came home at sunup, and went and sat in the barn. He wouldn't tell me. I had to look at him, all through breakfast, and know it." She has her hands in her lap, and they're not doing anything. "I would give the money back, for that one," she says. "I'd give back all of it. But you don't get to. Do you? They don't let you give back just the one piece." She rocks once. "I didn't know if you knew," she says.
 
-You hadn't. You do now. You think about the freckles, and those marks under his eyes.
+You hadn't. You do now. You think about the freckles, and how he'd stared at that hole.
 
-It'll start to get light in an hour or so. You've got the railroad's letter there on your knee, with a train on it. It's quite enough to wake up forty houses with. You could go down that street this minute, hammering on the doors.
+It'll start to get light in an hour or so. You've got the railroad's letter there on your knee, with a train on it. It's plenty to wake up forty houses with. You could go down that street this minute, hammering on the doors.
 
 You could do what you ought to. There's a woman in a hole in the ground, three miles from here, and you've known about it for five whole minutes. You could get her up, and be back for noon.
 
@@ -717,7 +717,7 @@ You've got to run to catch up with that mule.
 
 There's a red cliff, and a crack in it, and he goes into the crack as if he had an appointment. It's dark, and then it opens out. You smell it before anything. It's the smell of rain on a hot road. It's mint, and mud. You'd forgotten that there was such a thing as mud.
 
-Under the rock is a pool. It's as big as a church, and there's a moon in it. There's a frame at one end with a bell on it, and the rope's been cut there too; and below that is a stone arch, low down, very old, with a cross scratched over it. That's the beginning of the tunnel. You can see where the water used to go in there. It's got a lip, worn as smooth as a saddle. But it's full to the roof of the arch now, and not going anywhere. It's come up over the old lip, and up over the grass. It's running away down the far side, in a sheet, over the stones and into the sand. There's enough there for a hundred towns. It's making a sound like people talking in the next room.
+Under the rock is a pool. It's as big as a church, and there's a moon in it. There's a frame at one end with a bell on it, and the rope's been cut there too; and below that is a stone arch, low down, very old, with a cross scratched over it. So it's a tunnel. It starts here, and goes off south, beneath the shafts. You can see where the water used to go in there. It's got a lip, worn as smooth as a saddle. But it's full to the roof of the arch now, and not going anywhere. It's come up over the old lip, and up over the grass. It's running away down the far side, in a sheet, over the stones and into the sand. There's enough there for a hundred towns. It's making a sound like people talking in the next room.
 
 There must be fifty doves. They get up, and they go around, and settle.
 
@@ -727,13 +727,13 @@ Senator walks in up to his knees. He puts down his head, and he drinks. He takes
 
 You lie down on your face at the edge, and you put your whole head in.
 
-It's a while before you do any thinking. You sit there with your back against the rock and your hat full. *It isn't dry.* No. The spring's all right, and so's the tunnel from here down to the Sixth, full right up. And the Fifth hasn't a drop in it. So it's stopped, somewhere in between those two. It's no cave-in, or there'd be a dip in the ground, and nobody goes around cutting the ropes for a cave-in. That's been done by somebody. It's because the bells would have kept on ringing up here, and somebody would have heard.
+It's a while before you do any thinking. You sit there with your back against the rock and your hat full. *It isn't dry.* No. The spring's all right, and so's the tunnel from here down to the Sixth, full right up. And the Fifth hasn't got a drop in it. So it's stopped, somewhere in between those two. It's no cave-in, or there'd be a dip in the ground, and nobody goes around cutting the ropes for a cave-in. That's been done by somebody. It's because the bells would have kept on ringing up here, and somebody would have heard.
 
-And he'd been coming all this way to tell them so. He never even saw it.
+And the marshal had been coming all this way to tell them so. He never even saw it.
 
 You ought to go back. You know what there is to do; it's to go down in that hole. There was bread up there, and something down at the bottom that held its breath.
 
-But you fill the skins first. You've two, good big ones. You tie them on. You stand there with your hand on the saddle. It's a beautiful night. You can see the trail from here; it goes on up over the shoulder of the hill, and north, the way that the horse went. You've plenty of water, and a mule, and forty pounds of beans. Nobody would ever know you had been up here. You were only bringing back a coat.
+But you fill the skins first. You've got two, good big ones. You tie them on. You stand there with your hand on the saddle. It's a beautiful night. You can see the trail from here; it goes on up over the shoulder of the hill, and north, the way that the horse went. You've got plenty of water, and a mule, and forty pounds of beans. Nobody would ever know you had been up here. You were only bringing back a coat.
 
 > Turn around. Go back down to the Fifth, and see what's at the bottom of it. -> down
 > Take the trail over the hill. You're a packer, and this isn't your freight. -> ending-spring
@@ -760,15 +760,15 @@ You give her a minute. You light the lamp for her.
 
 "Do you know who it is?" you ask.
 
-"It's the deputy. It's the freckled one. But he didn't think of it." She hitches herself up straighter. It does her good to have something to explain; you see the color come into her face. "It's quite simple. The well isn't a well. It's the end of a tunnel; you are standing in it. The spring's up there, four miles from town, and it's as good as ever it was. I measured. There's something in the way. It's about a quarter of a mile along, *that* side." She points past you, into the black. There's an arch there, as high as your chest, and a dry gutter in the floor. "It's timber and clay. I got that far on my hands and knees, the first day. I put my ear on it. There is a *lake* back of that, Marshal. And tomorrow at noon the whole of that town is to be sold, to a kind lady, at forty dollars a house, because it's dry. The railroad's going to pay her a thousand apiece. I know, because I wrote the estimate. I said, 'subject to an assured supply.'" She gives a short laugh, with no breath in it. "I wrote to you about it. I thought that I'd been so discreet."
+"It's the deputy. It's the freckled one. But he didn't think of it." She hitches herself up straighter. It does her good to have something to explain; you see the color come into her face. "It's quite simple. The well isn't a well. It's the end of a tunnel; you are standing in it. The spring's up there, four miles from town, and it's as good as ever it was. I measured. There's something in the way. It's about a quarter of a mile along, *that* side." She points past you, into the black. There's an arch there, as high as your chest, and a dry gutter in the floor. "It's timber and clay. I got that far on my hands and knees, the first day. I put my ear on it. There is a *lake* back of that, Marshal. And tomorrow at noon the whole of that town is to be sold, to a kind lady, at forty dollars a house, because it's dry. The railroad's going to pay her a thousand apiece. I know, because I wrote the estimate. I said, 'subject to an assured supply.'" She gives a short laugh, with no breath in it. "I wrote to you about it. I thought I'd been so discreet."
 
 "I got the message," you say. You guess that's true.
 
-You turn up the lamp and look about you. There's a small wooden wheel, at the side, with its paddles split from the dry. There's a rod going up, along the wall, to the bell. There are six chicken legs lined up on a stone, in order of size.
+You turn up the lamp and look around. There's a small wooden wheel, at the side, with its paddles split from the dry. There's a rod going up, along the wall, to the bell. There are six chicken legs lined up on a stone, in order of size.
 
 And she's right. Now that you know what it is, you can hear it. It's in the rock. It's that same low hum, and it never takes a breath.
 
-"What time is it?" says Miss Abney. "What *day* is it? You had better get me out of here. No; you'd better go and look at that thing first. No..." She takes off her glasses and wipes them on her cuff, and it makes them worse. "I've had a great deal of time to plan this," she says, "and I find that I can't think of anything but a bath."
+"What time is it?" says Miss Abney. "What *day* is it? You had better get me out of here. No; you'd better go and look at that thing first. No..." She takes off her glasses and wipes them on her cuff, and it makes them worse. "I've had a great deal of time to plan this," she says, "and I find I can't think of anything but a bath."
 
 > "Up you go," you say, and start tying her a seat. -> haul
 > Leave her your canteen, take the lamp, and go and look at the dam. -> tunnel
@@ -788,7 +788,7 @@ He's got a basket. He has a ball of string. He goes up to the stone ring, and he
 
 "Ma'am?" says Cal. "It's me. It's only until noon, ma'am. It's nearly over. She says you're to come up right after, and there's a room ready, with a bath." He waits. There's nothing. "I brought pie," he says. "It's apricot. It's only dried ones. I know you're mad. I'd be mad." He starts letting out the string. "I wish you'd say something, though," he says. "You used to holler. I liked it better when you hollered."
 
-And up from under the ground there comes a woman's voice, thin and hoarse. It's as clear as a bell.
+And up from under the ground there comes a woman's voice, thin and hoarse. But you get every word.
 
 "*Is there a fork?*" it says.
 
@@ -796,7 +796,7 @@ And up from under the ground there comes a woman's voice, thin and hoarse. It's 
 
 You let your forehead down on the rock.
 
-So that's where she is; and that's who it is. You'd known it for a good while, you think. It was the clay on his boots. You lie there and try to be angry. It's no good. He's lowering it so carefully. He's got his tongue between his teeth.
+So that's where she is; and that's who it is. You'd known it for a good while, you think. It was how he looked at the coat. You lie there and try to be angry. It's no good. He's lowering it so carefully. He's got his tongue between his teeth.
 
 He ties off the string. He sits back on his heels. He seems to be about done, he's got his hand on the lantern; and then he goes still. He's looking at the sand. He's looking at a set of tracks, small and round and neat, that go right up to the stone ring and off again to the left. The mules in Saltpan are all too played out to leave their yards.
 
@@ -804,7 +804,7 @@ He ties off the string. He sits back on his heels. He seems to be about done, he
 
 He has stood up. He's got a gun out. You don't believe he knows it. It's hanging at the end of his arm, and it's shaking so that it catches the light. He's looking straight at the rock you're lying on, and he can't see you.
 
-"I don't want to," he says, in a high voice. "Please. Don't let's do this. I don't *want* to."
+"I don't want to," he says, in a high voice. "Please. Let's don't do this. I don't *want* to."
 
 There's one in your pocket, too. It was the marshal's. You've been lying on it for four hours.
 
@@ -831,7 +831,7 @@ You take off the hat. You come down off that rock, with your hands where he can 
 
 It takes some time. He's got to be sick first. Then he tells you, looking at his hands.
 
-He was only supposed to turn him back. He'd caught him up, two days out. He had it all by heart: the well's come in again, Marshal, we don't need you, thank you kindly. And the man had listened to it, sitting there on his horse, and then he'd said, "Son, how'd you get that clay on you?" That was all he said. He said it nicely. And Cal had looked down at his boots, and when he looked up, he'd got the gun in his hand. "I don't know how it got there," he says. "I keep trying to think. I only had it out so he'd *stop looking* at me. And it went off." He's rocking, a little, back and forth. "He looked so *surprised*. He said, 'Oh, now, don't do that.' And his horse took off with him."
+He was only supposed to turn him back. He'd caught up with him, ten miles out. He had it all by heart: the well's come in again, Marshal, we don't need you, thank you kindly. And the man had listened to it, sitting there on his horse, and then he'd said, "Son, how'd you get that clay on you?" That was all he said. He said it nicely. And Cal had looked down at his boots, and when he looked up, he had the gun in his hand. "I don't know how it got there," he says. "I keep trying to think. I only had it out so he'd *stop looking* at me. And it went off." He's rocking, a little, back and forth. "He looked so *surprised*. He said, 'Oh, now, don't do that.' And his horse took off with him."
 
 An owl goes over. You don't say anything. There isn't anything for you to say, and he doesn't seem to be waiting for it.
 
@@ -863,7 +863,7 @@ You make her a seat out of a loop of rope and a blanket. She checks the knot. Sh
 
 "Then he will do," says Miss Abney, and she shuts her eyes.
 
-You climb up first. It takes you some while; you're not built for ropes. You stand there on top, bent double, with your lungs burning, and it's the middle of the night, and there are more stars than there's any sense in. And there's a light. It's on the trail, down toward town, a lantern on a buckboard. It has stopped. Whoever it is, he's seen the mule. You can make out a hat. Neither one of you moves.
+You climb up first. It takes you a good long time; you're not built for ropes. You stand there on top, bent double, with your lungs burning, and it's the middle of the night, and there are more stars than there's any sense in. And there's a light. It's on the trail, down toward town, a lantern on a buckboard. It has stopped. Whoever it is, he's seen the mule. You can make out a hat. Neither one of you moves.
 
 Then he gets down, and puts something on the ground, and turns the horse around. He goes off a lot faster than he came. When you walk down there you find a basket, with a napkin over it. There's a pie.
 
@@ -875,7 +875,7 @@ She's got her elbows on the edge. She is looking at the hills, and the sky, and 
 
 "The proportions are all wrong," she says. "It's far too big. I had forgotten that." She lets you lift her out. She sits down on the sand, with her bad leg straight in front of her, and eats a third of the pie with her fingers.
 
-Then she tells you how it is. She's a good hand at telling; she lays it down like track. There's a dam, a quarter mile up the tunnel, of timber and clay. It was the deputy that built it, and it was his aunt who told him to. The railroad has to have water for its engines, every ninety miles, and it'll pay forty thousand dollars for a town that's sure of it; and Mrs Pruitt has been buying up the town with the water shut off, for next to nothing, and she hauls barrels, so that they'll be grateful. "She came to see me the night before I went down," says Miss Abney. "She brought me a hot brick for my feet. I *liked* her. I am still so angry about that."
+Then she tells you how it is. She's a good hand at telling; she lays it down like track. There's a dam, a quarter mile up the tunnel, of timber and clay. The deputy built it, she says, and his aunt was the one who told him to. The railroad has to have water for its engines, every ninety miles, and it'll pay forty thousand dollars for a town that's sure of it; and Mrs. Pruitt has been buying up the town with the water shut off, for next to nothing, and she hauls barrels, so that they'll be grateful. "She came to see me the night before I went down," says Miss Abney. "She brought me a hot brick for my feet. I *liked* her. I am still so angry about that."
 
 You're wiping down the mule. You think about that long street, with all their hats on.
 
@@ -887,7 +887,7 @@ You're wiping down the mule. You think about that long street, with all their ha
 
 You look up at the Fifth Bell. It's hanging there on its beam between the two posts, green and quiet, with the sun just getting to the rim. It's a good bell. You put your knuckles against it, not very hard. It says *tan*; and the sound goes off over all that empty ground, and keeps on going. You can feel it in your back teeth. Down on the flats a dog starts to bark. It must be two miles.
 
-You had thought that you would have to pick one or the other. It hadn't struck you, until now, how far you can hear one of those.
+You thought you'd have to pick one or the other. It never struck you, until now, how far off a person can hear one of those.
 
 > Put her up on Senator, and head for the square. It's three miles, and you've got until noon. -> noon
 > Go across to the railhead, and let the railroad hear it from her. -> ending-abney
@@ -907,19 +907,19 @@ It's a good one. You'd wanted it to be ugly. It's square timbers, eight of them,
 
 It's sweating. There's a line of drops along every seam. You put your hand flat on the clay. It's alive in there. It's like having your hand on the side of a cow. You think about how much there'd be, after seventeen days; there's a quarter of a mile up to the next shaft, and it's full to the roof, and it's leaning on that one stick.
 
-You go back a good deal quicker than you came.
+You go back a whole lot quicker than you came.
 
 "Well?" says Miss Abney.
 
 "You can't be down here when that goes," you tell her.
 
-She doesn't argue. You make her a seat out of rope. You climb up and put Senator in the collar, and he brings her out into the starlight as smooth as you please. There's a lantern standing on the trail, a good way off, while you're at it. It doesn't come any closer. After a time it turns around; and when you go down there, there's a basket.
+She doesn't argue. You make her a seat out of rope. You climb up and put Senator in the collar, and he brings her out into the starlight as smooth as you please. There's a lantern standing on the trail, a good way off, while you're at it. It doesn't come any closer. After a time it turns around; and when you go down there, there's a basket, with a pie in it.
 
 She won't lie down. She sits up on the stones with a blanket around her, and a chicken leg, looking at the sky as though it was somebody that she'd had words with. It's you who finds the ladder. It's in the brush, in lengths, with the lashings coiled. It takes you till it's gray to get it all hung again. But you're not going down there again without having some way out that's got rungs in it.
 
-"I could hold the rope," says Constance Abney. "I'm quite good at sitting still, I've been practicing." And then she gets a kind of a look on her. "There is another way," she says. She pulls her satchel over to her, and takes something out from the bottom, rolled in a stocking. "It's for test borings. I'm not really supposed to have it."
+"I could hold the rope," says Constance Abney. "I'm quite good at sitting still, I've been practicing." And then a look comes over her. "There is another way," she says. She pulls her satchel over to her, and takes something out from the bottom, rolled in a stocking. "It's for test borings. I'm not really supposed to have it."
 
-It's three sticks of blasting powder. The paper has gone soft, and it's sweating, a bit, in little beads. You don't like the look of that at all.
+It's three sticks of giant powder. The paper has gone soft, and it's sweating, a bit, in little beads. You don't like the look of that at all.
 
 "How old are they?" you say.
 
@@ -936,13 +936,13 @@ It's getting light. You can see the town, three miles off, very small. Somebody 
 [art: clay-dam | One post.]
 You're by yourself, a quarter mile in, bent over, with a lamp and a pick. There's a line tied under your arms. It runs all the way back along the tunnel, and up sixty feet of shaft to a mule.
 
-In front of you is the dam. It's eight square timbers, packed with red clay, and one stout post that's wedged up against the middle, and holds the lot. Everything on the other side of that is water. It's been leaning there for seventeen days.
+In front of you is the dam. It's eight square timbers, packed with red clay, and one stout post that's wedged up against the middle, and holds it all. Everything on the other side of that is water. It's been leaning there for seventeen days.
 
 You start in on the clay.
 
 You take it from the top down. You cut out the seams first, to ease them. It spits at you. There's a jet as thin as a knitting needle that comes out by your ear, and it's so cold it burns. You find the rhythm. You swing, and drag, and kick it clear behind you, and swing. It's just work. It's the first thing you've done since you rode into that place that you really know how to do. Your hat goes. You take off the coat, after a while, and hang it on a peg that they must've left there for the purpose, a hundred and fifty years ago.
 
-You've no idea about time. The lamp burns down, and you fill it. There's a tug on the line every so often, *are you there?* and you give it a tug back. Your hands open up. There's water over your boots now, and it's running away down that groove in the floor, just a trickle, feeling its way along like something that's trying to remember a house it used to live in. You watch it go off into the dark. You wonder how far it'll get.
+You lose all track of time. The lamp burns down, and you fill it. There's a tug on the line every so often, *are you there?* and you give it a tug back. Your hands open up. There's water over your boots now, and it's running away down that groove in the floor, just a trickle, feeling its way along like something that's trying to remember a house it used to live in. You watch it go off into the dark. You wonder how far it'll get.
 
 You talk to it some. It's all right; there isn't anybody to hear. You tell it you're sorry for the delay.
 
@@ -965,17 +965,17 @@ The lamp flickers. The post is ticking, very quietly, like a watch.
 
 ## water
 [art: water-bell | The Fifth.]
-You come up over the top of that ladder into so much light you can't see. You feel your way along the rope to the mule.
+You come up over the top of that ladder, in your hat and coat again, into so much light you can't see. You feel your way along the rope to the mule.
 
 You don't take his halter. You go and stand by his head. "This is the one," you say in his ear. "This is what you've been going on about. Now, *walk*."
 
-Senator leans into it. The collar creaks. The line comes up out of the sand, and goes tight, and starts to sing. It drips. He lowers his head; you can see the muscle stand up along his back. He's twenty years old. He plants one foot; and he thinks about it; and he plants the next. Nothing happens. It goes on not happening. There's a strand lets go, up by the stones, with a snap, and curls back on itself.
+Senator leans into it. The collar creaks. The line comes up out of the sand, and goes tight, and starts to sing. It drips. He lowers his head; you can see the muscle stand up along his back. He's twenty years old. He plants one foot; and he thinks about it; and he plants the next. Nothing happens. It goes on not happening. One strand lets go, up by the stones, with a snap, and curls back on itself.
 
 And then he takes a step, with no trouble at all, as if somebody had opened a door.
 
-You all of you stand there. It's quiet.
+You stand there, all of you. It's quiet.
 
-You feel it before you hear it. It's in the ground. It's coming from the north, and it gets to be a kind of a mutter, and then the small stones start to jump on the edge of the shaft. A great cold breath comes up out of the hole. It smells of mint. It goes by, right beneath your feet, and it takes a long time to go. And up on that gray old beam, in the sun, the rod gives a jerk.
+You feel it before you hear it. It's in the ground. It's coming from the north, and it grows into a mutter, and then the small stones start to jump on the edge of the shaft. A great cold breath comes up out of the hole. It smells of mint. It goes by, right beneath your feet, and it takes a long time to go. And up on that gray old beam, in the sun, the rod gives a jerk.
 
 *Tan,* says the Fifth Bell.
 
@@ -983,7 +983,7 @@ It's so loud. You'd had no idea. It goes right through you. There's a cloud of d
 
 *Tan.*
 
-You're on that mule's back. You don't remember getting on. "Go!" somebody's yelling after you. "Go *on!*" And you go. He hasn't run since you've known him. You'd thought that he didn't know how. You come down off the rise with the coat standing out behind you; you look at the posts of the Fourth, a mile ahead, and they're just as still as death. You go past it flat out. And back over your shoulder, *tan*; and that's the Fourth.
+You're on that mule's back. You don't remember getting on. "Go!" somebody's yelling after you. "Go *on!*" And you go. He hasn't run since you've known him. You'd thought he didn't know how. You come down off the rise with the coat standing out behind you; you look at the posts of the Fourth, a mile ahead, and they're just as still as death. You go past it flat out. And back over your shoulder, *tan*; and that's the Fourth.
 
 It's walking pace. It's what the old people had wanted, just steep enough. But it's been held back, and it's in a hurry. You can hear it. It's under you, and then it's a length behind you, and then it isn't. *Tan,* goes the Third, before you've gotten up to it. You lie down along his neck. "They're going to sign it," you tell him. "They're going to sign it, you old fool, *come on!*"
 
@@ -995,7 +995,7 @@ They've all of them picked up their heads. They're looking north. You see an old
 
 *Tan,* says the Second Bell. It's right there by the road.
 
-You come into the square at a dead run, and it's two minutes to twelve by the hotel clock, and there's nobody saying one word. You haul back on the rope. You've got it all ready. You've been putting it together for three miles, everything that you were going to tell them. And you find that you don't have to say it. It's coming up the street behind you. It'll be here in a minute. It can speak for itself.
+You come into the square at a dead run, and it's two minutes to twelve by the hotel clock, and there's nobody saying one word. You haul back on the rope. You've got it all ready. You've been putting it together for three miles, everything that you were going to tell them. And you find you don't have to say it. It's coming up the street behind you. It'll be here in a minute. It can speak for itself.
 
 If the mule will let it. You've still got a hold of him, but only just. He's shaking all over. He has seen the trough. It's on the other side of the table; and there's a hundred people, and a tablecloth, and thirty-one deeds, in between.
 
@@ -1010,19 +1010,19 @@ They've carried the tables out of the hotel, and set them end to end under the c
 
 They've put on their good clothes. That's what you can't get over. There are maybe sixty of them, in line, in hot black wool. The men have wet their hair down with something. They've got the children by the hand. There's a wagon standing over by the livery with a bedstead on it, and a clock, and a hen in a crate. Nobody talks. Every so often one of them looks around, at the street; not at any one thing.
 
-Mrs Pruitt is sitting at the end of the table, in her gray silk. She sees you. You could swear that she's known from the moment you turned the corner exactly where you've been. She looks at the mud on you. She looks at your hands. Then she picks up the pitcher, and pours out a glass, for the old man that's first in line, and she puts it into his hand. She doesn't spill a drop.
+Mrs. Pruitt is sitting at the end of the table, in her gray silk. She sees you. You could swear that she's known from the moment you turned the corner exactly where you've been. She looks at the mud on you. She looks at your hands. Then she picks up the pitcher, and pours out a glass, for the old man that's first in line, and she puts it into his hand. She doesn't spill a drop.
 
 "We were hoping you'd be here, Marshal," she says.
 
-Cal is standing by the trunk of the tree. He's got his hat off, and his badge is in his hand.
+Cal has gone to stand by the trunk of the tree. He's got his hat off, and his badge is in his hand.
 
 There's a stir behind you, and someone says, "Lord, it's the *surveyor!*" She's coming across the square on a stick, with her chin up and her spectacles crooked, black to the eyes. She doesn't say anything. She goes over to the well and sits down on the curb of it, and folds her hands, and looks at Odessa Pruitt; and there isn't a person there who doesn't look at her too.
 
-"I'm glad to see you up, Miss Abney," says Mrs Pruitt. "There's a bath." Her voice is quite steady. You think that you've never seen anyone so brave, and it makes your heart sink.
+"I'm glad to see you up, Miss Abney," says Mrs. Pruitt. "There's a bath." Her voice is quite steady. You think you've never seen anyone so brave, and it makes your heart sink.
 
 You know what there is to know. There's a dam, three miles out and a bit more, under the ground, with a whole spring in back of it. There's a railroad that'll pay forty thousand dollars. And there she sits, who thought of it, and filled every one of their cups. You haven't got any water to show them. It'd take till sundown. You've got nothing but what you can say.
 
-They have all turned around. They're looking at you just the way they did when you rode in, was it only yesterday? The whole street of them, in their hats, waiting.
+They have all turned around. They're looking at you just the way they did when you rode in. Was that only yesterday? The whole street of them, in their hats, waiting.
 
 You're not good at this. You get up in front of them, beneath that tree, next to the dry well, with the star on. You open your mouth. It isn't full of dust this time.
 
@@ -1030,7 +1030,7 @@ It's funny, all the things you could say. You could say it to her. She's the onl
 
 Or there's the coat. You've got it on, and you've sweated through it. It's got a hole in the side. You could start with that.
 
-> Say it to her, quietly, as if there were nobody else there. "Mrs Pruitt, would you give them back?" -> ending-deeds
+> Say it to her, quietly, as if there were nobody else there. "Mrs. Pruitt, would you give them back?" -> ending-deeds
 > Say it to them. All of it. "It's your well. You decide." -> ending-tried
 > Take off the coat, lay it on the table with the hole uppermost, and tell them about the man who wore it. -> ending-coyle
 
@@ -1039,13 +1039,13 @@ Or there's the coat. You've got it on, and you've sweated through it. It's got a
 [end: The Hand That Holds the Cup]
 Her hand's warm and dry. "I'm so pleased," she says. You can see that she is.
 
-You stand there next to the table at noon, with the star on. It goes off very well. They come up one at a time, and sign, and she's got a word for each of them. You say, "Witnessed," and put a cross. It's thirty-nine times. The last is an old lady with a broom. She doesn't sign. She just looks at you, for about as long as it takes a leaf to come down, and walks on by.
+You stand there next to the table at noon, with the star on. It goes off very well. They come up one at a time, and sign, and she's got a word for each of them. You say, "Witnessed," and put a cross. It's eight times, and that's the last of them. The last is an old lady with a broom. She doesn't sign. She just looks at you, for about as long as it takes a leaf to come down, and walks on by.
 
 They're gone before the evening. They look back at the end of the street, like she told you they would.
 
-It comes in on the Tuesday. You're in your house, the one with the good roof, and you're lying on a bed. You hear it start a long way off to the north. *Tan.* You lie there and count. You count seven. And then there's a shouting down in the square; and it's Miss Abney, the surveyor, who's come up out of the ground the Saturday before, on a stick, and has been telling everybody about it ever since. She's told the driver of the water wagon. She has told the hens. There wasn't anybody else. It was all signed; and it was witnessed.
+It comes in on Tuesday, right on time. You're in your house, the one with the good roof, and you're lying on a bed. You hear it start a long way off to the north. *Tan.* You lie there and count. You count seven. And then there's a shouting down in the square; and it's Miss Abney, the surveyor, who came up out of the ground on Saturday, on a stick, and has been telling everybody about it ever since. She's told the driver of the water wagon. She has told the hens. There wasn't anybody else. It was all signed; and it was witnessed.
 
-The railroad's very pleased. There's a depot now, and a restaurant. Mrs Pruitt has never said an unkind word to you. She put a stone up, out at Dry Tank, a handsome one, and she never asked you why you wouldn't go and see it.
+The railroad's very pleased. There's a depot now, and a restaurant. Mrs. Pruitt has never said an unkind word to you. She put a stone up, out at Dry Tank, a handsome one, and she never asked you why you wouldn't go and see it.
 
 She sends you over a glass of water every morning, with a girl. It's on a little tray. It's always full right to the top, and the girl has to walk slowly.
 
@@ -1056,11 +1056,11 @@ It's good water. It's as cold as anything. You always finish it; and you can hea
 ## ending-ash
 [art: sewing-box]
 [end: Ash]
-They go up like leaves. You poke them down with the lid lifter, and you see the seals run, and *Dunn*, and *Alvarez*, and somebody's cross. You stay there until there's nothing left but a black thing that sighs when you touch it.
+They go up like leaves. You poke them down with the lid lifter, and you see the seals run, and *Tate*, and *Alvarez*, and somebody's cross. You stay there until there's nothing left but a black thing that sighs when you touch it.
 
 She doesn't come in. You go out by the back. You sit in the barn with Senator, and wait for somebody to come for you.
 
-At noon they're all lined up in the square, in their good black clothes, and there's a white cloth, and pens. Mrs Pruitt comes down the steps carrying her workbasket. She puts it on the table. She lifts out the stocking, and she looks inside. She looks for a good while. And then she turns it over, in front of all of them, and gives it a tap; and a little soot comes out, and a scissors.
+At noon they're all lined up in the square, in their good black clothes, and there's a white cloth, and pens. Mrs. Pruitt comes down the steps carrying her workbasket. She puts it on the table. She lifts out the stocking, and she looks inside. She looks for a good while. And then she turns it over, in front of all of them, and gives it a tap; and a little soot comes out, and a scissors.
 
 You step up. "It was me," you say.
 
@@ -1079,15 +1079,15 @@ By the time they've got back, the hotel's dark. She has left all the barrels out
 ## ending-caught
 [art: hotel-porch]
 [end: House Rules]
-"You go right ahead," says Mrs Pruitt. "You'll want to begin with the Marshes. He sleeps heavy."
+"You go right ahead," says Mrs. Pruitt. "You'll want to begin with the Marshes. He sleeps heavy."
 
 You hammer on every door in that street. "It isn't dry!" you're shouting. "It's been dammed! She did it! She's got the surveyor down a hole!" The lamps come on. They come out in their nightshirts. They stand there in the road, squinting, with their hair on end; they pass the letter from hand to hand, but there's only one lantern, and most of them haven't got their glasses.
 
 There's a second lantern. She has come up behind you with it, in her shawl. She's got a tray.
 
-"I'll read it for you, shall I?" says Odessa Pruitt.
+"Suppose I read it for you," says Odessa Pruitt.
 
-She does. She doesn't leave out one word. She tells them about the dam, and where it is. She tells them Miss Abney will be up for breakfast. She stands there in front of them with that good tired face; and she says that it's forty thousand dollars, and it's true, she stands to get it all. "And I'll put it to a hundred a house," she says, "in place of forty. In gold. Tonight. Or you can have your well back, and I'll take my wagons off, and you can go on as you were." She looks around at them. "Who'd still like to sell?" she says.
+She does. She doesn't leave out one word. She tells them about the dam, and where it is. She tells them Miss Abney will be up for breakfast. She stands there in front of them with that good tired face; and she says it's forty thousand dollars, and it's true, she stands to get it all. "And I'll put it to a hundred a house," she says, "in place of forty. In gold. Tonight. Or you can have your well back, and I'll take my wagons off, and you can go on as you were." She looks around at them. "Who'd still like to sell?" she says.
 
 You wait for the roar.
 
@@ -1110,7 +1110,7 @@ The chair stops.
 
 She doesn't turn her head. You wonder if she's going to answer at all. Over by the well a leaf comes down, and another.
 
-"Ruth," says Mrs Pruitt. "Ruth was six. She'd a temper. And Samuel." She has to stop, and start over. "I haven't said that," she says. "I haven't said it out loud since I don't know when. You'd be surprised. Nobody ever asks. They think that it would upset you." She has put the back of her wrist up to her mouth, and it stays there. "He couldn't say his own name. He said *Famuel*."
+"Ruth," says Mrs. Pruitt. "Ruth was six. She had a temper. And Samuel." She has to stop, and start over. "I haven't said that," she says. "I haven't said it out loud since I don't know when. You'd be surprised. Nobody ever asks. They think it would upset you." She has put the back of her wrist up to her mouth, and it stays there. "He couldn't say his own name. He said *Famuel*."
 
 You rock some. There isn't any need to talk. She tells you a few more things, by and by, not in any order. He'd liked the bell. He would stand under it with his mouth open.
 
@@ -1122,7 +1122,7 @@ You bring Miss Abney up first. There's a good deal said. Then the two of you go 
 
 You only just make it to the ladder.
 
-It's hardly light when you come in down the street. They're all at their windows. *Tan. Tan.* They think they're dreaming. She goes along from door to door with her workbasket, wet through, and one after another she pushes something under. She doesn't knock. At the Marshes' she bends down and does it up with a bit of yarn, because of the baby.
+The sun's well up when you come in down the street. They're all at their windows. *Tan. Tan.* They think they're dreaming. She goes along from door to door with her workbasket, wet through, and one after another she pushes something under. She doesn't knock. At the Marshes' she bends down and does it up with a bit of yarn, because of the baby.
 
 "What *happened?*" they ask you. They ask it for years. "What was it? What'd she say to you?"
 
@@ -1133,19 +1133,19 @@ It's hardly light when you come in down the street. They're all at their windows
 [end: The Last Barrel]
 It's a big gun, and it kicks. The noise goes out over the salt and comes back.
 
-Thirty people jump. It works, just the way you had thought it would. It's just that there's a man called Dunn, about four back, who has brought a shotgun along so as to look as though he meant it, and he's got his thumb on the hammer; and he jumps too.
+Thirty people jump. It works, just the way you had thought it would. It's just that there's a man named Dunn, about four back, who has brought a shotgun along so as to look as though he meant it, and he's got his thumb on the hammer; and he jumps too.
 
 Nobody's hit. You keep on saying that, afterward. There's a flat bang, and a lot of smoke, and a mule screaming. Everybody has got down on the ground. And then it's quiet, and there's a sound. You can't think what it is. It's a pretty sort of sound.
 
 It's running water.
 
-The charge went right by all of them, and into the wagon. There are eight barrels up on there, two high; and it's coming out of the staves in thirty places, in long curved streams, with the moon on them. They run. They get their hands over it. They get their hats under. Tully Marsh has got his whole great body spread out against the side of a barrel, with his arms around it, and it's coming out between his fingers, and he's saying, "No. No. No." It goes down into the salt. You'd have thought that it would leave a puddle. It doesn't even leave that.
+The charge went right by all of them, and into the wagon. There are eight barrels up on there, two high; and it's coming out of the staves in thirty places, in long curved streams, with the moon on them. They run. They get their hands over it. They get their hats under. Tully Marsh has got his whole great body spread out against the side of a barrel, with his arms around it, and it's coming out between his fingers, and he's saying, "No. No. No." It goes down into the salt. You'd have thought it would leave a puddle. It doesn't even leave that.
 
 After a while there's only a drip.
 
 They stand there. Nobody blames Dunn. Nobody blames you. It might have been easier. Someone picks up the rope, where Tully had dropped it, and holds it for a bit; and he says, "I could use that. For the bedstead."
 
-They sign in the morning. It's a very orderly sort of a leaving. They use that rope to tie down their tables, and they sweep out their houses, and they shut their doors. Harlan Dace drives the first of the wagons. He'd put his own mules to it. He's got somebody's grandmother up beside him, and he's shouting in her ear, and she's nodding.
+They sign at noon. It's a very orderly sort of a leaving. They use that rope to tie down their tables, and they sweep out their houses, and they shut their doors. Harlan Dace drives the first of the wagons. He'd put his own mules to it. He's got somebody's grandmother up beside him, and he's shouting in her ear, and she's nodding.
 
 You bring up the rear. Two days out, somebody catches up with you, on a buckboard. It's the deputy; and there's a woman next to him with wire on her spectacles, sitting very straight. She's got a good deal to tell them, she says, about that well.
 
@@ -1182,9 +1182,9 @@ Nobody says anything at all. It's Tully who moves first. He walks up to him. He'
 
 "OH," says Dace. "WELL. DON'T SHOUT."
 
-They eat supper out there, on the salt, at midnight, off his eleven plates. It's beans. Someone has a fiddle. Four hundred gallons is a week, if you're careful. And in the course of a week, with nothing much to do, and nobody signing anything, a man will get to scratching his head. It's Dunn, of all people. "Say," he says, about the Tuesday. "Did anybody ever think of looking *uphill?*"
+They eat supper out there, on the salt, at midnight, off his eleven plates. It's beans. Someone has a fiddle. Four hundred gallons is a week, if you're careful. And in the course of a week, with nothing much to do, and nobody signing anything, a man will get to scratching his head. It's Dunn, of all people. "Say," he says, along about Tuesday. "Did anybody ever think of looking *uphill?*"
 
-They found the surveyor first. She said that she'd been about to suggest it.
+They find the surveyor first. She says she was just about to suggest it.
 
 ## ending-custody
 [art: jail-cell]
@@ -1199,7 +1199,7 @@ He snores. You might have known it. It's like sharing a cell with a sawmill. You
 
 It's not only cold. There's a draft. It's coming up from between the flagstones, a thin steady one, right up the back of the coat. You put your hand down. You put your *cheek* down. It smells like a cellar. It smells like mint.
 
-"MR DACE," you say, in his good ear. "WAKE UP. IS THERE SUPPOSED TO BE ANYTHING UNDER THIS JAIL?"
+"MR. DACE," you say, in his good ear. "WAKE UP. IS THERE SUPPOSED TO BE ANYTHING UNDER THIS JAIL?"
 
 You have three of the stones up inside the hour. He's as strong as an ox. There's an arch down there, and a gutter, as dry as a bone, going off both ways into the dark; there's a breeze in it from the north. "UPHILL," says Harlan Dace, with the deepest satisfaction. "WHAT DID I SAY?"
 
@@ -1209,18 +1209,18 @@ It's three miles, bent double. He complains the entire time. It rings off the wa
 
 "I'M GLAD TO SEE YOU, MISS ABNEY," bellows Dace; and he bursts into tears.
 
-It's Tully Marsh who comes by the jail, a little after sunup. He's got his hat in his hand. He's been awake all night, and he wants to say something. He looks in at the window. The door's locked. The key's not there. There's a bucket.
+It's Tully Marsh who comes by the jail, along about nine. He's got his hat in his hand. He's been awake all night, and he wants to say something. He looks in at the window. The door's locked. The key's not there. There's a bucket.
 
 He's just making up his mind to run, when he hears it. It seems to be coming from underneath the floor. It's three people, a long way off, and they're all of them shouting; and then there's a sort of rumble; and then, clear as anything, out in the square, there's a bell.
 
 ## ending-spring
 [art: red-spring]
 [end: Enough for One]
-It's a fine night for it. You've got the moon on your left hand, and the trail's good. The skins slosh. Senator walks along behind you with his head down, and he doesn't argue.
+It's a fine night for it. You've got the moon on your right hand, and the trail's good. The skins slosh. Senator walks along behind you with his head down, and he doesn't argue.
 
 You ought to have noticed that.
 
-You go over in your mind how you'd tell it. You would say, *They'd got a marshal's office in Ransom, it was a matter for them.* You'd say, *I'm not from there.* It's all true. You had never seen those people before today. You'll mail the star to somebody. You tell it to yourself three or four ways, and it sounds better every time. Along about midnight you take a drink. It's sweet and cold, and it tastes of mint, and you think of a glass of water that was full right up to the top; and how they had watched it go down.
+You go over in your mind how you'd tell it. You would say, *They've got a marshal's office in Ransom. It was a matter for them.* You'd say, *I'm not from there.* It's all true. You had never seen those people before today. You'll mail the star to somebody. You tell it to yourself three or four ways, and it sounds better every time. Along about midnight you take a drink. It's sweet and cold, and it tastes of mint, and you think of a glass of water that was full right up to the top; and how they had watched it go down.
 
 You put the stopper in.
 
@@ -1230,7 +1230,7 @@ It's getting light when Senator quits. You're forty miles on, or it feels like i
 
 He's a mule. You've had eleven years of him. You know what you can do about it when he's made up his mind.
 
-You sit down on a rock. You haven't heard anything for hours. It takes you a while to understand that you've been listening. It's no good; there isn't one to hear. That's the whole trouble. If there'd been just the one of them, some cracked old thing going *tan*, a long way back there in the dark, you could have kept on walking away from it. You could have got clear to Canada. But it's so quiet.
+You sit down on a rock. You haven't heard anything for hours. It takes you a while to understand you've been listening. It's no good; there isn't one to hear. That's the whole trouble. If there'd been just the one of them, some cracked old thing going *tan*, a long way back there in the dark, you could have kept on walking away from it. You could have got clear to Canada. But it's so quiet.
 
 You sit there on the rock. The sun gets up. It'll be noon, by and by.
 
@@ -1253,9 +1253,9 @@ The string goes tight.
 
 It's so quiet that you can hear the pie settle. "*Who's that?*" says the voice at the top. It's gone up by about an octave. "*Who else is down there?*"
 
-"It's the marshal," calls Miss Abney. "He, or she, I couldn't see, has a rock."
+"It's the marshal," calls Miss Abney. "The marshal has a rock."
 
-You had thought that he would run. You'd worked out what you'd do; Senator's up there, he's got your rope on him, you'd be all right. But there's no sound of anybody running. There's some breathing. After a bit there's a sort of scrape, and you believe he has sat down.
+You had thought he would run. You'd worked out what you'd do; Senator's wandered off behind the rocks with your rope on him, but he'd come for a whistle, you'd be all right. But there's no sound of anybody running. There's some breathing. After a bit there's a sort of scrape, and you believe he has sat down.
 
 "*Are you him?*" says Cal Pruitt. "*Are you really? I thought... Is it you? Are you mad at me?*"
 
@@ -1276,7 +1276,7 @@ You hear him blow his nose. And then it starts to come down, one length after an
 [end: The Second Hole]
 "Drop it!" you say.
 
-It would have been better to say something else. You've thought of several things, since. It comes out as a kind of a squawk; and your thumb's slick on the hammer; and there you are, two people who've neither of them ever wanted to shoot anybody, thirty feet apart in the moonlight, with a gun each.
+It would have been better to say something else. You've thought of several things, since. It comes out as a squawk; and your thumb's slick on the hammer; and there you are, two people who never in their lives wanted to shoot anybody, thirty feet apart in the moonlight, each with a gun.
 
 They both go off.
 
@@ -1288,11 +1288,11 @@ Cal Pruitt has sat down as well. He's thrown the gun as far as he could throw it
 
 "It's a coat," you say.
 
-He crawls over there on his hands and knees. He's got to see for himself. He puts his own finger in it. And then he's sick, off to one side, and when he comes back he leans up against your shoulder like a horse that has run too far, and he shakes. You find that you've got your arm around him. You're shaking, too. You couldn't say which of you is holding up the other.
+He crawls over there on his hands and knees. He's got to see for himself. He puts his own finger in it. And then he's sick, off to one side, and when he comes back he leans up against your shoulder like a horse that has run too far, and he shakes. You find you've got your arm around him. You're shaking, too. You couldn't say which of you is holding up the other.
 
 "*Would somebody kindly tell me,*" says a voice from under the ground, "*what in the name of Heaven is GOING ON up there?*"
 
-You get to town around breakfast. She's on the mule. Cal walks in front, with his hands at his sides; no one has tied them. You've got the coat over your arm. You go up to the white house, and Mrs Pruitt is on the porch, with a dipper. She looks at the boy. She looks at Miss Abney. And you don't say a word. You just hold it up by the shoulders, so that the sun comes through it, in two places.
+You get to town around breakfast. She's on the mule. Cal walks in front, with his hands at his sides; no one has tied them. You've got the coat over your arm. You go up to the white house, and Mrs. Pruitt is on the porch, with a dipper. She looks at the boy. She looks at Miss Abney. And you don't say a word. You just hold it up by the shoulders, so that the sun comes through it, in two places.
 
 One's on the left, and one's on the right. They're as like as a pair of eyes.
 
@@ -1307,7 +1307,7 @@ She puts out her finger, and touches the one; and then the other.
 
 "I know what you ought to do," you say. "You're twenty-two."
 
-You couldn't tell anybody why. You don't know that it's right. You've turned it over a good many times, and it comes up different depending on which side you slept on. But you'd sat with the one of them, and now you've sat with the other; and he hadn't asked you for anything, the big fellow. He'd held on to your wrist. He never said, *Get him.* He'd only said to tell them.
+You couldn't tell anybody why. You don't know it's right. You've turned it over a good many times, and it comes up different depending on which side you slept on. But you'd sat with the one of them, and now you've sat with the other; and he hadn't asked you for anything, the big fellow. He'd held on to your wrist. He never said, *Get him.* He'd only said to tell them.
 
 He gets up on the bay. He looks at you, and he looks at that long pale coat. "What was his name?" says Cal.
 
@@ -1319,7 +1319,7 @@ You ride in together. You get there a little before noon, and there are the tabl
 
 "It was somebody who's gone," you say.
 
-Mrs Pruitt has been sitting there, with the pen. You'd thought that she would fight you. But she's looking over by the trunk of the tree. There's a place there where a person would be standing, if he was holding his hat. She looks at that. And whatever they put in front of her, after that, she signs it. She'd have signed anything. She keeps on turning her head whenever there's a horse.
+Mrs. Pruitt has been sitting there, with the pen. You'd thought she would fight you. But she's looking over by the trunk of the tree. There's a place there where a person would be standing, if he was holding his hat. She looks at that. And whatever they put in front of her, after that, she signs it. She'd have signed anything. She keeps on turning her head whenever there's a horse.
 
 There's a stone, out at Dry Tank. It's a good one, it's granite, and it had to come by rail. The money for it came in the mail, a bit at a time. It's never got a name on it, but it's always wrapped in the same way, very neat, with the corners turned in. It still comes, every June. You've put a tree in. You haul water out there.
 
@@ -1334,15 +1334,15 @@ She sends for forty minutes. She doesn't get excited. *Supply at Saltpan is good
 
 The answer comes at three. It's four words. *OFFER WITHDRAWN. LETTER FOLLOWS.*
 
-So that's how it was. By the time the two of you ride back into town they'd all signed, three hours ago, at a table with a white cloth on it. They're loading up. And Mrs Pruitt is sitting by herself on the porch of the hotel, with thirty-nine deeds in her lap, and a telegram. Linus Teague had brought it over, and he'd run.
+So that's how it was. By the time the two of you ride back into town they've all signed, hours ago, at a table with a white cloth on it. They're loading up. And Mrs. Pruitt is sitting by herself on the porch of the hotel, with thirty-nine deeds in her lap, and a telegram. Linus Teague had brought it over, and he'd run.
 
 She holds it out to you. You can't tell what she's thinking.
 
-"I own forty houses," says Odessa Pruitt, "and a dry well that nobody wants." She looks out at the square. "I've spent every cent I had on it. I couldn't buy a ticket out."
+"I own thirty-nine houses," says Odessa Pruitt, "and a dry well that nobody wants." She looks out at the square. "I've spent every cent I had on it. I couldn't buy a ticket out."
 
 "The Company would reconsider," says Miss Abney, "if the supply belonged to the people who drink it. It's in clause ten." She's on her stick. She has gotten very pink. "I wrote clause ten this morning," she says.
 
-It's rather a quiet sort of finish. There isn't any shouting. Mrs Pruitt sends the boy for his tools; and it's a day's work; and she sits at that same table under the tree, and writes across them, one after another, until it's too dark to see.
+It's a quiet kind of a finish, as they go. There isn't any shouting. Mrs. Pruitt sends the boy for his tools; and it's a day's work; and she sits at that same table under the tree, and writes across them, one after another, until it's too dark to see.
 
 You get a letter in the fall. It's from the railroad. It's a bill from C. Abney, Surveyor, passed along to you for your approval, as acting marshal.
 
@@ -1361,7 +1361,7 @@ And then you hear it. It's so faint you think it's just the ringing in your own 
 
 "That's the First!" says Miss Abney. "That's the one in the square. Who's *that?*"
 
-You know. You can see her, with her black shawl, standing up on the curb of that well; seventy-four years old, with the handle of a broom.
+Then she knows. "It's Mrs. Baca!" You can picture it, a black shawl, up on the curb of that well; seventy-four years old, with the handle of a broom.
 
 They come in ones and twos. They come out along the line, following it from each to the next, as if they had all just remembered the way. There's an old man, and he puts his hand on the Second as he goes by. There's Dace, with a wagonload of shovels. "UPHILL!" he's roaring. "UPHILL! WHAT DID I SAY?" There's Tully Marsh, carrying two kids and an anvil. You couldn't guess why he brought the anvil. By eleven o'clock there are people all the way back to town. They're down the ladder, and they're all along that tunnel, bent over, in their good black clothes; and it comes out hand to hand, red clay, a hatful at a time. They're singing something. You can hear it coming up the shaft, like a jug being blown across.
 
@@ -1386,13 +1386,13 @@ You do it all just right. You'd like that to be written down somewhere. You dril
 
 It isn't the dam that goes. It's the hill.
 
-It goes up quite slowly, it seems to you. It hangs there. You have time to notice that there's a bush on it. Then you're lying on your back with your mouth full of sand, and things are coming down, for some time, and one's a bell. It lands right side up, and says *tan*.
+It goes up quite slowly, it seems to you. It hangs there. You have time to notice there's a bush on it. Then you're lying on your back with your mouth full of sand, and things are coming down, for some time, and one's a bell. It lands right side up, and says *tan*.
 
 When it's cleared enough that you can see, you stand up. You both of you stand there. There used to be a rise in the ground, with a frame at the top of it. There's a hole. It's about as big as a good-sized town. And up through the bottom of it, from out of the broken end of that tunnel, green and cold and in no particular hurry, comes the water.
 
 "Oh, dear," says Miss Abney.
 
-It's filled up by evening. It's half a mile across, and there are ducks on it. You couldn't say where they came from. The old tunnel's gone, all the lower part; there'll never be a drop get down to Saltpan again. They've all driven out to look. They stand around on the edge, in their black clothes, with their bedsteads on their wagons. A little boy takes his boots off. Mrs Pruitt has a paper in her hand that says she owns the townsite; and the townsite's three miles off, and as dry as a biscuit, and she's very welcome to it.
+It's filled up by evening. It's half a mile across, and there are ducks on it. You couldn't say where they came from. The old tunnel's gone, all the lower part; not one drop is ever going to get down to Saltpan again. They've all driven out to look. They stand around on the edge, in their black clothes, with their bedsteads on their wagons. A little boy takes his boots off. Mrs. Pruitt has a paper in her hand that says she owns the townsite; and the townsite's three miles off, and as dry as a cracker, and she's welcome to it.
 
 "Well, we're all packed," says Tully Marsh.
 
@@ -1407,11 +1407,11 @@ They still call it Saltpan. There's no salt, and there isn't a pan. People get o
 [end: Down the Line]
 It goes like a cork.
 
-You turn, and you run. You get maybe six steps. There's a noise as though the hill had cleared its throat, and something hits you in the back that's as big as a church and as cold as Christmas. There's a tug, under your arms. It's the line. It holds for just about long enough for you to think, *Good old Senator*. And then it parts.
+You turn, and you run. You get maybe six steps. There's a crack like a rifle shot, and something hits you in the back that's as big as a freight train and as cold as Christmas. There's a tug, under your arms. It's the line. It holds for just about long enough for you to think, *Good old Senator*. And then it parts.
 
 You've got hold of a timber. You couldn't say how. The lamp's gone. It's pitch black, and there's a roaring, and you're lying on your stomach on eight feet of squared pine, and you are going south.
 
-You shoot out under the Fifth, and there's a flash of daylight, and a wheel spinning, and *TAN*, right on top of your head. Then it's dark. You go around a bend. You're yelling. You believe that it's a hymn. It's not a steep tunnel. They had taken a deal of trouble over that. But there's seventeen days of water that wants to get to town, and you are in its way. *TAN*; that's the Fourth. There's a child's hand on the wall. There's a mouse on your timber. It's looking at you as if you ought to do something. *TAN.* You've lost a boot. *TAN.* It's getting lower. You put your head down. There's a light up ahead; it's an arch, about waist high, and it's coming at you a lot faster than you'd like.
+You shoot out under the Fifth, and there's a flash of daylight, and a wheel spinning, and *TAN*, right on top of your head. Then it's dark. You go around a bend. You're yelling. You believe it's a hymn. It's not a steep tunnel. They had taken a deal of trouble over that. But there's seventeen days of water that wants to get to town, and you are in its way. *TAN*; that's the Fourth. There's a child's hand on the wall. There's a mouse on your timber. It's looking at you as if you ought to do something. *TAN.* You've lost a boot. *TAN.* It's getting lower. You put your head down. There's a light up ahead; it's an arch, about waist high, and it's coming at you a lot faster than you'd like.
 
 It's noon in the square. They've got it all set out, by the well, with a white cloth. The first man's bending over with the pen in his hand. They all hear it. They turn around. The bell gives one great clang, over their heads; and up out of that dry stone basin, in a spout twelve feet high, comes about a ton of water, and some lumber, and a mouse, and you.
 
@@ -1423,7 +1423,7 @@ You had worked out something to say. You did it all the way down, in between bel
 
 Nobody needs it explained. It's running down the street. It's got the tablecloth.
 
-It's agreed on, in Saltpan, to be the best entrance that anybody has ever made. They've put a rail around the place. There's a plaque. There's some feeling that you should do it again, for the Fourth of July.
+Everybody in Saltpan agrees it's the best entrance anybody has ever made there. They've put a rail around the place. There's a plaque. There's some feeling that you should do it again, for the Fourth of July.
 
 ## ending-seven
 [art: water-bell]
@@ -1436,7 +1436,7 @@ There's a rustle, under the arch. It's a small sort of a sound, like skirts. The
 
 *Tan,* says the First Bell.
 
-Nobody shouts. You'd thought that there would be shouting. They've all just stopped, like people in a picture. A woman has got her two hands over her mouth. Tully Marsh has sat down on the ground. And Inés Baca is standing out in the sun with her eyes shut and one finger up. She's listening. It comes in from the north, one behind another, all along the line, from right up under the hills, for somebody has gone and tied up the ropes. You see her lips moving. *Five,* she's saying. *Six.*
+Nobody shouts. You'd thought there would be shouting. They've all just stopped, like people in a picture. A woman has got her two hands over her mouth. Tully Marsh has sat down on the ground. And old Inés Baca, who keeps the bells, is standing out in the sun with her eyes shut and one finger up. She's listening. It comes in from the north, one behind another, all along the line, from right up under the hills, for somebody has gone and tied up the ropes. You see her lips moving. *Five,* she's saying. *Six.*
 
 She waits. You all wait. It's a long way off.
 
@@ -1446,13 +1446,13 @@ She waits. You all wait. It's a long way off.
 
 It's a while before anyone thinks to look at the end of the table. She hasn't moved. She's got the pen in her hand. There are two hundred people in that square; they're laughing and crying, and falling into the trough with their clothes on. And there's one who isn't surprised. That's all. It isn't anything you'd have to say. They see it, a few of them, and then a few more; it goes back through the crowd like a cloud over grass, until there's nobody looking at the water at all.
 
-Mrs Pruitt gets up. She takes a glass, and she goes over to the basin, through the whole lot of them, and holds it under until it's full. She carries it across to the oldest one there. She doesn't spill any. Inés looks at it. She takes it out of her hand, and she drinks, and gives it back.
+Mrs. Pruitt gets up. She takes a glass, and she goes over to the basin, through the whole lot of them, and holds it under until it's full. She carries it across to the oldest one there. She doesn't spill any. Inés looks at it. She takes it out of her hand, and she drinks, and gives it back.
 
 "You'd better sit down, Odessa," the old woman says. "This is going to take us some time."
 
 It does. It takes them all of that winter. It's hard, and there isn't a judge, and they do it themselves, in the church, with the stove lit. You're there for most of it. They'd asked you if you would keep the star.
 
-You gave them back the coat. It's hanging up at the end, beneath the board with the blue line on it. There's a card. It's got his name, and it says that he was on his way.
+You gave them back the coat. It's hanging up at the end, beneath the board with the blue line on it. There's a card. It's got his name, and it says he was on his way.
 
 You sleep fine. You did have some trouble, at first, with the noise. But after a week or so you stopped hearing it.
 
@@ -1463,7 +1463,7 @@ You make a point, though. It's every night, before you put out the lamp. You lie
 [end: The Senator from Saltpan]
 He doesn't go around.
 
-It's a thing that people still talk about. He goes *through*. He takes the tablecloth with him, on his ears. There go the pitcher and the pens. There are thirty-one deeds up in the air, all at once, like doves. Mrs Pruitt has got to her feet, and she's saying, "Somebody catch that animal"; and somebody ought to have; but there's a noise coming, there's a rustle under the arch; and just as it gets there, and the bell goes *tan* right over his head, there he is. He's got his whole face in it. He hits that trough at precisely the same moment as the water does.
+It's a thing that people still talk about. He goes *through*. He takes the tablecloth with him, on his ears. There go the pitcher and the pens. There are thirty-one deeds up in the air, all at once, like doves. Mrs. Pruitt has got to her feet, and she's saying, "Somebody catch that animal"; and somebody ought to have; but there's a noise coming, there's a rustle under the arch; and just as it gets there, and the bell goes *tan* right over his head, there he is. He's got his whole face in it. He hits that trough at precisely the same moment as the water does.
 
 He drinks for about four minutes. Nobody says a word. They just listen to it go down.
 
@@ -1473,64 +1473,64 @@ Then he picks up his chin, with the tablecloth on him like a bride, and he looks
 
 You think back on it. It's only fair. He'd been telling you since the top of the ridge.
 
-You do get to say your piece. You tell them about the dam. There's some yelling, and a good deal of crying, and Mrs Pruitt goes off to live with a cousin; and it's all gone into properly. She'd have had a case, they say. She had it all signed. But they never could find the papers. They'd looked everywhere. And it was a day or so later when you were cleaning out his stall, and came on a bit of red sealing wax.
+You do get to say your piece. You tell them about the dam. There's some yelling, and a good deal of crying, and Mrs. Pruitt goes off to live with a cousin; and it's all gone into properly. She'd have had a case, they say. She had it all signed. But they never could find the papers. They'd looked everywhere. And it was a day or so later when you were cleaning out his stall, and came on a bit of red sealing wax.
 
 It was a joke, to begin with. They had to put up somebody, for the territorial legislature, and there wasn't anyone who wanted it. Tully Marsh said, "Well, he's already got the *name*." He carried all forty houses. He took Mercer, too.
 
 He served out four years. He never missed a sitting, and he never made a speech. He couldn't be bought. They tried it; there was a vice-president of the railroad came all the way out from Chicago with a basket of apples. He ate the apples. Then he bit him.
 
-You go along, to hold the hat. It's a beautiful hat, it's a silk one, they'd cut two holes in it.
+You go along, to hold the hat. It's a beautiful hat, a silk one, with two holes cut in it for the ears.
 
 People will ask you what he's like. You tell them the truth. He's stubborn, you say, and he's got no manners. But if he pulls one way, and you were thinking of going the other, you'd be smart to put down your bag and have another think.
 
 ## ending-deeds
 [art: deeds-table]
 [end: Paid For]
-"No," says Mrs Pruitt.
+"No," says Mrs. Pruitt.
 
-She isn't angry. She has laid down her pen, exactly straight. "They're bought and paid for," she says. "I gave a fair price for a dry house. If it isn't dry, that's my good luck. I've had enough of the other kind." She looks at the ones who are in front, and then down the line; and you see something give, that has been holding for a very long time. "I was here in the dry year," says Odessa Pruitt. "You weren't, Tully, you were a boy. But the Dunns were. The Alvarezes were. I came to your door. I'd three of them down with the fever, and I went to every house in this street with a tin cup. You told me through the wood. You said that you were *sorry*." Her voice has cracked right across. "You were! I know you were! I've sat behind you in church, for nineteen years, and I know you're sorry! And there's not one of you ever *said* a thing!"
+She isn't angry. She has laid down her pen, exactly straight. "They're bought and paid for," she says. "I gave a fair price for a dry house. If it isn't dry, that's my good luck. I've had enough of the other kind." She looks at the ones who are in front, and then down the line; and you see something give, that has been holding for a very long time. "I was here in the dry year," says Odessa Pruitt. "You weren't, Tully, you were a boy. But the Dunns were. The Alvarezes were. I came to your door. I had three of them down with the fever, and I went to every house in this street with a tin cup. You told me through the wood. You said you were *sorry*." Her voice has cracked right across. "You were! I know you were! I've sat behind you in church, for nineteen years, and I know you're sorry! And there's not one of you ever *said* a thing!"
 
 You can hear the leaves. There isn't a face there that's looking up.
 
-It's the first one in line who moves. He's old Mr Dunn. He's got the pen in his fingers, and he's holding on to the glass of water that she'd given him. He looks at it. He puts it down on the cloth before her, very carefully, and it's still full.
+It's the first one in line who moves. He's old Mr. Dunn. He's got the pen in his fingers, and he's holding on to the glass of water that she'd given him. He looks at it. He puts it down on the cloth before her, very carefully, and it's still full.
 
-"I had four sick," he says. "I counted the cups. I've counted them ever since." He has to try a couple of times. "I'd ought to have come and told you. I saw you walk by, that Sunday, and I couldn't think of what you'd *say*. I'm sorry about Ruth, Odessa. I'm sorry about the little fellow." He lays down the pen next to the glass. "I guess I'll stay, and see how it goes," says Mr Dunn.
+"I had four sick," he says. "I counted the cups. I've counted them ever since." He has to try a couple of times. "I'd ought to have come and told you. I saw you walk by, that Sunday, and I couldn't think of what you'd *say*. I'm sorry about Ruth, Odessa. I'm sorry about the little fellow." He lays down the pen next to the glass. "I guess I'll stay, and see how it goes," says Mr. Dunn.
 
-The next is a woman. She puts down hers. She puts her hand on Mrs Pruitt's for a second, and goes by. And there's the next. There's no talking. It takes till after three. They've all got something to say, but they don't say it to you. It's a long table, and there's a pen lying all the way along it, one after the other, like a fence.
+The next is a woman. She puts down hers. She puts her hand on Mrs. Pruitt's for a second, and goes by. And there's the next. There's no talking. It takes till after three. They've all got something to say, but they don't say it to you. It's a long table, and by the end there are pens lying all the way down it, one after another, like a fence.
 
 She never does give the deeds back. She just doesn't pick them up. She's sitting there with her hands open; and it's the wind that gets them, along toward evening, and nobody runs after them.
 
 You look around for the boy. He's not by the tree. There's a pick gone, off the porch.
 
-It's about sundown. They're still there. Somebody has lit a lantern. She has lifted her head; and you think that you can hear something as well, a long way off to the north.
+It's about sundown. They're still there. Somebody has lit a lantern. She has lifted her head; and you think you can hear something as well, a long way off to the north.
 
 ## ending-tried
 [art: deeds-table]
 [end: Forty Households]
 It's the longest afternoon that town ever had.
 
-They shout, to start. They've got a right to it. Tully breaks a chair. Somebody says to burn the hotel, and somebody says, with the kids' water in it? There's one says that she ought to be put down that shaft herself, and see how she likes it. "I had chicken," Miss Abney puts in, from the edge of the well. "I only mention it."
+They shout, to start. They've got a right to it. Tully breaks a chair. Somebody says to burn the hotel, and somebody says, with the kids' water in it? There's one says she ought to be put down that shaft herself, and see how she likes it. "I had chicken," Miss Abney puts in, from the edge of the well. "I only mention it."
 
 You had figured that you'd be telling them what to do. It turns out you're not wanted. You sit down on the ground by the mule.
 
-By about two o'clock they have run out of shouting, and they start in to talk. That's a lot worse. There's a boy up on his feet, a kid of ten. He says, she did up my button. There's an old man, and he says something about a dry year, and a tin cup; he can hardly get it out; and there are some others, the older ones, who are looking at their shoes. It goes around and around. Mrs Pruitt just sits there, through the whole of it, at the end of her own table. When they ask her, was she sorry, she thinks about it.
+By about two o'clock they have run out of shouting, and they start in to talk. That's a lot worse. There's a boy up on his feet, a kid of ten. He says, she did up my button. There's an old man, and he says something about a dry year, and a tin cup; he can hardly get it out; and there are some others, the older ones, who are looking at their shoes. It goes around and around. Mrs. Pruitt just sits there, through the whole of it, at the end of her own table. When they ask her, was she sorry, she thinks about it.
 
 "No," she says. "I kept you all alive. I'd do it again. I would have picked a better dam."
 
-There's no judge. There's no book. They have to make it up. It's Inés Baca who says it, in the end; and they vote, by households, forty of them, with beans.
+There's no judge. There's no book. They have to make it up. It's old Inés Baca, who keeps the church, who says it, in the end; and they vote, by households, forty of them, with beans.
 
 They break the dam in the morning. They all go.
 
-And that's her now, if you want to see her. She's there every day but Sunday. There's a stool, by the well, and a tin cup on a chain. She sweeps the square. She draws the water, for anyone who comes, stranger or neighbor or dog, and she isn't let take a cent for it; and she's to do it for as long as she lives, right there beneath that bell, where she'll have to hear it. That was the sentence.
+And that's her now, if you want to see her. She's there every day but Sunday. There's a stool, by the well, and a tin cup on a chain. She sweeps the square. She draws the water, for anyone who comes, stranger or neighbor or dog, and she isn't allowed to take a cent for it; and she's to do it for as long as she lives, right there beneath that bell, where she'll have to hear it. That was the sentence.
 
-She doesn't agree with it. She'll tell you so. She'll tell you, while you drink, that she's never thought she was wrong. She has got it all worked out. She'll go through it for you, if you've a minute.
+She doesn't agree with it. She'll tell you so. She'll tell you, while you drink, that she's never thought she was wrong. She has got it all worked out. She'll go through it for you, if you've got a minute.
 
 But she's good at it. You've got to give her that. You never had such a cold clean cup of water in your life. She fills it right up to the brim, and puts it into your hand, and she doesn't spill a drop.
 
 ## ending-coyle
 [art: coat-cross]
 [end: The Marshal's Coat]
-You've never talked for that long in your life. You tell them it was a cracked mud floor, with a horse on it. You tell them how he undid the top button. You've got your hand on the canvas as you talk; it's only a coat, with nobody in it, lying there on a white cloth between the glasses. You say that he was big, and that he was polite. He was two days getting there. He could have gone back. He'd have had a better chance if he went back; but he had something he'd been asked to do, and he was trying to bring it to you.
+You've never talked for that long in your life. You tell them it was a cracked mud floor, with a horse on it. You tell them how he undid the top button. You've got your hand on the canvas as you talk; it's only a coat, with nobody in it, lying there on a white cloth between the glasses. You say he was big, and that he was polite. He was two days getting there. He could have gone back. He'd have had a better chance if he went back; but he had something he'd been asked to do, and he was trying to bring it to you.
 
 "He said it wasn't dry," you tell them. "He said to count the bells. I didn't know what he meant. I thought it was the sun. He held on to my arm, and he looked at me as though I was *slow*." You've got to stop there, for a minute. "I should have asked him his name," you say.
 
@@ -1550,7 +1550,7 @@ It comes out by itself, after that. There isn't any more for you to do.
 
 There's a wire that comes, that week, from someplace back east. It wants to know had anyone seen a tall man, with a red beard. It's signed *Bess*. Linus Teague sits over the key for a long while. It's a sacred trust; he sends it off himself, and won't show it to anybody. You only see the one word, as you're going by. *ARRIVED.*
 
-A dozen of them ride out to Dry Tank, with a proper stone in a wagon, and two barrels of water for the tree. You go along to show the way. You left the coat behind. It's on a nail, in the church. The sun drops, and it gets as cold as iron, and you're riding there in your shirt, with your teeth knocking.
+A dozen of them ride out to Dry Tank, with a good cut stone in a wagon, and a young cottonwood, and two barrels of water for it. You go along to show the way. You left the coat behind. It's on a nail, in the church. The sun drops, and it gets as cold as iron, and you're riding there in your shirt, with your teeth knocking.
 
 Somebody comes up alongside of you in the dark. They don't say anything. They just put a blanket around you, and pull it straight.
 

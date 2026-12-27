@@ -874,3 +874,161 @@ The smell from the ninth street has followed you all the way up. You hadn't noti
 > Up the stairs, behind the white cat. -> ward
 > Along the ledge, outside. Just to look at him first. -> ending-window
 > Go back to the bakery. Only for a minute: you ought to bring him something. -> ending-bakery
+
+## ward
+[art: cemal-bed | Third floor, the bed by the window.]
+He's very small. That's what you weren't prepared for.
+
+On the boat he takes up a good deal of room. He's got his boots, and his oilskin, and his voice. Here somebody's put him in a white bed, in a white shirt that ties at the back, and hung his leg up in the air on a string, as if they meant to weigh it. His hair's sticking up. His hands are lying on top of the sheet, and they've been washed. There's nothing for them to hold.
+
+"What time is it, son?" he's asking the man in the next bed.
+
+"Ten to six," says the man. "It was twenty to six when you asked me before."
+
+"Ah," says Cemal. "Thank you." He turns his face to the window again. You can see the strait from there, going grey, and the first lamps.
+
+Hemşire sits down by the door, with her back to the room, and becomes extremely interested in the passage.
+
+You'd thought about how you would do this. You were going to stroll. You were going to stop halfway, perhaps, and have a wash, so that he'd understand that you'd just been passing. You go across that clean floor like something shot out of a gun, and you're on the bed, and you're on *him*, with your whole face shoved in under his chin, and there's a noise coming out of you like the engine room.
+
+"Arkadaş," says Cemal.
+
+He says it the way he always does. Then he doesn't say anything else for some time. His hand's come up, and found the place behind the torn ear. Under the soap, a long way down, it's still him: rope, and oil, and tea. You get a drop of water on your nose. It must be a leak in the roof.
+
+"I had your fish," he says, at last, thickly, into the top of your head. "I went *back* for it. I'd got it all the way to the top of the steps, very nearly. They've had it off me. It was on the window-sill, and then there was a gull." He laughs, and it hurts him, and he stops. "Eleven streets! Look at the state of your feet. Who's been giving you your breakfast?"
+
+*Nobody*, you say. *It doesn't matter.* You can't even remember what you've had. It seems like a year ago.
+
+"She'll think I've stayed away," says Cemal.
+
+He's looking at the window over your ears. "I asked them to send word. They said that somebody would've told her. That's what they always say, isn't it? They won't let me near the telephone. They've had my trousers off me." His hand has stopped. "And that isn't the worst of it. You don't know what I did. I had a letter, Arkadaş. I never told you. I thought you'd be able to tell, the way you sat down on it."
+
+You keep very still.
+
+"I wrote to the ministry about her. It took me a year. Şükran's boy did the spelling. And they've said *yes*. They'll keep her! They'll put her by the quay in the summer and have children on her. Only it's got to be signed. 'By the senior hand,' it says. That's me. And handed to Nurettin Bey, him in the harbour office, with his three clocks, before midnight on the last day, or it doesn't count. He goes by the rules, does Nurettin. He'd go down with a ship if it was on the timetable." He breathes in. "I'd only got it that afternoon. I was going to do it this morning, on the bench, with her there. I wanted to see her face. So I put it somewhere safe. I put it in the tin."
+
+He tips up your chin with one finger. His eyes are red all round.
+
+"You haven't still got the tin?" says Cemal.
+
+You think about the tin. It's lying in the dark, at the bottom of a gap that no one but you can get down, on a boat that's got three more crossings to do. You look at him, and you do the thing with your eyes, slowly, shut and open. You've never done it to him while he was awake.
+
+"You have," he says. "You *have*. Oh, you good..." He gets up on his elbow. All the strings creak. "What time is it?" says Cemal, in quite a different voice.
+
+"Six," says the man in the next bed, and sighs.
+
+"Then there's *time*! There's hours! If I could get as far as the landing. If I'd got a pair of trousers." He's looking about him, at the string, and the hook, and the door. There's a wheeled chair just outside it, folded up against the wall. He's sixty-eight, with one leg in plaster, and he's got the face of a boy looking at an orchard. Then all at once it goes out of him, and he lies back, and he's the colour of the sheet. "Who am I fooling?" he says. "They'd have me before I got to the lift. Feel my heart. It's going like a donkey engine."
+
+You can feel it. It's right underneath you. It goes, and it skips, and it goes.
+
+He might be too old. You've never thought about that before. He might want nothing in the world so much as for somebody to stay just where they are, and be heavy.
+
+By the door the white cat's ears have turned. Someone's coming along the passage: *tick, tick, tick*, on that clean hard floor. Somebody's whistling. And in front of him, through the smell of nothing at all, there comes a smell of oranges.
+
+> Under the bed, quick. See what he wants. -> oranges
+> Get Cemal out of here, before that man comes in. It'll have to be the chair. -> escape
+> Stay where you are. Put your whole weight on him, and purr. -> ending-ward
+
+## oranges
+[art: orange-bag | A visitor, with fruit.]
+From under the bed you see a pair of very shiny shoes come in at the door, stop, and wipe themselves.
+
+"Cemal, my dear old friend!" says the voice on top of them.
+
+"Sırrı," says Cemal flatly. "I didn't know we were friends."
+
+"What a thing to happen! And on this day of all days." The string bag comes down on the bed, and the springs give a groan. Then they give a louder one. He's sat down. "I said to myself, he'll be lying there, eating his heart out. Now, you mustn't. She's had a good run. It'll all be done very respectfully."
+
+"How many tonnes?" says Cemal.
+
+"Thirteen," says the scrap man, before he can stop himself.
+
+One of the shoes begins to tap. There's a small locker beside the bed, and hanging on the end of it, Cemal's old coat. You see a hand come down, large and clean, with the ring on, and four red lines over the back of it. It pats the pocket of the coat, very lightly, the way you'd pat a dog that you didn't trust. It moves to the next pocket.
+
+"I wondered," says Sırrı, "if there was anything that I could *do* for you. While you're laid up. Any little errand. If you'd been meaning to write to anyone, say. Or if anybody had written to *you*. I'd be only too glad to see that it got where it was going."
+
+"That's good of you," says Cemal.
+
+"It's no trouble."
+
+"There was something. Now, what was it?" There's a long pause. You know that voice. It's the one he uses to inspectors. "It's these pills they give me, Sırrı. It comes and it goes. There *was* a letter."
+
+The shoe has stopped tapping.
+
+"It had a ribbon on it," Cemal says dreamily.
+
+"Did it?" says Sırrı. "Did it, now? And where would you have put a thing like that?"
+
+"Oh, somewhere safe. I left it with my colleague."
+
+"Your colleague." You can hear him going through them. "What, the engineer? The girl with the tea?"
+
+"No, no. The senior one," says Cemal. "Grey. Doesn't say a lot."
+
+Nobody speaks. Up there above the mattress it's gone as quiet as the inside of a cupboard. And then, all in one go, the springs squeal, and a wide pink face comes down upside down over the edge of the bed, with a sweet in its cheek, and it looks at you, and you look at it.
+
+"*Lunch Box*," breathes Sırrı.
+
+There's no ill feeling in it. He's delighted. You can see the whole thing going together behind his eyes, one piece after another: the tin; the gap; the thing that crackled. "It's still *there*," he says. "It's been there all day long. It went down behind the..." He straightens up. The face goes away. "Well! I mustn't tire you, my dear fellow. I've got a boat to catch. I believe I've left a crowbar on it."
+
+"Sırrı," Cemal says. All the dreaminess has gone. "You rode on her. When you were small. I remember you. You were sick in my bucket."
+
+The shoes have got as far as turning round. They stay there, side by side. For a moment you think he's not going to move.
+
+"That's business, though," says the scrap man, in a rather lower voice. "You can't go bringing that into it." He clears his throat. "You eat your oranges."
+
+He's a yard from the door. He's quick, you've seen that. He'll be down the stairs and down the hill, and there's nobody to stop him but a white cat, and a man with his leg tied up, and you.
+
+You look at what you've got. There are the shoes, first of all. They've got long black laces, waxed, tied in a beautiful bow. You've been wanting to have a go at one of those laces ever since the sun came up. Right by the foot there's the leg of a very heavy iron bed.
+
+There's the string bag, too, hanging over the edge of the mattress. There must be forty in it. There's a knot at the bottom. You could reach it with one claw; and outside that door runs the longest, cleanest, shiniest floor you've ever seen in your life.
+
+Or there's the coat. It's a big coat, and he's in a hurry. It's got a pocket at the side, deep, and hanging open, with a smell of aniseed coming out. He'd never think of looking there. He'd carry you home himself.
+
+> The laces. Then get Cemal into that chair in the passage. -> escape
+> The knot. -> ending-oranges
+> The pocket. -> ending-sirri
+
+## harbour
+[art: three-clocks | The harbour-master's office, and its three clocks.]
+There are fourteen stairs up to the harbour office, and at the top there's a door with a brass handle, and it isn't quite shut.
+
+You put your head round. It's a high, brown room with a lamp. Its window's open on the quay, and you can see the ferries come in, with their lights lit. Everything in it's straight. The pencils are straight. The papers have got their edges together. It smells of ink, and dust, and something chalky, like the stuff that Hasan the engineer takes when he's had peppers.
+
+*Tick*, goes something. *Tock*, goes something else. And there's a third, a bit late, as if it had been thinking: *tack*.
+
+There are three clocks on the wall. They don't agree. Under them behind the desk sits a thin, exact man in a buttoned jacket, and he's watching them the way you'd watch three dogs.
+
+"It is seven o'clock," he says, without turning his head, "and it is four minutes to seven. It is also eleven minutes to. If that's the tug company, it's not midnight by any of them, and I haven't stamped it."
+
+You come in, and sit down on the carpet.
+
+He looks round. He looks at the door, and at the carpet. He takes some while over your ear.
+
+"You're from the *Güvercin*," says Nurettin Bey. "You're not on the crew list. I have raised it twice."
+
+You wait. You've come a long way to get him. You'd thought that it would be simple, when you got here: you'd go in, and he'd look at you, and get his hat. You go to the door, and look back over your shoulder. You come away and do it again. *There's a letter*, you say. *It's on the boat, down the gap, and I can't bring it to you, there's a man. You've got to come.*
+
+"If it's a complaint," says Nurettin Bey, "there's a form."
+
+He doesn't get up. He does push his chair back a little way, however; and you see what he's got in front of him, all alone in the middle of the blotter. There's one sheet of paper, and a stamp beside it, with a fat wooden handle, and a pad of ink with its lid off. He moves the stamp a hair to the left. He takes a chalky white tablet out of a tin, and eats it.
+
+"That is the order for the tug," he says. "At twelve o'clock I stamp it, and she goes. I have been looking at it since lunch." *Tick. Tock.* "My father took me on her when I was seven. I got soot in my eye. It was the best day that I'd ever had." *Tack.* "I shouldn't like you to repeat that."
+
+You say that you won't.
+
+"They seem to think I *want* to. They go quiet when I come into the tea-house. I didn't write it! I only stamp it. If I'd got one piece of paper, just one, from anybody at all, to say that I needn't... I've been through the files. I went through them twice. The deckhand's been writing to the ministry, they tell me, that old Cemal; if they'd ever given him an answer, he would have to sign for it, and put it in my hand. In here, or on the quay. In ink. I'd have run down those stairs to meet him." He looks at the door as though someone might come through it. "And now I hear that he's broken his leg. He's in the hospital at Üsküdar. I had it from the ambulance report; it came for filing. I can't think why nobody's *said* anything."
+
+He sits there. The three clocks go on arguing. And then, very suddenly, like a man jumping off a wall, he takes hold of the telephone.
+
+"The hospital," says Nurettin Bey. "The third floor. This is the harbour-master. I'm ringing about your ferryman. I should like to know if he can be brought down to the landing tonight, to see her off. No. No, there isn't a regulation. I am simply asking." It quacks at him for some time. He's gone red up to the ears. "Certainly not. I quite see. Thank you, Sister." There's one more quack, a smaller one. "I beg your pardon?" he says. "What do you mean, you'll *see*?"
+
+He puts it down as though it were hot. He gives you a quick, guilty look, and straightens all the pencils.
+
+So he can be got to do things. But he won't be got down those stairs by a cat; he'll come for ink, and a signature, and the man who goes with it. It's all in pieces, and the pieces are on two sides of the water. Down there at the quay, the bell's going for Üsküdar.
+
+He's getting up to wind the clocks. He's got his back to the desk. The stamp's standing at the very edge of the blotter; and just behind it is the window, wide open, with nothing beyond the sill but the evening, and the harbour, a long way down.
+
+> Take the ferry, and go up to the hospital, and see to it yourself. -> nightward
+> Take the ferry, and wait on the landing. That nurse said she'd *see*. -> landing
+> The stamp. It's right on the edge. You're only a cat. -> ending-stamp

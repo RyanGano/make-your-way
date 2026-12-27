@@ -214,3 +214,99 @@ You find that they're all looking at *you*.
 
 > Take her by the square. You've an honest face. -> tombolo
 > Go with Lalla, by the roofs. -> rehearsal
+
+## tombolo
+[art: cafe-tombolo | Maresciallo Tombolo, off duty in all but name.]
+You are bored. You're so bored that you could lie down. You cross the square at five o'clock with your eyes half shut and the most famous painting in the province under one arm, wrapped in a tablecloth with cherries on it, and you've got to the fountain when somebody says, "That looks heavy."
+
+Maresciallo Gaspare Tombolo hasn't moved. He's a round, sleepy man with a moustache like a yard brush, and he has occupied the same chair at the same café since before you were born. He pushes out the one opposite with his foot.
+
+"Sit," he says. "You'll have a lemonade. Put it on the table, whatever it is, they'll only spill things on it if you put it on the floor."
+
+So you sit down, and the Girl with the Lemon lies on her back between the sugar and the ashtray, and you have a lemonade.
+
+"Tea tray?" says the maresciallo.
+
+"It was my aunt's."
+
+"Ah, Zita's." He takes off a cap that he isn't wearing, finds that out, and puts his hand back on his stomach. "I was very fond of your aunt. I play cards with that crowd, did you know? Every Wednesday for thirty years. I've never won a hand. I used to think I was unlucky." He stirs his coffee. "I'm retiring on Monday. Forty years. Do you know how many people I've arrested?"
+
+You say that you don't.
+
+"Guess."
+
+"Fifty?"
+
+"None," says the maresciallo. He seems to be looking at it from a long way off. "I came close once with a goat. It's a quiet town. My wife says that I ought to be proud. They're giving me a barometer."
+
+A drip of lemonade is making its way down the glass towards the tablecloth. You watch it. He leans across, without any hurry, and moves the glass.
+
+"There was just the one real crime," he says. "Before the war. I'll tell you, it'll pass the time. It's a fairy tale, more or less. There were four of them, and they were the best in Italy; and one night they went into a great house, and took out the most beautiful thing in it, and nobody knew. I mean *nobody*. There was no alarm. In the morning, there she was on the wall, just as usual. The only reason I had for thinking that anything had happened at all is that I'd been standing under that tree over there, waiting for a girl who didn't come, and I had seen a very small woman walk down the front of the museum on a rope."
+
+You don't seem to be able to swallow.
+
+"What did you do?"
+
+"What could I do? There wasn't anything missing. I went in the next day and paid my fifty lire and had a look. I'm no expert." His eyes are brown, and mild, and not in the least bit sleepy. They're resting on the cherries. "I thought, *well, that's queer.* And I thought, *Gaspare, keep an eye on it.* The week after, I went again. And do you know, I could have sworn that it was a different picture?"
+
+"Different how?"
+
+"She liked me better," says the maresciallo.
+
+The band has come out on to its platform, in its shirtsleeves. It begins on the first tune. He beats time to that, for a bar or two, on the edge of the parcel; you can hear how it sounds, tight and hollow, not at all like a tea tray.
+
+"I know what to do when a thing's been stolen," he remarks. "There's a form. I've had forty years to think about it, and what nobody's ever taught me is what you'd do about a thing that was on its way *back*." He drinks up his coffee, and turns over the cup. "I don't suppose that it's a crime. I'd have to look it up. I shouldn't be able to look it up till Monday."
+
+He gets to his feet, which is a thing people in Calavento have seen perhaps four times. He picks up the parcel in both hands, before you can do anything about it, and he holds it out to you, the right way up.
+
+"Mind the step there by the chemist's," says Maresciallo Tombolo. "It's loose."
+
+You don't remember the rest of the square. The next thing you know, you're in the yard behind the dancing school with your back against a pink ice-cream van, and your knees have gone. Nando takes the parcel out of your arms as though it were a baby. The chest in the back hasn't kept anything cold since June. He's lined it with a quilt. He lays her in there, tablecloth and all, between the empty tubs, and closes the lid.
+
+"What was it like?" he says wistfully.
+
+It's getting on for six. He's to drive her up to the kitchen door of the museum at half past seven, with the cake, and there's a seat going, if you don't mind sharing it with the cones. But there's a card, too, that came to the workshop, with a gilt edge: *Bottega Quaglia, admit one.* You could go home and wash. You could walk up those marble stairs tonight as if you'd every right to, and be there already when she comes.
+
+> Get in next to Nando. -> van
+> Go home and dress. You've been invited, after all. -> gala
+
+## rehearsal
+[art: roof-lesson | How to walk as though you're meant to be there.]
+"You're looking at your feet," says Lalla. "Why? Are they going to do something interesting?"
+
+You're four floors up, on the ridge of the baker's. The tiles are so hot that you can feel them through your soles. You've got the Girl strapped across your shoulders in one of Zita's tablecloths, and there's a gap in front of you, with a lane at the bottom of it, and in the lane there's a small dog, looking up.
+
+"It's a metre," Lalla says. "You'd step over that if it was a puddle. The only difference is that you've been told about it." She is on the other side already. You hadn't seen her go. She has on a black practice dress and a pair of flat dancing shoes. She stands on the edge of the pharmacist's gutter with her heels together, as easily as other people stand at a bus stop. "Look at me. Not at my face, I don't know what I'm going to do with it. Look at where I'm standing. That's where you are. You're only late."
+
+You step. For a moment there's a good deal of warm air. And then you're there, on the pharmacist's.
+
+"Hm," says Lalla. It appears to be praise.
+
+She teaches you all the way across. She shows you how to fall, which is mostly a matter of not minding. She teaches you how to go through a room full of people, and not have one of them able to say afterwards what you had on. "You think it's hiding," she says. "It isn't hiding. When you hide, you're thinking about *them*. You want to be thinking of something dull. I do the laundry list." She makes you walk along the ridge of the town hall, as a duchess, and back as a plumber. She raps you on the shoulder blade. "Zita's, *up*. You carry yourself like an apology."
+
+You ask how long she'd known her.
+
+She doesn't answer until you've got to the next chimney. She lets herself down on to the ledge there in the shade, and feels about for her tin of aniseed balls, and she doesn't offer you one, and then she does.
+
+"We were nine," says Lalla. "It was a circus. It wasn't a good one. We'd the two trapezes, and I flew, and she caught. Eleven years. You don't get to know a person like that; it's more the other way about. You stop being able to tell which one of you it is." She sucks for a while. "She never dropped me. There was one time when she'd a broken wrist, and she hadn't told anyone, and she *still* didn't drop me. So, when she comes in all wet, that morning, and tells me that she's dropped a picture. That she just let it slip. I thought, *no, you didn't.*"
+
+"You knew?"
+
+"I knew that it was a lie. I didn't know what it was a lie *about*. I said so. I said, 'You're lying to me, Zita Orlandi,' and she said, 'Yes. Don't ask me, Lalla.' So I never did." She's looking at the harbour, with her chin up. It's very blue. "I went to her house every Wednesday for thirty-one years, and I sat across that table from her, and played cards. And I didn't ask her. I thought that she'd tell me when she was ready. And then she went and *died*."
+
+You can't think of anything to say. You sit there and hold the tin.
+
+"It's this aniseed," says Lalla crossly, and wipes her eyes on her wrist. "It's a good deal stronger than it was."
+
+Down in the square, the band strikes up. You can see all of them from here, as small as buttons, the tables, the fountain, the policeman with his feet up; you can see the yellow museum at the top of its steps, and a tiny man on a ladder, stringing lanterns. It comes to you that nobody's looked up. You've crossed the whole of the town with the Girl with the Lemon on your back, in broad daylight, along the skyline, and there's no one who's seen you but a dog.
+
+"They never do," says Lalla. She's got to her feet. She holds out her hand to you, small and hard and dry; and you're halfway across the last gap before you realise that you hadn't thought about it.
+
+The dancing school has a skylight, and the skylight has a rope. Behind it, there's a yard, and a pink ice-cream van with three wheels. Nando has been sitting in it, he says, just to keep his hand in. He takes the parcel from you as though it were a baby. The chest at the back hasn't kept anything cold since June; he's lined it with a quilt, and he lays her down in there among the empty tubs, and shuts the lid on her.
+
+He's to have her at the kitchen door of the museum by half past seven, with the cake. There's a seat up in front, if you don't mind sharing it with the cones. But Lalla's got you by the chin. She turns your face to the light, one way and then the other.
+
+"Or it could go in at the front," she says thoughtfully. "Quaglia's sure to have been sent a card. It'd have to have a wash." She lets go. "A duchess," says Lalla. "Not a plumber."
+
+> Ride with Nando. -> van
+> Go home, find the card, and dress. -> gala

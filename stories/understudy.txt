@@ -1,0 +1,226 @@
+title: The Understudy
+genre: Mystery · Theatre
+blurb: It's opening night of a famous play whose last act has only just been found. The star has vanished, curtain up is in fifty-five minutes, and somebody doesn't want Act Three performed. You're the understudy. You know all the lines.
+cover: understudy-cover
+start: half
+
+## half
+[art: dressing-corridor | Fifty-five minutes.]
+At 6.35 on opening night you are hoovering the stalls.
+
+It isn't in the contract. The contract says *Understudy Harrow, play Second Neighbour, and other duties*, and in a theatre with a hole in the roof, other duties turn out to be a hoover called Kenneth. You've done rows A to F. You have been saying Act Two under your breath as you go, everybody's lines, in everybody's voices, because the hoover covers it.
+
+The show relay crackles over the doors.
+
+"Miss Farrar to the stage door, please," says Lomax. "Miss Farrar, stage door."
+
+You keep going. Row G has popcorn in it from the panto.
+
+"Miss Farrar," says Lomax, two minutes later, in precisely the same voice, "or anyone who has *seen* Miss Farrar."
+
+You switch Kenneth off.
+
+Lomax is the deputy stage manager. She sits at the prompt desk and runs the show from there, every light and every sound, and she's got one tone, which is flat calm and from Rochdale. She once used it to say that the lighting rig was on fire. If you'd worked with her for a week you might have missed it. You've worked with her for six. There was a very small gap before *seen*.
+
+You go through the pass door at a walk, because nobody runs on an opening night, it's bad luck; and by the time you're in the dressing-room corridor you're running.
+
+Everyone's out there. They're being tremendously relaxed. Bev from Wardrobe is leaning on the wall with pins in her mouth. Two stagehands are studying the fire notice. Noor, who does the sound, and is twenty-three, and hasn't learned to act relaxed yet, is chewing the cord of her hoodie.
+
+"She'll be in the loo," says somebody.
+
+"We've done the loo."
+
+"She'll have popped out for some air."
+
+"In *costume?*"
+
+There's a silence. Down at the far end a door is standing open, with a light on. It has a gold star on it that Judith Farrar put there herself, crooked, as a joke. She's sixty-one. She's been famous since before you were in anything. She's done two films with the man who does the voice of the bear. And she'd come here, to the Ashcombe, four hundred seats and a bucket in the circle, for one reason only, and it's the same as everybody's.
+
+It's the play.
+
+You'll have done it at school. Everyone has; it's short, it's funny, and it hasn't got an ending. *Harrow Opens the Door*, by Marguerite Sallow, 1931. Harrow lives alone, on the edge of a town. Every night there's a knock at the door, three knocks, slow. And every night, Harrow doesn't open it. In Act One that's very funny. In Act Two it isn't. Act Two ends with Harrow's hand on the latch, and then the curtain comes down, and it always comes down, for that's all there is. On the first night, in this building, Sallow was playing Harrow herself. She got halfway through Act Three. She stopped; she walked off the stage; and nobody ever saw her again. The script went with her. For ninety-odd years people have been writing books about who was at that door.
+
+And in January, Leonie Strand, who runs this place on satsumas and overdraft, went to bleed a radiator, and put her hand down behind it, and found Act Three.
+
+That's the story, anyhow. It was on the news. It's why there are critics coming tonight on actual trains.
+
+"Right," says Lomax.
+
+She's come round the corner from the stage, headset pushed back off one ear. She's fifty, square, in black from neck to boots. In her hand there's a clear plastic wallet with some bits of paper in it.
+
+"Judith was in at five," she says. "She's had her hair done. She was seen at quarter past six. She's not in her room, and her phone is. Her coat is. Winslow says nobody's gone out by the stage door. So she's in the building, and she's not answering." She looks round at all of you. "It's twenty past an hour since I started doing this job that I last lost a leading lady. I don't intend to make a thing of it. Has anybody else had one of these?"
+
+She holds up the wallet. You can read the top one from here. It's in biro, in capitals, on the back of a raffle ticket.
+
+*DON'T PLAY THE THIRD ACT.*
+
+Nobody says anything. Then Bev takes the pins out of her mouth. "I thought that was the critics," she says.
+
+"There's four so far," says Lomax. "If you find another, don't lick it."
+
+"It's *him*," says one of the stagehands. "It's Mr Ashcombe. He's been up in the bar since six with a face like a wet weekend. He tried to get the whole thing pulled."
+
+"And his trustees voted him down, so he'll be buying a ticket like anyone else. Noor, stop eating your clothes." Lomax has turned her head. She has pale, level eyes, and they've come to rest on you; on the hoover pipe, which it seems you've brought. "Have you got it?" she says.
+
+"Got what?"
+
+"Harrow."
+
+It goes extremely quiet. You can hear the rain on the skylight. An understudy's a kind of fire extinguisher. Everyone likes to know it's on the wall. Nobody's ever looked at you, in six weeks, the way that they are all looking at you now, as though they were trying to remember when you were last tested.
+
+"Yes," you say. "All of it."
+
+You do, as well. You know Harrow, and you know Cobb the neighbour, and the two lines of the man from the gas. You know the new third act, all eleven pages, that make the back of your neck go cold. You've played it every night for six weeks, in the stalls, to Kenneth.
+
+"Then you're on," says Lomax, "unless she turns up." She says it as she'd say that it was raining. "It's twenty to seven. The half's at five to. I'll want you dressed by the quarter, and if you're going to be sick, do it before you've got the cardigan on, we've only the one spare." And then she does something so unusual that Bev drops a pin. She pats your arm. "Stand by," says Lomax.
+
+They all go. You stand there with a hoover pipe.
+
+From somewhere away towards the stage come three knocks. They're slow. *Knock.* You could count two between them. *Knock.* It'll be Noor, you think, testing the cue. *Knock.*
+
+You've a bit under half an hour to call your own. After that you belong to Harrow.
+
+> Judith's door is standing open. Go and look at her room. -> judith-room
+> Winslow says nobody's gone out. Go and ask him how he's so sure. -> stage-door
+> Follow Lomax to the prompt desk. If you're going on, you want to see the book. -> desk
+
+## judith-room
+[art: judith-mirror | Number One.]
+It smells of roses and hot light bulbs. There are flowers on every surface, and cards stuck all round the mirror, and in the middle of the mirror there's you, with a hoover pipe. You put it down.
+
+Coat, on the hook. Good boots under it. Her bag's on the chair, wide open, purse on top. The phone's on the dressing table, face up, and it lights as you look at it: *Agent (9)*. Whoever's got Judith, or wherever she's gone, she didn't think she'd be long.
+
+You don't touch anything for a bit. You like Judith. She learned your name on the first day. She'd say, "Watch what I do with this bit and then do something better," and you'd laugh, and it was only a while afterwards you saw that she meant it.
+
+The paper is folded open at the crossword. She does one every night, in ink, in the last twenty minutes before the half. She told you why, once. "I'm frightened out of my wits, darling," she said, filling in nine across. "I have been every night for forty years. This way it only gets one half of my brain." She's done all of it but a single clue. She's ringed that, hard. *17 down. Way out for one who waits (4).*
+
+You can't do crosswords. You look at the rest of the table. Sticks of make-up, in a row. Half a mug of peppermint tea, stone cold, with a skin on. And here's some satsuma peel, in one long curl, on top of the powder. Judith's allergic to citrus. She had a sign up. So somebody's sat here, in this chair, and talked to her, and that somebody never gets through a sentence without peeling something.
+
+The corner of a raffle ticket is sticking out from beneath the mug.
+
+It's green, number 212. You turn it over. The capitals are in biro, very square and careful.
+
+*DON'T PLAY THE THIRD ACT. IT ISN'T HERS. SHE DESERVES BETTER. SO DO YOU.*
+
+It isn't quite like the others, is it? You read it again. The one in Lomax's wallet was an order. This is more of a letter. And *hers*. You'd been thinking of a threat; of Mr Ashcombe up there in the bar, with his nice cuffs. But it's an odd kind of threat that worries whether you deserve better.
+
+*It isn't hers.*
+
+You stand there with that in your hand while the relay mutters over your head. The house is open. You can hear the first of them coming in, that shuffle and murmur, like the sea in a bad radio play. "Good evening, ladies and gentlemen of the company," says Lomax. "This is the half. Thirty-five minutes to beginners. The half, please."
+
+Your insides turn right over.
+
+You notice the hook as you go to put out the light. It's by the door, at shoulder height. Every room in the corridor's got one, with a torch hanging from it, for when the electrics go; and they do go. Yours is there. Gideon's is there. You've seen it in here a dozen times.
+
+There's a ring of clean paint on the wall where it used to hang.
+
+She was in full costume, then, at quarter past six, with a torch. You don't take a torch with you to walk out. You take one to look *in* somewhere.
+
+There's a burst of scales through the wall, very rich and round. That's Gideon Pryce, next door, warming up; he'll have been in there the whole time, he'll have heard whatever there was. Down the corridor Bev is shouting your name and something about safety pins. And up one flight there's the production office, where there will be, if you know anything, a bin full of peel.
+
+> Go to Bev. Get dressed; think while she's pinning you. -> wardrobe
+> Take the note up to Leonie. "It isn't hers." Whose, then? -> director
+> Knock on the wall, and then on the door. Ask Gideon what he heard. -> gideon
+
+## stage-door
+[art: stage-door-keeper | Winslow, and Irving.]
+The stage door is a cupboard with a hatch in it. There's a kettle, a gas fire, and a board with all the keys on. There is a budgie, Irving. And there's Winslow, who has sat in there since he was a boy of fifteen, and is seventy-eight now, in the same cardigan by the look of it.
+
+"Nobody's gone out," he says, before you've opened your mouth. "I told her upstairs. I write it down."
+
+He turns the book round to show you. He does write it down. Every one of you, in and out, in square blue capitals, for sixty-three years' worth of books. *FARRAR J. IN 5.02.* There's nothing in the other column.
+
+"You couldn't have been making the tea?" you say.
+
+"I could've been making the tea with my back to that door and my eyes shut," says Winslow, "and I'd still know who went by. It's in the feet." He doesn't say it unkindly. But he's always got a word for you, as a rule. He saves you the biscuit with the jam. Tonight he's looking at the kettle, and at Irving, and the clock, and anywhere but at you.
+
+"Did she say anything to you? Judith?"
+
+"I couldn't tell you."
+
+You've learned about that. Everybody does. If you ask Winslow what time the last bus goes, and he doesn't know, he says, *I don't know*. When he says he couldn't tell you, it's something else.
+
+"Mr Winslow," you say, "I've got to go on."
+
+That gets his eyes round. They're brown, and rather wet. "Have you?" he says. "Tonight? In the *whole* of it?"
+
+"Unless she turns up."
+
+"Oh, dear," says Winslow. He gets up and pours the tea, since that's what his hands know how to do. He gives you the mug with the least chips in it. "You'll be all right in the first two," he says. "They're good, are the first two. They'd play themselves. You just want to listen." He sits down again. He straightens the book on the shelf. "What do you make of it? The new one. The third one." He's trying to sound as if it had only just struck him.
+
+You think of something to say that's true. "It frightens me," you tell him. "It's clever. Every time I get to the end of it I want to wash my hands."
+
+He nods a good many times, slowly.
+
+"She'd have been sorry about that," he says.
+
+"Who would?"
+
+But he's turned to do something to the budgie. Above the cage there's a photograph, in a passe-partout frame, that you've looked at every day for six weeks and never asked about. It's this cupboard. It's the same kettle, you'd swear. There's an old woman sitting in that chair with her sleeves rolled up and a cigarette, laughing at whoever's holding the camera. She has the look of someone who's been told a secret, and it was a good one.
+
+"Was that who had it before you?"
+
+"That's Daisy," says Winslow. "Daisy Sall. Thirty-one years, she did. She taught me the lot. How to do the book, and how to do the boiler. She'd say, it's the best part in the house, Win, is this; you're the only one who gets to open the door." He puts a finger through the bars, and Irving walks up it. "I promised her a thing or two," he says, half to the bird.
+
+The relay clicks. "Good evening, ladies and gentlemen of the company, this is the half," says Lomax's voice. "Thirty-five minutes to beginners. Mr Ashcombe is asking in the dress circle bar for whoever is in charge. If that's anybody, would they please go up."
+
+You drink your tea. You have a funny feeling, as you hand the mug back over the book. It's those capitals. There's nothing remarkable about them. A lot of people that age were taught to print. But they're very square, and very careful, and it's not ten minutes since you saw some.
+
+He sees you looking. He shuts the book. He does it gently, and puts both his hands on the cover.
+
+"You go and get your cardigan on," says Winslow. "It's a good part, is Harrow. It always was. It's just waiting for the right door."
+
+> Do as he says. Bev's shouting for you anyway. -> wardrobe
+> Go up to Leonie. She found the thing; ask her what's wrong with it. -> director
+> Nobody else will be going up to that bar. See what Philip Ashcombe wants. -> chair
+
+## desk
+[art: prompt-desk | Lomax, in her natural habitat.]
+The prompt desk's in the corner, just off the stage, behind the proscenium arch. It glows. There are three little screens, and a hundred switches with bits of tape on them, and the book, which is the whole play in a ring binder, with every cue pencilled in down the margin. Lomax lowers herself into the chair like a pilot.
+
+"Sit," she says.
+
+You sit on an upturned bucket. In front of you is the set. You've swept it every day. It's Harrow's kitchen, all canvas and two-by-one, with a table and a stove and one real tap; and in the middle, upstage, is the door. From the front it looks as solid as your own. From round here you can see the brace and the stage weight that are holding it up.
+
+"Act Three," says Lomax. "You've not had a rehearsal on the set. That's my fault, I'd have had one Wednesday. Watch." She's got two mugs, a stapler and a bulldog clip. "You're the mug. Gideon's the other mug. He comes down here on 'You always were a coward, Harrow,' and you *don't* move, whatever he does, he'll try and get you upstage of him, he can't help it. Then it's the stapler."
+
+"What's the stapler?"
+
+"The stapler's the ceiling light. Don't be under it." She takes you through the lot, tapping it out, eleven pages in four minutes. She doesn't look at the script. When she gets to the last bit she walks the mug up to the bulldog clip, and stops. "Latch," she says. "Three knocks. Open. 'Hello, Ashby. I wondered when you'd come for the rest of it.' Blackout." She sits back. "It's effective," says Lomax. She'd say that about a mousetrap.
+
+"Do you like it?"
+
+"I don't like or not like. I say go." But she's looking at that bulldog clip. "It doesn't half point its finger," she says.
+
+She has put the plastic wallet down by the phone. You turn it round. Four raffle tickets, all in the same square blue capitals. One was on the prompt desk, she says, first thing. One was in Leonie's pigeonhole. One was on the fly floor, forty feet up a ladder, tucked in a rope. "So he's got good knees," says Lomax, "or he's got all night." The last was in the biscuit tin.
+
+"That's not a threat," you say. "You don't put a threat in with the biscuits."
+
+"No," says Lomax. "I thought that."
+
+You hear the knock again. *Knock.* It's quite close, here, and you jump. *Knock.* It's got a lovely sound, very round and woody. *Knock.*
+
+"That's good," you say to Noor. She's at the sound desk, a yard or two off, on her knees, with her head in the back of it. "It really sounds like a door."
+
+She comes out backwards. She has a cable in her teeth. She takes it out.
+
+"That isn't plugged in," says Noor.
+
+Lomax has got a pencil in her hand, and it stops moving.
+
+"Then what was it?" you say.
+
+"Pipes," says Lomax. "It's a very old building." She's looking up the stage, though; past the kitchen, and past the brace and the weight. Behind the set it's just dark. There's a gap of twelve feet or so, for storage, and then the back wall. You've never seen it. No one has. There are flats stacked against it, great tall canvas frames from every show since the war, leaning one on another like a pack of cards. You're not allowed to shift them. It's in the trust deed; the back wall of the Ashcombe is never to be altered, painted, drilled or built on. There's a laminated sign.
+
+"Has it always done that?" says Noor. "The pipes?"
+
+"Good evening, ladies and gentlemen of the company," says Lomax, into the microphone, without a flicker. "This is the half. Thirty-five minutes to beginners." She clicks it off. "First I've heard of it," she says.
+
+Someone coughs, politely. There's a man in the pass doorway. He's in a very good suit, and he has one hand up in apology, as though he'd come in on somebody's bath. "I'm so sorry," says Philip Ashcombe. "I did ask upstairs. I was hoping there might be somebody I could talk to."
+
+"I've a show to put up," says Lomax. She looks at you. It isn't an order. But she's very eloquent, with a pencil. *You're the lead,* it says. *Take him away.*
+
+> Go and get into the cardigan first. He'll keep. -> wardrobe
+> Find Gideon, and walk through it with a real person in place of a mug. -> gideon
+> "Would you like a drink, Mr Ashcombe?" Take him back up to the bar. -> chair
+

@@ -1,0 +1,351 @@
+title: The Last Train to Marrowby
+genre: Ghost story · Railway
+blurb: November 1934, and you've missed the last train home. Just before midnight another one comes in out of the fog, bound for a town no train has reached in thirty-three years. Everyone aboard has something left to finish, and the guard wants your ticket.
+cover: marrowby-cover
+start: platform
+
+## platform
+[art: thornley-platform | Thornley Junction, 14 November 1934.]
+The last train went at nine-forty. The porter tells you so with real regret, as if he had driven it away himself.
+
+"There's the milk at twenty to six," he says. "You could sit in the waiting room. I'd leave you the fire."
+
+You thank him. You have been on your feet since seven, and it's now past eleven, and there is churchyard clay on your shoes. The fog came down at dusk. From where you stand on Platform Two you can see one lamp, one bench, and the first yard or so of the rails.
+
+"Come far?" the porter asks.
+
+"Only from Arle. I was burying my grandfather."
+
+"Ah." He takes his cap off, looks into it, and puts it on again. "Would that be Josiah Lunn?"
+
+You say it would, and watch his face. You have been watching people's faces all day. There were five mourners at the church, counting the vicar, and two of those had come to be sure.
+
+Everybody within twenty miles knows the name. Josiah Lunn had the signal box at Arle Bridge, on the Marrowby line, and on the fourteenth of November, 1901, in the worst gale anyone could remember, he let the last train run out on to the bridge when the middle of the bridge was gone. He told the inquiry he had shown a red light. The inquiry found that no light was shown. It took them four days to say it, and he lived with it for thirty-three years.
+
+He also brought you up. He made porridge every morning, with a pinch of salt. He walked you to school in the rain and stood at the gate until you were in. He told you about the light once, when you were ten and had come home with a split lip from defending him, and he never spoke of it again. Every Sunday after dinner he took his old hand-lamp down from the shelf, and trimmed the wick and filled it and polished the brass, and put it back unlit.
+
+It's in your bag now. You can feel the corner of it against your leg. It is a square, heavy thing, black iron and brass, dented at one side, with a red glass and a green glass that slide across the lens. He put it into your hands on Saturday, the last time he knew you.
+
+"Take it to Marrowby," he said. "See me across, love."
+
+You told him you would. It was not a thing that could be done. No train has run to Marrowby since the bridge went down. They never built it up again; there was no money, and after a while there was hardly any Marrowby. But he was wandering by then, and you'd have promised him anything.
+
+"I was a lad here, that night," says the porter. He is looking down the line, towards the fog. "I shut the doors on it. The eleven fifty-eight." He seems about to say more. Then he feels for his keys. "It's thirty-three years today," he says. "I don't suppose you need telling. I'll do you that fire."
+
+You hear him rattling at the grate for a time, and then you hear him lock the booking hall and go off up the road, whistling under his breath, rather fast.
+
+It gets very quiet. You wind your scarf round again. It's a grey one, his, a good thick wool; you took it from the hook this morning because it was there. You ought to go in to the fire. You go to the end of the platform instead, and stand with your bag between your feet and think about nothing much.
+
+The station clock says two minutes to twelve when you feel it. It comes up through your shoes. Then the rails begin to tick, and then to sing, and a long way down in the fog there's a smear of yellow light.
+
+You think that it must be a goods. But it's slowing down. It comes in along Platform Two with a sigh of steam that wets your face, and it's a passenger train, and it's old: a tall black engine with a brass dome, six coaches the colour of dark plums, gaslight in the windows. The doors go by you, slower and slower. There's a board under the roof of each coach, white letters on black. You read it once as it passes you, and again on the next, and it still says what it said.
+
+MARROWBY.
+
+It stops. Nobody gets down. Nobody calls out the name of the station. There is only the engine breathing, up at the front where you can't see it.
+
+You could reach out and touch the paint. You take your glove off and do it. It's wet and cold, and as real as the bench.
+
+*Take it to Marrowby.*
+
+Opposite you is a third-class carriage, with one passenger in it, a small woman in a black straw hat, knitting under the lamp. Towards the front there's a first-class coach, all blue plush and gilt, where a big man with a fur collar is standing up, looking at his watch. And at the tail of the train the luggage van has its doors open on the dark. You could be in there before anybody saw you.
+
+Somewhere along the platform a whistle blows. It's a soft, patient sort of whistle. It sounds as though it would wait a moment longer, if you asked it.
+
+You pick up your bag.
+
+> Get in with the woman who's knitting. -> third
+> Go forward to the first-class coach, and the man with the watch. -> first
+> Climb into the luggage van. -> van
+
+## third
+[art: sock-knitter | She has got as far as the heel.]
+"Mind the step," says the woman in the straw hat. "It's higher than you think."
+
+It is. You pull the door shut behind you, and the train moves at once, so gently that it seems to be the platform that leaves. The lamp goes by, and the bench. Then there's nothing in the window but the two of you, on brown cushions, with a dark behind.
+
+"That's a cold night to be standing about," she says. "Sit in the corner, there's a pipe under it. Would you like a pear drop?"
+
+She's sixty or so, very neat and small. She holds out the paper bag without letting go of her knitting. You take one. It tastes exactly of pear drops. You don't know what you'd expected.
+
+"Are you going all the way?" you ask her.
+
+"I couldn't tell you, dear. I'm not good with trains. I just get on with this." She lifts it to show you. It's a sock, a man's, thick and grey, on four steel needles. There is another one like it folded on her knee, finished and pressed. "They're for my son. He's in the army. They will send them about with wet feet."
+
+You say it's good work. It is. The stitches are so even that they might have been printed.
+
+"He's hard on a heel," she says. "He always was. You have to go in double." She turns the sock round to look at the place, and you see that she isn't, in fact, knitting. She has the needles in her hands, and they move, and click a little against each other, but there's nothing on them that wasn't there before. The leg is done. The heel is begun, a row or two. Then the wool comes to an end. There are three inches of it hanging down.
+
+"I've run out," she says. "Isn't it silly? I had it all worked out, and I'm short by a heel and a foot. I thought I'd go into town in the morning and match it. And then what with one thing and another." She smooths the three inches between finger and thumb. "I expect they'll have some where I'm going."
+
+"When did you run out?" you say.
+
+She considers this. She has a kind, sensible face, and you see something cross it, as a person will stop on the stairs and not know what they came up for.
+
+"Just now," she says.
+
+The wheels go over a joint in the rail, and another. You've ridden on this line since you were three. You know the sound it makes at Thornley Bank, and the cutting, and the place by the brickworks where you can see the river if the day is clear. You've been listening for them. You haven't heard any of them yet. The fog outside is moving and it has a shine on it, as if there were a moon above.
+
+Over the seat there's a round brass clock. It says two minutes to twelve. It said that when you got in.
+
+"What's your son's name?" you ask.
+
+"Danny. Daniel for church." She has found the place on her knee where the finished sock lies and put her palm on it. "He's a good boy. He's no hand at writing. They've sent him to Lowmoor, to the camp, and then it'll be over the water, I suppose, with the others."
+
+There has been no camp at Lowmoor since you were a child. There's a stone there with names on.
+
+You look at the pear drops, and the straw hat, which has a bunch of cherries on it. Your mother had a hat like that. It's in a photograph.
+
+You find that you aren't frightened. It would be hard to be frightened of her. What you feel is more what you'd feel in church, if you had come in late and everyone was already on their knees.
+
+"I've got my ticket somewhere," says the woman. "He'll be along in a minute, he's very particular. Here we are."
+
+It has been tucked into her glove. It's an ordinary railway ticket, a stiff oblong of green card, but where the stations should be there's only one line of writing, in pencil, in a small round hand.
+
+*Finish Danny's socks.*
+
+She puts it back in her glove without any sign that it's an odd thing to have written on a ticket.
+
+Down the corridor a door slides, and a man's voice, deep and unhurried, says, "Tickets, please. All tickets." You hear somebody answer him, and the snap of the clippers, or something like it. Then the next door.
+
+You haven't got one. The porter had locked up. And in any case you can't think what you'd have asked for.
+
+"Have you lost yours?" says the woman with the socks. "Oh, dear. I'd just tell him. He's quite nice." She lowers her voice. "Though he does write things down."
+
+> Stay where you are, and tell the guard the truth. -> guard
+> Slip out into the corridor before he gets here. -> hide
+
+## first
+[art: chairman-watch | Sir Hector Vane, who is running late.]
+You've never been in a first-class carriage. The seats are blue plush, buttoned, with a lace cloth on every headrest. There's a strip of carpet. The gaslight has a pink glass shade with a pattern of ferns.
+
+"You've cut it fine," says the big man. "Shut that, will you? There's a gale getting up."
+
+There wasn't a breath of wind on the platform. You shut the door. The train draws out so smoothly that the water in his carafe doesn't stir.
+
+He is sixty, perhaps, handsome and heavy. He has a fur collar on his coat and a white flower in his buttonhole, quite fresh, and he hasn't sat down. He's holding a gold watch, and seems to be waiting for it to say something else.
+
+"Eleven minutes," he tells you. "Eleven minutes late, on the night of all nights. They held us at Thornley for a hamper. I said to the fellow, I don't stop for hampers. I've told him that I don't want to stop again for anything short of the Last Trump." He shuts the watch and gives you a delightful smile. "You're the man from the paper? Or the lady; they send all sorts now. No matter. Sit down. You'll want to hear the speech."
+
+You begin to say you're not from any paper. He has already taken some sheets out of his breast pocket.
+
+"There's a dinner," he says. "At the Station Hotel. Two hundred covers. We shall be going in rather late, but they'll hold the soup. 'My Lord Mayor, ladies and gentlemen. When I first proposed to carry a railway to Marrowby, I was told that the river would never allow it.' There's a laugh there. 'I replied that I had not asked the river.'" He waits, looking at you over the page.
+
+You manage some sort of noise.
+
+"Good. 'Tonight, thanks to the shareholders of this company, and I may say to the determination of its chairman, a man may dine in Thornley and sleep in Marrowby, and cross the Arle between the two without spilling his port. It is the finest bridge in the north of England. It is a monument to confidence. In the building of it, no expense...'"
+
+He stops.
+
+"'No expense,'" he says again.
+
+He turns the sheet over, and turns it back. Outside the window the fog goes past with a shine on it. The clock over the door is a gilt one, with cupids. It has said two minutes to twelve ever since you came in, and there's no sound from it at all.
+
+"I had it by heart this afternoon," says the big man. A line has come between his eyes. "It's a perfectly simple sentence."
+
+You know who he is by now. You've seen the engraving; it hung in the booking hall at Arle until someone took it down. Sir Hector Vane, chairman of the Thornley and Marrowby Railway. They found his hat.
+
+There is a cold place between your shoulders. You sit very still on the blue plush, and look at the flower in his coat, and the way the light falls on it. It falls as it would on anything.
+
+"I knew the signalman," you say. It comes out rather high. "At Arle Box."
+
+"Did you?" says Sir Hector. "I'm afraid I don't know the men. One can't."
+
+"His name was Lunn."
+
+It's very slight. If you hadn't been watching faces since the morning you wouldn't have seen it. He goes on smiling; but he feels for the watch, and opens it, and looks at it with great attention, and closes it again. It makes a sound like a small bone.
+
+"There was no light," says Sir Hector Vane.
+
+You haven't said a word about a light.
+
+"It's a well-established fact," he says. "There was an inquiry." He folds up his speech, not very straight. When he puts it away you see that there's something in the pocket already, a letter, in a long blue envelope, much creased. He pushes the speech down on top of it. "I think you must be in the wrong carriage," he tells you, quite kindly. "This is reserved. The guard will find you something. He's a slow man, but he's thorough."
+
+And you do hear the guard. He's at the far end of the corridor, by the sound of it. "Tickets, please," says a deep, tired voice. "All tickets." There's a snap of clippers, and a door slides to.
+
+You have no ticket. The porter had shut up the office. There was only the train, with its door open, and that board.
+
+Sir Hector has turned his back to you. He's standing at the black window with his hands behind him, and his lips are moving. *No expense. No expense.*
+
+> Wait for the guard, and tell him the truth. -> guard
+> Get out into the corridor, and find somewhere to be until he has gone by. -> hide
+
+## van
+[art: luggage-van | Not wanted on the voyage.]
+You throw your bag in and climb after it. The floor is higher than it looked, and you land on your knees among the straw. When you turn round to look for the platform, the platform is leaving. You watch the lamp slide out of sight. Then somebody a long way forward must pull a lever, for the doors roll together by themselves, quite softly, and it's dark.
+
+You stay as you are until your eyes have got used to it. There's one small window in the end wall, with a grille, and fog behind it, and the fog gives a little light.
+
+It's luggage, naturally. There are trunks, stacked to the roof. There are hatboxes and a tin bath and a set of cricket stumps. But the longer you look, the less it seems like the luggage of people who are going anywhere. There's a rocking-horse with no mane yet. Its head is beautifully carved, down to the nostrils, and its legs are still square. A wedding dress is hanging from a hook in a cotton bag with the pins in the hem. There's half a boat.
+
+Each of them has a label tied to it, and you tilt the nearest to the window. It's an ordinary luggage label, with an eyelet. It ought to have an address.
+
+*For Lucy's birthday*, it says.
+
+You look at the horse for a while.
+
+You read some of the others. You know that you shouldn't, any more than you'd read a letter, but you do. *When I've lost a bit of weight.* That's the dress. *To go to Norway in.* That's the boat. On a thick parcel of paper, tied up with tape: *Ch. 12 onward.* There's a birdcage, with its door open: *I meant to say sorry about the bird.* There are dozens. There must be hundreds, going back into the dark under the slope of the roof, each with its string and its scrap of pencil. The writing's all different. You notice there isn't any dust.
+
+The wheels tick over the rails. You have known this line all your life, and by now you ought to have felt the points at Thornley Bank. You haven't.
+
+*It's thirty-three years today,* the porter said.
+
+You sit down on the edge of a trunk. After a moment you put your hand in your bag and take hold of the lamp by its handle, not to do anything with it, only to have something of his to hold.
+
+That's when you see the space.
+
+It's on the shelf that runs along behind the door, between a violin with three strings and somebody's Latin primer. Everything else is packed as tight as bricks. But there's one gap, square, about nine inches each way. You take the lamp out. You hold it near, without setting it down. It would fit to a hair. And there's a label lying there already, face down, on a loop of string that has never been tied to anything.
+
+You don't turn it over. You find you would rather not.
+
+Somebody giggles.
+
+You're on your feet. "Who's there?"
+
+Silence. It's the silence of a person with both hands over their mouth. It is coming from the back, behind the biggest of the trunks; and sticking out past the end of that trunk, in the straw, is a boot. It's a very small one, black, with buttons, done up wrong.
+
+"I can see your foot," you say.
+
+The boot considers. Then it is slowly withdrawn.
+
+"No, you can't," says a whisper.
+
+It's a child, a girl by the sound of it, seven or eight. You take a step that way, and there's a scuffle and a gasp. "*Don't,*" the whisper says. "You'll give me away. I'm winning."
+
+And at the same moment there's a line of light beneath the door at the other end of the van, the one that must lead to the train. Behind it you hear a slow, heavy tread, and a man's deep voice, still some way off. "Tickets, please. All tickets." There's a snap of clippers.
+
+You put the lamp back in the bag. You have no ticket. The booking office was locked; and you'd be hard put to it to explain what you're doing in a luggage van, with your shoes covered in clay, at whatever time it is. Over the door there's a clock in a brass case. It says two minutes to twelve. That was what it said in the station.
+
+"He's all right," the whisper confides, from behind the trunk. "He's only old. But he *does* look in here."
+
+> Go to the door and meet him. Tell him the truth. -> guard
+> Slip through ahead of him into the corridor, and find somewhere better to hide. -> hide
+
+## guard
+[art: ticket-guard | "Tickets, please."]
+He has to stoop to come through the door. He's a big man in his fifties, grey-whiskered, with a peaked cap, and a long dark coat buttoned to the neck. There's a lantern on his arm and a silver watch-chain across him. He looks at you, and then he takes the cap off.
+
+"I'm sorry," you say. "I haven't got a ticket. The office was shut. I saw the board, and I got on."
+
+"Yes," he says. "I saw you do it."
+
+He doesn't seem put out. He looks more like a doctor who has come to the right house.
+
+"I'm Thring," he tells you. "I have the train. If the passenger would step into the corridor for a moment, there's more light."
+
+You go out with him. It's narrow and panelled, and the gas jets burn very small along the wall. He leans his shoulder against the window, the way a man does who has spent his life standing up on trains, and undoes a leather case that hangs from his belt. The tickets are in it, a thick green stack of them. He takes one off the top. He looks at the front and the back, and gives it to you, and after it a stub of pencil.
+
+There's nothing on it. It's a plain piece of card.
+
+"Everyone has one," says Amos Thring. "They come with something on them, as a rule. It's whatever the passenger had left undone. It's in their own hand. When the thing's done, I clip the ticket, and we stop, and they get down. It doesn't matter where we are." He says this as he might have told you about changing for the coast. "Yours is blank because you're living."
+
+The train rocks a little. You put your hand on the rail.
+
+"And the others?" you say.
+
+"I would ask the passenger not to mention it. They know, I think, the most of them. But it isn't a thing people care to have pointed out." He gives you time. He has sad, steady brown eyes. "The living aren't common. There's just the one night in the year they can see us. But it isn't forbidden; I've been through the book. You might write something on that, or you might not, it's all one to me. Only I should like you to be off before the river."
+
+"What happens at the river?"
+
+"I couldn't say what would happen to you," says Thring, with care. "I should like you to be off."
+
+He has begun to close the leather case. Then he sees your bag. You hadn't fastened it properly. The top of the lamp is showing, the brass handle and an edge of the red glass, and the gaslight has got into the red.
+
+He doesn't move at all. The tickets slip in their case, and he doesn't put up a hand to them.
+
+"That's an old one," he says at last.
+
+"It was my grandfather's. He was a signalman."
+
+"Was he?" says Thring. He's not looking at you. He is looking at his boots. "It's been well kept," he says.
+
+You're about to tell him the name. You have the feeling that he's waiting for it, and would give a great deal not to hear. But a door bangs open further up, and a large man in a fur collar comes along the corridor with a gold watch in his hand, filling it from side to side.
+
+"Eleven minutes, Thring!"
+
+"Yes, Sir Hector."
+
+"I said that I wouldn't stop again."
+
+"Candle Halt, Sir Hector. We always stop at Candle Halt."
+
+"Then don't dawdle at it," says Sir Hector Vane. He sweeps a smile over you, as though he were passing a photographer, and goes back the way he came. You've seen that face before, engraved, in a black frame. He was chairman of this line, and he went down with it.
+
+Neither you nor the guard says anything until the door has shut.
+
+"There's a stop coming, if the passenger would care for some air," says Thring. He has his cap on again, straight. "There's a dining car, forward. It's quiet, there's only Mr Quint. And if anything is wanted I'm in my van, at the back. There's a stove." He hesitates. "I'd be glad of the company, to tell you the truth. It's a long run."
+
+He goes off along the corridor with his lantern. "Tickets, please," you hear him say, to somebody else, in the next coach. The train is slowing down.
+
+You turn the ticket over. You've got a pencil, and you can't think of a word.
+
+> Go to the door, and see what sort of place Candle Halt is. -> candle
+> Try the dining car. You've had nothing since the funeral tea. -> cards
+> Follow the guard back to his van. He knew that lamp. -> brakevan
+
+## hide
+[art: ticket-guard | There was something, sir.]
+There's a narrow door across the corridor marked with an enamel plate. You pull it open and squeeze in and draw it shut, and find yourself among sheets. It's the linen cupboard. It smells of starch and hot pipes. There's a slot in the door, at the height of your eyes, to let the air through.
+
+You stand with your bag held against your chest and try to breathe quietly.
+
+The slow footsteps come nearer. You see a lantern first, and then a big man in a long dark coat, with grey whiskers and a peaked cap. He's about to pass you. Then a voice says, "Thring!" and he stops, right outside, so that you could count the buttons on his sleeve.
+
+"Yes, Sir Hector."
+
+"Eleven minutes, Thring."
+
+The other man has come up from the front of the train. He's large and handsome. He has a fur collar and a gold watch open in his hand. You have seen that face, in an engraving, in a black frame; it used to hang in the booking hall at Arle. Sir Hector Vane, chairman of the Thornley and Marrowby Railway. He was on the train that night. They found his hat.
+
+The sheets are very white, in the dark. You hold on to the edge of a shelf.
+
+"I've told the driver that we'll have full steam after the bend," Sir Hector says. "I won't be late for my own dinner. I don't want any of your fidgeting with that brake."
+
+"No, Sir Hector." The guard shifts his lantern to his other hand. "Only I was thinking, sir. About that night."
+
+"What night?"
+
+"I was leaning out, sir. On the bend. And there was something, sir. Down by the box. I've thought, since, that I ought to have..."
+
+"There was no light," says Sir Hector.
+
+It's quite pleasant, the way he says it. He might be correcting a child's sum.
+
+"I didn't say a light, sir," says the guard.
+
+For a moment there's no sound but the wheels.
+
+"The inquiry went into it," says Sir Hector Vane. "They were very thorough. The man was asleep, or he was drunk. It has all been settled for years. I can't have you brooding, Thring, it's bad for the passengers." You hear the watch snap shut. "Eleven minutes," he says; and his tread goes away up the corridor, and a door bangs.
+
+The guard stays where he is. He's looking at his boots. You can see the side of his face, and you wish you couldn't.
+
+Then he sighs, and reaches out and opens the cupboard.
+
+"I think there's more room out here," he says.
+
+You step down into the corridor with a pillowcase over your arm. He takes it from you and folds it. He doesn't ask what you were doing.
+
+"I haven't got a ticket," you say.
+
+"No. I saw you get on." He undoes a leather case at his belt, takes a green card off the top of the stack inside, and gives it to you with a stub of pencil. There is nothing on the card, on either side. "Everyone has one. They come with something on them, as a rule, in the passenger's own hand. It's whatever it was that they'd left undone. When it's done, I clip the ticket, and we stop, wherever we are, and they get down." He looks at you, gravely, to see how you are taking it. "Yours is blank because you're living. It isn't forbidden. There's just the one night in the year that you'd be able to see us. You can write on it, or not. But I'd ask you not to say anything about it to the others, it isn't thought polite. And I should like you to be off before the river."
+
+"Why? What happens?"
+
+"I don't know what would happen, to you," says the guard. "That's why."
+
+Your bag has come open. He sees the lamp then, the brass handle and the edge of the red glass, and all at once he seems to have run out of things to say. The gaslight makes a red spot on the back of his hand. He looks at that.
+
+"Did you hear what was being said just now?" he asks you.
+
+You open your mouth. But he's already shaking his head. "I shouldn't ask," he says. "It's all one. It was settled years ago." He puts his cap straight. "Amos Thring. I'm in my van, at the back, if I'm wanted. There's a stove."
+
+The train has started to slow. Along the corridor behind him there's a light coming up in the fog, a small one, on a post.
+
+"Candle Halt," says Thring. "We don't stop long."
+
+He goes away from you down the swaying corridor. He is a big man, and he walks as though he were carrying something heavy, and had been told not to put it down.
+
+> Get to a door. After that cupboard, you want some air. -> candle
+> Go after Sir Hector, and ask him about the light. -> speech
+> Follow the guard. He'd been about to tell somebody. -> brakevan
+

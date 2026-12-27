@@ -1,0 +1,423 @@
+{
+  "title": "A Small Matter of Dragons",
+  "genre": "Comic fantasy · Insurance",
+  "blurb": "Fire isn't covered. Dragons are. A Countess says one has burned down her tower, there hasn't been a dragon in two hundred years, and the Prudent Mutual has sent its most junior assessor to tick a single box: Yes or No.",
+  "cover": "dragons-cover",
+  "start": "castle",
+  "passages": [
+    {
+      "id": "castle",
+      "summary": "Tuesday afternoon, rain. You and Dobbin, the Mutual's horse, arrive at Castle Thrupple. Quill Street, how you came to be sent, Clauses 12 and 13, the missing Schedule 4, Form 9 with its one box, noon on Thursday. The Dowager Countess in gardening gloves, Mr Crake the butler, a girl with no eyebrows, a picture in the hall turned to the wall. The burned east tower with five neat parallel scratches down it. Choices: the tower, before the light goes; tea with the Countess, and her statement; follow the butler, who's carrying a tray in the wrong direction.",
+      "words": 1100,
+      "art": "castle-arrival",
+      "to": [
+        "tower",
+        "tea",
+        "crake"
+      ]
+    },
+    {
+      "id": "tower",
+      "summary": "The tower. You measure. The scorching's worst on the inside. The claw marks are five, parallel, four inches apart, on the outside, and stop at the height a person can reach. A smell of lamp oil. A singed blueprint of a wing. Choices: the gardener's shed; the footsteps on the roof; go in to dinner, with your notes.",
+      "words": 850,
+      "art": "burned-tower",
+      "to": [
+        "rake",
+        "pip",
+        "dinner"
+      ]
+    },
+    {
+      "id": "tea",
+      "summary": "The Countess's statement: a splendid, terrible lie, with gestures. The dragon was green; it was blue; it was 'about so big'. She's a bad liar and she keeps watching your face, as though she hopes you'll catch her. The ceiling drips into a tureen. She asks what the Mutual does for people who are ill. Choices: ask to see the garden; ask in the village; stay to dinner.",
+      "words": 850,
+      "art": "countess-tea",
+      "to": [
+        "rake",
+        "villagers",
+        "dinner"
+      ]
+    },
+    {
+      "id": "crake",
+      "summary": "The kitchen passage. Mr Crake, with a tray: a bucket-sized teapot, forty scones, a shawl. He says it's for Cook. There's no cook. The silver's all there apart from every single teaspoon. He's courteous and immovable. You find damp, everywhere, and one very large, dry, clean scale, like a roof slate. Choices: the library, for the original policy; the village; dinner, and watch who doesn't eat.",
+      "words": 850,
+      "art": "butler-tray",
+      "to": [
+        "library",
+        "villagers",
+        "dinner"
+      ]
+    },
+    {
+      "id": "rake",
+      "summary": "The potting shed: a five-toothed rake, four inches apart, with mortar in its teeth, hung up clean. A ladder. So that's that; it's fraud. You ought to be pleased. A child's height is marked on the doorpost, Philippa, year by year, and above it, in chalk, a mark eleven feet up, labelled O. Choices: take the rake to the Countess; look up the policy before you say a word.",
+      "words": 800,
+      "art": "garden-rake",
+      "to": [
+        "terrace",
+        "library"
+      ]
+    },
+    {
+      "id": "pip",
+      "summary": "The girl with no eyebrows, on the leads, with a pair of canvas wings. Lady Philippa, fourteen, Pip. She's bursting with something. She asks if it's a crime to let someone take the blame if they've said they don't mind. Choices: ask her straight; ask about the wings instead.",
+      "words": 800,
+      "art": "roof-pip",
+      "to": [
+        "confession",
+        "flight"
+      ]
+    },
+    {
+      "id": "villagers",
+      "summary": "The Slain Worm at Nether Thrupple. Everyone's seen the dragon; you take eleven statements and they've eleven different numbers of legs. There's a price list. An old man with a scar shows you a scar. But the baker says quietly that somebody at the castle gets through forty scones a day, and has since her grandmother's time. A coach has stopped outside; a large man in armour is being helped down, and offers you a lift back up the hill. Choices: go back with him; go back and look up the policy.",
+      "words": 800,
+      "art": "village-inn",
+      "to": [
+        "bors",
+        "library"
+      ]
+    },
+    {
+      "id": "dinner",
+      "summary": "Dinner at a forty-foot table: turnip four ways. The Countess is brilliant company. Pip says nothing, loudly. A cough comes up through the floor; everybody starts talking at once; the soup ripples. A hammering at the gate: a visitor in armour. Choices: excuse yourself to the library; follow the cough; see who's at the gate.",
+      "words": 800,
+      "art": "castle-dinner",
+      "to": [
+        "library",
+        "cellar",
+        "bors"
+      ]
+    },
+    {
+      "id": "terrace",
+      "summary": "You lay the rake on the Countess's writing desk. She's silent, then relieved. Of course it was the rake. She'd rather hoped you'd be the kind who looked. She's had two assessors in thirty years who didn't. She says there's something she needs to show somebody, and she's never known whom. She holds out a lantern. Choices: go down with her; you've what you came for: write No, and go home.",
+      "words": 750,
+      "art": "garden-rake",
+      "to": [
+        "cellar",
+        "ending-no"
+      ]
+    },
+    {
+      "id": "confession",
+      "summary": "Pip: it was her. Lamp oil, a flying machine, whoosh. They've said it was a dragon and she can't bear it, because it isn't fair on dragons. On one in particular. She claps her hand over her mouth. Choices: 'Which one?'; tick Yes, for everybody's sake, and say nothing; tell her that the Mutual could use somebody who can't tell lies.",
+      "words": 750,
+      "art": "roof-pip",
+      "to": [
+        "cellar",
+        "ending-yes",
+        "ending-apprentice"
+      ]
+    },
+    {
+      "id": "library",
+      "summary": "Late; the house has gone to bed. The library, by candle, until three in the morning: the oldest policy you've ever seen. Not the Countess's: a counterpart. Policy Number One of the Prudent Mutual, on the life and goods of O. Prudence, of the lower cellar, Castle Thrupple; three hundred years of premiums, all paid. The premium for this month was paid on Friday. Choices: go down to the lower cellar; there's a carriage lamp in the drive: see who's come so late; read on, there's a footnote.",
+      "words": 750,
+      "art": "castle-library",
+      "to": [
+        "cellar",
+        "stamp",
+        "footnote"
+      ]
+    },
+    {
+      "id": "footnote",
+      "summary": "The footnote to Clause 13 refers you to Schedule 4, which refers you to a note in the hand of O.P., who has views on commas. The notes answer one another across three hundred years. The latest is dated last Friday and the ink's still blue. There's a warm patch on the floor, in the shape of the hearthrug. Choices: go down to whoever's been writing these; just the next note.",
+      "words": 750,
+      "art": "castle-library",
+      "to": [
+        "cellar",
+        "ending-fineprint"
+      ]
+    },
+    {
+      "id": "bors",
+      "summary": "In the castle hall, night, just the two of you. Sir Bors Halloway, Dragon-Slayer by Appointment, sixty, armour let out at the sides, bad back. He heard there'd been a claim. The Crown still pays for a head. He's never met one. He'd very much hoped to retire without. He asks you if you've seen anything. A cough comes up through the floor and the suits of armour rattle. Choices: go down with him and get it over with; tell him to sit down, and get there first; point out that he could sign a certificate that there are no dragons, which only he is qualified to do.",
+      "words": 750,
+      "art": "slayer-arrives",
+      "to": [
+        "hunt",
+        "cellar",
+        "ending-certificate"
+      ]
+    },
+    {
+      "id": "flight",
+      "summary": "The wings are good. You're good at measuring. You find the sum she's got wrong. You work all night. Dawn on the roof, Wednesday, wind from the west. From up here you can see that one chimney's warm and dry, and has no fireplace under it on any floor. Choices: follow the warm chimney down; test the machine.",
+      "words": 750,
+      "art": "wings",
+      "to": [
+        "cellar",
+        "ending-flight"
+      ]
+    },
+    {
+      "id": "cellar",
+      "summary": "Down: wine cellar, coal cellar, a door with a brass plate, polished flat. You knock. 'Come in,' says someone, 'and do wipe your feet.' A cavern; gold, a great deal, and on it, in a shawl and half-moon spectacles, a dragon. She looks at your satchel. 'Oh, good,' she says. 'You're from the office.' You are always alone: whoever sent or brought you has stayed at the top of the stairs. Choices: sit down; run.",
+      "words": 850,
+      "art": "dragon-cellar",
+      "to": [
+        "ottoline",
+        "ending-run"
+      ]
+    },
+    {
+      "id": "ottoline",
+      "summary": "Miss Ottoline Prudence. Six hundred and four. Tea in a bucket. She knows Form 9; she designed it. No, it wasn't her; she hasn't flamed since the spring, not with this chest. She'd have said so to anyone who'd come and asked. She counts her teaspoons. She asks after the Society as if it were a nephew. Crake is there with the tray. Choices: ask about the cough; go up, think, and look at things by daylight; stay for another cup, there's no hurry.",
+      "words": 850,
+      "art": "dragon-tea",
+      "to": [
+        "cough",
+        "wednesday",
+        "ending-tea"
+      ]
+    },
+    {
+      "id": "stamp",
+      "summary": "Miss Verity Stamp, the best assessor there's ever been, in the hall with an umbrella at half past three in the morning. The Chairman has sent her with a sealed envelope, to be opened if you should find anything. She'd like to know why a man would want to be told that. She taught herself the job from the same handbook you did. She won't open it except before witnesses. Choices: show her Policy Number One; she'll keep the stairs while you go down; ask her to take the case over, and learn how it's done.",
+      "words": 800,
+      "art": "stamp-umbrella",
+      "to": [
+        "cellar",
+        "ending-stamp"
+      ]
+    },
+    {
+      "id": "hunt",
+      "summary": "Sir Bors goes first, since it's traditional. She's polishing a spoon. They look at each other. 'Good Lord,' says Bors. 'You're old.' 'So are you,' says Miss Prudence. He's brought the sword; he can't lift it above the shoulder. She has heard about the bounty. Choices: suggest a chair and a chessboard; go through with it, on paper, with a very large turnip; leave the two of them glaring at each other over a teapot, and go up for some air and a think.",
+      "words": 750,
+      "art": "slayer-dragon",
+      "to": [
+        "ending-bors",
+        "ending-head",
+        "wednesday"
+      ]
+    },
+    {
+      "id": "cough",
+      "summary": "It's the damp. It's been getting into the cellar since the roof went, and it's getting into her. A dragon who can't keep dry can't keep warm; a dragon who can't keep warm... She says it's nothing. Crake looks at the wall. No doctor could be sent for: there's the bounty. Choices: go up and find out exactly where it's getting in; find her somewhere dry; send for a doctor anyway.",
+      "words": 800,
+      "art": "dragon-cellar",
+      "to": [
+        "wednesday",
+        "ending-dry",
+        "ending-doctor"
+      ]
+    },
+    {
+      "id": "wednesday",
+      "summary": "Wednesday, daylight, above ground, rain. The first look at everything with your eyes open. On the roof with Pip: she did the tower, with lamp oil and a flying machine (say it afresh for those who haven't heard). You follow the water down, floor by floor, bucket by bucket, with your tape measure: it all goes to one place, and that's why Miss Prudence has a cough. The bounty notice, still nailed to the gatepost. The roof would cost forty thousand crowns. So that's where the figure came from. True after: you know who burned the tower, that she's ill, and that the bounty still stands. Choices: take her something to read, as she asked, the Society's accounts; ask her what you've been wondering since you met her.",
+      "words": 850,
+      "art": "wet-roof",
+      "to": [
+        "ledger",
+        "policy-one"
+      ]
+    },
+    {
+      "id": "ledger",
+      "summary": "You read her the Society's published accounts, which you carry. She stops you at page four. 'Again.' Wednesday evening. The premiums have gone up ninefold; the reserve's the same to the crown. 'I'd know,' she says. Choices: ask her how she'd know; get out your tape measure and count.",
+      "words": 750,
+      "art": "ledgers",
+      "to": [
+        "policy-one",
+        "audit"
+      ]
+    },
+    {
+      "id": "policy-one",
+      "summary": "Wednesday night. How do you know Form 9 by heart? She designed it. How the Mutual began: three hundred years ago she was robbed twice in one spring. She proposed to the neighbours that they stop guarding their own and put it all in one place, under someone who slept lightly, and pay each other's losses out of it. Every policy in the kingdom's backed by what she's lying on. The chairmen used to visit. The last one to come was forty years ago. Schedule 4 was a portrait. She hasn't been asked for the figures in forty years. Choices: count it; go up to bed, it's late, and there'll be breakfast.",
+      "words": 800,
+      "art": "founders",
+      "to": [
+        "audit",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "audit",
+      "summary": "All Wednesday night you count it, with a tape measure and the handbook. (She founded the Society: state it for those who came by the ledger.) It's all there, to the crown. It'd cover one policy in nine. The Chairman's been selling umbrellas he hasn't got. It's Thursday morning. Coach wheels overhead. Choices: go up and meet him with the figures; publish them; ask Miss Prudence what she'd do.",
+      "words": 800,
+      "art": "counting-gold",
+      "to": [
+        "glass",
+        "ending-run-on",
+        "ending-reserve"
+      ]
+    },
+    {
+      "id": "breakfast",
+      "summary": "Thursday, breakfast. Everyone in the castle at one table, all knowing something. Miss Stamp, with an umbrella (introduce her for those who haven't met her), and a sealed envelope from the Chairman that says: whatever's found, it isn't to be. Sir Bors having an egg. The Chairman's expected. It's ten o'clock. You've your pen in your hand to fill in Form 9 and get it over with, when Miss Stamp mentions that it only counts if it's signed at noon before witnesses. Choices: go out to the gate to meet him; stay here with the others, and wait for noon.",
+      "words": 750,
+      "art": "castle-dinner",
+      "to": [
+        "glass",
+        "noon"
+      ]
+    },
+    {
+      "id": "glass",
+      "summary": "Sir Mortimer Glass, silver, charming, stepping round the puddles. He knows precisely what's in the cellar. He's proud of you. He'd like the form to say No. He tells you himself, smiling: nine policies for every crown in the reserve. The bounty would solve his difficulty: no dragon, no count, no reserve that anyone could check. He offers you a partnership, and a pen. Choices: go in to the great hall with him, where they're all waiting, for noon; take the pen; there's a chimney just above his coach, and it has begun to smoke.",
+      "words": 850,
+      "art": "chairman-coach",
+      "to": [
+        "noon",
+        "ending-chairman",
+        "ending-coach"
+      ]
+    },
+    {
+      "id": "noon",
+      "summary": "Noon, the great hall. Everyone's there: the Countess, Pip, Crake, Sir Bors, Miss Stamp with her envelope open, Sir Mortimer. (Introduce Bors, Stamp and Glass in a phrase each.) Form 9, one box. Was it a dragon? Yes: the Mutual pays, the Countess is saved by a lie, and the Crown's hunters come. No: the truth; the claim fails, the roof goes, and the damp gets in. Everyone you've met is looking at you, and there's a cough beneath the floor. Choices: leave the box alone and use the Remarks; tick No, because it wasn't; ask what the word Dragon means, and send for Schedule 4.",
+      "words": 800,
+      "art": "form-nine",
+      "to": [
+        "ending-remarks",
+        "ending-noon-no",
+        "ending-schedule"
+      ]
+    },
+    {
+      "id": "ending-no",
+      "summary": "You tick No. It's correct. You're commended. A teaspoon comes to you by post, with a slip: 'With compliments, for your trouble.' One comes every year. You wonder about it a little more each time. One winter it doesn't come, and you get out the file, and Dobbin, and ninety miles is a long way.",
+      "words": 420,
+      "art": "garden-rake",
+      "end": "No"
+    },
+    {
+      "id": "ending-yes",
+      "summary": "You tick Yes. Forty thousand crowns. The roof's mended. And since there's been a dragon, officially, there are hunters on every hill by the spring, and pamphlets, and a dragon tax. Pip writes to you every week. You start having to forge scales.",
+      "words": 420,
+      "art": "form-nine",
+      "end": "Yes"
+    },
+    {
+      "id": "ending-apprentice",
+      "summary": "You take Pip on. She can't tell a lie, or see a fire without asking what started it. The claim's withdrawn, in her own handwriting, with diagrams. Within five years the pair of you are the terror of Quill Street.",
+      "words": 430,
+      "art": "wings",
+      "end": "Junior Junior Assessor"
+    },
+    {
+      "id": "ending-fineprint",
+      "summary": "You read the footnote. It has a footnote. You're found on Friday, very happy, on volume nineteen. You've missed noon, so the claim's suspended until the assessor has finished reading, under Note 4. You never do. You're the librarian. Something coughs beneath you, and one day answers a question you'd thought you'd asked yourself.",
+      "words": 420,
+      "art": "castle-library",
+      "end": "See Note 4"
+    },
+    {
+      "id": "ending-certificate",
+      "summary": "Sir Bors signs: he, the only man qualified to say so, certifies that there are no dragons. It abolishes the bounty, the Slayer, and his own pension, and he cries with relief. It also means the tower can't have been one. You tick No. Then the floor coughs, and he says, very loudly, 'Boiler.' He comes to tea on Sundays with a certificate in his pocket.",
+      "words": 430,
+      "art": "slayer-arrives",
+      "end": "Certified Extinct"
+    },
+    {
+      "id": "ending-flight",
+      "summary": "It flies. You weren't planning to be aboard. You come down on Quill Street, through the skylight of the Claims Department, with Pip. Nobody can find a clause that excludes it. The first air accident policy is number 90,001 and it's yours.",
+      "words": 430,
+      "art": "wings",
+      "end": "Howsoever Caused"
+    },
+    {
+      "id": "ending-run",
+      "summary": "You run. It's in the handbook: page one. You tick Yes, with feeling. You tell the whole coach. By the weekend there are forty slayers in the drive, and the cellar's empty; she's gone, in the night, with a shawl and a carpet bag, and you see her once, from the back of a carrier's cart, in a field, in the rain, looking for somewhere to put down the bag.",
+      "words": 400,
+      "art": "dragon-cellar",
+      "end": "Terms of Employment"
+    },
+    {
+      "id": "ending-tea",
+      "summary": "You stay for another cup. She's such good company. It's Friday. It's autumn. You read to her in the afternoons. Quill Street stops your wages, and then, three years on, promotes you by mistake. Of all the endings it's the least use to anybody and you've never been so happy.",
+      "words": 420,
+      "art": "dragon-tea",
+      "end": "Another Cup"
+    },
+    {
+      "id": "ending-stamp",
+      "summary": "You hold her umbrella and take notes. It takes Miss Stamp four hours. She asks eleven questions, one of them of a horse. She finds everything, does the right thing about it, and signs it with your name. 'You'd have got there,' she says. 'Now you'll get there quicker.'",
+      "words": 430,
+      "art": "stamp-umbrella",
+      "end": "How It's Done"
+    },
+    {
+      "id": "ending-bors",
+      "summary": "Chess. He's dreadful and she cheats. He moves into the wine cellar for his back, which likes the warm. The slaying's entered in the royal books as 'ongoing'. It's still ongoing. The Crown pays him an allowance for it, which does the roof.",
+      "words": 430,
+      "art": "slayer-dragon",
+      "end": "Retired by Mutual Consent"
+    },
+    {
+      "id": "ending-head",
+      "summary": "Thrupple's prize turnip, a coat of green distemper, two teapot lids. It goes to the capital in a crate. It's examined by an expert. The expert is hungry. There's a letter: the Crown thanks Sir Bors, confirms that dragons are extinct, and asks for the recipe.",
+      "words": 420,
+      "art": "slayer-dragon",
+      "end": "A Very Large Turnip"
+    },
+    {
+      "id": "ending-dry",
+      "summary": "Where's dry? The driest building in the kingdom is full of paper: the vaults under Quill Street. You move her by night, under tarpaulin, as 'archives', and the gold after her, as 'archives, heavy'. Her cough goes in a week. She's under her own boardroom, and she can hear every word the Chairman says about the reserve. On the Monday she coughs, on purpose, during his speech.",
+      "words": 440,
+      "art": "quill-street",
+      "end": "Somewhere Dry"
+    },
+    {
+      "id": "ending-doctor",
+      "summary": "The only one who'll come is the horse doctor, who's seen everything. 'Say ah.' Singed hat. It's damp and loneliness; he prescribes a stove, a visitor and brandy, by the barrel. He puts it on his bill as 'one large mare'. The whole village has always known. They take it in turns to visit; it's Wednesdays for you.",
+      "words": 430,
+      "art": "doctor-horse",
+      "end": "House Call"
+    },
+    {
+      "id": "ending-run-on",
+      "summary": "You publish. By Friday the queue goes round Quill Street twice. The Mutual falls on Saturday. Nobody gets their umbrella. Then an old lady arrives on a hay cart, in a shawl, very large, and says she believes there's been some anxiety. She pays out in person until it's gone, and starts again on Monday, with a jam jar.",
+      "words": 430,
+      "art": "quill-street",
+      "end": "A Run on the Mutual"
+    },
+    {
+      "id": "ending-reserve",
+      "summary": "She'd do what she did the first time. She writes to everybody. The policyholders come to Thrupple, nine thousand of them, with sandwiches, and see for themselves. They vote. They'd sooner have a dragon than a chairman. You're made Secretary. She does the minutes. The roof's done by subscription.",
+      "words": 450,
+      "art": "founders",
+      "end": "Someone Who Sleeps Lightly"
+    },
+    {
+      "id": "ending-chairman",
+      "summary": "You take the pen. It's a beautiful pen. You tick No. You've an office with a carpet. You hear that the castle's sold and the cellar's been filled in. Every year you sign the reserve as correct, and you know what's on it: nothing's on it. You've begun to cough.",
+      "words": 420,
+      "art": "chairman-coach",
+      "end": "A Pen"
+    },
+    {
+      "id": "ending-coach",
+      "summary": "You need a second Form 9, for a coach, and you have one. Clause 13 pays if he'll sign that there's a dragon. Pepper goes down the chimney. She's only got the one sneeze in her. It comes up the warm chimney and it lands on the coach. The Chairman's hat, the horses' dignity, a trunk full of secret ledgers fluttering all over the lawn for everyone to read. He's insured. All he has to do is sign. He signs.",
+      "words": 430,
+      "art": "chairman-coach",
+      "end": "Act of Dragon"
+    },
+    {
+      "id": "ending-remarks",
+      "summary": "You leave the box empty and write under Remarks, and then on the back, and then on the tablecloth: everything, in order. Miss Stamp countersigns. It's the longest Form 9 there's ever been and it's read aloud in court for three days. It has a judge in tears at the part about the teaspoons, and he strikes down the bounty. The fullest ending.",
+      "words": 470,
+      "art": "form-nine",
+      "end": "Remarks"
+    },
+    {
+      "id": "ending-noon-no",
+      "summary": "You tick No. It wasn't. You say so to all of them, and you say you're sorry. The Countess says, 'Thank heavens, somebody honest.' There's no money and the castle has to go. They take the gardener's house on the hill, five of them, with a dry cellar cut in chalk. It's the right size, for once. The Countess throws away the rake. It costs them a castle and nobody would have it back.",
+      "words": 440,
+      "art": "castle-dinner",
+      "end": "Because It Wasn't"
+    },
+    {
+      "id": "ending-schedule",
+      "summary": "What does Dragon mean? The policy says see Schedule 4. It has been hanging over the great hall fireplace the whole time, turned to the wall for the damp: a portrait, a signature, a definition. 'Dragon: the founder member, and all who live under her roof.' Pip lives under her roof. So it was a dragon. It's Yes, and it's true, and the Mutual pays for the roof out of what she's lying on, with interest.",
+      "words": 470,
+      "art": "schedule-four",
+      "end": "Schedule 4"
+    }
+  ]
+}

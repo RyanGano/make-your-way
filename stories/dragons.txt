@@ -1,0 +1,210 @@
+title: A Small Matter of Dragons
+genre: Comic fantasy · Insurance
+blurb: Fire isn't covered. Dragons are. A Countess says one has burned down her tower, there hasn't been a dragon in two hundred years, and the Prudent Mutual has sent its most junior assessor to tick a single box: Yes or No.
+cover: dragons-cover
+start: castle
+
+## castle
+[art: castle-arrival | Castle Thrupple, Tuesday, about four o'clock.]
+The horse is insured for more than you are. This was pointed out to you when you signed for him.
+
+His name is Dobbin, he is the property of the Prudent Mutual Assurance Society of Quill Street, and he has brought you ninety miles in three days without once being asked for his opinion. He gives it now. He stops at the foot of the drive, looks up through the rain at Castle Thrupple, and sighs.
+
+You consult the file. It is a thin file.
+
+*Claimant: Augusta, Dowager Countess of Thrupple. Property: one (1) tower, east. Cause of loss: Dragon. Sum claimed: 40,000 crowns.*
+
+Somebody in Claims has underlined *Dragon*. Somebody else has put a small exclamation mark beside it, and a third person has initialled the exclamation mark, because at the Prudent Mutual nothing goes in a file without initials.
+
+You have been a junior assessor for eleven weeks. You have assessed a chimney, a quantity of spoiled jam, and a man who said that he had been struck by a cow. You did these from your desk. You had expected to go on doing them from your desk for about nine years. But on Friday you were sent for, up four flights, to a room with a carpet; and there was the Chairman himself, Sir Mortimer Glass, all silver hair and beautiful teeth, holding out this file as if it were a plate of cakes.
+
+"I asked them for our most junior man," said Sir Mortimer. "Or woman. I'm told that's you. Splendid. It's a small matter. There hasn't been a dragon in the kingdom for two hundred years, so I don't suppose it will take you long." He smiled. "Don't feel you need to look too *hard*."
+
+You thought about that, on and off, for ninety miles.
+
+The trouble is in the policy. You have a copy in your satchel, and you've read it at every inn. It was drawn up in the reign of Queen Maud the Unready, and most of it's about moats. But on the ninth page there are two clauses, one after the other, in the same neat hand.
+
+*12. Loss by Fire is excluded, howsoever caused.*
+
+*13. Notwithstanding Clause 12, loss by Dragon is covered in full; the word "Dragon" to have the meaning given in Schedule 4.*
+
+So if the Countess's tower was burned down by a candle, or lightning, or an anarchist, she gets nothing. If it was burned down by a dragon she gets forty thousand crowns. It all comes down to the one question; and the Society, which is thorough, has a form for it.
+
+You take that out, too. It's Form 9. It has a space for the date. It has a space for your name. In the middle is a single printed line, *Was it a dragon?*, with a small box for Yes, and a small box for No. Beneath that is a dotted line about as long as your finger. It says *Remarks*.
+
+It has to be signed at noon on Thursday. After that the claim is suspended until the assessor has finished reading. There are claims in Records that have been suspended since Queen Maud.
+
+As for Schedule 4, there isn't one. You asked in Records. They were quite sharp about it. There's a Schedule 3, *Moats*, and a Schedule 5, *Bees*, and between the two there's only a little brown stain where some glue used to be.
+
+"Well," you tell Dobbin. "It isn't going to assess itself."
+
+Castle Thrupple must once have been a very fine castle. It has the outline of one. Close to, it's mainly buckets. There are buckets along the battlements, and buckets on the steps, each with its own note, so that as you come up to the door in the rain the whole front of the building seems to be playing a slow and rather sad tune. One tower is propped up with a tree. And round at the side, against the grey sky, there's another that doesn't have a top. It's black, and it goes up like a broken tooth. You can smell it from here.
+
+On the good side of it, facing the drive, where no one could possibly miss them, are five long scratches in the stone. They are perfectly straight. They're perfectly parallel. They look like the ruled lines on a sheet of music.
+
+You get out your notebook. *Claw marks (?),* you write.
+
+"You're the man from the Mutual!" cries a voice. "Or the woman! I can't see a thing in this! Come in, come *in*, before you're counted as a bucket!"
+
+She's on the top step, under an umbrella with three ribs. She is eighty at the least, and as straight as a poker; she has on a ballgown, a pair of gardening gloves, and a tiara with a leaf in it. Behind her stands a butler, long and grey and perfectly still, holding a lantern. And behind *him*, half inside a suit of armour, there's a girl of about fourteen. She's staring at your satchel as if it might go off.
+
+She hasn't got any eyebrows.
+
+"It was *enormous*," says the Dowager Countess of Thrupple. "It came from the *west*. Do you want to sit down for this? I've got it all by heart."
+
+The hall behind her is vast, and dim, and hung with pictures of Thrupples. There's one over the fireplace that's bigger than all the others. It has been turned with its face to the wall.
+
+You look at the clock. It's ten past four on Tuesday. That gives you, less sleep, about a day and a half.
+
+The rule's on page one of the handbook. *Look first, then listen, then look again.* It doesn't say what to do if the butler, while everyone's attention is on the Countess, puts down his lantern, picks up a very large covered tray from behind the door, and walks away with it, without a sound, in the opposite direction from the dining room.
+
+> Look first. Ask to be shown the tower, while there's still some light. -> tower
+> Listen first. Sit down with the Countess, and take her statement. -> tea
+> Nobody needs that many scones. Follow the butler. -> crake
+
+## tower
+[art: burned-tower | One (1) tower, east.]
+You have an official tape measure. It is six feet long, and brass-bound, and you signed for it.
+
+The east tower has no floors left. You stand at the bottom and look straight up, and the rain comes straight down. You go round it with a lantern, slowly, once clockwise and once the other way, as laid down. You're aware of a sort of professional tingle. You never got that with the jam.
+
+*Item: the walls are burned worst on the inside.* You scrape a bit with your penknife. Outside it's only smoke, it comes off on your thumb. Inside, the stone's gone pink, and cracked like a pie. Now, a dragon, one would have thought, comes at a tower from without. It would need to put its head in at the window. You look at the window. You could get a cat through it, if you and the cat had an understanding.
+
+*Item: floor.* It's all ash, and slates, and in the middle a black star where it burned hottest. You crouch. There's glass, melted into beads. There's a hinge. There are eleven brass wing nuts. You put one into an envelope, and you write on the envelope, *Wing nut (11).*
+
+*Item: smell.* You know that smell. It isn't brimstone, whatever that's like. It took you a full week to get it out of your cuffs after the business with the jam. It's lamp oil.
+
+You go outside, for the scratches. You need the ladder for that, and there happens to be one, lying in the wet grass, exactly where you'd want it. They begin at about the height of a chimney pot. They come down beautifully, five of them, side by side. You measure from the first to the second. It's four inches. From the second to the third it's four inches. You go on, though you've a feeling that you know how this ends. It's four, and it's four.
+
+You think about hands. You look at your own. You try to imagine a creature the size of a barn, in the grip of its passions, with a set of fingers that's been laid out by a draughtsman.
+
+And at the bottom they stop. They don't trail away. They just come to an end, all five, in a neat row, six feet and two inches from the ladder's fourth rung. That's about as far as a person could reach, if they were on the tall side, and holding something with a handle.
+
+*Claw marks (?),* you had written. You put another question mark.
+
+So that's that, near enough. It's a fraud. It isn't even a good one; it's the sort of thing a child would do, or somebody who hated doing it. You should be pleased. It's your first field claim, and you've broken it in twenty-five minutes; you could be in Quill Street by Friday. *Don't feel you need to look too hard.* You haven't. It more or less came out and shook your hand.
+
+You sit down on a block of stone.
+
+What bothers you is the wing nuts. There are eleven. If you were going to burn your tower down for the money, you'd want to put some furniture in it.
+
+There's a scrap of paper caught under the block. It's brown at the edges. You work it loose with the point of your pencil. It's a drawing, very exact, in blue ink; there are struts in it, and wires, with figures along them. You turn it this way and that. It might be a bat. It might be the plan for an umbrella, by somebody who had never been told when to stop. One corner of it says *Mk. IV*, and *more oil??*
+
+Over your head, somebody sneezes.
+
+You look up. You're just in time to see a face go back behind the broken edge of the wall, forty feet above you. There's a patter of feet, running along the leads.
+
+It's nearly dark. You can see lights in the kitchen garden, where there's a long low shed; that'll be where they keep the tools. You could do with a look at the tools. There's a small door at the foot of the next tower, too, banging in the wind, and a stair behind that, going up. And from the main house there comes the noise of a gong, and a smell of turnip.
+
+> Go and look in the garden shed. You're after something with five teeth, four inches apart. -> rake
+> Up the stair, and after those footsteps. -> pip
+> Go in to dinner. Keep your face straight, and your notes in your pocket. -> dinner
+
+## tea
+[art: countess-tea | A statement.]
+"I was at this very window," says the Countess. "In this very gown. It was a night of storm."
+
+"What night was that?"
+
+"The Thursday," she says. "Or it may have been fine. I heard a *beating*, as of mighty wings." She shows you. The tiara slips over one ear. "I flung up the sash. And there it *was*!"
+
+You are in a drawing room, on a sofa that lets you down by stages. There's a fire, of one log. There's a very good carpet, with a lawn growing at the damp end of it. Every few seconds a drop of water falls out of a painted ceiling, past a painted goddess, and lands in a soup tureen. You have your notebook on your knee. *Tues., 4.25. Statement of claimant,* you write. "Could you describe it?"
+
+"It was green," says the Countess instantly.
+
+You write down *green*.
+
+"A sort of a blue. It had the most dreadful eyes. It was as big as, oh, it was *quite* big. It was as long as this room. No? It could have been smaller. How big do they come?"
+
+"I really couldn't say," you tell her. "How many legs had it?"
+
+There's a pause.
+
+"The usual number," says the Countess.
+
+You've sat across a desk from a good many liars, in eleven weeks. There was the man with the cow. As a rule they watch your pencil. They want to know if it's going down. She isn't doing that. She's got very bright, very blue eyes, and they're fixed on your *face*; and each time she says something particularly dreadful, and you go on writing, they look a little disappointed. It puts you in mind of your old schoolmistress, when she'd put a mistake in the sum on purpose.
+
+"And then it breathed upon the tower," you prompt her.
+
+"It did. *Whoosh.* It was all over in a minute. I shook my fist at it."
+
+"And the claws?"
+
+"I beg your pardon?"
+
+"There are some marks. Outside."
+
+"Oh, the *marks*," says the Countess. "Yes. Those are very good, aren't they? I mean to say, they're very bad. It did those afterwards. It was, I suppose, a sort of a flourish." She takes off one of her gardening gloves, and looks into it, and puts it on again. You notice there's mortar dust in the creases. "Do have a biscuit," she says. "They're quite safe if you dip them."
+
+*Plink,* goes the goddess.
+
+You look down at what you've written. It would be a comic paper, if it weren't for the figure at the bottom. Forty thousand crowns; you look at the tureen, and at that one log. You think that it wouldn't go far. It would do the roof, perhaps.
+
+"Tell me," says the Dowager Countess. She's looking at the fire, and it's quite a different voice. It isn't performing at all. "It's a Mutual society. That does mean something, doesn't it? One's in it *together*. If there was somebody who'd been a member for a very long time, and paid up every month, on the nail, and never claimed a farthing. And if she should happen to be ill. I don't mean me, I'm as strong as an ox. What would the Society *do*?"
+
+"There's a Form 22," you say. "We'd send a doctor."
+
+"Suppose that it was somebody one couldn't very well send a doctor to."
+
+You wait. You've got your pencil up. She opens her mouth; you'd swear that she's about to tell you something that's true; and through the floor, from a long, long way beneath your feet, there comes a sort of a boom. It isn't loud. It's soft and deep. It makes a ring in the tureen.
+
+"That's the boiler!" cries the Countess, jumping up. "It's a *martyr* to its chest! Would you like to see the garden? It's mostly rain. Would you like to go to the village? They all saw it! They'll tell you anything! They're *marvellous*!"
+
+She's hustling you to the door. She's surprisingly strong.
+
+"Dinner is at seven," she says, and she grips your arm; and for just a moment she's got that look again. "You strike me as a person who reads what they sign," says the Countess. "I do so hope I'm right."
+
+There isn't a boiler. You'll be told so by the butler, in the hall, when you ask him where it is.
+
+> "I'd like to see the garden, please." Particularly whatever she gardens with. -> rake
+> Go down to the village, and find out what they'll tell you. -> villagers
+> Dress for dinner, and see how the rest of them behave at a table. -> dinner
+
+## crake
+[art: butler-tray | Not the way to the dining room.]
+He doesn't hurry. He goes along the kitchen passage with the tray held level at the height of his chin, and his shoes don't make any noise at all. You make plenty. After the second corner he stops, without looking round.
+
+"The assessor has taken a wrong turning," he says to the wall. "It is easily done."
+
+"That's a lot of scones," you say.
+
+He turns. He's seventy, and long, and grey, and he has the kind of face that's been ironed. The tray is as big as a door. There's a cloth over it, but it doesn't reach. You can count about forty scones. There is a pat of butter the size of a hat, a woollen shawl, folded, and a teapot, if you can call it that. It has a spout. It's been made out of a bucket.
+
+"They are for Cook," says the butler.
+
+"She must be hungry."
+
+"She has a cold."
+
+You look along the passage. It ends in the kitchen. The door's open. There is a cold range in there, a long bare table, and a cat asleep in the bread oven. There hasn't been a cook in that kitchen for years.
+
+Neither of you says so. He goes on standing there, perfectly polite, with his arms beginning to shake just a little from the weight. You see that he'd stand there until Thursday. You've never met anyone so completely honest who was so plainly not going to tell you a thing.
+
+"I'm Mr Crake," he offers. It's a sort of an apology. "I have been with the family for fifty-one years. If the assessor would care to inspect the silver, it is in the pantry on the left."
+
+It's not a bad idea. *Contents,* says the handbook, *are often more candid than their owners.* You go in with your lantern. It's all there: candlesticks, tureens, forks by the gross, and each thing's lying in its own green baize bed with its name on a card. It's beautifully kept. You go along the drawers with your finger. *Fish knives, 48. Dessert forks, 48. Teaspoons, 48.*
+
+There aren't any teaspoons.
+
+You open the next one down. *Teaspoons, second best, 60.* The baize is quite empty. It has sixty small dents in it. You try the servants' hall drawer. You try the nursery. You go through that entire pantry, and there are asparagus tongs, there's a thing for getting the tops off eggs, and in the whole of Castle Thrupple there is not one teaspoon.
+
+*Claimant is short of teaspoons,* you write; and then you look at that for a time, and wonder what heading it goes under.
+
+When you come out he's gone, tray and all.
+
+You hadn't heard him. But you can see the way that he went. It's the damp; it's everywhere, it's coming up the walls like a tide, and there's a skin of wet on the flagstones. There's a line of footprints on it, very faint, and dry. They go past the kitchen. They go past the larder, and round a corner, to the top of a stone stair. There's a door across it, and he's locked it after him.
+
+You bend down. There's a draught coming under that door. You'd expected it to smell of cellar. It's *warm*. It smells of hot pennies, and scones.
+
+There's something lying on the top step, half under the wood. You get it out with your ruler. It's flat, and curved, and about as big as a dinner plate. You take it for a roof slate. It's not. It's too light. It's a dark, clear green, like a bottle, and when you tilt it there's a line of gold that runs round the edge. It's perfectly dry. You put it up against your cheek, for no reason that you could give in a report. It's warm, too.
+
+You turn over the page in your notebook, and get as far as *Item*.
+
+A gong goes, somewhere above you. You hear the Countess's voice, calling to somebody to put out the good buckets.
+
+You wrap the thing in your spare shirt, and put it at the bottom of your satchel. There are a number of ways that you could go about this. There would be a policy, wouldn't there? There'd be the castle's own copy, with all its schedules; they'd keep that in the library. There's a village at the end of the drive, too, and villages know who eats what. Or you could just go in to dinner, and watch who doesn't look at the floor.
+
+> Find the library, and the original policy. -> library
+> Walk down to the village. Somebody must sell them all that flour. -> villagers
+> Go in to dinner. Say nothing about teaspoons. -> dinner
+

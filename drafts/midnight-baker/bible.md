@@ -41,11 +41,12 @@ its own shelf by the ovens where it's warm. Cellar stairs go down from the bakeh
    One wish to a loaf (or roll).
 2. It does what you *said*. It means well. It has no idea what you meant.
 3. Small wishes only. Ask for something big and you get a small piece of it.
-4. It lasts as long as the loaf is fresh. When the loaf goes stale, a day or so, the wish wears off.
-   Keep the loaf fresh (the Mayor's is in the Town Hall's ice cabinet) and the wish keeps too.
+4. It lasts as long as the loaf is fresh. When the loaf goes stale, the wish wears off. A big Pask's loaf keeps a
+   week or two, and longer in a tin or somewhere cold, and people have been hoarding them. (The Mayor's is in the
+   Town Hall's ice cabinet.)
 5. **Never finish a loaf.** If one is eaten to the last crumb while still fresh, the wish stays for good.
 
-A roll is small, so its wish is shorter: an hour or two. Drying a loaf in a low oven makes it stale at once.
+A roll is small, so its wish is shorter: an hour or two. A small loaf lasts the day. Drying a loaf in a low oven makes it stale at once.
 Dough raised by the Lodger ordinarily takes all night, but the Lodger can be quick when it wants to be:
 a pan of rolls in half an hour.
 
@@ -107,13 +108,13 @@ now has a very small armchair, a lamp and a rug.
 
 The Lodger isn't the Pasks' to sell. In the founder's time **Jessamy Pask** drew up a proper
 tenancy, half as a joke: the Lodger has the crock and its shelf for life; its rent is one good loaf
-a day; and the landlord must "bid it good evening, every evening, and tell it the news". The lease and the **rent book**
+a day; and the landlord must "bid it good evening, every evening, and tell it the news". It can't be moved off its shelf, or baked with, unless it agrees. The lease and the **rent book**
 are in a flat tin under the third cellar step. Arthur Farthing filled in the rent book every week until he
 died, which is what "Underneath" was about: nobody has written it up since. Dorrit knows it's there. Mr Lisle's
 offer letter, "for the premises, goodwill and culture", is folded inside it, because that's where
 she put it when she couldn't decide, and she has read the clause about good evenings.
 
-So: a buyer gets the building with a sitting tenant; and Dorrit has been in breach for three weeks.
+So: a buyer gets the building with a sitting tenant; and Dorrit has been in breach for three weeks. It will go anywhere, for anyone, who gives it company, and rises for nobody in a silent room.
 
 ## Things that recur
 

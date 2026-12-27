@@ -28,12 +28,13 @@
     },
     {
       "id": "cellar",
-      "summary": "The tapping is the cellar mouse, hanging a picture in a tiny furnished parlour behind the flour bins. It wished, in squeak, and the Lodger did its best. The third step rocks and sounds hollow. The mouse's crust is nearly gone. Choice: leave it in peace and go up to the clock, or stay and lend a hand with the furniture.",
+      "summary": "The tapping is the cellar mouse, hanging a picture in a tiny furnished parlour behind the flour bins. It wished, in squeak, and the Lodger did its best. The third step rocks and sounds hollow. The mouse's crust is nearly gone. Choices: go up to the clock; stay and lend a hand with the furniture though the time's running on; or prise up the hollow step.",
       "words": 900,
       "art": "mouse-parlour",
       "to": [
         "midnight",
-        "late"
+        "late",
+        "cellar-step"
       ]
     },
     {
@@ -71,7 +72,7 @@
     },
     {
       "id": "dough",
-      "summary": "You make the dough for sixty loaves with the Lodger; what's left goes quietly back in its crock. Hard, satisfying work, and one flour sack sneezes: Wilf Oddie, who came in by the yard for a loaf before the queue. The Lodger has hurried a trial pan of six rolls and they're out, hot. Choices: ask Wilf what he wants to wish for; send him off to fetch his papers from the station and try a roll yourself; put him to work and get the ovens lit.",
+      "summary": "You make the dough for sixty loaves with the Lodger; what's left goes quietly back in its crock. Hard, satisfying work, and one flour sack sneezes: Wilf Oddie, who came in by the yard for a loaf before the queue. The Lodger has hurried a trial pan of six rolls and they're out, hot. Sixty loaves' worth of dough is proving in the trough. Choices: ask Wilf what he wants to wish for; send him off to fetch his papers from the station and try a roll yourself; put him to work and get the ovens lit.",
       "words": 750,
       "art": "flour-boy",
       "to": [
@@ -82,7 +83,7 @@
     },
     {
       "id": "plain",
-      "summary": "You make the whole batch with tinned yeast. It rises politely. In the crock the Lodger notices, and sinks: flat, grey, silent. By three the dough is ready, sensible and dull. Choices: bake it; it's the kindest thing for the town. Or say sorry to the crock and give it a proper supper.",
+      "summary": "You make the whole batch with tinned yeast. It rises politely. In the crock the Lodger notices, and sinks: flat, grey, silent. By three the dough is ready, sensible and dull. Choices: bake it; it's the kindest thing for the town. Or say sorry to the crock and feed it the whole tame batch for supper.",
       "words": 700,
       "art": "yeast-tin",
       "to": [
@@ -92,12 +93,11 @@
     },
     {
       "id": "coax",
-      "summary": "You talk to the Lodger, kindly and at length, with the best flour, and it gathers itself up in its crock. One pop for yes, two for no. Is it Dorrit you want? Yes. Do you know where she is? Yes: it leans hard towards the front window, where across the square there's a wisp of steam in the bus shelter. And what else? It leans towards the cellar stairs. Choices: go to the bus shelter; see what's in the cellar; or bake one quick roll and wish to understand it properly. True: Lodger in crock, calm.",
+      "summary": "You talk to the Lodger, kindly and at length, with the best flour, and it gathers itself up in its crock. One pop for yes, two for no. Is it Dorrit you want? Yes. Do you know where she is? Yes: it leans hard towards the front window, where across the square there's a wisp of steam in the bus shelter. Choices: go to the bus shelter; or bake one quick roll and wish to understand it properly. True on every route: Lodger in crock, calm; no usable dough (it has eaten it or was never made).",
       "words": 700,
       "art": "lodger-crock",
       "to": [
         "shelter",
-        "cellar-step",
         "understand"
       ]
     },
@@ -113,7 +113,7 @@
     },
     {
       "id": "gentleman",
-      "summary": "Mr Lisle comes in out of the cold, wipes his feet, won't take a bun. He explains that he's buying the bakery at nine, crock and all, and that Miss Pask's hands can no longer do the work. He'd rather have the crock tonight, and offers you a cheque for two hundred pounds to look the other way. He also asks, too lightly, whether you've ever come across any old papers, in the cellar perhaps. Choices: take the cheque; ask why he won't eat anything; show him out and look in the cellar.",
+      "summary": "Mr Lisle comes in out of the cold, wipes his feet, won't take a bun. He explains that he's buying the bakery at nine, crock and all, and that Miss Pask's hands can no longer do the work. He'd rather have the crock tonight, and offers you a cheque for two hundred pounds to look the other way. He also asks, too lightly, whether you've ever come across any old papers, in the cellar perhaps: when he was a boy here people told a story about a lease. Choices: take the cheque; ask why he won't eat anything; show him out and look in the cellar.",
       "words": 800,
       "art": "lisle-case",
       "to": [
@@ -154,7 +154,7 @@
     },
     {
       "id": "understand",
-      "summary": "You've bitten a roll and wished to understand the Lodger, and you do. It speaks in phrases overheard from bakers over 140 years. Funny, then sad: Dorrit stopped saying good evening three weeks ago and it thinks it did something wrong; it has been listening to the customers and trying to help. It knows she's 'sat out in the cold with her flask' at the bus stop. It keeps saying 'mind the step, it's under the step'. The roll's wish won't last long. Choices: ask it what it wants; look under the step; go to Dorrit. True: Lodger in crock.",
+      "summary": "You've bitten a roll and wished to understand the Lodger, and you do. It speaks in phrases overheard from bakers over 140 years. Funny, then sad: Dorrit stopped saying good evening three weeks ago and it thinks it did something wrong; it has been listening to the customers and trying to help. It knows she's 'sat out in the cold with her flask' at the bus stop. It keeps saying 'mind the step, it's under the step'. It's too upset to raise anything more tonight; any dough in the place lies flat. It can hear her unscrew the flask. The roll's wish won't last long. Choices: ask it what it wants; look under the step; go to Dorrit. True: Lodger in crock.",
       "words": 800,
       "art": "warm-roll",
       "to": [
@@ -165,7 +165,7 @@
     },
     {
       "id": "ask-want",
-      "summary": "Nobody has ever asked the Lodger what it wants. It tries out several other people's answers ('a sit-down', 'the seaside', 'our Dorrit to say something'). The understanding is fading as the roll goes stale. Choices: give it a crumb of its own bread and let it make a wish; take it to the seaside on the milk train; go and get Dorrit.",
+      "summary": "Nobody has ever asked the Lodger what it wants. It tries out several other people's answers ('a sit-down', 'the seaside', 'our Dorrit to say something'). The understanding is fading as the roll goes stale. Choices: give it a fresh, unbroken roll from the pan and let it make a wish; take it to the seaside on the milk train; go and get Dorrit.",
       "words": 700,
       "art": "lodger-crock",
       "to": [
@@ -176,7 +176,7 @@
     },
     {
       "id": "cellar-step",
-      "summary": "Under the third cellar step is a flat tin: a tenancy agreement between Jessamy Pask and the Lodger, and a rent book in Arthur Farthing's neat hand up to last spring. The Lodger has its shelf for life, for one loaf a day, and must be bid good evening every evening and told the news. Folded in the book is Mr Lisle's recent letter offering for 'premises, goodwill and culture'. So Dorrit has been here, and she knows. Back upstairs, from the window you see steam rising in the bus shelter: a flask, a man's overcoat, Dorrit. Choices: wait for Mr Lisle with the lease in your hand; take it across to Dorrit.",
+      "summary": "Under the third cellar step is a flat tin: a tenancy agreement between Jessamy Pask and the Lodger, and a rent book in Arthur Farthing's neat hand up to last spring. The Lodger has its shelf for life, for one loaf a day; it can't be moved, or baked with, unless it agrees; and it must be bid good evening every evening and told the news. Introduce Arthur from scratch. Folded in the book is Mr Lisle's recent letter offering for 'premises, goodwill and culture'. So Dorrit has been here, and she knows. Back upstairs, from the window you see steam rising in the bus shelter: a flask, a man's overcoat, Dorrit, who is meant to be at her sister's. At that moment there's a knock at the front: a thin man with a flat case. Choices: let Mr Lisle in, with the lease in your hand; or out by the back and across to Dorrit with it. No clock time given; reached early or late.",
       "words": 750,
       "art": "rent-book",
       "to": [
@@ -196,7 +196,7 @@
     },
     {
       "id": "confront",
-      "summary": "Half past five, still dark. Mr Lisle is early. He comes in with his flat case and his soft voice, and you have the lease. He's alarmingly polite. He says such a document would need looking at by someone who understands documents, and holds out his gloved hand. Choices: read it to him yourself, all of it, aloud; let him see it; or put it down and ask what he really wants the crock for.",
+      "summary": "Still dark, hours before he's due. Mr Lisle couldn't sleep. (Some readers have met him tonight, some haven't: write it for both.) He comes in with his flat case and his soft voice, and you have the lease. He's alarmingly polite. He says such a document would need looking at by someone who understands documents, and holds out his gloved hand. Choices: read it to him yourself, all of it, aloud; let him see it; or put it down and ask what he really wants the crock for.",
       "words": 800,
       "art": "lisle-case",
       "to": [
@@ -228,7 +228,7 @@
     },
     {
       "id": "reunion",
-      "summary": "The Lodger reaches the bus shelter and Dorrit. She looks at it a long time and says good evening. Then she tells it everything: hands, sale, silence. It climbs into her lap and wraps round her hands, warm. The queue pretends not to look. It's a few hours to dawn, and there's no bread. Choices: offer your own hands, for good; or have her break a roll and wish for hers back. (Works whether you carried the crock over or followed the dough; the reader may be hearing about her hands for the first time.)",
+      "summary": "The Lodger reaches the bus shelter and Dorrit. She looks at it a long time and says good evening. Then she tells it everything: hands, sale, silence. It climbs into her lap and wraps round her hands, warm. The queue pretends not to look. It's a few hours to dawn, and nothing in the shelves. Choices: offer your own hands, for good; or go in and bake one small loaf together, so she can wish for hers back. (Works whether you carried the crock over or followed the dough; the reader may be hearing about her hands for the first time.)",
       "words": 750,
       "art": "shelter-crock",
       "to": [
@@ -249,23 +249,33 @@
     },
     {
       "id": "clinic",
-      "summary": "You open the bakehouse as a clinic: bring your loaf, we'll dry it in a low oven, and the wish wears off. The twins, Miss Ruck. People find it hard to give theirs up. Next is Constable Lumb with her biscuit tin; Mr Tench is behind her; and through the window you notice someone sitting alone in the bus shelter who hasn't joined any queue. Choices: work through everyone in order and leave the Constable's till she's sure; do the Constable now; leave the oven to Mr Tench and go across to the shelter.",
+      "summary": "You open the bakehouse as a clinic: bring your loaf, we'll dry it in a low oven, and the wish wears off. The twins, Miss Ruck. People find it hard to give theirs up. Next is Constable Lumb with her biscuit tin; and by the back door Mrs Farthing is waiting, very upright, with the heel of a loaf she won't put in the oven. People have been hoarding loaves in tins and larders to keep the wishes going. Choices: leave the Constable's till she's sure and do everyone else; do the Constable now; shut up the clinic and hear what Mrs Farthing wants.",
       "words": 700,
       "art": "stale-clinic",
       "to": [
         "ending-clinic",
         "ending-noise",
-        "shelter"
+        "farthing"
       ]
     },
     {
       "id": "farthing",
-      "summary": "Mrs Farthing tells you the word: 'Underneath.' She's looked under everything she owns. She has the heel of an old loaf and a great deal of dignity. Arthur did Pask's books for thirty years, and always went down to the cellar on Fridays. Choices: bake her a fresh roll so she can have one more word; or take her torch and look underneath something at Pask's. (She goes home to bed if you take the torch.)",
+      "summary": "Mrs Farthing tells you the word: 'Underneath.' She's looked under everything she owns. She has the heel of an old loaf and a great deal of dignity. Arthur did Pask's books for thirty years, and always went down to the cellar on Fridays. Choices: bake her a fresh roll so she can have one more word; or take her down to Pask's cellar and look underneath something there. Set on the bakery's back step.",
       "words": 750,
       "art": "farthing-torch",
       "to": [
         "ending-second-word",
-        "cellar-step"
+        "underneath"
+      ]
+    },
+    {
+      "id": "underneath",
+      "summary": "Mrs Farthing comes down with you and it's she who finds the hollow third step, and under it the tin: the rent book in Arthur's hand, and the lease (same contents as cellar-step, including Mr Lisle's letter). The last entry is the week he died, with a line for whoever comes next. She takes the pencil and writes up the arrears. Then, upstairs: Dorrit in the bus shelter, and Mr Lisle knocking. Mrs Farthing goes home, satisfied, with the torch off. Choices as cellar-step.",
+      "words": 750,
+      "art": "rent-book",
+      "to": [
+        "confront",
+        "dorrit-lease"
       ]
     },
     {
@@ -280,7 +290,7 @@
     },
     {
       "id": "dawn",
-      "summary": "Six o'clock. Sixty golden loaves, two hundred people, frost. Mr Lisle is at the front, not in the queue, ready to buy all sixty. Dorrit isn't back. Wilf has his hand on the bolt. You know what sixty badly worded wishes will do. Choices: set up a desk and check every wording before a loaf leaves the shop; cut every loaf up and feed the whole square breakfast; or open the doors and let them have it.",
+      "summary": "Six o'clock. Sixty golden loaves, two hundred people, frost. Mr Lisle is at the front, not in the queue; he offers to buy all sixty and mentions that at nine he's buying the shop as well, which is news to you. You tell him he can queue. Dorrit isn't back. Wilf has his hand on the bolt. You know what sixty badly worded wishes will do. Choices: set up a desk and check every wording before a loaf leaves the shop; cut every loaf up and feed the whole square breakfast; or open the doors and let them have it.",
       "words": 850,
       "art": "dawn-doorway",
       "to": [
@@ -298,7 +308,7 @@
     },
     {
       "id": "ending-cheque",
-      "summary": "He takes the crock on his knees in a hired car. Three weeks later every sliced loaf in forty towns grants wishes. You hear it on the wireless. A comic disaster on a national scale, and you still have the cheque, which you can't quite cash.",
+      "summary": "He takes the crock on his knees in a hired car. He puts it in a factory with four hundred people talking all day, and it's thrilled. Three weeks later every sliced loaf in forty towns grants wishes. You hear it on the wireless. A comic disaster on a national scale, and you still have the cheque, which you can't quite cash.",
       "words": 400,
       "art": "lisle-case",
       "end": "Sold As Seen"
@@ -312,21 +322,21 @@
     },
     {
       "id": "ending-dad",
-      "summary": "'I wish my dad was home for breakfast.' At seven the lorry is outside, his dad at the wheel, astonished, a hundred and ninety miles from where he'd parked. Wilf eats every last crumb. He'll be home for breakfast every day of his life, wherever he's parked, and has to drive back up after the washing-up.",
+      "summary": "'I wish my dad was home for breakfast.' At seven the lorry is outside, his dad at the wheel, astonished, a hundred and ninety miles from where he'd parked. Wilf eats every last crumb. He'll be home for breakfast every day of his life, wherever he's parked, and has to drive back up after the washing-up. One line on what happened at nine o'clock.",
       "words": 420,
       "art": "dad-lorry",
       "end": "Home for Breakfast"
     },
     {
       "id": "ending-hands",
-      "summary": "You get another pair of hands: just the hands, in the air, clean, capable and opinionated. They finish the sixty loaves, tidy the shelves and applaud. You finish the roll without thinking. They're yours for good. Dorrit shakes one.",
+      "summary": "You get another pair of hands: just the hands, in the air, clean, capable and opinionated. They finish the sixty loaves, tidy the shelves and applaud. You finish the roll without thinking. They're yours for good. At nine they decline, firmly, to pass Mr Lisle a pen.",
       "words": 400,
       "art": "spare-hands",
       "end": "Another Pair of Hands"
     },
     {
       "id": "ending-lodger-wish",
-      "summary": "In borrowed words it wishes for 'a night off, for once, all of us'. Everything in the town stops working, gently: the clock, the ovens, the queue's impatience. Everyone sleeps. Dorrit too, in the bus shelter, under someone's blanket. The first morning in 140 years with no bread, and nobody minds.",
+      "summary": "In borrowed words it wishes for 'a night off, for once, all of us'. It's a big wish so it gets a small piece: the square, till breakfast time. The clock, the ovens, the queue in its deckchairs, Dorrit in the bus shelter under someone's blanket, Mr Lisle against the lamp post: all asleep. The first morning in 140 years with no bread, and nobody minds.",
       "words": 400,
       "art": "lodger-crock",
       "end": "A Night Off"
@@ -340,28 +350,28 @@
     },
     {
       "id": "ending-good-evening",
-      "summary": "Dorrit comes in, stands before the crock and says good evening. Then the news, three weeks of it, till it gets light. No bread is baked at all. She sends Mr Lisle away. The wishes stop, since it has someone to listen to. You write up the rent book.",
+      "summary": "Dorrit comes in, stands before the crock and says good evening. Then the news, three weeks of it, till it gets light. She's finished baking and says so, and asks if it would like to be finished too. One pop. At nine she sells the building, not the Lodger, which agrees to move upstairs and then to Connie's mantelpiece. It and Dorrit retire together. The town goes back to plain bread, baked by you with a tin of yeast.",
       "words": 420,
       "art": "shelter-crock",
       "end": "Good Evening"
     },
     {
       "id": "ending-rent-day",
-      "summary": "Dorrit sells the building at nine with its sitting tenant. Mr Lisle finds he's bound to say good evening to a crock every night and tell it the news. He does it stiffly, then at length. Dorrit goes to Connie's, for real, and complains about the bread there.",
+      "summary": "Dorrit sells the building at nine with its sitting tenant. Mr Lisle finds he can't bake with it till it agrees, and it won't till he keeps the clause: good evening to a crock, every night, and the news. He does it stiffly, then at length. Dorrit goes to Connie's, for real, and complains about the bread there.",
       "words": 420,
       "art": "rent-book",
       "end": "Rent Day"
     },
     {
       "id": "ending-tenant",
-      "summary": "You read it all aloud. The Lodger pops at each clause. Mr Lisle tries to negotiate directly with the crock and gets two pops. The building's no use to him without it, and he goes. Dorrit walks in from the bus shelter, having seen it all through the window. 'That'll do.'",
+      "summary": "You read it all aloud. The Lodger pops at each clause. Nobody may bake with it unless it agrees; Mr Lisle asks it directly and gets two pops. The building's no use to him without it, and he goes. Dorrit walks in from the bus shelter, having seen it all through the window. 'That'll do.'",
       "words": 420,
       "art": "lisle-case",
       "end": "Sitting Tenant"
     },
     {
       "id": "ending-vacant",
-      "summary": "He reads it, admires it, and puts it in his case, and the case clicks. By ten the crock is on a van. It never rises for him. Pask's is a tidy shop selling sliced bread. You keep the rent book, which he didn't ask for. A real loss, told lightly.",
+      "summary": "He reads it, admires it, and puts it in his case, and the case clicks. Dorrit signs at nine and doesn't ask you about the tin; you see her decide not to. Having read about the news and the good evenings, he keeps the crock in a quiet locked room so it can't pick up any more ideas, and it never rises again. Pask's is a tidy shop selling sliced bread. You keep the rent book, which he didn't ask for. A real loss, told lightly.",
       "words": 380,
       "art": "lisle-case",
       "end": "Vacant Possession"
@@ -382,7 +392,7 @@
     },
     {
       "id": "ending-apprentice",
-      "summary": "No wish. He takes off his gloves and learns by feel, sound and weight. His first loaf is awful and he's delighted. He turns up every night. He never tastes it, but he hears the crust crackle. The sale is quietly forgotten; Dorrit's hands get a pair of his.",
+      "summary": "No wish. He takes off his gloves and learns by feel, sound and weight. His first loaf is awful and he's delighted. He turns up every night. He never tastes it, but he hears the crust crackle. The sale is quietly forgotten; Dorrit comes back at breakfast time and corrects his grip.",
       "words": 430,
       "art": "kneading-hands",
       "end": "The Loaf That Changes"
@@ -403,21 +413,21 @@
     },
     {
       "id": "ending-as-they-were",
-      "summary": "'I wish my hands were as they were.' It gives her them as they were when she first touched dough, aged nine: small, quick, sticky, painless, comic on the ends of a man's overcoat. She plaits loaves till dawn, laughing. By evening the roll's stale and they're her own again, and she's had her last night, and knows it.",
+      "summary": "'I wish my hands were as they were.' It gives her them as they were when she first touched dough, aged nine: small, quick, sticky, painless, comic on the ends of a man's overcoat. She plaits loaves till dawn, laughing. By evening the little loaf's stale and they're her own again, and she's had her last night, and knows it.",
       "words": 430,
       "art": "kneading-hands",
       "end": "As They Were"
     },
     {
       "id": "ending-mayor",
-      "summary": "You cut the string, as asked. He rises with dignity, over the clock (which he corrects) and away. Postcards. He opens a fete in the next county from above. Re-elected in absence with a larger majority. The council keeps the loaf fresh out of respect.",
+      "summary": "You cut the string, as asked. He rises with dignity, over the clock (which he corrects) and away. Postcards. He opens a fete in the next county from above. Re-elected in absence with a larger majority. A line on nine o'clock. The council keeps the loaf fresh out of respect.",
       "words": 400,
       "art": "mayor-on-string",
       "end": "Higher Office"
     },
     {
       "id": "ending-clinic",
-      "summary": "By dawn every wish in the square has been dried out but one. The Constable keeps hers, and writes you a very nice note. The town is ordinary and rather pleased with itself. The toast is excellent. Dorrit comes in for a slice and says she's been watching.",
+      "summary": "By dawn every wish in the square has been dried out but one. The Constable keeps hers, and writes you a very nice note. End on her choosing it, and on how loud an ordinary square is with one silent person walking through it. A line on nine o'clock.",
       "words": 420,
       "art": "stale-clinic",
       "end": "The Stale Bread Clinic"
@@ -438,7 +448,7 @@
     },
     {
       "id": "ending-burnt",
-      "summary": "The minute is twenty minutes. Sixty loaves come out black. People buy them anyway, and burnt bread grants wishes in a bad temper: everything comes true grudgingly, with remarks. Wilf's apology. Dorrit eats a slice and says she's had worse, and made it.",
+      "summary": "The minute is twenty minutes. Sixty loaves come out black. People buy them anyway, and burnt bread grants wishes in a bad temper: everything comes true grudgingly, with remarks. Wilf's apology. Mr Lisle, at nine, bites one, wishes, and is told by it to pull himself together. Nobody signs anything.",
       "words": 400,
       "art": "bread-ovens",
       "end": "Well Done"
@@ -459,7 +469,7 @@
     },
     {
       "id": "ending-first-come",
-      "summary": "Sixty wishes in four minutes, all said at once. They get mixed up: everyone gets somebody else's. A spaniel is now deputy manager of the bank. The town spends a happy, dreadful day going door to door swapping. Lots of people keep the wrong one.",
+      "summary": "Sixty wishes in four minutes, all said at once. They get mixed up: everyone gets somebody else's. A spaniel is now deputy manager of the bank. The town spends a happy, dreadful day going door to door swapping. Lots of people keep the wrong one. Mr Lisle gets a small girl's wish for a pony and misses his nine o'clock.",
       "words": 420,
       "art": "dawn-doorway",
       "end": "First Come, First Served"

@@ -7,7 +7,7 @@
   "passages": [
     {
       "id": "counter",
-      "summary": "Thirteenth bell. The counter, the queue, the shelves, the job: guessing whose it is. The Index prints the day's list of things whose year and a day runs out at the twentieth bell: a jar with a Tuesday in it, a left ski, one lamp in a hatbox, and 9,000,417, one person, medium. That's you. It prints 'Sorry' on a separate slip. Superintendent Thrip can't look at you and offers a biscuit; he's dropped his sandwich down the Chute, as always. The Auditor, Miss Ply, has arrived early and is sitting very straight on a dry chair. In the queue: Madam Orsolo, glittering; Captain Brack, blue with cold; at the far end a small boy in an enormous fur coat, with ticket number eight hundred and something. Sergeant Tin in his corner; Dolly with her bucket. You were found on the bench on Platform Thirteen with a hatbox beside you; it was shelved next to you, and nobody's opened it. On the shelf behind you now, it's humming. Choices: open it; ask the Index about yourself; the queue comes first.",
+      "summary": "Thirteenth bell. The counter, the queue, the shelves, the job: guessing whose it is. The Index prints the day's list of things whose year and a day runs out at the twentieth bell: a jar with a Tuesday in it, a left ski, one lamp in a hatbox, and 9,000,417, one person, medium. That's you. It prints 'Sorry' on a separate slip. Superintendent Thrip can't look at you and offers a biscuit; he's dropped his sandwich down the Chute, as always. The Auditor, Miss Ply, has arrived early and is sitting very straight on a dry chair. In the queue: Madam Orsolo, glittering; Captain Brack, blue with cold; at the far end a small boy in an enormous fur coat, with ticket number eight hundred and something. Sergeant Tin in his corner; Dolly with her bucket. You were found on the bench on Platform Nought with a hatbox beside you; it was shelved next to you, and nobody's opened it. On the shelf behind you now, it's humming. Choices: open it; ask the Index about yourself; the queue comes first. REVISED: The Index's list reads 'One lamp, warm', and the shelf behind you is warm. Everyone can feel it.",
       "words": 1150,
       "art": "unclaimed-counter",
       "to": [
@@ -28,7 +28,7 @@
     },
     {
       "id": "ticket",
-      "summary": "You ask the Index about item 9,000,417. It only answers what it's asked. Found: Platform Thirteen, the bench, by D. (cleaner). Condition: asleep, polite. Marks: none. See also 418, one hatbox. See also 419. And 419? The drawer sticks. Withdrawn by the Superintendent. Its slips grow shorter and unhappier. It has looked for you, every night, in the lists of things that people say they've lost; no one has reported a you. Choices: go to your own old shelf and look for what might have been next to it; ask Miss Ply, who after all makes the rules.",
+      "summary": "You ask the Index about item 9,000,417. It only answers what it's asked. Found: Platform Nought, the bench, by D. (cleaner). Condition: asleep, polite. Marks: none. See also 418, one hatbox. See also 419. And 419? The drawer sticks. Withdrawn by the Superintendent. Its slips grow shorter and unhappier. It has looked for you, every night, in the lists of things that people say they've lost; no one has reported a you. Choices: go to your own old shelf and look for what might have been next to it; ask Miss Ply, who after all makes the rules. REVISED: The first choice takes the hatbox along.",
       "words": 780,
       "art": "index-drawers",
       "to": [
@@ -48,7 +48,7 @@
     },
     {
       "id": "shelves",
-      "summary": "The trolley, pumped by hand, down the aisles, with the hatbox on your knee. Older and older things: hats, umbrellas, crutches, a rowing boat, somebody's accent, a small lighthouse still turning. Your shelf: a folded blanket, a cup, a round mark in the dust where the box was; and between the two a third mark, small and oblong, like a letter. Something that lay there and has gone. On the way back: a click behind you, and a click. Choices: go to the place where all three were found, Platform Thirteen; find out what's following you.",
+      "summary": "The trolley, pumped by hand, down the aisles, with the hatbox on your knee. Older and older things: hats, umbrellas, crutches, a rowing boat, somebody's accent, a small lighthouse still turning. Your shelf: a folded blanket, a cup, a round mark in the dust where the box was; and between the two a third mark, small and oblong, like a letter. Something that lay there and has gone. On the way back: a click behind you, and a click. Choices: go to the place where all three were found, Platform Nought; find out what's following you.",
       "words": 780,
       "art": "unclaimed-shelves",
       "to": [
@@ -68,7 +68,7 @@
     },
     {
       "id": "auditor",
-      "summary": "Miss Ply, on a dry chair away from the tea. She's made of folded paper. She asks you to confirm your entry. She's not unkind; she reads you the rule. A year and a day. 'What happens at the bottom?' 'The form says Disposal.' 'Haven't you ever looked?' It's the first question that she's not had an answer to. A drop of tea lands on her cuff, and you blot it for her. She tells you one thing which she needn't have: that a thing's claimed when someone comes and says it's theirs, and can show that they know it; the rule doesn't say who. Choices: go and look at Platform Thirteen, where nobody's come from; go back to the counter, where the Captain's stamping his feet to keep warm.",
+      "summary": "Miss Ply, on a dry chair away from the tea. She's made of folded paper. She asks you to confirm your entry. She's not unkind; she reads you the rule. A year and a day. 'What happens at the bottom?' 'The form says Disposal.' 'Haven't you ever looked?' It's the first question that she's not had an answer to. A drop of tea lands on her cuff, and you blot it for her. She tells you one thing which she needn't have: that a thing's claimed when someone comes and says it's theirs, and can show that they know it; the rule doesn't say who. Choices: go and look at Platform Nought, where nobody's come from; go back to the counter, where the Captain's stamping his feet to keep warm. REVISED: The first choice takes the hatbox along. She lets fall that anybody may do the claiming.",
       "words": 780,
       "art": "miss-ply",
       "to": [
@@ -78,7 +78,7 @@
     },
     {
       "id": "platform",
-      "summary": "Platform Thirteen. One bench, one lamp that isn't lit, dust. Dolly's there with her bucket: she's swept it every night for thirty years, for nobody. It was she who found you. There were three things, she says: you, and the box, and an envelope under the bench, and she handed them all in. The Superintendent took the envelope. She says that a train does come; you hear it in the rails, a hum, first. It takes a fare. It takes the thing you'd least like to leave behind. The rails are humming now. Choices: back to the counter, and see to things; get on it; sit down on the bench where you were found.",
+      "summary": "Platform Nought. One bench, one lamp that isn't lit, dust. Dolly's there with her bucket: she's swept it every night for thirty years, for nobody. It was she who found you. There were three things, she says: you, and the box, and an envelope under the bench, and she handed them all in. The Superintendent took the envelope. She says that a train does come; you hear it in the rails, a hum, first. It takes a fare. It takes the thing you'd least like to leave behind. The rails are humming now. Choices: back to the counter, and see to things; get on it; sit down on the bench where you were found. REVISED: Dolly says there were three things, and she handed them all in; not who has the third. She explains that the fare's taken on the step. The notice.",
       "words": 780,
       "art": "platform-thirteen",
       "to": [
@@ -89,7 +89,7 @@
     },
     {
       "id": "tin",
-      "summary": "Sergeant Tin. Three hundred years at attention among the umbrellas. He's been at every audit, and no one's noticed him. He's been following the hatbox: it hums the tune that his regiment marched to, or he thinks so. He requests orders. The war he was waiting for ended before the station was built. You wind him up. He can tell you one thing: that the Superintendent took something small from the shelf by yours, a year ago, at night, and put it in his waistcoat, and wept. Choices: tell him to fall in, and come back with you to the counter; give him the order that he's been waiting for.",
+      "summary": "Sergeant Tin. Three hundred years at attention among the umbrellas. He's been at every audit, and no one's noticed him. He's been following the hatbox: it hums the tune that his regiment marched to, or he thinks so. He requests orders. The war he was waiting for ended before the station was built. You wind him up. He can tell you one thing: that the Superintendent took something small from the shelf by yours, a year ago, at night, and put it in his waistcoat, and wept. Choices: tell him to fall in, and come back with you to the counter; give him the order that he's been waiting for. REVISED: His clue is the label. He's been listening to the hatbox.",
       "words": 780,
       "art": "sergeant-tin",
       "to": [
@@ -120,7 +120,7 @@
     },
     {
       "id": "pim",
-      "summary": "Pim. Number eight hundred and twelve. He's been in the queue for two days. He whispers. He's come from Small Hours, by eleven changes, with a list of them sewn into his coat. It's been dark there for three years. They'd sent for a lamp, and were told that it had been dispatched. They drew lots who should come and ask. He's got a drawing of what they think it looks like. He hasn't said that it's his, since it isn't his turn; and that lady had a ticket. The sun has put itself up against the inside of the box on his side. Choices: he's not eaten; take him to the tea stall; he's never seen one: open the lid for him; go home with him now, by all the eleven changes.",
+      "summary": "Pim. Number eight hundred and twelve. He's been in the queue for two days. He whispers. He's come from Small Hours, by eleven changes, with a list of them sewn into his coat. It's been dark there for three years. They'd sent for a lamp, and were told that it had been dispatched. They drew lots who should come and ask. He's got a drawing of what they think it looks like. He hasn't said that it's his, since it isn't his turn; and that lady had a ticket. The sun has put itself up against the inside of the box on his side. Choices: he's not eaten; take him to the tea stall; he's never seen one: open the lid for him; go home with him now, by all the eleven changes. REVISED: The last ordinary train is at the seventeenth bell: it's nearly that. Hence the last choice.",
       "words": 780,
       "art": "pim-queue",
       "to": [
@@ -131,7 +131,7 @@
     },
     {
       "id": "gallery",
-      "summary": "Madam Orsolo's rooms at the Terminus Hotel: glass cases, floor to ceiling, of things that nobody came for: wedding rings, a wooden leg, first teeth, the last page of a great many letters. Each one's labelled with a price. In the bathroom there's a little printing press, and a line of tickets drying on a string. There's an empty chandelier, with a place in the middle. The sun's gone dim in its box. A key turns in the door. Choices: out by the laundry hatch, with one of the wet tickets for evidence; the sun's had enough of this: it's coming out; hide where it's brightest, in the chandelier; stay, and ask her what it was that she lost.",
+      "summary": "Madam Orsolo's rooms at the Terminus Hotel: glass cases, floor to ceiling, of things that nobody came for: wedding rings, a wooden leg, first teeth, the last page of a great many letters. Each one's labelled with a price. In the bathroom there's a little printing press, and a line of tickets drying on a string. There's an empty chandelier, with a place in the middle. The sun's gone dim in its box. A key turns in the door. Choices: out by the laundry hatch, with one of the wet tickets for evidence; the sun's had enough of this: it's coming out; hide where it's brightest, in the chandelier; stay, and ask her what it was that she lost. REVISED: The chandelier: the empty place in the middle of it. No ticket stolen.",
       "words": 780,
       "art": "orsolo-gallery",
       "to": [
@@ -154,7 +154,7 @@
     },
     {
       "id": "tea",
-      "summary": "The tea stall in the middle of the Concourse, under the clock with one hand. Weather: it's drizzling, from the roof. Mrs Abernathy-Osk, who has four arms, all busy. She's seen everybody who's ever changed here, once. She remembers you. A year ago you'd bought two buns, one for yourself and one for a hatbox, and said that you were only passing through; you were in a hurry; you'd a lamp to deliver. (True whoever's with you: some have brought the boy, some have come from the ship.) The lady with the blue glove is at the next table. Choices: Thrip's standing there, in the rain, with his hand in his waistcoat pocket; she wants someone to take over the stall; the glove.",
+      "summary": "The tea stall in the middle of the Concourse, under the clock with one hand. Weather: it's drizzling, from the roof. Mrs Abernathy-Osk, who has four arms, all busy. She's seen everybody who's ever changed here, once. She remembers you. A year ago you'd bought two buns, one for yourself and one for a hatbox, and said that you were only passing through; you were in a hurry; you'd a lamp to deliver. (True whoever's with you: some have brought the boy, some have come from the ship.) The lady with the blue glove is at the next table. Choices: Thrip's standing there, in the rain, with his hand in his waistcoat pocket; she wants someone to take over the stall; the glove. REVISED: Introduce the lady with the blue glove from scratch. Mrs Abernathy-Osk has eyes in the back of her head.",
       "words": 780,
       "art": "concourse-tea",
       "to": [
@@ -165,7 +165,7 @@
     },
     {
       "id": "backstairs",
-      "summary": "Behind the walls of Halfway: pipes, ladders, laundry, the backs of all the clocks. Dolly's got you by the sleeve. She knows every inch. She shows you the things she's found and never handed in, as nobody'd have come: a row of odd buttons, polished. And she tells you what else she found, that night, under the bench: an envelope, and what was written on it. 'One name.' The Superintendent's had it ever since. There's a door at the end of the passage with a light beneath it, which is his. Choices: knock; stay in here, where no one's ever audited.",
+      "summary": "Behind the walls of Halfway: pipes, ladders, laundry, the backs of all the clocks. Dolly's got you by the sleeve. She knows every inch. She shows you the things she's found and never handed in, as nobody'd have come: a row of odd buttons, polished. And she tells you what else she found, that night, under the bench: an envelope, and what was written on it. 'One name.' The Superintendent's had it ever since. There's a door at the end of the passage with a light beneath it, which is his. Choices: knock; stay in here, where no one's ever audited. REVISED: Only what was written on it, and where it is.",
       "words": 780,
       "art": "dolly-stairs",
       "to": [
@@ -175,7 +175,7 @@
     },
     {
       "id": "dome",
-      "summary": "The sun gets out. It goes straight up, wobbling, into the great iron roof, a quarter of a mile, among the pigeons and the clouds. It's daytime in Halfway for the first time ever. People come out and look at their own shadows. It rains, and there's a rainbow. Something grows. It can't stay: it's getting bigger, and the glass is starting to tick. You've got to get it down. You climb up to the lamplighters' gantry, and find that your hands know the way; and you hum, and it comes. Superintendent Thrip has watched you from below. Choices: go down to him; let it stay up there.",
+      "summary": "The sun gets out. It goes straight up, wobbling, into the great iron roof, a quarter of a mile, among the pigeons and the clouds. It's daytime in Halfway for the first time ever. People come out and look at their own shadows. It rains, and there's a rainbow. Something grows. It can't stay: it's getting bigger, and the glass is starting to tick. You've got to get it down. You climb up to the lamplighters' gantry, and find that your hands know the way; and you hum, and it comes. Superintendent Thrip has watched you from below. Choices: go down to him; let it stay up there. REVISED: The gantry can wind the roof open: the glass won't crack if the sun stays.",
       "words": 780,
       "art": "great-roof",
       "to": [
@@ -185,7 +185,7 @@
     },
     {
       "id": "envelope",
-      "summary": "A quarter past eighteen. For everybody: Superintendent Thrip, in his little office with the gas fire, takes a plain envelope out of his waistcoat pocket. Item 9,000,419. One name, second-hand. He's had it for a year. He tells you: what the fare is on the Thirteen line; what a lamplighter is; that there's a place called Small Hours which has been waiting three years, and that the boy who's number eight hundred and twelve comes from there; he'd read the label on the hatbox before he took it off. He'd meant to tell you every day. 'You were so good with the umbrellas.' If you open it you'll remember, and you'll want to go. The Index prints that the lady's ticket is a forgery (it's known all day; nobody asked). Pim's at the door: he's lost his place in the queue. So: the Captain's ship; the lady; the boy; the hearing in half a bell. You put the envelope in your pocket. Choices: the hearing; there isn't time: Platform Thirteen, with the boy, now; the Chute: you want to know what's down there before anybody's sent; put the envelope back into his hand.",
+      "summary": "A quarter past eighteen. For everybody: Superintendent Thrip, in his little office with the gas fire, takes a plain envelope out of his waistcoat pocket. Item 9,000,419. One name, second-hand. He's had it for a year. He tells you: what the fare is on the Nought line; what a lamplighter is; that there's a place called Small Hours which has been waiting three years, and that the boy who's number eight hundred and twelve comes from there; he'd read the label on the hatbox before he took it off. He'd meant to tell you every day. 'You were so good with the umbrellas.' If you open it you'll remember, and you'll want to go. The Index prints that the lady's ticket is a forgery (it's known all day; nobody asked). Pim's at the door: he's lost his place in the queue. So: the Captain's ship; the lady; the boy; the hearing in half a bell. You put the envelope in your pocket. Choices: the hearing; there isn't time: Platform Nought, with the boy, now; the Chute: you want to know what's down there before anybody's sent; put the envelope back into his hand. REVISED: He hands over the label too. No trains till morning. Let Pim's own words carry Small Hours.",
       "words": 950,
       "art": "thrip-envelope",
       "to": [
@@ -197,7 +197,7 @@
     },
     {
       "id": "hearing",
-      "summary": "The nineteenth bell. Miss Ply behind the counter; everybody else in front of it. Madam Orsolo with her ticket; the Captain, who says that he hasn't any right to it; the Index, which prints and prints. Pim's number is called at last. He goes up to the counter, and can't see over it. He whispers. He says what they've done in the dark: how they plant things anyway. He says it isn't his. It's theirs. Miss Ply looks for the form. There isn't a form for a town. And there's still item 417. Has anybody come for the clerk? Nobody speaks. The bell's about to go. Choices: it's going: hold on to the box, and the boy; Thrip has stood up; there's a mistake in the book, sixty years back, and you've found it.",
+      "summary": "The nineteenth bell. Miss Ply behind the counter; everybody else in front of it. Madam Orsolo with her ticket; the Captain, who says that he hasn't any right to it; the Index, which prints and prints. Pim's number is called at last. He goes up to the counter, and can't see over it. He whispers. He says what they've done in the dark: how they plant things anyway. He says it isn't his. It's theirs. Miss Ply looks for the form. There isn't a form for a town. And there's still item 417. Has anybody come for the clerk? Nobody speaks. The bell's about to go. Choices: it's going: hold on to the box, and the boy; Thrip has stood up; there's a mistake in the book, sixty years back, and you've found it. REVISED: The label proves where the sun was going; but somebody has to claim it, and that's Pim's moment. The book lies open beside an old timetable. They stay silent about the clerk because staff aren't allowed.",
       "words": 780,
       "art": "unclaimed-hearing",
       "to": [
@@ -208,7 +208,7 @@
     },
     {
       "id": "thirteen",
-      "summary": "Platform Thirteen with Pim and the hatbox. The rails are quiet. You sit on the bench. He eats a bun. He asks what your name is. You show him the envelope. He says you oughtn't to open it because of him. The sun lights the lamp by itself. A hum starts in the rails; and up the stairs comes a dry rustle, and Miss Ply, who's walked, in the damp, with her book. She's quite within her rights. She sits down at the other end of the bench. She's never waited for a train before. Choices: the bell's starting; let this train go by, and the next; get on it now, and pay.",
+      "summary": "Platform Nought with Pim and the hatbox. The rails are quiet. You sit on the bench. He eats a bun. He asks what your name is. You show him the envelope. He says you oughtn't to open it because of him. The sun lights the lamp by itself. A hum starts in the rails; and up the stairs comes a dry rustle, and Miss Ply, who's walked, in the damp, with her book. She's quite within her rights. She sits down at the other end of the bench. She's never waited for a train before. Choices: the bell's starting; let this train go by, and the next; get on it now, and pay. REVISED: The train comes and waits with its door open. Pim won't let you pay for him. Voices up on the stairs are calling your number. Choices: go up to them, before the bell; let this one go by, and the next; get on, open the envelope on the step, and pay.",
       "words": 780,
       "art": "platform-thirteen",
       "to": [
@@ -219,7 +219,7 @@
     },
     {
       "id": "chute",
-      "summary": "The Chute: the round brass door, warm as a loaf. Sergeant Tin holds it open for you; Pim holds your ankles. It smells of grass. You drop a biscuit in, and count. You call. After a long time something comes back: half a sandwich, and a note on it in pencil, in sixty different hands. 'More mustard.' There's somebody down there. There's a lot of somebodies. And there's a light of a sort, though not much of one. Miss Ply's looking over your shoulder, and she's holding on to the edge of the door, and she's gone quite soft at the creases. Choices: the bell; go down, and see; write back.",
+      "summary": "The Chute: the round brass door, warm as a loaf. Sergeant Tin holds it open for you; Pim holds your ankles. It smells of grass. You drop a biscuit in, and count. You call. After a long time something comes back: half a sandwich, and a note on it in pencil, in sixty different hands. 'More mustard.' There's somebody down there. There's a lot of somebodies. And there's a light of a sort, though not much of one. Miss Ply's looking over your shoulder, and she's holding on to the edge of the door, and she's gone quite soft at the creases. Choices: the bell; go down, and see; write back. REVISED: Sergeant Tin and Pim help.",
       "words": 780,
       "art": "brass-chute",
       "to": [
@@ -230,7 +230,7 @@
     },
     {
       "id": "lastbell",
-      "summary": "The twentieth bell begins; it's got twenty strokes. For everybody: you've the hatbox on its strap, very bright now at the seams; the envelope; and Pim by the hand. Wherever you've been, you've come out on to the Concourse with half of Halfway behind you: Thrip, the Index on its trolley, Dolly, Sergeant Tin, Captain Brack, Miss Ply. At one end the stairs to Platform Thirteen, with the rails humming; at the other the door of Lost Property, and the Chute. The rule's the rule. Unclaimed at the twentieth stroke. 'Does nobody,' says Miss Ply, almost as though she'd like it, 'claim this clerk?' And there's a silence; and then every one of them's got a ticket. The Index prints: 'Claimed property travels free.' Fourteen strokes gone. Choices: open the envelope, and get on that train with the boy; give Pim the hatbox and the tune, and stay; ask Miss Ply who it is that claims her; hold on to everyone, and jump: the Chute.",
+      "summary": "The twentieth bell begins; it's got twenty strokes. For everybody: you've the hatbox on its strap, very bright now at the seams; the envelope; and Pim by the hand. Wherever you've been, you've come out on to the Concourse with half of Halfway behind you: Thrip, the Index on its trolley, Dolly, Sergeant Tin, Captain Brack, Miss Ply. At one end the stairs to Platform Nought, with the rails humming; at the other the door of Lost Property, and the Chute. The rule's the rule. Unclaimed at the twentieth stroke. 'Does nobody,' says Miss Ply, almost as though she'd like it, 'claim this clerk?' And there's a silence; and then every one of them's got a ticket. The Index prints: 'Claimed property travels free.' Fourteen strokes gone. Choices: open the envelope, and get on that train with the boy; give Pim the hatbox and the tune, and stay; ask Miss Ply who it is that claims her; hold on to everyone, and jump: the Chute. REVISED: Opens with Pim's ticket stamped for 418; Orsolo gone; the Griselda roped on behind the Nought train. Miss Ply reads the rule. 'Does it say who?' Then all the tickets come out.",
       "words": 950,
       "art": "twentieth-bell",
       "to": [
@@ -242,133 +242,133 @@
     },
     {
       "id": "ending-train",
-      "summary": "You get on. It asks you for the thing you'd least like to leave behind, and to your surprise it isn't the hatbox. It's the smell of tea, and a slot which prints 'Sorry'. You've forgotten Halfway by the first bend. You step out on some other station with a warm box under your arm and a feeling that you've left something on. A kind person at a counter says, 'Is it yours?' Wistful.",
+      "summary": "You get on. It asks you for the thing you'd least like to leave behind, and to your surprise it isn't the hatbox. It's the smell of tea, and a slot which prints 'Sorry'. You've forgotten Halfway by the first bend. You step out on some other station with a warm box under your arm and a feeling that you've left something on. A kind person at a counter says, 'Is it yours?' Wistful. REVISED: The sad one: on another platform a small boy in a fur coat goes by, on his way home with nothing; you're both humming the same line, and neither of you knows why. The box is still under your arm.",
       "words": 430,
       "art": "platform-thirteen",
       "end": "The Fare"
     },
     {
       "id": "ending-bench",
-      "summary": "You sit where you were found, and hum. Dolly sits down as well; nobody's ever asked her to. The two of you light the lamp. People start to come: somebody who's got the wrong platform, somebody who's nowhere to go. By the twentieth bell there are forty people on Platform Thirteen, and Miss Ply rules that a thing which is where it was left can't be said to be lost. You run the waiting room.",
+      "summary": "You sit where you were found, and hum. Dolly sits down as well; nobody's ever asked her to. The two of you light the lamp. People start to come: somebody who's got the wrong platform, somebody who's nowhere to go. By the twentieth bell there are forty people on Platform Nought, and Miss Ply rules that a thing which is where it was left can't be said to be lost. You run the waiting room. REVISED: Dolly claims you as the one who found you. No ruling. Pim's one of the forty; the box goes home with him.",
       "words": 430,
       "art": "platform-thirteen",
       "end": "The Bench"
     },
     {
       "id": "ending-orders",
-      "summary": "You give him the order: 'Stand down, Sergeant. It's over. You did it very well.' He takes three hundred years' worth of breath. He sits, for the first time, with a clang. And at the audit he claims you, as he outranks everybody, having never been discharged until this afternoon, and he gets three hundred years' back pay. He buys the pair of you a little house, with a gate that squeaks.",
+      "summary": "You give him the order: 'Stand down, Sergeant. It's over. You did it very well.' He takes three hundred years' worth of breath. He sits, for the first time, with a clang. And at the audit he claims you, as he outranks everybody, having never been discharged until this afternoon, and he gets three hundred years' back pay. He buys the pair of you a little house, with a gate that squeaks. REVISED: His first posting of his own choosing is to escort the boy and the box home.",
       "words": 430,
       "art": "sergeant-tin",
       "end": "At Ease"
     },
     {
       "id": "ending-griselda",
-      "summary": "You go aboard with the hatbox before anyone can stop you. It starts the engine; it takes a day and a night, and by then you're a long way out, with three hundred people singing. You're the ship's lamplighter. They get where they're going. But there's a small moon you pass on the ninth day, quite dark, with all its curtains open, and something in you says stop. You make the Captain put in.",
+      "summary": "You go aboard with the hatbox before anyone can stop you. It starts the engine; it takes a day and a night, and by then you're a long way out, with three hundred people singing. You're the ship's lamplighter. They get where they're going. But there's a small moon you pass on the ninth day, quite dark, with all its curtains open, and something in you says stop. You make the Captain put in. REVISED: Pim's found aboard: he'd followed the humming.",
       "words": 440,
       "art": "captain-brack",
       "end": "The Patient Griselda"
     },
     {
       "id": "ending-elevenchanges",
-      "summary": "You don't wait for the hearing. You leave the envelope and never know that there was one. You go with him by ordinary trains, all eleven changes, with the box on your knee, third class. It takes nine days. He tells you the whole of the town by heart. You lose a shoe at the seventh change. You get there without a name, and they give you one.",
+      "summary": "You don't wait for the hearing. You leave the envelope and never know that there was one. You go with him by ordinary trains, all eleven changes, with the box on your knee, third class. It takes nine days. He tells you the whole of the town by heart. You lose a shoe at the seventh change. You get there without a name, and they give you one. REVISED: You never find out what was in the Superintendent's waistcoat.",
       "words": 440,
       "art": "pim-queue",
       "end": "Eleven Changes"
     },
     {
       "id": "ending-chandelier",
-      "summary": "You hide in the chandelier with the box. She's giving a party. The sun's had enough. It wakes right up. By that light everybody at the party sees, in the cases, the very thing that they'd lost and hadn't come for. It's bedlam. It's lovely. Madam Orsolo, on the stairs, sells nothing. The hotel's never got rid of the daffodils.",
+      "summary": "You hide in the chandelier with the box. She's giving a party. The sun's had enough. It wakes right up. By that light everybody at the party sees, in the cases, the very thing that they'd lost and hadn't come for. It's bedlam. It's lovely. Madam Orsolo, on the stairs, sells nothing. The hotel's never got rid of the daffodils. REVISED: Pim's drawing is the one thing that the light matches. A guest claims you.",
       "words": 430,
       "art": "orsolo-gallery",
       "end": "Chandelier"
     },
     {
       "id": "ending-magpie",
-      "summary": "You ask her. She's astonished. She tells you that it was a brother, on a platform, sixty years ago, in a crowd; she'd let go of his hand. She'd come and asked, every day, and then one day they'd told her that it was a year and a day. You go and look, with her, a long way down the shelves. There's a photograph, there's a cap. There's a sandwich paper. You drop a note down the Chute. The answer's in his handwriting.",
+      "summary": "You ask her. She's astonished. She tells you that it was a brother, on a platform, sixty years ago, in a crowd; she'd let go of his hand. She'd come and asked, every day, and then one day they'd told her that it was a year and a day. You go and look, with her, a long way down the shelves. There's a photograph, there's a cap. There's a sandwich paper. You drop a note down the Chute. The answer's in his handwriting. REVISED: She uses her first honest ticket on you, and gives up her claim to the sun; it goes home with Pim.",
       "words": 440,
       "art": "madam-orsolo",
       "end": "What Madam Orsolo Lost"
     },
     {
       "id": "ending-loan",
-      "summary": "You draw up a form. The sun belongs to nobody, and it's lent, to whoever needs it, for as long as they need it and no longer. The Griselda has it first. Then it's a week at Small Hours, and back. The Auditor finds there's nothing in the rules against a lending library. You're the librarian. There's a fine for keeping it after dark. Small Hours has it for good, in the end: nobody has the heart to ask for it back.",
+      "summary": "You draw up a form. The sun belongs to nobody, and it's lent, to whoever needs it, for as long as they need it and no longer. The Griselda has it first. Then it's a week at Small Hours, and back. The Auditor finds there's nothing in the rules against a lending library. You're the librarian. There's a fine for keeping it after dark. Small Hours has it for good, in the end: nobody has the heart to ask for it back. REVISED: Everyone knows by now of a boy with SMALL HOURS on his coat.",
       "words": 440,
       "art": "griselda-engine",
       "end": "On Loan"
     },
     {
       "id": "ending-teastall",
-      "summary": "You take the stall. She'd been waiting for forty years for someone to say yes. You've only the two arms, and the sun does the urn. Everyone who changes at Halfway comes by you once. You ask each of them if they've lost anything. The boy has the first cup of the day, and then he takes the box home on the ordinary train, and sends you a postcard, which is of a sunrise.",
+      "summary": "You take the stall. She'd been waiting for forty years for someone to say yes. You've only the two arms, and the sun does the urn. Everyone who changes at Halfway comes by you once. You ask each of them if they've lost anything. The boy has the first cup of the day, and then he takes the box home on the ordinary train, and sends you a postcard, which is of a sunrise. REVISED: The Griselda has her day and night first.",
       "words": 430,
       "art": "concourse-tea",
       "end": "Two Buns"
     },
     {
       "id": "ending-glove",
-      "summary": "You follow the glove instead. She comes every week to ask for it, and it's never hers. You put on your coat and help her look. It's under a seat in a waiting room at the far end of the ninth line; there's a hand in it; it's her husband's, asleep, waiting for her; he'd thought that she'd said the ninth. They claim you, as a wedding present. Comic, touching.",
+      "summary": "You follow the glove instead. She comes every week to ask for it, and it's never hers. You put on your coat and help her look. It's under a seat in a waiting room at the far end of the ninth line; there's a hand in it; it's her husband's, asleep, waiting for her; he'd thought that she'd said the ninth. They claim you, as a wedding present. Comic, touching. REVISED: Pim comes along with the box: the ninth line's his first change home.",
       "words": 430,
       "art": "concourse-tea",
       "end": "The Blue Glove"
     },
     {
       "id": "ending-dolly",
-      "summary": "You stay behind the walls. There's no list back there. You're not lost if nobody's looking. You and Dolly mend the clocks from the inside, and hand in what you find. The sun lives in the boiler, by day, and at night a boy who'd waited in a queue comes home to a town with a lit window: you've found that one of the pipes goes all the way to Small Hours.",
+      "summary": "You stay behind the walls. There's no list back there. You're not lost if nobody's looking. You and Dolly mend the clocks from the inside, and hand in what you find. The sun lives in the boiler, by day, and at night a boy who'd waited in a queue comes home to a town with a lit window: you've found that one of the pipes goes all the way to Small Hours. REVISED: The Griselda is warmed through the pipes too.",
       "words": 430,
       "art": "dolly-stairs",
       "end": "Behind the Walls"
     },
     {
       "id": "ending-noon",
-      "summary": "You let it stay. Halfway has a day for the first time: it has a noon. People stop. They miss their trains on purpose. There's a tree on Platform Four. In a year nobody calls it changing there, they call it living there. The boy goes home and brings the whole of Small Hours back with him, by eleven changes, with its beds. You do the shade.",
+      "summary": "You let it stay. Halfway has a day for the first time: it has a noon. People stop. They miss their trains on purpose. There's a tree on Platform Four. In a year nobody calls it changing there, they call it living there. The boy goes home and brings the whole of Small Hours back with him, by eleven changes, with its beds. You do the shade. REVISED: They wind the roof open. The Griselda's moored alongside.",
       "words": 440,
       "art": "great-roof",
       "end": "Noon at Halfway"
     },
     {
       "id": "ending-unopened",
-      "summary": "You give it back to him. You'd rather be the clerk. He cries. He claims you, with a ticket he's had ready since the first night. The boy and the box go home by the ordinary trains with Sergeant Tin to see them safe. The envelope's in the drawer, with the sealing wax. Some evenings you take it out and hold it up to the light. It looks like a nice name. You hope that whoever it was is happy.",
+      "summary": "You give it back to him. You'd rather be the clerk. He cries. He claims you, with a ticket he's had ready since the first night. The boy and the box go home by the ordinary trains with Sergeant Tin to see them safe. The envelope's in the drawer, with the sealing wax. Some evenings you take it out and hold it up to the light. It looks like a nice name. You hope that whoever it was is happy. REVISED: The Griselda first; then the box goes home.",
       "words": 440,
       "art": "thrip-envelope",
       "end": "Second-Hand"
     },
     {
       "id": "ending-superintendent",
-      "summary": "He's not stood up in public since he was made. He claims you. Miss Ply asks him if he can show that he knows the item. He does: how you take your tea, what you hum, that you talk to the umbrellas. It takes him an hour. He then hands in his own resignation, and climbs into the Chute with his hat on, and a sandwich, to see about the mustard. You've got the office. The town gets its lamp: it's the first thing you sign.",
+      "summary": "He's not stood up in public since he was made. He claims you. Miss Ply asks him if he can show that he knows the item. He does: how you take your tea, what you hum, that you talk to the umbrellas. It takes him an hour. He then hands in his own resignation, and climbs into the Chute with his hat on, and a sandwich, to see about the mustard. You've got the office. The town gets its lamp: it's the first thing you sign. REVISED: He's not spoken at an audit in sixty years. The bell waits for him.",
       "words": 440,
       "art": "thrip-envelope",
       "end": "Superintendent Thrip Stands Up"
     },
     {
       "id": "ending-evidence",
-      "summary": "There's a mistake, sixty years back: somebody'd counted a leap year. Every date since is wrong by a day. Nothing on Halfway's ever been here for a year and a day; it's all been a year. Nine million items were sent down the Chute too soon. Miss Ply sits down. She writes, in her own hand, 'Bring them back.' They come up, all night long, by the brass door, with grass on their boots.",
+      "summary": "There's a mistake, sixty years back: somebody'd counted a leap year. Every date since is wrong by a day. Nothing on Halfway's ever been here for a year and a day; it's all been a year. Nine million items were sent down the Chute too soon. Miss Ply sits down. She writes, in her own hand, 'Bring them back.' They come up, all night long, by the brass door, with grass on their boots. REVISED: Sixty years ago the station cut a day out of its calendar year to tidy up the timetable, and nobody told the book: every 'year and a day' since has been only a year. Madam Orsolo's brother can be among those who come up.",
       "words": 430,
       "art": "unclaimed-hearing",
       "end": "An Error in the Book"
     },
     {
       "id": "ending-wait",
-      "summary": "You let the train go by. And the next. The three of you on a bench, with a bun: a clerk, a boy, and an auditor. Miss Ply rules at last that a person who's waiting isn't lost, they're early. On the third evening one stops which has no fare on it. It's come for the lamp. It's from Small Hours: they'd built it themselves out of beds, to come and see what was keeping him.",
+      "summary": "You let the train go by. And the next. The three of you on a bench, with a bun: a clerk, a boy, and an auditor. Miss Ply rules at last that a person who's waiting isn't lost, they're early. On the third evening one stops which has no fare on it. It's come for the lamp. It's from Small Hours: they'd built it themselves out of beds, to come and see what was keeping him. REVISED: Not a ruling. The train without a fare is the point.",
       "words": 430,
       "art": "platform-thirteen",
       "end": "The One After"
     },
     {
       "id": "ending-fare",
-      "summary": "You get on and pay. What would you least like to leave behind? It takes your year. You step off at Small Hours with your name back, and the lamp, and it's the finest sunrise that anyone ever hung; and you've no idea who the boy is, who's holding on to your hand. He tells you all of it, on the way up the hill. He's got it by heart. A clerk who's good with umbrellas. You send a postcard to a place called Halfway, to say thank you to somebody.",
+      "summary": "You get on and pay. What would you least like to leave behind? It takes your year. You step off at Small Hours with your name back, and the lamp, and it's the finest sunrise that anyone ever hung; and you've no idea who the boy is, who's holding on to your hand. He tells you all of it, on the way up the hill. He's got it by heart. A clerk who's good with umbrellas. You send a postcard to a place called Halfway, to say thank you to somebody. REVISED: You open the envelope on the step. The Griselda's roped on behind.",
       "words": 440,
       "art": "platform-thirteen",
       "end": "What It Took"
     },
     {
       "id": "ending-heath",
-      "summary": "You go down, all three. It's a long slide, and it comes out in grass. It's a great green hill, by a borrowed moon, with nine million things on it, and people in odd hats having supper. They've only ever had the moon. You open the box. There's a gate at the bottom of the Heath, and past the gate there's a lane, and it goes to Small Hours; nobody'd ever been able to see it.",
+      "summary": "You go down, all three. It's a long slide, and it comes out in grass. It's a great green hill, by a borrowed moon, with nine million things on it, and people in odd hats having supper. They've only ever had the moon. You open the box. There's a gate at the bottom of the Heath, and past the gate there's a lane, and it goes to Small Hours; nobody'd ever been able to see it. REVISED: You, Pim and Miss Ply. The gate and the lane.",
       "words": 440,
       "art": "the-heath",
       "end": "The Heath"
     },
     {
       "id": "ending-sandwich",
-      "summary": "You write back. The answer comes. By the twentieth bell there's a correspondence. Miss Ply reads it all, standing up. She crosses out 'Disposal' on the form and there's a long pause while she thinks what to put. She writes 'Forwarding'. You're postmaster. Nothing goes down now without a label, and there's a queue for coming up. The boy takes the first parcel home himself.",
+      "summary": "You write back. The answer comes. By the twentieth bell there's a correspondence. Miss Ply reads it all, standing up. She crosses out 'Disposal' on the form and there's a long pause while she thinks what to put. She writes 'Forwarding'. You're postmaster. Nothing goes down now without a label, and there's a queue for coming up. The boy takes the first parcel home himself. REVISED: Miss Ply becomes postmaster; you and Pim deliver the first parcel yourselves: the sun.",
       "words": 430,
       "art": "brass-chute",
       "end": "More Mustard"
@@ -396,7 +396,7 @@
     },
     {
       "id": "ending-together",
-      "summary": "You all jump. It's nineteen and a half. The whole of Lost Property goes down the Chute with its hats on: the Index, drawers flying; the Sergeant; the Captain, who's gone back for his three hundred, and they come too, singing. The Heath's never had so many to supper. There's nobody left upstairs but a bell to ring. Somebody'll come down for you, sooner or later, if they want you. There's a gate, a lane, and a town in the dark with its curtains open; and you've brought the lamp.",
+      "summary": "You all jump. It's nineteen and a half. The whole of Lost Property goes down the Chute with its hats on: the Index, drawers flying; the Sergeant; the Captain, who's gone back for his three hundred, and they come too, singing. The Heath's never had so many to supper. There's nobody left upstairs but a bell to ring. Somebody'll come down for you, sooner or later, if they want you. There's a gate, a lane, and a town in the dark with its curtains open; and you've brought the lamp. REVISED: No lane. The ship comes down as well. The Heath warms her engine for a day and a night, and she carries you, Pim and the lamp to Small Hours.",
       "words": 450,
       "art": "the-heath",
       "end": "Everything Must Go"

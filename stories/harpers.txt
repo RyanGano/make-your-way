@@ -508,3 +508,129 @@ There's a mark on that floor where sixty sacks are. There might be something wri
 
 > Get him out, close the wall up behind you both, and come back by yourself, over the hill. -> nighttomb
 > Stay with him, and light the lamp again. You've got a fine brush, and there are forty holes. -> ending-name
+
+## nighttomb
+[art: sixty-sacks | Fifty-eight.]
+There's no moon. You go up over the shoulder of the hill on your hands as much as your feet, with a lamp unlit in your bag. When you've found the place, and shifted the stones, and pulled back the mat, there's a hand the size of a spade that comes out of the dark and takes hold of the other end of the plank.
+
+"I couldn't sleep," says Khnum.
+
+He's followed you all the way from the street. You hadn't heard a thing, except for a landslide.
+
+There's a rope, and there are footholds. He comes down after you, breathing through his nose. At the bottom you strike a light, and it goes creeping out across the floor, to the pillars, and the painted reeds, and the king with no name. At the far end, where you came in this morning, somebody's closed the hole from the other side. You can see the backs of the reeds, with new plaster oozing between them. It's the way you'd come in, and it isn't a way out any more. There's only the shaft.
+
+Khnum hasn't been in here before. He turns right round, with his mouth open. He goes over to the sacks. He doesn't hit anything. He lays his palm against one, as you'd feel a child's forehead, and he stays like that.
+
+You count. You make it fifty-eight. You go along again. There were sixty at noon.
+
+"He's lent them," Khnum says slowly. "Or somebody has. I had half a sack brought to my door tonight. I signed for it."
+
+Neither of you says anything for a bit.
+
+It's in the niche, behind the lamp, where you'd have seen it this morning if you had thought to look. It's a big curved piece of a broken jar. People write on them all the time; they're lying about everywhere, and papyrus costs money. This one's been written on in black, in a good clear flowing hand, in two columns. You hold it up to the light. You're expecting to see the numbers of the sacks.
+
+They're names.
+
+They're all names that you know. *Pashed, two measures. Neferhotep, five, against his bed. The widow Tameket, one and a half. Khnum, four; against his tools.* You run your eye down it. It's the whole street. It goes from door to door. It's got everybody on it who's been hungry, and what they were lent, and what they've promised to give back for it. There's *Iyneferti,* near the bottom. *Three. Against the house.*
+
+"She never told us," you say.
+
+"What does it say?" says Khnum. He can't read. "Is it me? Is that me?" You show him. You put his finger on it. He looks at it for a long time, at that small black mark that's him.
+
+"But it's *ours*," says Khnum. He isn't shouting. You wish that he would. "It's our own wages. He took it, and he's put it in here, and he's *lent* it to us?" He has begun to shake. "I said thank you," he says. "I *thanked* him. I said it at the door."
+
+He goes up the shaft to get some air. You hear him, at the top, moving about. You wrap up the sherd in your headcloth. And then a pebble comes down, and another, and after that Khnum's whisper, which would wake a village.
+
+"There's a light! It's on the hill path. It's down by the bend. It's coming this way!"
+
+It's one lamp, he says, and one man, walking. He's in no hurry. It would take him about as long to get here as it takes to eat a bowl of porridge. That's long enough for you to be out of this hole and gone, with the sherd, and a sack between the two of you as well. It's enough for something else, maybe. It's a wild idea. There are sixty people down there in that valley, lying awake; there's a way round by the goat track; and there's the whole of the night.
+
+Or you could put out the lamp, and stay just where you are, behind a pillar, and find out whose hand this is. You'd know then. You think that you may know already. You find you'd give a good deal to be wrong.
+
+> Call Khnum down. Put out the lamp, and wait. -> trapped
+> The sherd, and as much bread as two can carry. Go. -> sack
+> Let him come, and look, and go home. Then wake the whole village. -> ending-sixty
+
+## temple
+[art: granary | Forty clerks, and a smell of plenty.]
+Amennakht holds on to your arm as if he were steadying you.
+
+It's the morning of the tenth day. Over the wall behind you, in the shade of the old king's temple, there are sixty men sitting on the ground who walked out at dawn, through all five of the guard walls, to say that they were hungry; and in here nobody seems to have heard about it. They've heard. They're only being very careful not to look as if they had. It's a long, white, cool hall, open down the one side. There are forty clerks in it, cross-legged on forty mats. There are forty reeds going, with a noise like mice. And all through it, from the domes outside, sweet and dusty and warm, there comes the smell of more wheat than you'd ever believed there was.
+
+Your stomach makes a sound. A clerk looks up.
+
+"The scribe of the tomb!" cries Penanuket, the overseer of the granary, coming down between the mats with both his hands out. He's plump, and oiled, and scented with lotus. "What a dreadful business! In this heat! I was only just going to look into it. Do sit. Has somebody brought you some beer?"
+
+"It's the grain," says Amennakht. He's got it by heart; you heard him saying it all the way down the road. It comes out in one breath. "For the month and for the month before it is twenty days it has not been received."
+
+"Not *received*?" Penanuket stops. He seems truly surprised. He puts his head on one side. "But, my dear fellow, it's been delivered."
+
+"It hasn't."
+
+"It *has*. It goes out on the first of the month; I see it go. I've always been most particular about the Place of Truth. It says so in the book."
+
+"Might I see the book?" says Amennakht.
+
+It takes more courage than walking through five gates. You can feel it going through his arm. And you're watching the overseer; you can't help it, it's how you've been taught. You look for where the line goes wrong. He's still smiling. He hasn't moved. But his eyes have gone to a shelf on the wall behind his own mat, and come away again, very quickly, like a hand off a hot dish.
+
+"It's being copied," says Penanuket.
+
+There's a row of rolls on the shelf. One's a good deal fatter than the others, and rubbed dark at the edges. It's got a red tag.
+
+"When will it be back?"
+
+"Oh, soon! Very soon. I'll look into it myself." He's got Amennakht by the elbow, and he has started to walk him towards the daylight. "And in the meantime, if you'd have a word with those poor fellows of yours? It isn't wise. I shouldn't like to have to send down to the captain. There are *spears*, you know, and people do so easily get..." He shakes his head. He's really very sorry about it. "You tell them that it's in hand," he says.
+
+Beyond the wall they've begun to sing. It's one of the hauling songs. It's got a chorus that you wouldn't sing in front of a priest. Amennakht has stopped by the last pillar. He looks at you. He doesn't say anything; he can't; but he turns his eyes to that shelf, and then back to you, and he lifts one finger off his pen-case. *One moment,* it says. *If I had just one moment, by myself.*
+
+There's a gallery above you that runs round the top of the hall, with a ladder up to it. It's where they bring the samples in. It's got a row of open measures standing all along the edge, full to the brim.
+
+There's an empty mat, too, in the very last row. There's a palette on it, and somebody's left his wig. Nobody's looked at your face yet. In a room with forty clerks, who'd count?
+
+But there are those spears. Somebody ought to tell the captain your side of it before he hears this one.
+
+> Slip away, and get to the captain before the overseer does. -> medjay
+> Go up the ladder. Give him his moment. -> ledger
+> Sit down on the empty mat, put on the wig, and start writing. -> ending-delivered
+
+## river
+[art: river-boat | In the reeds.]
+You smell the boat before you see it, tar and wet rope and onions. It's been run in among the reeds, above the landing, where you wouldn't spot it from the path. It's an old broad-bellied barge, with a patched sail, and it's riding high. It hasn't got anything in it.
+
+There's a man asleep on the steering oar, with his bare feet up. They're wide, and splayed, with grey mud dried between the toes.
+
+"You're early," he says, without opening his eyes. He's got a hoarse, cheerful voice. "He said tomorrow. After dark."
+
+You could run. But he sounds so comfortable; and it's a thing that you've learned from three years of standing next to Nebre, that if you keep quiet people will go on talking. "There's been a change," you say.
+
+"There's always a change." He opens one eye. It doesn't seem alarmed by what it sees. "You're a small one. Did he send you down to count me? You can tell him I've room for his sixty. I'll be low in the water, but I'll do it. I've to be at Abydos by the time the Vizier's boat has gone by, he says; and I said to him, that's nothing to me, I'm a slow old man, I never look at who goes by." He scratches himself. "It's a tenth for me. That's fair. It's good stuff, he tells me. Temple stuff."
+
+"It's from the Place of Truth," you say.
+
+"Is it? Up there? I never knew that they grew anything."
+
+"They don't," you tell him. "It's what they're paid."
+
+You hadn't intended to say it. It's just that you're tired, and there was so much goose, or there wasn't any supper at all; you can hardly tell any longer what it is that's hurting. There's a frog going, somewhere in the reeds. The boatman hasn't moved, but both his eyes are open now.
+
+"What, all of it?" he says.
+
+"It's two months. It's for sixty houses."
+
+"There'd be children," says the boatman.
+
+"Yes."
+
+He sits up. He swings his feet down to the deck, and scrubs at his face with his hands. He has a white stubble, and one ear that's been torn, a long time ago, and healed crooked. He looks out at the river. It's going by in the starlight, broad and slow and shining, on its way down to the places where they don't know your name.
+
+"I didn't ask him," he says. "I ought to have asked. You get so that you don't. A man says he's got a load; he'd a nice way with him; he brought me some figs." He turns his head, and spits, over the side, away from you. "I've carried some things in my time. I took a crocodile once, for a priest. I never took anyone's supper." And then, after a bit, "There's his chest, too. It came aboard last night. He said that was to go under the boards, and I wasn't to get it wet. I haven't looked."
+
+It's there, behind his feet, with a mat thrown over it. It's a good one, of cedar. It's shut with a peg.
+
+There's a light up at the guard-house, where the road goes into the valley. That's where you'd find Captain Mentmose, whose men keep the watch on these hills; and it might be that this is what captains are for. He'll be out on his rounds until the morning. You could sit upon the step.
+
+The boatman has got to his feet, and he's begun to coil down a rope. He isn't doing it for any reason. It's what his hands do. "I'll not be loading it," he says. "I'll tell you that. I'd as soon be gone by daylight. It's a pity. I'd been hoping for somebody to paint the eye on her. She's never had one; she can't see where she's going." He glances at your brush-bag. "I don't suppose you'd know a person who could do an eye?"
+
+> Climb aboard, and take the peg out of the chest. -> barge
+> Go up to the guard-house, and wait on the step for the captain. -> medjay
+> "I can do an eye," you say. "How far do you go?" -> ending-downstream

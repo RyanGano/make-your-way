@@ -10,7 +10,7 @@ You wake on the tin, and breakfast is late.
 
 This has never happened before. You keep your eyes shut and give it a chance to put itself right.
 
-Everything else is where it should be. The boat is under you, breathing. She's a steam ferry, long and white and older than anybody, with a tall black funnel that is the warmest place in the world. Her name is *Güvercin*, which means *pigeon*, and you have always thought that in poor taste. All day long she carries people over the water from one side of Istanbul to the other, and then, because people can't make up their minds, she carries them back. You've lived on her all your life. You are a grey cat with a torn ear and excellent whiskers. You don't belong to anyone.
+Everything else is where it should be. The boat is under you, breathing. She's a steam ferry, long and white and older than anybody, and her tall black funnel is the warmest place in the world. Her name is *Güvercin*, which means *pigeon*, and you have always thought that in poor taste. All day long she carries people over the water from one side of Istanbul to the other, and then, because people can't make up their minds, she carries them back. You've lived on her all your life. You are a grey cat with a torn ear and excellent whiskers. You don't belong to anyone.
 
 There is, however, the matter of Cemal.
 
@@ -20,15 +20,15 @@ It isn't affection. It's an arrangement.
 
 You open one eye.
 
-The sky over the domes has gone the colour of milk. The gulls are up. Somebody is coming along the deck, and your ears go forward by themselves; but both the steps are light, and there's a sneeze in between.
+The sky over the domes has gone the colour of milk. The gulls are up. Somebody is coming along the deck, and your ears go forward by themselves. But both the steps are light, with a sneeze in between.
 
-It's a boy. He's long and thin and smells of soap and worry, and he is wearing Cemal's cap.
+It's a boy, long and thin, smelling of soap and worry, and he is wearing Cemal's cap.
 
 You look at that cap for some time. It comes down over his ears. It has forty years of Cemal in it, and underneath there is this *boy*.
 
 "Oh," he says. "Hello, puss. Are you meant to be..." And he sneezes again, so hard that he has to hold on to the rail.
 
-You turn your back on him. There's a great deal going on this morning that nobody asked you about. Two men are down by the engine-room door with a long yellow ribbon that rattles, holding it against things and calling out numbers. The tea lady has arrived, and she's crying into the sugar. And the captain goes by on her way up to the wheelhouse. Captain Leyla is always straight, but today she's as straight as a mast. She smells of ironing. She's holding a pencil between two fingers, the way other people hold a cigarette, and she stops beside the locker with her back to you, and looks at the empty bench.
+You turn your back on him. A great deal is going on this morning, and nobody asked you. Two men are down by the engine-room door with a long yellow ribbon that rattles, holding it against things and calling out numbers. The tea lady has arrived, and she's crying into the sugar. And the captain goes by on her way up to the wheelhouse. Captain Leyla is always straight, but today she's as straight as a mast. She smells of ironing. She's holding a pencil between two fingers, the way other people hold a cigarette, and she stops beside the locker with her back to you, and looks at the empty bench.
 
 "Last crossing at eleven tonight," says the captain, to nobody. "At midnight she goes to the breakers. Forty years. You'd think he'd have come to say goodbye."
 
@@ -36,7 +36,7 @@ You understand people quite well, when it's worth the trouble. You know *fish* a
 
 Then you smell rust.
 
-It's coming along the deck in a pair of very shiny shoes. Above the shoes is a good long coat, and above that a wide pink cheerful face with a sweet in one cheek. He's whistling. He taps the rail with his knuckles as he comes. He taps the bench. He taps the *funnel*. It's the way you might go along a fishmonger's slab, deciding where to start.
+It's coming along the deck in very shiny shoes. Above the shoes is a good long coat, and above that a wide pink cheerful face with a sweet in one cheek. He's whistling. He taps the rail with his knuckles as he comes. He taps the bench. He taps the *funnel*. It's the way you might go along a fishmonger's slab, deciding where to start.
 
 "Good brass," he tells the men with the ribbon. "They don't make it like that. What's in here?"
 
@@ -52,7 +52,7 @@ You're good at this. It's a matter of letting your weight go down through the bo
 
 "*Ow!*" says the man who smells of rust.
 
-What happens next is quick. The tin tips. You go one way, straight up, and it goes the other; it slides across the top of the locker, hits the wall, and drops down behind, into the gap. You hear it go all the way to the bottom. It clangs. And then, when the clang has finished, there's another sound from down there, small and dry. Something has slid out. Something *crackled*.
+What happens next is quick. The tin tips. You go one way, straight up, and it goes the other; it slides across the top of the locker, hits the wall, and drops down behind, into the gap. You hear it clang at the bottom. And then, when the clang has finished, comes another sound, small and dry. Something has slid out. Something *crackled*.
 
 Half a sesame ring doesn't crackle. White cheese certainly doesn't.
 
@@ -60,9 +60,9 @@ The man has gone down on one knee with his cheek against the wall. He can get fo
 
 "Well, now," he says softly. He gets up, and dusts his knee, and sucks at the back of his hand. He isn't whistling. "I can always come back with a crowbar," he says.
 
-Overhead the whistle goes. It's a long, deep, rusty note with a crack in the middle, and there isn't another like it on the water; and you've heard it every morning of your life, and today it goes right through you and out at the end of your tail. They're letting go the ropes. The gap's opening between the boat and the landing, one paw wide, then two.
+Overhead the whistle goes. It's a long, deep, rusty note with a crack in the middle, and there isn't another like it on the water. You've heard it every morning of your life, and today it goes right through you and out at the end of your tail. They're letting go the ropes. The gap's opening between the boat and the landing, one paw wide, then two.
 
-He hasn't come. He isn't on the gangway, or running down the quay, holding on to where his cap ought to be. He has never once been late. And it comes to you, crossly, as if someone had put a cold hand on your stomach, that you haven't had your breakfast, and it isn't the breakfast that you mind.
+He hasn't come. He isn't on the gangway, or running down the quay, holding on to where his cap ought to be. He has never once been late. And it comes to you, crossly, like a cold hand on your stomach, that you haven't had your breakfast, and it isn't the breakfast you mind.
 
 > Jump for it. If he's anywhere on this side, he's buying your fish. -> ashore
 > Go up to the wheelhouse, where they know things. -> aloft
@@ -76,7 +76,7 @@ It's a forest of legs. There are boots, and wheels, and the hems of coats. There
 
 There's a man with a blue box. He has a stool, and a bucket, and a lamp he hangs up in the winter. Every evening, when the *Güvercin* has tied up on this side, Cemal walks over here on his one heavy leg and his one light one, and says, "What've you got for my colleague?" And it's a small bluefish, or a couple of sardines, in a twist of newspaper. He puts it in his pocket. You pretend to be surprised.
 
-The man's there. The box is there. You sit down in front of it, where you can be seen, and curl your tail over your feet.
+The box is there, with a cloth over it. You sit down in front, where you can be seen, and curl your tail over your feet; and it's most of an hour before the man comes.
 
 "Look who it is," says the man with the blue box. "Where's your friend?"
 
@@ -92,7 +92,7 @@ You didn't even wait up. You remember it quite clearly. The rain was loud, and t
 
 "MAN FALLS!" screams something over your head.
 
-You flatten. It's only Martı, on the top of a post, with her yellow feet turned in. She's a gull. She's large and white, with a mad pale eye, and she has never in her life lowered her voice. "MAN FALLS! WET STEPS! MAN FALLS! WHO'S GOT CHIPS?"
+You flatten. It's only Martı, on the top of a post, with her yellow feet turned in. She's a gull, large and white, with a mad pale eye, and she has never in her life lowered her voice. "MAN FALLS! WET STEPS! MAN FALLS! WHO'S GOT CHIPS?"
 
 "What man?" you say.
 
@@ -108,7 +108,7 @@ A whole one. The fish market's just along the quay. You can hear it from here, a
 
 But there's somebody else who might know. You look along to the great grey bridge, with its row of fishermen leaning on the rail, all down its length, and its hundred thin lines hanging in the water. It's always dark under there. There are eyes in it. That's where the bridge cats live; and their chief is Bıyık, who's got only the one eye himself, and hears of everything that happens on this side of the water, and quite a lot that happens on the other. You've kept out of his way for years. He's never told anybody anything for nothing.
 
-You pick up the fish head after all. You don't want it. But it's as well not to go visiting with your mouth empty.
+You look at the fish head again. You don't want it. But it's as well not to go visiting with your mouth empty.
 
 > Take it to Bıyık, under the bridge. -> bridge
 > Go to the market, and get the gull a whole one. A big one. -> market
@@ -117,7 +117,7 @@ You pick up the fish head after all. You don't want it. But it's as well not to 
 [art: wheelhouse | The wheelhouse, where cats are not allowed.]
 Cats are forbidden in the wheelhouse. A notice says so, Cemal once told you, with a drawing on it. You have always taken this to mean other cats.
 
-You go up the outside stair, wait for the door to swing with the roll of the boat, and pour yourself round the edge of it. Inside there's glass on every side and a wheel as tall as a man. A shelf runs under the windows, and spread out on the shelf is the big sheet of paper with the sea on it. The sun's just reached it. You step up, turn round once, and sit down on Asia.
+You go up the outside stair, wait for the door to swing with the roll of the boat, and pour yourself round the edge of it. Inside there's glass on every side and a wheel as tall as a man, and on the shelf under the windows lies the big sheet of paper with the sea on it. The sun's just reached it. You step up, turn round once, and sit down on Asia.
 
 Captain Leyla doesn't look round. "Not on the chart, sir," she says.
 
@@ -131,13 +131,13 @@ She moves the wheel a finger's width, to the right.
 
 "I'd have thought," she says, "that he could manage a goodbye."
 
-You know anger. It has a hot smell, like a pan with nothing in it. You put up your nose, and there isn't any. She's ironed her shirt twice, that's all, and put too much lemon cologne on, and underneath she smells the way the benches do in January, when nobody's sat on them.
+Anger has a hot smell, like a pan with nothing in it. You put up your nose, and there isn't any. She's ironed her shirt twice, that's all, and put too much lemon cologne on, and underneath she smells the way the benches do in January, when nobody's sat on them.
 
-So she doesn't know. She's the captain, she knows where every rock is, and she doesn't know that something's wrong. She thinks he's sitting at home. She thinks he *chose* to.
+So she doesn't know. She knows where every rock is, and she doesn't know something's wrong. She thinks he's sitting at home. She thinks he *chose* to.
 
 You'll have to tell her.
 
-You stand up on the chart and say it as plainly as you can. *He came back for my fish last night, or he'd never have missed breakfast. He'd come on his knees. Something's happened to him.*
+You stand up on the chart and say it as plainly as you can. *He's never missed breakfast, not once. He'd come on his knees. Something's happened to him.*
 
 "Yes, yes," says the captain.
 
@@ -145,7 +145,7 @@ You say it again, louder. You walk up the chart and down it. You put a paw on he
 
 "If you're going to be sick," says Captain Leyla, "do it outside."
 
-They're kind, on the whole, people. You try to remember that. They're large and kind and they can open things. But you could set fire to your own tail in front of one, and it would ask if you wanted to go out.
+They're kind, on the whole, people. They're large and they can open things. But you could set fire to your own tail in front of one, and be asked if you wanted to go out.
 
 You knock her pencil off the shelf. It rolls away under the locker. She watches it go, and for a moment her mouth isn't quite straight.
 
@@ -153,11 +153,11 @@ You knock her pencil off the shelf. It rolls away under the locker. She watches 
 
 Then the smell changes.
 
-It always does, halfway over. On the one side it's coal smoke and fish and roasting chestnuts, and on the other it's wet gardens and wood fires and somebody's washing; and there's a place in the middle, no wider than the boat, where it isn't either. Cemal stops whatever he's doing when you go through it. He lifts up his nose. He's the only person you've ever met who can smell it too, and he can only just do it.
+It always does, halfway over. On the one side it's coal smoke and fish and roasting chestnuts, and on the other it's wet gardens and wood fires and somebody's washing; and there's a place in the middle, no wider than the boat, where it isn't either. Cemal stops whatever he's doing when you go through it. He lifts up his nose. He's the only person you've ever met who can smell it too, and he can only just.
 
 Today it goes by, and nobody says a word.
 
-You jump down. There's no more to be done up here. From the top of the stair the whole lower deck's laid out in front of you, full of hats, and nobody on it is looking up, for there's another thing they never do.
+You jump down. There's no more to be done up here. From the top of the stair the whole lower deck's laid out in front of you, full of hats, and nobody is looking up, which is another thing they never do.
 
 One of them is. At the end of a bench, by the rail, there's a small girl with a thick black plait and a violin case across her knees. She's peeling an orange. She isn't looking at the orange. She's looking straight at you, with her head on one side, exactly as if you'd just said something and she was waiting for the rest.
 
@@ -172,7 +172,7 @@ You go down the iron ladder head first, which is the only way to do it with any 
 
 This is where she keeps her heart. It's as big as a house, and made of three great shining arms that go up, and over, and down, and up, and the whole floor breathes when they do. It smells of hot oil and coal and wet iron. You were born down here, behind the tool chest, in a box of rags. You don't remember it. But whenever you've been frightened, and there have been two occasions, you've found that this is where your feet were going.
 
-Hasan the engineer's at his handles. He's a square man in a vest, and he's wiping his face with a rag, and then his eyes, and then his face again so nobody will notice about the eyes.
+Hasan the engineer's at his handles. He's a square man in a vest, wiping his face with a rag, and then his eyes, and then his face again, so nobody will notice about the eyes.
 
 The man with the shiny shoes comes down behind you, backwards, like everybody.
 
@@ -210,7 +210,7 @@ The great arms go up, and over, and down.
 
 He sees you.
 
-"Hello," he says. "It's Lunch Box." He holds up his hand, with four red lines across the back. There's no malice in him at all. He feels about in his pocket, and unwraps something, and puts it down in front of you on the lid of the tool chest. It's a sweet. It's striped. It's got fluff on it.
+"Hello," he says. "It's Lunch Box." He holds up his hand, with four red lines across the back. There's no malice in him at all. He feels about in his pocket, and unwraps something, and puts it down in front of you on the lid of the tool chest. It's a sweet, a striped one, with fluff on.
 
 A *sweet*.
 
@@ -245,7 +245,7 @@ There are rules. You don't walk in under the bridge. You sit where the sun stops
 
 Eleven cats move over, not very far. You walk down the middle. They've got ears like old tickets, most of them, and they smell of river and fights. At the end there's a heap of fishing net as high as a table, and on top, like something that's been washed up there by a flood, lies Bıyık.
 
-He's enormous, and he's the colour of a doormat. He's got one yellow eye, and the place where the other one used to be. His whiskers are so long that they've begun to turn down at the ends. They say that he once sank a rowing boat.
+He's enormous, and the colour of a doormat, with one yellow eye, and the place where the other one used to be. His whiskers are so long that they've begun to turn down at the ends. They say that he once sank a rowing boat.
 
 "You never call," says Bıyık. "You go by, twenty times a day, on your steam yacht. Do I get a nod? I say to the boys, that's a proud animal. That's an animal with a *funnel*." He looks at the fish head. "And now you bring me this."
 
@@ -277,9 +277,9 @@ Nobody says anything. Your tail has wrapped itself round your feet, tight, witho
 
 A tram goes over. You wait until it's gone.
 
-"There's room here," says Bıyık to the river. "I say it once. You'd have to learn some manners. But it's dry, and nobody takes a bridge away." He gives your torn ear one lick, very hard, like being hit with a brush, and pretends that he was looking for something behind it.
+"There's room here," says Bıyık to the river. "I say it once. You'd have to learn some manners. But it's dry, and nobody takes a bridge away." He gives your torn ear one lick, very hard, like being hit with a brush, and pretends he was looking for something behind it.
 
-You thank him. You find that you do it properly, with your head down.
+You thank him, and find you're doing it properly, with your head down.
 
 Then you go out to where the sun is. On your right there's the landing, and a ferry in, with its bell going: that's twenty minutes to the other side, and nine steps, and a hill. On your left, the brown water of the Horn goes winding off between the chimneys, with barges on it.
 
@@ -310,7 +310,7 @@ An old ferryman. A leg. You sit quite still under the dripping boards, with that
 
 "MAN FALLS!" screams Martı.
 
-She's a gull. She lives on the posts by the landing, she's never lowered her voice in her life, and she'll tell anybody anything, providing she's eaten. Not long after she's eaten, she forgets it. "BIG NEWS! WHO'S GOT CHIPS?"
+There's only one gull with a voice like that. She'll tell anybody anything, providing she's eaten. Not long after she's eaten, she forgets it. "BIG NEWS! WHO'S GOT CHIPS?"
 
 "Where did he fall?" you say. "Which side?"
 
@@ -324,7 +324,7 @@ You lean your whole side against one of his ankles, as if you loved him, and pus
 
 "Whoa!" says the man in the good coat; and his foot goes one way, and he goes the other, and he sits down in the sprats.
 
-You've stolen things before. A sardine's nothing, you can do that asleep. But this is like running off with a wet dog. You've got it by the middle, and it drags at both ends. You go under two stalls and over a third, with the fishmonger roaring, and the ginger cat on the barrel standing straight up with its mouth open; round a corner; between the wheels of a cart; behind the ice-house. You drop it. You're shaking all over, and you feel better than you have all day.
+You've stolen things before. A sardine's nothing, you can do that asleep. But this is like running off with a wet dog. You've got it by the middle, and it drags at both ends. You go under two stalls and over a third, with the fishmonger roaring, and the ginger cat on the barrel standing straight up with its mouth open; round a corner, between the wheels of a cart, and in behind the ice-house. You drop it. You're shaking all over, and you feel better than you have all day.
 
 "Quickly," you say. "Before you swallow."
 
@@ -349,11 +349,11 @@ Or there's the landing, and the ferry, and the other side: those steps. A gull's
 [art: elif-violin | The girl with the violin case.]
 You sit down opposite, at the distance that's correct between strangers.
 
-The girl moves her feet over, so as to leave you some sun. She smells of pencil shavings and orange. She's nine, perhaps, with a school collar that's been let out, and she crosses every morning by herself, and back again every afternoon; and you've never paid her much attention, since she's never had any fish.
+The girl moves her feet over, so as to leave you some sun. She smells of pencil shavings and orange. She's nine, perhaps, in a school collar that's been let out, and she crosses every morning by herself, and back every afternoon. You've never paid her much attention, since she's never had any fish.
 
 "Good morning," she says. "I'm Elif. Would you like to see in my case?"
 
-Now that's manners. People generally ask you what you're doing, or whose you are, or who's a pretty puss. You come forward. She undoes the two catches, and lifts the lid a little way, and lets you put your nose in. It's dark in there, and smells of trees. There's a blue velvet hollow with a wooden creature asleep in it. You touch the wood. It hums, very low, because the boat's humming.
+Now that's manners. People generally ask whose you are, or who's a pretty puss. You come forward. She undoes the two catches, and lifts the lid a little way, and lets you put your nose in. It smells of trees. In a blue velvet hollow lies a wooden creature, asleep. You touch the wood. It hums, very low, because the boat's humming.
 
 "It's only three-quarter size," says Elif. "So am I."
 
@@ -365,15 +365,15 @@ You look at her. It's a peculiar feeling, as if you'd been shouting down a well 
 
 "I've been thinking about it since the landing," says Elif. "I'll tell you what I know, and then you tell me."
 
-And she stops, and *waits*. She actually looks at your face, to see if you've anything to say first. You're so surprised that you haven't.
+And she stops, and *waits*, looking at your face, to see if you've anything to say first. You're so surprised that you haven't.
 
-"We live right up at the top, over there," she says, pointing behind her, at the side that you've come from, where the houses climb up on one another's shoulders. "My grandfather's got a telescope. I count the boats when I'm supposed to be in bed. I write them down. You were tied up by half past eight. That's in the book. And then last night there was all that rain, and I couldn't see any stars, so I was looking at the other landing. And after the last boat got in, there was a blue light on the steps, going round and round. It stayed for eleven minutes. And then it went away up the hill."
+"We live right up at the top, over there," she says, pointing behind her, to where the houses climb up on one another's shoulders. "My grandfather's got a telescope. I count the boats when I'm supposed to be in bed. I write them down. You were tied up by half past eight. That's in the book. And then last night there was all that rain, and I couldn't see any stars, so I was looking at the other landing. And after the last boat got in, there was a blue light on the steps, going round and round. It stayed for eleven minutes. And then it went away up the hill."
 
 She eats a piece of orange, slowly.
 
 "I put it in the book," says Elif. "I put, *blue light*. I didn't put why. You shouldn't write down what you don't know."
 
-The water hisses along the side. The other landing's coming up now, with its trees, and its tea gardens, and its hill behind. You know every sound that it makes, and you've never once gone farther into it than the ropes.
+The water hisses along the side. The other landing's coming up now, with its trees, and its tea gardens, and its hill behind. You know every sound that it makes, and you've never once gone farther into it than the first tea garden.
 
 "He lives on that side," she says. "Doesn't he? He goes home on the last boat."
 
@@ -385,11 +385,11 @@ Elif shifts the violin case off her knees. She gets down on the deck, right down
 
 You've never said yes to a person in your life. A person may have the end of your tail, going away; or a blink, if there's fish. You don't come when you're called. You don't sit up. There are standards, and you've kept them.
 
-You look at her. And your tail goes up, straight up, all the way to the tip, and it stays there, shaking, like the pole on the front of a tram.
+You look at her. And your tail goes up, all the way to the tip, and stays there, shaking, like the pole on a tram.
 
 "I thought so," says Elif.
 
-She gets up. She wipes her knees. Something's happening in her face, as quick and orderly as someone laying a table. "I've got to go to school," she says. "I'd get the whole class kept in, otherwise. But the music teacher's sister is a nurse up on the hill. She knows about *everybody*. You could come." She thinks. She undoes the catches again; she takes out the violin, in its cloth, and looks at the blue velvet hollow, and looks at you. "I can carry that," she says. "You'd have to be quiet, though. And not have kittens or anything."
+She gets up. She wipes her knees. Something's happening in her face, as quick and orderly as someone laying a table. "I've got to go to school," she says. "I'd get the whole class kept in, otherwise. But the music teacher's sister is a nurse up on the hill. She knows about *everybody*. You could come." She undoes the catches again, takes out the violin in its cloth, and looks at the blue velvet hollow, and at you. "I can carry that," she says. "You'd have to be quiet, though. And not have kittens or anything."
 
 It's an extraordinary thing to be asked. The boat bumps against the tyres. Everybody's standing up.
 
@@ -402,9 +402,9 @@ Behind you, though, there's the clink of glasses being set out in rows; the tea 
 [art: tea-counter | Şükran's counter: tea, sugar, news.]
 "There he is!" says Şükran. "Uncle Rıza! I was just saying. Wasn't I saying? Sit down, Uncle, you look dreadful."
 
-You aren't her uncle Rıza. He was a tax inspector, and has been dead for some years. But he had a torn ear, it seems, and a way of looking at people, and she made up her mind about it long ago. You get up on the counter, between the sugar and the spoons.
+You aren't her uncle Rıza. He was a tax inspector, and has been dead for some years. But he had a torn ear, it seems, and a way of looking at people, and her mind's made up. You get up on the counter, between the sugar and the spoons.
 
-She's a large woman, warm all the way round, and she's never yet stopped talking to breathe. You've often wondered how it's done. She pours eleven glasses of tea in a row without lifting the pot. Her eyes are pink.
+She's a large woman, warm all the way round, who has never yet stopped talking to breathe. She pours eleven glasses of tea in a row without lifting the pot. Her eyes are pink.
 
 "I've been crying since four," she tells you. "I cried in the sugar. They've had it like that, all morning, not one of them's complained, they think that it's for the occasion. Forty lira, my love, mind, it's hot. Nineteen years I've had this counter! And tomorrow I'm to go on the new one, with the plastic seats, and there's a *machine*. You put your money in, and it gives you a paper cup. I said to them, does it ask after your mother? Yes, sir, two sugars. And him not here! I can't get over it. I said to Hasan, he'll be ill. And Hasan said, he'll be upset, leave him alone. The captain won't have him mentioned. And there's that poor boy found his cap, just lying on the deck there, soaking, by the gangway. Now, a man doesn't go home without his cap, Uncle, does he? In the rain?"
 
@@ -414,7 +414,7 @@ She's a large woman, warm all the way round, and she's never yet stopped talking
 
 You've stood up. All your fur's stood up as well.
 
-*Say it again*, you tell her. *Say those two things again, one after the other. The cap. The old man.*
+*Say those two things again*, you tell her, *one after the other. The cap. The old man.*
 
 "And I'll tell you what *I* think," says Şükran, leaning over, so that the whole counter tilts. "I think that he's ashamed. On account of the letter."
 
@@ -422,19 +422,19 @@ You wait.
 
 "Because he'd *had* one! Yesterday! He showed me, only the outside. Oh, it was lovely. It had a red ribbon, and a bit of wax on it, like a wedding. He kissed it. He said, 'Şükran, not a word, I'm going to surprise the captain in the morning.' And I've not said a word! Not to anyone! I've told *you*. And he put it in his breakfast tin, so it wouldn't crease; and off he goes, and now where is he? So it must have been bad news, mustn't it, after all? And he can't face her. That's what I think. Four teas, my darling, and one for the driver."
 
-She's got everything. It's all in there. She's got the cap, and the steps, and the old man who wouldn't let go of his fish, and the letter with the ribbon; she's got them set out along the counter in front of her like eleven glasses, all full to the brim. And in nineteen years she's never been known to pick up two at once.
+It's all in there. She's got the cap, and the steps, and the old man who wouldn't let go of his fish, and the letter with the ribbon, set out along the counter in front of her like glasses, all full to the brim. And in nineteen years she's never been known to pick up two at once.
 
 You could scream.
 
 So you do. You put back your head, between the sugar and the spoons, and you let out a thing that begins down in the engine room and goes up through all the decks. A man drops his newspaper. Somewhere a baby stops crying, out of respect.
 
-There's a silence. It may be the first that there's ever been at Şükran's counter. She's looking at you, with her hand on her chest and her mouth just open, and behind her pink eyes one thing leans, very slowly, towards another thing.
+There's a silence, perhaps the first there's ever been at Şükran's counter. She's looking at you, with her hand on her chest and her mouth just open, and behind her pink eyes one thing leans, very slowly, towards another thing.
 
 "He wants it *warmed*," says Şükran.
 
 She takes away the milk.
 
-You sit there. It's no good. You can't tell them; you've known it all along, really. They'll have to be shown. And there are only two things you could show anyone. One's across the water, on nine wet steps. The other's a good deal nearer than that. It's down the back of a locker, in the dark, where you knocked it yourself, and it crackles.
+It's no good. You can't tell them. They'll have to be shown. And there are only two things you could show anyone. One's across the water, on nine wet steps. The other's a good deal nearer, down the back of a locker, where you knocked it yourself, and it crackles.
 
 > Go and see those steps. -> stairs
 > Go down behind the locker. -> locker
@@ -455,13 +455,13 @@ Round the stern, up the port side, through a card game. He's got long legs, but 
 
 Then the slapping stops. You look back from under the peak.
 
-He's sat down on a coil of rope. He's got his elbows on his knees, and he's a bad colour, a bit like the olive. He isn't angry. You'd been counting on his being angry.
+He's sat down on a coil of rope with his elbows on his knees, and he's gone a bad colour, a bit like the olive. He isn't angry. You'd been counting on his being angry.
 
 "Fair enough," he says, when he's got some breath. "It's not mine. I know it isn't."
 
 You put the cap down, and put yourself down on it.
 
-"I'm Ferit." He sneezes. "I'm not even a deckhand. I'm in the ticket office at Kadıköy. They rang up at five this morning, and said, 'Can you coil a rope?' I said no. They said, 'You'll do.' And I came aboard, and it was lying there by the gangway, in a puddle, and I thought, I'll dry that out for him on my head. Then I thought that people were being so nice to me. And then I worked out it was the cap that they were being nice to." He wipes his nose. "I was going to take it up to him after work. If they let you in."
+"I'm Ferit." He sneezes. "I'm not even a deckhand. I'm in the ticket office at Kadıköy. They rang up at five this morning, and said, 'Can you coil a rope?' I said no. They said, 'You'll do.' And I came aboard, and it was lying there by the gangway, in a puddle, and I thought, I'll dry that out for him on my head. Then I thought, people are being so nice to me. And then I worked out it was the cap they were being nice to." He wipes his nose. "I was going to take it up to him after work. If they let you in."
 
 Your ears turn round by themselves.
 
@@ -475,7 +475,7 @@ There's a gull somewhere, and the thump of the engine, and a child being told no
 
 "I mean, somebody must have told the captain. The office would've. They'd think that *I'd*..." He stops. You can watch it arrive. It goes down him slowly, from the ears. "Nobody asked me," he says. "I'd have said. I just thought I was no one to go bringing it up."
 
-He gets halfway to his feet; he looks at the wheelhouse, and the captain's back; and he sits down again. You know that look. It's a kitten's, at the foot of its first ladder. "She called me 'you'," he says. "She said, 'You, don't touch anything.' I'll tell her. I will. When we've landed. When she isn't steering." He puts his hand over his mouth, and breathes carefully for a bit. He's going to be sick again. He's not going to tell anybody anything for some time.
+He gets halfway to his feet, looks at the wheelhouse, and the captain's back, and sits down again. You know that look. It's a kitten's, at the foot of its first ladder. "She called me 'you'," he says. "She said, 'You, don't touch anything.' I'll tell her. I will. When we've landed. When she isn't steering." He puts his hand over his mouth, and breathes carefully for a bit. He's going to be sick again. He's not going to tell anybody anything for some time.
 
 When he's better he feels in his pocket, and brings out a cheese pastry in a piece of paper. He looks at it. He breaks it, and holds half of it out to you, on the flat of his hand, with his face turned away so as not to sneeze.
 
@@ -483,7 +483,7 @@ It isn't the right breakfast. It hasn't got any olive to refuse.
 
 You eat it anyway. It would have been rude not to, and he's only young.
 
-So Cemal's in the hospital, with something the matter with his leg, over there on the other side of the water. And no one knows it, aside from a cat, and a boy who's frightened of a captain. That's the trouble with people: they'll pass on anything to one another, colds, money, sandwiches, and the only thing you want them to hand along gets put down somewhere by each of them, in case it's a nuisance.
+So Cemal's in the hospital, with something the matter with his leg, over there on the other side of the water. And no one knows it but a cat, and a boy who's frightened of a captain. That's the trouble with people: they'll pass on anything to one another, colds, money, sandwiches, and the only thing you want them to hand along gets put down somewhere by each of them, in case it's a nuisance.
 
 You get up. You pick up the cap by the peak. He doesn't try to stop you.
 
@@ -491,10 +491,10 @@ You get up. You pick up the cap by the peak. He doesn't try to stop you.
 
 He's the second person this year who's asked you a sensible question.
 
-You know where a thing of Cemal's ought to go. There's a gap behind his locker where nobody can get at it. The tin's down there already, and there's something in that tin you haven't got to the bottom of. On the other hand, the bow's swinging in to Üsküdar. You can see the landing coming, and the wet steps, nine of them, shining in the sun.
+You think about it. Then you put it back on his knee. He's got hands; he can take it up there himself. You've something else to see to. There's a gap behind Cemal's locker where nobody but you can go, and the tin's down there, and there's something in that tin you haven't got to the bottom of. On the other hand, the bow's swinging in to Üsküdar. You can see the landing coming, and the wet steps, nine of them, shining in the sun.
 
 > Leave the cap with the boy, and go and see those steps. -> stairs
-> Take it down behind the locker, to that crackle. -> locker
+> Leave him the cap, and go down behind the locker, to that crackle. -> locker
 
 ## school
 [art: school-violin | Arithmetic, from the inside.]
@@ -502,7 +502,7 @@ You go to school in blue velvet, in the dark, with your nose in your tail.
 
 It isn't uncomfortable. It swings. You go up a street, and across something with trams, and in at a gate, and then you're put down on a hard floor among a great many shoes, and a bell rings, and a voice starts on about sevens. Arithmetic smells of chalk and warm wool. You sleep through most of it. As far as you can tell, so does everybody.
 
-At eleven o'clock there's another bell, and music.
+At one o'clock there's another bell, and music.
 
 "Page nine," says a lady's voice. "Bows up. Elif, dear, where's your instrument?"
 
@@ -510,21 +510,21 @@ At eleven o'clock there's another bell, and music.
 
 "Then whatever have you got in your..."
 
-There's a silence. A crack of light opens along the edge of the lid. You've always felt that if you're going to be discovered, you should be discovered *doing* something, so you stand up, stretch, first the front half and then the back, and sit down again on the velvet with your tail round your feet. Twenty-six faces look at you.
+There's a silence. A crack of light opens along the edge of the lid. If you're going to be discovered, you should be discovered *doing* something, so you stand up, stretch, first the front half and then the back, and sit down again with your tail round your feet. Twenty-six faces look at you.
 
 You're a very great success.
 
-It takes some time for the noise to go down. You're stroked by a boy with jam on him. You're drawn, twice. A small fat girl in the back row begins to cry because she hasn't got one. The teacher, whose name is Miss Nermin, and who smells of violets and chalk, claps her hands and says that this is a music lesson and that is a *cat*; but she's come round to the front of her desk, and she's got her hand on your head, just behind the torn ear, and it seems to have forgotten to go away again.
+You're stroked by a boy with jam on him. You're drawn, twice. A small fat girl in the back row begins to cry because she hasn't got one. The teacher, whose name is Miss Nermin, and who smells of violets and chalk, claps her hands and says that this is a music lesson and that is a *cat*; but she's come round to the front of her desk, and her hand's on your head, just behind the torn ear, and seems to have forgotten to go away again.
 
 "It's off the ferry," Elif says. "It's looking for somebody, miss. I said that your sister might know."
 
 "Did you," says Miss Nermin.
 
-"It's the old man who works on the *Güvercin*. He's got a short leg. I think there was an accident. I think that it was him, and nobody's noticed."
+"It's the old man who works on the *Güvercin*. He's got a short leg. I think there was an accident. I think it was him, and nobody's noticed."
 
 You keep still. Miss Nermin's hand has stopped moving.
 
-"Now, that's odd," she says slowly. "My sister was on the night shift. She came in this morning when I was having my egg. She said that they'd had an old ferryman brought in, soaked to the skin, with a broken leg, and he wouldn't let them have a fish. She had to put it on the window-sill for him. He's been awake all night. He won't tell them where it hurts. He just asks what time it is; and then he says, 'Who's going to give my friend his breakfast?'"
+"Now, that's odd," she says slowly. "My sister was on the night shift. She came in this morning when I was having my egg. She said they'd had an old ferryman brought in, soaked to the skin, with a broken leg, and he wouldn't let them have a fish. She had to put it on the window-sill for him. He's been awake all night. He won't tell them where it hurts. He just asks what time it is; and then he says, 'Who's going to give my friend his breakfast?'"
 
 It's quite quiet now, in the music room. One of the violins gives a small *ping* all by itself.
 
@@ -532,13 +532,13 @@ It's quite quiet now, in the music room. One of the violins gives a small *ping*
 
 *Arkadaş*, that is. She says it in the ordinary way, as you would to anybody. It's just a word. People shout it at one another across the street.
 
-You find that you've got up. You're standing on the edge of the case, and the hair's on end all the way along your back, and you're looking at the window.
+You're standing on the edge of the case, with your hair on end all along your back, looking at the window.
 
 Elif looks at you, and then at Miss Nermin.
 
 "Nobody's allowed out until four o'clock," says Miss Nermin. She says it to the clock. "It's a rule, and it's a very good one. Nobody in this class may leave the building." She turns round, and starts to write something on the blackboard, with a good deal of squeaking. "It *is* rather warm in here, though," she says, with her back to everybody. "Elif. Would you see to that window?"
 
-It goes up with a bang. There's the whole morning outside, with a fig tree in it, close up to the wall. Elif holds the sash up with both arms. She's gone pink.
+It goes up with a bang. There's the whole afternoon outside, with a fig tree in it, close up to the wall. Elif holds the sash up with both arms. She's gone pink.
 
 "I go home on the ten past four," she whispers. "I'll look out for you. *Go on.*"
 
@@ -546,7 +546,7 @@ You step on to the sill. Twenty-six people say goodbye, in a whisper, which is a
 
 From the fig tree you can see how the land lies. Behind the school the hill goes up and up in steps, all roofs and washing, to a long pale building at the top with rows of windows. It must be that. And below, the other way, at the bottom of the street, there's a scrap of blue, and a funnel you'd know anywhere, and the landing.
 
-It was only a teacher who said it, who'd heard it from a sister, who was tired. People get things wrong. There must be other old men. You want to put your nose on the place, and then you'd *know*.
+It was only a teacher who said it, who'd heard it from a sister, who was tired. There must be other old men. You want to put your nose on the place, and then you'd *know*.
 
 > Down to the landing, and those steps. A nose can't be told stories. -> stairs
 > Straight up the hill. -> hill
@@ -557,15 +557,15 @@ There are nine steps, green at the edges, and the fourth one tips.
 
 You wait for the boat to empty itself, and for the last pair of boots to go by; and then you start from the bottom.
 
-It's rather like listening to one voice in a crowd. A thousand people have come up here since the rain stopped. There's boot polish and orange peel. There's a dog, who can't have been well. You keep your nose down close, and go along each step from the one end to the other, and then up to the next, and you don't let yourself hurry. First step, nothing. Second step, a dropped sweet. Third.
+It's rather like listening to one voice in a crowd. A thousand people have come up here since the rain stopped. You find boot polish and orange peel, and a dog, who can't have been well. You keep your nose down close, and go along each step from end to end, and don't let yourself hurry. First step, nothing. Second step, a dropped sweet. Third.
 
 Fourth.
 
 Oh, there he is.
 
-It's the rain that's kept it. It's down in the crack, where the stone's worn, as clear as if he'd just that moment sat back and lit the lamp: rope, and engine oil, and tea, and bread. Your whole face opens. You even look up. You do, you look up, like an idiot, to see him.
+The rain's kept it, down in the crack where the stone's worn, as clear as if he'd that moment sat down: rope, and engine oil, and tea, and bread. Your whole face opens. You even look up. You do, you look up, like an idiot, to see him.
 
-Then you get the rest of it. There's something on top of the bread and the rope, sharp and thin, like a struck match. It takes you some time to think what that is, because in all your life you've never once smelled it on him. He was afraid.
+Then you get the rest of it. Something lies on top of the bread and the rope, sharp and thin, like a struck match. It takes you some time to place, because you've never once smelled it on him. He was afraid.
 
 And there's fish.
 
@@ -577,9 +577,9 @@ You would like it to be known that you didn't ask him to.
 
 After a while you notice that you're washing the stone.
 
-At the top of the steps there's a tea garden, with a plane tree, and a string of lanterns that nobody's lit yet. A waiter's leaning in the gate with a tray under his arm. He's young and mournful, and he's got a napkin over his shoulder. He knows you; at any rate he knows the pair of you: on Cemal's day off you've come over here with him once or twice, and Cemal's had a glass of tea, and you've had the chair.
+At the top of the steps there's a tea garden, with a plane tree, and a string of lanterns that nobody's lit yet. A waiter's leaning in the gate with a tray under his arm. He's young and mournful, with a napkin over his shoulder, and he knows the pair of you. On Cemal's day off you've come here with him once or twice, and Cemal's had a glass of tea, and you've had the chair.
 
-"Look at that," says the waiter, to a man with a newspaper. "That's the old ferryman's cat. That's the very place. You weren't here, were you? I had to hold the lantern. They carried him up there." He points with the tray. Behind the garden, the hill goes up into the sun, roof on roof, till it gets to a long pale building with its windows shining. "Eleven streets. There's a dog in every one of them. He kept on trying to get off the stretcher. He said he'd a boat to catch in the morning." He shakes his head. "It'll be tonight, too, won't it, her last run? Poor old boy. And no one's been to ask. Only a fat fellow in a good coat, first thing, off the first boat. Which hospital, he wanted to know. He gave me ten lira not to bother the people on the ferry with it." He frowns at the tray. "I thought that was considerate, at the time."
+"Look at that," says the waiter, to a man with a newspaper. "That's the old ferryman's cat. That's the very place. You weren't here, were you? I had to hold the lantern. They carried him up there." He points with the tray. Behind the garden, the hill goes up into the sun, roof on roof, till it gets to a long pale building with its windows shining. "Eleven streets. There's a dog in every one of them. He kept on trying to get off the stretcher. He said he'd a boat to catch in the morning." He shakes his head. "It'll be tonight, too, won't it, her last run? Poor old boy. And no one's been to ask. Only a fat fellow in a good coat, first thing, off the first boat. Which hospital, he wanted to know. He gave me five hundred lira not to bother the people on the ferry with it." He frowns at the tray. "I thought that was considerate, at the time."
 
 He goes in; and when he comes back he's got a saucer, and he puts it down in the shade, beside a chair with a cushion on it. It's cream. You can smell from here that it's cream. The cushion's red, and it's been in the sun all day.
 
@@ -597,17 +597,17 @@ You look at the hill. You look at the saucer. And then, past the end of the land
 [art: cat-ribbon | Behind the locker, where nobody else fits.]
 You go in backwards, as a rule. In thunder it's best to be able to see out. But today you go in head first, whiskers flat, with one shoulder and then the other, and let yourself down into the dark.
 
-It's narrow, and it's warm from the pipe. There's a wall of cold iron on one side and a wall of wood on the other. It smells of dust and paint and, all along the bottom, of you. You've left some fur here, in eleven years of bad weather. There's a button. There's a dead moth you've been saving.
+It's narrow, and it's warm from the pipe. There's a wall of cold iron on one side and a wall of wood on the other. It smells of dust and paint and, all along the bottom, of you. You've left some fur here, in bad weather. There's a button, and a dead moth you've been saving.
 
 And there's the tin, lying on its corner with its lid sprung open.
 
-You've never seen the inside of it from the inside. It's been round your whole life like the edge of a plate. You put your head in. There's yesterday's cheese paper. There's one olive, gone wrinkled, rolling about by itself. You look at that for longer than an olive deserves.
+You've never seen the inside of it from the inside. It's been round your whole life like the edge of a plate. You put your head in, and find yesterday's cheese paper, and one olive, gone wrinkled, rolling about by itself. You look at that for longer than an olive deserves.
 
 Under the olive's the thing that crackles.
 
-It's slid half out, on to the floor. It's paper, folded in three, thick as a leaf. You'd ordinarily sit on it, but there isn't the room, so you go over it with your nose instead, from one end to the other, the way you'd go over a stranger.
+It's paper, folded in three, thick as a leaf, and it's slid half out on to the floor. You'd ordinarily sit on it, but there isn't the room, so you go over it with your nose instead, from one end to the other, the way you'd go over a stranger.
 
-There's an office, first of all: floor polish, old radiators, ink. There's a great many hands, and none of them cared about it much. A postman, and his dog. And then there's another smell on top of all of those, new, and pressed in hard. It's a thumb. You'd know that thumb anywhere, it's been behind your ears. He's held this very tightly, and he's opened it and shut it, over and over, till the folds have gone soft.
+There's an office, first of all: floor polish, old radiators, ink. Then a great many hands, none of which cared about it much. A postman, and his dog. And on top of all those, new, and pressed in hard, a thumb. You'd know that thumb anywhere, it's been behind your ears. He's held this very tightly, and opened it and shut it till the folds have gone soft.
 
 Round the middle there's a ribbon. You can't tell what colour it is. It's the kind of dark which people call red. And holding the ribbon down there's a round lump of wax with a pattern squashed in it, and you put your nose to that, and stop.
 
@@ -617,7 +617,7 @@ He's kissed it.
 
 You sit back, as far as you can, which isn't far. You don't read. You've always thought of it as a thing people do instead of looking out of the window. But you do know what it means if something's been kissed. In your experience he's only ever done that to one other thing, on the top of its head, when it was asleep; and it wasn't asleep.
 
-So this is what he had. It's what he wanted to tell them all this morning. He was going to come up that gangway, on his heavy foot and his light one, and sit on his bench, and open his tin; and first he'd have given you a sardine; and then he'd have given the captain *this*.
+So this is what he had. It's what he wanted to tell them all this morning. He was going to come up that gangway, on his heavy foot and his light one, and sit on his bench, and open his tin; and first he'd have given you your cheese; and then he'd have given the captain *this*.
 
 Something goes dark.
 
@@ -627,19 +627,19 @@ There's a slot of light at the top, where you came in, and there's an eye in it.
 
 You don't say anything. You move your foot on to the ribbon.
 
-"Two chickens," says the eye. It waits. It goes away, and four pink fingers come instead, feeling along the top of the wood, the length of your tail above your ears. They can't get any lower. You think about biting one. You think that it's probably what he deserves, and that it's certainly what he'd taste of.
+"Two chickens," says the eye. It waits. It goes away, and four pink fingers come instead, feeling along the top of the wood, the length of your tail above your ears. They can't get any lower. You think about biting one. It's probably what he deserves, and he'd certainly taste of it.
 
 "Hoy," says a voice from farther along, Hasan's, the engineer. "What did the captain tell you? Not till midnight!"
 
 "Dropped my pencil," says the man. The fingers go. The shoes go too, *tick, tick, tick*, along the deck, but they don't go far. You hear them stop by the rail, and one of them start tapping.
 
-Well. It's quiet again. You've got your back to the pipe, and your feet on the thing that everyone wants, and there isn't one person on the boat who can get at you.
+Well. You've got your back to the pipe, and your feet on the thing everyone wants, and not one person on the boat can get at you.
 
 But it's no use to anybody down here. That's what bothers you. A thing that's been kissed ought to be *given* to somebody.
 
 You could take it up. It's got a good loop in the ribbon, about the right size for teeth. It's as long as you are, nearly, and you'd have to go backwards; and then you'd have to find somebody to give it to who'd look down.
 
-Or you could leave it just where it is. There's no safer place on two continents. What it needs is the man that it belongs to, and it seems that he's in a bed, in a hospital, on top of the hill at Üsküdar; and it's a long time since anybody brought you anything you wanted, so perhaps it's your turn to fetch.
+Or you could leave it just where it is. There's no safer place on two continents. What it needs is the man it belongs to, and it seems he's in a hospital, on top of the hill at Üsküdar. He's done all the fetching up to now. Perhaps it's your turn.
 
 Or you could simply stay here. You're comfortable. It's your boat. You'd like to see them try.
 
@@ -651,9 +651,9 @@ Or you could simply stay here. You're comfortable. It's your boat. You'd like to
 [art: red-ribbon | A letter, going the length of the deck by itself.]
 It must look very odd, from above. But nobody ever looks down, so nobody sees it: a sheet of stiff paper with a ribbon round its middle, going along the side deck backwards, in jerks, with a tail in front.
 
-You've waited until the shoes had been called away, and half the afternoon has gone. It's the ten past four from Üsküdar. The benches are full of schoolbags.
+You've had to wait for the shoes to be called away, and half the afternoon has gone. It's the ten past four from Üsküdar. The benches are full of schoolbags.
 
-You try the boy first, the one who came in Cemal's cap. You drag it right across his boots. He looks down, he does; he starts to say something; and he sneezes, and has to go and hold on to a post.
+You try the boy first, the one who came in Cemal's cap. You drag it right across his boots. He does look down. He starts to say something, and sneezes, and has to go and hold on to a post.
 
 You try the captain. She's at the rail of the upper deck, where she can see along the side, calling down to the ropes. You stand on the stair beneath her with your mouth full, and make the best noise you can. "Not *now*, sir," she says.
 
@@ -713,25 +713,25 @@ On the rail the gull's eye is going round like a wheel. "GIVE IT ME!" she shriek
 [art: breakers-dog | Up the Golden Horn, where the old boats go.]
 You smell it a long time before you get there. It's as if somebody had cut open the inside of a bell.
 
-The gate's iron and it's shut, but it was made to keep people out, so you walk through. Inside there's black mud and puddles with rainbows on them. The Golden Horn lies along one side, as flat as soup. And all down the shore, with their noses pulled up out of the water, are the boats.
+Whatever brought you, you do the last bit on your own feet. The gate's iron and it's shut, but it was made to keep people out, so you walk through. Inside there's black mud and puddles with rainbows on them. The Golden Horn lies along one side, as flat as soup. And all down the shore, with their noses pulled up out of the water, are the boats.
 
-You'd thought there would be bits of them. You'd got yourself ready for that. What you hadn't thought of is that they'd still look like boats.
+You'd got yourself ready for bits of them. You hadn't thought they'd still look like boats.
 
-They're lying over on their sides, one behind another, the way dogs lie when it's hot. Some have got no decks. The next has no skin; you can see straight in between the ribs, and out at the far side, to where there's washing on a line. There's a man high up in one of them with a flame in his hand, and it spits, and a piece of her comes away, about as big as a door, and falls in the mud. It makes hardly any noise. He pushes up his mask, and lights a cigarette.
+They're lying over on their sides, one behind another, the way dogs lie when it's hot. Some have got no decks. The next has no skin; you can see straight in between the ribs, and out at the far side, to where there's washing on a line. High up in one of them a man has a flame in his hand, and it spits, and a piece of her as big as a door comes away and falls in the mud. It makes hardly any noise. He pushes up his mask, and lights a cigarette.
 
 You go along the row, with your feet getting heavier. You don't look at everything.
 
 You stop at the fifth one, because you know her.
 
-She's got half a funnel. It was yellow once, with a band. She used to pass you, every morning of your life, just at the place where the smell changes, you going over and she coming back; and Cemal would put up his hand, and she'd whistle. It was a high, silly whistle, like a kettle. One day she didn't come. You'd noticed. You'd thought she had gone somewhere nice.
+She's got half a funnel. It was yellow once, with a band. She used to pass you, every morning of your life, just at the place where the smell changes, you going over and she coming back; and Cemal would put up his hand, and she'd whistle. It was a high, silly whistle, like a kettle. One day she didn't come. You'd thought she had gone somewhere nice.
 
 You put your nose against her. She's cold right through. You've never met a cold boat.
 
 So that's a breaker. It isn't a place that boats go to. It's a thing that's done to them, by a man with a sandwich in his pocket.
 
-There's a hut by the water, with a stovepipe, and a window that wants washing. The door's ajar. It smells of aniseed and good dinners, and there's nobody in it. You look round the edge. There's a desk, a telephone, a calendar with a ring drawn round one of the squares. And along the back wall there runs a shelf, and on the shelf, all in a row and polished till they shine like fruit, stand the whistles.
+There's a hut by the water, with a stovepipe, and a window that wants washing. The door's ajar. It smells of aniseed and good dinners, and there's nobody in it. You see a desk, a telephone, a calendar with a ring drawn round one of the squares. And on a shelf along the back wall, all in a row and polished till they shine like fruit, stand the whistles.
 
-There must be thirty. He's kept them all. There are fat ones, and tall ones, and a set of three that's joined together. At the end of the row is a little yellow-stained one you know. Beside that, there's a space. It's been dusted. He's put down a clean bit of cloth in it.
+There must be thirty, fat ones, and tall ones, and a set of three joined together. He's kept them all. At the end of the row is a little yellow-stained one you know. Beside that, there's a space. It's been dusted. He's put down a clean bit of cloth in it.
 
 You find you're growling.
 
@@ -739,7 +739,7 @@ You find you're growling.
 
 You go straight up in the air. When you come down you're on the roof of the hut and three times the size you were.
 
-There's a dog down there. You'd taken it for a heap of coal sacks. It gets up, and keeps on getting up, till its back's nearly level with the window-sill: black, with a grey chin, and feet like loaves. There's a chain that goes from its neck to a ring in the ground. It lifts its great head to look at you, and it does it slowly, as though it had been told off for looking at things.
+There's a dog down there. You'd taken it for a heap of coal sacks. It gets up, and keeps on getting up, till its back's nearly level with the window-sill: black, with a grey chin, and feet like loaves. A chain goes from its neck to a ring in the ground. It lifts its great head slowly, as though it had been told off for looking at things.
 
 "I didn't mean to make you jump," says the dog. Its voice is so deep that you feel it in the tin. "I should have coughed. It's only that you were having a cry, and I didn't like to interrupt."
 
@@ -755,7 +755,7 @@ You look him over. He's a dog. You can't get round that. He's got a dog's breath
 
 Far off, down the Horn, a clock strikes. The sun's well over. There's a man on a hill on the other side of the water, and it's a long way back.
 
-And they're so quiet, that's the thing, the boats. In all that row there isn't one of them with anybody aboard.
+And they're so quiet, the boats. In all that row there isn't one with anybody aboard.
 
 > Come down off the roof, and ask the dog for help. Politely. -> zeytin
 > You've seen enough. Back to the landing, over the water, and up the hill to Cemal. -> hill
@@ -767,13 +767,13 @@ You come down in stages, so that he shan't think you're in a hurry.
 
 "Good afternoon," you say. It costs you something. "I wonder if you'd be so kind as to tell me what you know about a boat called the *Güvercin*."
 
-The dog's whole face goes up. It's like watching somebody open a pair of shutters.
+The dog's whole face goes up, like a pair of shutters.
 
 "Oh! She's tonight," he says. "She's coming in tonight, on the tug, straight after twelve. He's told the men double pay. He's ever so pleased. He's been singing." Then he sees your ears. "Is she yours? Oh dear. Oh, I am sorry. Is she nice?"
 
 "She's warm," you say. You can't manage any more than that.
 
-Zeytin lies down with his chin on his paws, so as to be lower than you are. He thinks for a time; you can very nearly hear it, like furniture being moved upstairs.
+Zeytin lies down with his chin on his paws, so as to be lower than you are. He thinks. You can very nearly hear it, like furniture being moved upstairs.
 
 "There's a letter," he says. "I don't know if that's any use. He was on the telephone about it, with the door open. He gets a bit loud. There's an old man who had it, and he's in the hospital, over on the other side, and he doesn't know anyone's after it. And the master said, so long as the old man's kept nice and quiet till midnight, it won't matter if there's ten letters. He said that he'd take him some oranges himself." The eyebrows go up in the middle. "I thought that was kind, about the oranges. But he laughed. It wasn't a kind sort of laugh. I've been worrying about it."
 
@@ -787,7 +787,7 @@ He's told you more in one minute, that enormous humble creature, than all the pe
 
 There's a thumping noise. It's his tail.
 
-You look at the chain, then. You hadn't, before, not properly. It's as thick as your leg. It goes from his collar to an iron ring; and all that's holding the ring is a peg, a wooden one, shoved down into a pipe in the ground. It sticks up by about the length of a sardine. The mud round it's been worn into a perfect circle by his feet.
+You look at the chain, then, properly. It's as thick as your leg. But all that's holding the ring at the end of it is a wooden peg, shoved down into a pipe in the ground. It sticks up by about the length of a sardine. The mud round it's been worn into a perfect circle by his feet.
 
 "That comes out," you say.
 
@@ -805,15 +805,15 @@ Neither of you says anything. High up in the ribs of a boat the flame spits.
 
 "I could take you," he says. He's hardly breathing the words. "If I was off. I'm not fast, but I'm big. People get out of the way. I could take you right to where the ferry goes from, only I don't think I'd do for the ferry; I've seen what happens to boats. Or I could take you to the stairs, where the stamp is. I know the way. I've watched the road out of the gate every day, and I've got it all by heart, as far as the corner." He swallows. "And I'd just have a look at the rest. I wouldn't touch it."
 
-You've ridden on a good many things. There've been trolleys, and a coffin once. You've never been on a dog; and if Bıyık's lot under the bridge should ever come to hear of it you'll have to leave the city.
+You've ridden on trolleys, and a coffin once. You've never been on a dog, and if Bıyık's lot under the bridge should ever hear of it you'll have to leave the city.
 
 You take hold of the peg in your teeth. It tastes of rust and mud and six years. It doesn't want to. You put all your feet against the pipe, and you think about a space on a shelf with a clean cloth in it, and you lean back.
 
-It gives a squeak, like a mouse.
+It gives a squeak.
 
 "*Oh*," says Zeytin.
 
-It's halfway. One more would do it. He's standing up. He's shaking so hard that all the links are ringing. He's looking over your head, at the gate, and the road, and the corner; and you can see that you could tell him where to go, and he'd go there, as straight as a tram, because he's never been asked to do anything before by somebody who said good afternoon.
+One more would do it. He's standing up, shaking so hard that all the links are ringing, and looking over your head, at the gate, and the road, and the corner. You could tell him where to go, and he'd go there, as straight as a tram, because he's never been asked to do anything before by somebody who said good afternoon.
 
 Or else you could pull it, and hold on tight, and for once in his life let him choose.
 
@@ -825,23 +825,23 @@ Or else you could pull it, and hold on tight, and for once in his life let him c
 [art: eleven-streets | Eleven streets, and a dog in every one.]
 The hill behind the landing goes up in eleven streets, and every single one of them belongs to somebody.
 
-You're a boat cat. You've lived all your life on the flat. The first street's cobbles, and it's got a bad-tempered spaniel. You go by along the top of a wall. The second's all steps. In the third there's washing hung across from side to side, and you get over it on a balcony rail, past a canary, who has a good deal to say. The sun's getting low. It comes along the streets sideways, and all the windows have gone to fire.
+You're a boat cat. You've lived all your life on the flat. The first street's cobbles, and it's got a bad-tempered spaniel. You go by along the top of a wall. The second's all steps. In the third there's washing hung from side to side, and you get over it on a balcony rail, past a canary, who has a good deal to say. What with one thing and another it's taken you most of the day to get this far, and the sun's getting low. All the windows have gone to fire.
 
 Fourth: a terrier. Fifth: two of them, brothers. You're in a drainpipe for some time.
 
-By the seventh your feet have begun to hurt. It's the *hardness*. Nothing here moves. You keep putting down a paw expecting the ground to come up a little to meet it, the way that a deck does, and it never does. How do they bear it? How do they ever get to sleep? You sit down on a doorstep to think about that. When you look back, there's the whole of the strait lying down there, gone pink, with the boats drawing lines across it; and one of the lines has a tall black funnel at the front. She looks about as long as your whisker. You've never seen her from the outside from so far away. You hadn't known that you could put her behind one paw.
+By the seventh your feet have begun to hurt. It's the *hardness*. Nothing here moves. You keep putting down a paw expecting the ground to come up a little to meet it, the way a deck does, and it never does. How do they bear it? You sit down on a doorstep to think about that. When you look back, there's the whole of the strait lying down there, gone pink, with the boats drawing lines across it; and one of the lines has a tall black funnel at the front. She looks about as long as your whisker. You've never seen her from so far off, or known you could put her behind one paw.
 
 You go on.
 
-It's in the ninth street that you meet the bakery. The door's open. It comes out and takes you by the nose: hot stone, and butter, and sesame; and something in a tray with white cheese in it, just that minute out of the oven. There's a flour sack beside the door, slumped down in the warm in the exact shape of a cat. You haven't eaten properly since yesterday. You stand there with one foot in the air. Then you put the foot down again, in front of the others, though you wouldn't say that it was your idea.
+It's in the ninth street that you meet the bakery. The door's open. It comes out and takes you by the nose: hot stone, and butter, and sesame; and something in a tray with white cheese in it, just that minute out of the oven. There's a flour sack beside the door, slumped down in the warm in the exact shape of a cat. You haven't eaten properly since yesterday. You stand there with one foot in the air. Then you put the foot down again, in front of the others, though you wouldn't say it was your idea.
 
 And at the top of the eleventh street is the hospital.
 
-It's long and pale and has a great many windows. It smells of nothing. That's the horrible part. Everything's been wiped off. You creep in by a side door, behind a trolley, and the floor's so clean that you can see your own chin, looking worried.
+It smells of nothing. That's the horrible part. Everything's been wiped off. You creep in by a side door, behind a trolley, and the floor's so clean that you can see your own chin, looking worried.
 
 "Feet," says a voice.
 
-There's a cat sitting at the foot of the stairs. She's white. You've seen white cats, but this one's been *ironed*. She has got one paw exactly beside the other. She doesn't get up.
+At the foot of the stairs sits a cat. You've seen white cats, but this one's been *ironed*. She has one paw exactly beside the other. She doesn't get up.
 
 "I beg your pardon?" you say.
 
@@ -853,13 +853,13 @@ You wipe your feet. You do all four. You can't think how she's made you.
 
 "We have ninety."
 
-"He'd have come last night, late. He's got one light foot and one heavy one. He smells of engine oil and rope. And tea, and bread," and to your annoyance your voice does something, "and he'd have had a fish with him. It wouldn't have been for himself."
+"He'd have come last night, late. He's got one light foot and one heavy one. He smells of engine oil and rope. And tea, and bread," and to your annoyance your voice does something, "and if there was a fish, it wasn't for himself."
 
 Hemşire says nothing. Somewhere a bell rings twice, and soft shoes go hurrying. She looks at you, all the way from your torn ear to the end of your tail, which has got something on it from the fifth street.
 
 "What does he call you?" she asks.
 
-You've got as many names as the boat has rivets. You've been Pasha today, or Uncle, or Smokey, or Sir. You've let them all go by, like gulls. There's just one that you've ever got up for; and you've never told anybody that you did, and that it's yours.
+You've got as many names as the boat has rivets. You've been Pasha today, or Uncle, or Smokey, or Sir. You've let them all go by, like gulls. There's just one you've ever got up for, and you've never told anybody it's yours.
 
 "Arkadaş," you say.
 
@@ -879,7 +879,7 @@ The smell from the ninth street has followed you all the way up. You hadn't noti
 [art: cemal-bed | Third floor, the bed by the window.]
 He's very small. That's what you weren't prepared for.
 
-On the boat he takes up a good deal of room. He's got his boots, and his oilskin, and his voice. Here somebody's put him in a white bed, in a white shirt that ties at the back, and hung his leg up in the air on a string, as if they meant to weigh it. His hair's sticking up. His hands are lying on top of the sheet, and they've been washed. There's nothing for them to hold.
+On the boat he takes up a good deal of room, with his boots, and his oilskin, and his voice. Here somebody's put him in a white bed, in a white shirt that ties at the back, and hung his leg up in the air on a string, as if they meant to weigh it. His hair's sticking up. His hands are lying on top of the sheet, and they've been washed. There's nothing for them to hold.
 
 "What time is it, son?" he's asking the man in the next bed.
 
@@ -889,19 +889,19 @@ On the boat he takes up a good deal of room. He's got his boots, and his oilskin
 
 Hemşire sits down by the door, with her back to the room, and becomes extremely interested in the passage.
 
-You'd thought about how you would do this. You were going to stroll. You were going to stop halfway, perhaps, and have a wash, so that he'd understand that you'd just been passing. You go across that clean floor like something shot out of a gun, and you're on the bed, and you're on *him*, with your whole face shoved in under his chin, and there's a noise coming out of you like the engine room.
+You'd thought about how you would do this. You were going to stroll. You were going to stop halfway and have a wash, so he'd understand you'd just been passing. You go across that clean floor like something shot out of a gun, and you're on the bed, and you're on *him*, with your whole face shoved in under his chin, and there's a noise coming out of you like the engine room.
 
 "Arkadaş," says Cemal.
 
-He says it the way he always does. Then he doesn't say anything else for some time. His hand's come up, and found the place behind the torn ear. Under the soap, a long way down, it's still him: rope, and oil, and tea. You get a drop of water on your nose. It must be a leak in the roof.
+He says it the way he always does. Then he says nothing else for some time. His hand's found the place behind the torn ear. Under the soap, a long way down, it's still him: rope, and oil, and tea. You get a drop of water on your nose. It must be a leak in the roof.
 
 "I had your fish," he says, at last, thickly, into the top of your head. "I went *back* for it. I'd got it all the way to the top of the steps, very nearly. They've had it off me. It was on the window-sill, and then there was a gull." He laughs, and it hurts him, and he stops. "Eleven streets! Look at the state of your feet. Who's been giving you your breakfast?"
 
-*Nobody*, you say. *It doesn't matter.* You can't even remember what you've had. It seems like a year ago.
+*Nobody*, you say. *It doesn't matter.*
 
 "She'll think I've stayed away," says Cemal.
 
-He's looking at the window over your ears. "I asked them to send word. They said that somebody would've told her. That's what they always say, isn't it? They won't let me near the telephone. They've had my trousers off me." His hand has stopped. "And that isn't the worst of it. You don't know what I did. I had a letter, Arkadaş. I never told you. I thought you'd be able to tell, the way you sat down on it."
+He's looking at the window over your ears. "I asked them to send word. They said somebody would've told her. That's what they always say, isn't it? They won't let me near the telephone. They've had my trousers off me." His hand has stopped. "And that isn't the worst of it. You don't know what I did. I had a letter, Arkadaş. I never told you. I thought you'd be able to tell, the way you sat down on it."
 
 You keep very still.
 
@@ -911,13 +911,13 @@ He tips up your chin with one finger. His eyes are red all round.
 
 "You haven't still got the tin?" says Cemal.
 
-You think about the tin. It's lying in the dark, at the bottom of a gap that no one but you can get down, on a boat that's got three more crossings to do. You look at him, and you do the thing with your eyes, slowly, shut and open. You've never done it to him while he was awake.
+You think about the tin. It's lying at the bottom of a gap no one but you can get down, on a boat that's still going over and back. You look at him, and you do the thing with your eyes, slowly, shut and open. You've never done it to him while he was awake.
 
 "You have," he says. "You *have*. Oh, you good..." He gets up on his elbow. All the strings creak. "What time is it?" says Cemal, in quite a different voice.
 
 "Six," says the man in the next bed, and sighs.
 
-"Then there's *time*! There's hours! If I could get as far as the landing. If I'd got a pair of trousers." He's looking about him, at the string, and the hook, and the door. There's a wheeled chair just outside it, folded up against the wall. He's sixty-eight, with one leg in plaster, and he's got the face of a boy looking at an orchard. Then all at once it goes out of him, and he lies back, and he's the colour of the sheet. "Who am I fooling?" he says. "They'd have me before I got to the lift. Feel my heart. It's going like a donkey engine."
+"Then there's *time*! There's hours! If I could get as far as the landing. If I'd got a pair of trousers." He's looking about him, at the string, and the hook, and the door, and the wheeled chair folded up just outside it. He's sixty-eight, with one leg in plaster, and he's got the face of a boy looking at an orchard. Then it goes out of him, and he lies back, the colour of the sheet. "Who am I fooling?" he says. "They'd have me before I got to the lift. Feel my heart. It's going like a donkey engine."
 
 You can feel it. It's right underneath you. It goes, and it skips, and it goes.
 
@@ -943,9 +943,9 @@ From under the bed you see a pair of very shiny shoes come in at the door, stop,
 
 "Thirteen," says the scrap man, before he can stop himself.
 
-One of the shoes begins to tap. There's a small locker beside the bed, and hanging on the end of it, Cemal's old coat. You see a hand come down, large and clean, with the ring on, and four red lines over the back of it. It pats the pocket of the coat, very lightly, the way you'd pat a dog that you didn't trust. It moves to the next pocket.
+One of the shoes begins to tap. There's a small locker beside the bed, and hanging on the end of it, Cemal's old coat. A hand comes down, large and clean, with four red lines over the back of it. It pats the pocket of the coat, very lightly, the way you'd pat a dog you didn't trust. It moves to the next pocket.
 
-"I wondered," says Sırrı, "if there was anything that I could *do* for you. While you're laid up. Any little errand. If you'd been meaning to write to anyone, say. Or if anybody had written to *you*. I'd be only too glad to see that it got where it was going."
+"I wondered," says Sırrı, "if there was anything I could *do* for you. Any little errand. If you'd been meaning to write to anyone, say. Or if anybody had written to *you*. I'd be only too glad to see it got where it was going."
 
 "That's good of you," says Cemal.
 
@@ -965,11 +965,11 @@ The shoe has stopped tapping.
 
 "No, no. The senior one," says Cemal. "Grey. Doesn't say a lot."
 
-Nobody speaks. Up there above the mattress it's gone as quiet as the inside of a cupboard. And then, all in one go, the springs squeal, and a wide pink face comes down upside down over the edge of the bed, with a sweet in its cheek, and it looks at you, and you look at it.
+Nobody speaks. And then, all in one go, the springs squeal, and a wide pink face arrives upside down over the edge of the bed, with a sweet in its cheek, and it looks at you, and you look at it.
 
 "*Lunch Box*," breathes Sırrı.
 
-There's no ill feeling in it. He's delighted. You can see the whole thing going together behind his eyes, one piece after another: the tin; the gap; the thing that crackled. "It's still *there*," he says. "It's been there all day long. It went down behind the..." He straightens up. The face goes away. "Well! I mustn't tire you, my dear fellow. I've got a boat to catch. I believe I've left a crowbar on it."
+There's no ill feeling in it. He's delighted. You can see the whole thing going together behind his eyes: the tin, the gap, the thing that crackled. "It's still *there*," he says. "It's been there all day long. It went down behind the..." He straightens up. The face goes away. "Well! I mustn't tire you, my dear fellow. I've got a boat to catch. I believe I've left a crowbar on it."
 
 "Sırrı," Cemal says. All the dreaminess has gone. "You rode on her. When you were small. I remember you. You were sick in my bucket."
 
@@ -979,9 +979,9 @@ The shoes have got as far as turning round. They stay there, side by side. For a
 
 He's a yard from the door. He's quick, you've seen that. He'll be down the stairs and down the hill, and there's nobody to stop him but a white cat, and a man with his leg tied up, and you.
 
-You look at what you've got. There are the shoes, first of all. They've got long black laces, waxed, tied in a beautiful bow. You've been wanting to have a go at one of those laces ever since the sun came up. Right by the foot there's the leg of a very heavy iron bed.
+You look at what you've got. There are the shoes, first of all, with long black laces, tied in a beautiful bow. You've been wanting to have a go at those laces ever since the sun came up. Right beside them stands the leg of a very heavy iron bed.
 
-There's the string bag, too, hanging over the edge of the mattress. There must be forty in it. There's a knot at the bottom. You could reach it with one claw; and outside that door runs the longest, cleanest, shiniest floor you've ever seen in your life.
+There's the string bag, too, hanging over the edge of the mattress. There must be forty in it, and the knot's at the bottom, in reach of one claw. Outside that door runs the longest, shiniest floor you've ever seen in your life.
 
 Or there's the coat. It's a big coat, and he's in a hurry. It's got a pocket at the side, deep, and hanging open, with a smell of aniseed coming out. He'd never think of looking there. He'd carry you home himself.
 
@@ -991,9 +991,9 @@ Or there's the coat. It's a big coat, and he's in a hurry. It's got a pocket at 
 
 ## harbour
 [art: three-clocks | The harbour-master's office, and its three clocks.]
-There are fourteen stairs up to the harbour office, and at the top there's a door with a brass handle, and it isn't quite shut.
+It's long past lamp-lighting by the time you find yourself at the harbour office. There are fourteen stairs up to it, and at the top there's a door with a brass handle, and it isn't quite shut.
 
-You put your head round. It's a high, brown room with a lamp. Its window's open on the quay, and you can see the ferries come in, with their lights lit. Everything in it's straight. The pencils are straight. The papers have got their edges together. It smells of ink, and dust, and something chalky, like the stuff that Hasan the engineer takes when he's had peppers.
+You put your head round. It's a high, brown room with a lamp. Its window's open on the quay, and you can see the ferries come in, with their lights lit. The pencils are straight. The papers have got their edges together. It smells of ink, and dust, and something chalky, like the stuff that Hasan the engineer takes when he's had peppers.
 
 *Tick*, goes something. *Tock*, goes something else. And there's a third, a bit late, as if it had been thinking: *tack*.
 
@@ -1023,7 +1023,7 @@ He sits there. The three clocks go on arguing. And then, very suddenly, like a m
 
 "The hospital," says Nurettin Bey. "The third floor. This is the harbour-master. I'm ringing about your ferryman. I should like to know if he can be brought down to the landing tonight, to see her off. No. No, there isn't a regulation. I am simply asking." It quacks at him for some time. He's gone red up to the ears. "Certainly not. I quite see. Thank you, Sister." There's one more quack, a smaller one. "I beg your pardon?" he says. "What do you mean, you'll *see*?"
 
-He puts it down as though it were hot. He gives you a quick, guilty look, and straightens all the pencils.
+He puts it down fast. He gives you a quick, guilty look, and straightens all the pencils.
 
 So he can be got to do things. But he won't be got down those stairs by a cat; he'll come for ink, and a signature, and the man who goes with it. It's all in pieces, and the pieces are on two sides of the water. Down there at the quay, the bell's going for Üsküdar.
 
@@ -1037,7 +1037,7 @@ He's getting up to wind the clocks. He's got his back to the desk. The stamp's s
 [art: cemal-bed | The third floor, getting on for nine.]
 The hill's got eleven streets in it, all of them steep, and every one has a dog. You do it in the dark, on walls. By the time you're at the top your feet are on fire, and there's a long pale building with its lamps turned low, and a door marked with something you can't read and don't propose to obey.
 
-It smells of nothing at all. It's as though someone had wiped the whole place with a cloth. You've gone about three yards down a shining floor when a voice says, "We're closed."
+Someone's wiped every smell off it, with a cloth. You've gone about three yards down a shining floor when a voice says, "We're closed."
 
 It's a cat, a white one, extremely clean. She's sitting in the exact middle of the passage, under the clock.
 
@@ -1067,7 +1067,7 @@ And that's all, for a while. He's got his hand behind your torn ear. They've was
 
 You don't say anything.
 
-"There's worse," says Cemal. He tells it to you very low, on account of the other beds. He'd written to the ministry. It had taken him a year. They'd sent him an answer, with a ribbon on it; and it was *yes*, they'd keep her, for a museum, for always; only it had to be signed by the boat's senior hand, and given to Nurettin Bey with his three clocks before midnight on the last day. "I wanted to do it in front of her. I wanted to see her face. So I didn't tell a soul. I put it in the tin, Arkadaş, for the one night, and I went and fell down the stairs."
+"There's worse," says Cemal. He tells it to you very low, on account of the other beds. He'd written to the ministry. It had taken him a year. They'd sent him an answer, with a ribbon on it; and it was *yes*, they'd keep her, for a museum, for always; only it had to be signed by the boat's senior hand, and given to Nurettin Bey with his three clocks before midnight on the last day. "I wanted to do it in front of her. I wanted to see her face. So I didn't tell a soul what it said. I put it in the tin, Arkadaş, for the one night, and I went and fell down the stairs."
 
 He lifts his head up. "Where's the tin?" he says.
 
@@ -1083,7 +1083,7 @@ A nurse has come round the corner. She's young, and she's got a crease between h
 
 It's very quiet. Hemşire has turned her back, and is looking at a skirting board.
 
-Cemal's got up on his elbows. He's looking at that chair as you'd look at a fish with nobody near it. You can feel his heart through the sheet. It goes, and it skips, and it goes; and for all that he's grinning, he's sixty-eight, and there's sweat on his lip. It's warm here. He's stopped asking what time it is, ever since you came.
+Cemal's got up on his elbows. He's looking at that chair as you'd look at a fish with nobody near it. You can feel his heart through the sheet. It goes, and it skips, and it goes; and for all that he's grinning, he's sixty-eight, and there's sweat on his lip. It's warm here. He hasn't asked what time it is since you came.
 
 > Get him into it. Somebody'll have to see to the string. -> escape
 > Lie down where you are, put your whole weight on him, and purr. -> ending-ward
@@ -1098,9 +1098,9 @@ It's quite possible to be wrong about people. She only said that she'd *see*. It
 
 And if nobody comes? You've thought about that. There's a paper down the back of a locker, and a hand that ought to sign it at the top of a hill, and a stamp on the other side of the water, going *tick*, and *tock*, and, somewhat later, *tack*. You're the only one who's been to all the ends of it. If you could *talk*, just for one minute, you'd never ask for it again. You'd waste most of it on rude words.
 
-Up in the dark there's a dog barking. It's the one in the eleventh street. You sit up.
+Up in the dark there's a dog barking. It's a long way off, right at the top of the hill. You sit up.
 
-Then the tenth's begun. Then the ninth, a small one, shrill. It's coming down. Something's coming down that hill, one street at a time, waking up the dogs as it passes; and now you can hear it as well, a rattle and a squeak, a rattle and a squeak. And there's a woman's voice, out of breath.
+Then the next street down's begun. Then the next, a small one, shrill. It's coming down. Something's coming down that hill, one street at a time, waking up the dogs as it passes; and now you can hear it as well, a rattle and a squeak, a rattle and a squeak. And there's a woman's voice, out of breath.
 
 "Not so *fast!* Will you stop pushing on the wheels? I said that I'd bring you to look. I'll lose my cap. You're to look at the boat, and wave, and then you're going straight back up..."
 
@@ -1135,25 +1135,25 @@ He takes hold of his wheels. Then he looks down at himself, at the blanket, and 
 They've let down the gangway. It's thick with people already, going up. In the garden behind you one of the lanterns has started to move; somebody's lifted it down, to see who that is, out there on the landing, in a chair.
 
 > Straight aboard, in among the crowd, before anybody can stop him. -> crossing
-> Over to the lanterns. He's told a cat. He'd better tell some people. -> lamps
+> Over to the lanterns, as fast as he can wheel. He's told a cat. He'd better tell some people. -> lamps
 
 ## escape
 [art: wheelchair-hill | Eleven streets, all of them downhill.]
-There's a linen room at the end of the passage. The two of you spend a good deal of the evening in it, in the dark, chair and all, with a pile of towels on top.
+There's a linen room at the end of the passage. The two of you spend a good deal longer in it than you'd like, in the dark, chair and all, with a pile of towels on top.
 
-It's Hemşire who put you there. She didn't say anything. She just walked in, and looked at it, and walked out. Cemal had got the string off his leg by himself, with his teeth, and he'd done the rest by hopping, and by using some words that he generally keeps for the anchor. Now he's sitting there with a blanket round him, and you on his good knee, and every so often people go by outside, calling out to each other that he can't have gone far.
+It's Hemşire who put you there. She just walked in, and looked at it, and walked out. Cemal had got the string off his leg with his teeth, and done the rest by hopping, and by using some words he generally keeps for the anchor. Now he's sitting with a blanket round him, and you on his good knee, and every so often people go by outside, calling to each other that he can't have gone far.
 
 "What time is it?" he breathes into your ear.
 
 You've no idea. You purr, very low, to keep him from fidgeting.
 
-At long last the lights go down. The shoes stop. The door opens by the width of one white paw.
+At long last the calling dies away. The shoes stop. The door opens by the width of one white paw.
 
 "Now," says Hemşire. "I am about to have an accident."
 
-She walks along the passage to the desk. There's a tray there, full of thin glass sticks, all standing up in a pot. She looks at it. You can see what it costs her. She's never broken a thing in her life. She lifts up one clean foot, and she shuts her eyes, and *pushes*.
+She walks along the passage to the desk. On it stands a tray of thin glass sticks in a pot. She looks at it. You can see what it costs her. She's never broken a thing in her life. She lifts up one clean foot, and she shuts her eyes, and *pushes*.
 
-It makes a wonderful noise. It goes on and on. Everybody who's awake in the whole building runs towards it; and in the opposite direction, quite quietly but for one squeaking wheel, goes an old man in a blanket, rowing himself along with his hands.
+It makes a wonderful noise. Everybody who's awake in the whole building runs towards it, and in the opposite direction, quite quietly but for one squeaking wheel, goes an old man in a blanket, rowing himself along with his hands.
 
 "Thank that lady for me," says Cemal.
 
@@ -1169,11 +1169,11 @@ It's quite a small noise. You both look at it. There's a bit of iron lying in th
 
 "Ah," says Cemal.
 
-The chair's begun to move. It does it in a thoughtful sort of way at first, as though it were thinking of going for a walk. You go by a lamp-post, and a cat on a dustbin, who stares. Then the road tips up. You put your claws in, all eighteen, and they go through the blanket, and he says one of the words about the anchor.
+The chair's begun to move, thoughtfully at first, as though it fancied a walk. You go by a lamp-post, and a cat on a dustbin, who stares. Then the road tips up. You put your claws in, all eighteen, and they go through the blanket, and he says one of the words about the anchor.
 
 The eleventh street goes by. That's all that you can say of it.
 
-There's a dog in the tenth. He comes out roaring; he sees what's coming; he goes back in. In the ninth there's a hot smell of bread, and gone. Cemal's got hold of both of the wheels, and there's smoke coming off his palms. "Left!" he shouts. "Lean *left!*" and you lean, you hang right out over the wheel with your ears inside out, and the corner comes round like the end of a whip. There's washing. For the whole of the seventh street you're travelling inside somebody's nightshirt. When it comes off he's laughing. He's roaring with it. The plaster leg's sticking straight out in front, like a bowsprit; and people are putting their heads out of windows, all down the hill, a moment too late.
+There's a dog in the tenth. He comes out roaring, sees what's coming, and goes back in. In the ninth there's a hot smell of bread, and gone. Cemal's got hold of both of the wheels, and there's smoke coming off his palms. "Left!" he shouts. "Lean *left!*" and you lean, you hang right out over the wheel with your ears inside out, and the corner comes round like the end of a whip. There's washing. For the whole of the seventh street you're travelling inside somebody's nightshirt. When it comes off he's laughing. He's roaring with it. The plaster leg's sticking straight out in front, like a bowsprit; and people are putting their heads out of windows, all down the hill, a moment too late.
 
 "Haven't done this," yells Cemal, "since I was *nine!*"
 
@@ -1183,7 +1183,7 @@ And then you can see the bottom, coming up at you between the houses. There's th
 
 He's stopped laughing. "Oh, there you are," Cemal says to her, quite quietly, at what must be thirty miles an hour.
 
-There's one street left. He's got one good foot, and it's bare, and he's put it out in front like a man who's trying the water. You've got a tail to steer with. If you both leaned now, hard, he could run it round behind the tea garden, and come in by the gangway with the crowd. If you went the other way you'd go in among the chairs, under the lanterns, and that would certainly stop you; but then there'd be no hiding it from anyone.
+There's one street left. He's put out his one good foot, which is bare, like a man trying the water. You've got a tail to steer with. If you both leaned now, hard, he could run it round behind the tea garden, and come in by the gangway with the crowd. If you went the other way you'd go in among the chairs, under the lanterns, and that would certainly stop you; but then there'd be no hiding it from anyone.
 
 There's also straight on.
 
@@ -1197,13 +1197,13 @@ There's a crash, and a good many chairs, and a silence. A glass rolls off a tabl
 
 "Good evening," says Cemal. He's got a paper lantern on his head.
 
-Nobody answers him. There must be a hundred people in that garden, in their coats and scarves, with their hands round their tea. It seems to be half the hill. There's the mournful waiter with his tray. There's a baker, white to the elbows. There's a large warm woman, who's got to be Şükran's sister; she's stopped in the middle of a sentence, and that alone tells you. They've come to see the old boat off. They'd been saying that it was a pity about it. They'd been saying that somebody ought to have done something.
+Nobody answers him. There must be a hundred people in that garden, in their coats and scarves, with their hands round their tea. You see a mournful waiter with a tray, and a baker, white to the elbows, and a large warm woman who's got to be the sister of Şükran, who does the boat's teas. She's stopped in the middle of a sentence, and that alone tells you. They've come to see the old boat off. They'd been saying somebody ought to have done something.
 
 "It's Cemal," says the waiter. "It's the old *ferryman*. You're in the hospital!"
 
 "I'm out for some air," Cemal says. He takes off the lantern, and gives it to someone. He finds that the blanket's slipped, and he pulls it up. "I won't stop. I just wanted... Is that tea?"
 
-He's given eleven glasses. A chair's moved to put his leg on. A lady takes off her own shawl. They've all begun to talk at once, about steps, and ambulances, and what a shocking thing, and how nobody'd *said*; and he sits in the middle, holding on to you with one hand, and he looks round at them. He's no good at this. He can talk to you all day long. He doesn't know how it's done with people.
+He's given eleven glasses. A chair's moved to put his leg on. A lady takes off her own shawl. They've all begun to talk at once, about steps, and ambulances, and how nobody'd *said*, and he sits in the middle, holding on to you with one hand, and looks round at them. He's no good at this. He can talk to you all day long. He doesn't know how it's done with people.
 
 You put your claws in his knee. Not far.
 
@@ -1211,15 +1211,15 @@ You put your claws in his knee. Not far.
 
 It comes out a bit too loud. They stop.
 
-"I wrote to the ministry. I asked them if they'd keep her. It took me a year." He's telling it to the glass of tea. "I'd never have thought that they'd write back. I'm only a deckhand. But they did, and they've said yes. They'll have her for a museum. It's just that it's got to be signed tonight, by me, and Nurettin Bey has got to have it in his hand by midnight, or it's no good. And I never told anybody. I thought I'd keep it for a surprise." His voice goes. "I wanted it to be a nice surprise," says Cemal.
+"I wrote to the ministry. I asked them if they'd keep her. It took me a year." He's telling it to the glass of tea. "I'd never have thought that they'd write back. I'm only a deckhand. But they did, and they've said yes. They'll have her for a museum. It's just that it's got to be signed tonight, by me, and Nurettin Bey has got to have it in his hand by midnight, or it's no good. And I never told anybody what it said. I thought I'd keep it for a surprise." His voice goes. "I wanted it to be a nice surprise," says Cemal.
 
 You can hear the lanterns creak.
 
-They're looking at each other, all the grown-up people in that garden. You've seen the look before. It's how they look when they've been sitting for an hour in a train, complaining about the draught, and somebody gets up and shuts the window. There's only one of them who doesn't seem surprised. She's at the front, a small girl, with a black plait, and a coat on over her nightdress. She's got her father by the sleeve. By the look of him she's got him out of bed, and across the whole of the strait. Her name's Elif; she rides on the boat to school. She's looking at you, and she's nodding, as if you'd got a sum right.
+They're looking at each other, all the grown-up people in that garden, as they might when they've sat in the cabin all the way over, complaining about the draught, and somebody gets up and shuts the window. Only one of them doesn't seem surprised, a small girl at the front, with a black plait, and a coat on over her nightdress. She's got her father by the sleeve. By the look of him she's got him out of bed, and across the whole of the strait. Her name's Elif; she rides on the boat to school. She's looking at you, and she's nodding, as if you'd got a sum right.
 
-"Well?" says the baker. His voice is as rough as a doormat. "Where is it, then? This letter?"
+"Well?" says the baker. His voice is as rough as crust. "Where is it, then? This letter?"
 
-"It's on the boat," Cemal says. "It's down behind my locker, in my breakfast tin. There's a gap. It's no use looking at me like that, you'd never reach it. I can't. There isn't a man alive who could get down there."
+"It's on the boat," Cemal says. "It's in my breakfast tin. I left it on top of my locker, and if nobody's found it, then it's gone down behind. There's a gap. It's no use looking at me like that, you'd never reach it. I can't. There isn't a man alive who could get down there."
 
 "Then how in the world..."
 
@@ -1229,7 +1229,7 @@ Nobody ever looks down. You've said so all your life. You've gone about among th
 
 They look down. It's all of them. A hundred faces come round, with the lamplight on them, one after another, like flowers; and they look at *you*.
 
-You find that you've sat up rather straight. Your ear's bent. There's half a hill on your feet, and some washing. You do what you can with your whiskers.
+You find that you've sat up rather straight. Your ear's bent. There's half of Istanbul on your feet. You do what you can with your whiskers.
 
 "*Smokey?*" says the waiter.
 
@@ -1254,15 +1254,15 @@ You can tell that there are two opinions. There's the waiter, and Elif, and her 
 [art: last-crossing | The last crossing.]
 She ought to go at eleven, and she doesn't, because they won't stop coming.
 
-They come up the gangway in their good coats. They've brought their grandmothers, and babies, and a cake. There are people sitting on the lifebelts, and people sitting on the people. There's a very old man in the bow with a clarinet, who isn't playing it yet. He's only holding it. Twice the bell goes, and twice there's somebody else running down the hill with a hat in his hand. It's a good twenty-five past before the ropes come in, and then nobody cheers. She just leans, the way that she always has, a little to the left. The black water opens, and there's the lamplit garden getting smaller; and that's the last time that she'll ever do that.
+They come up the gangway in their good coats, with their grandmothers, and babies, and a cake. People are sitting on the lifebelts, and people are sitting on the people. There's a very old man in the bow with a clarinet, who isn't playing it yet. He's only holding it. Twice the bell goes, and twice there's somebody else running down the hill with a hat in his hand. It's a good twenty-five past before the ropes come in, and then nobody cheers. She just leans, the way she always has, a little to the left. The black water opens, and the lamplit garden gets smaller, and that's the last time she'll ever do that.
 
-Cemal's under the stairs. It's a good dark corner, out of the wind, where they stow the mops. They've pushed his chair right in, with its back to the wall, and he's got the blanket up to his nose. All that you can see is his eyes. They're going everywhere. He's patting the side of her with his flat hand, down low, where he thinks that no one will notice.
+Cemal's under the stairs, in the dark corner where they stow the mops, with the blanket up to his nose. All you can see is his eyes. They're going everywhere. He's patting the side of her with his flat hand, down low, where he thinks that no one will notice.
 
 "She sounds well," he whispers. "Hasan's got her sounding lovely. Doesn't she sound well?"
 
 She does. You can feel it right up through your feet.
 
-Everyone's here. It's like the inside of your own head. There's Şükran, behind her tea counter, giving it all away: she's crying, and pouring, and telling a policeman about her uncle, and there's not a penny in the tin. There's Ferit, that long boy who came this morning in Cemal's cap, being trodden on by everybody, and sorry about it. On the end of the nearest bench is a schoolgirl called Elif, with a black plait, and a coat over her nightdress, and her father asleep on her shoulder. She's seen the chair. She's seen who's in it. She looks at you very hard, and puts one finger on her lips.
+Everyone's here. It's like the inside of your own head. Şükran's behind her tea counter, giving it all away, and crying, and telling a policeman about her uncle, and there's not a penny in the tin. Ferit, that long boy who came this morning in Cemal's cap, is being trodden on by everybody, and sorry about it. On the end of the nearest bench is a schoolgirl called Elif, with a black plait, and a coat over her nightdress, and her father asleep on her shoulder. She's seen who's in the chair. She looks at you very hard, and puts one finger on her lips.
 
 And up on top of it all, in the lit window, with nobody near her, there's a straight back.
 
@@ -1270,7 +1270,7 @@ She hasn't been told. You can see that from here. She's got one hand on the whee
 
 "I can't," says Cemal. He's looking at the same thing. "Not till I've got it to give her. Look at me, I've no trousers on. Arkadaş, you'll have to be quick. We'll be over by ten to."
 
-You know. You've got your eye on the locker already. It's halfway along the side deck, twenty yards off, with three hundred people in between, all standing up, so close together that you couldn't get a newspaper through them. A man would never do it. But it's a different place, down where you live. It's all just ankles. And there's something the matter, down there.
+You know. You've got your eye on the locker already. It's halfway along the side deck, twenty yards off, with three hundred people in between, so close together that you couldn't get a newspaper through them. A man would never do it. But down where you live it's all just ankles. And there's something the matter, down there.
 
 You put your nose out. There it is, through the good coats and the cake. Rust. Aniseed.
 
@@ -1300,25 +1300,25 @@ You go up the outside stair with your ears flat, round the edge of the door, and
 
 "Not tonight, sir," says Captain Leyla. "Please."
 
-She doesn't turn her head. Her face is quite dry, and there's a kind of shine over it, like a plate's. She's got the pencil between two fingers of her left hand, down by her side. You look at it. She's had it ever since you've known her. It's got little marks all along it from her teeth. You've knocked it on the floor more times than you could count, and that's allowed. It's nearly a joke.
+She doesn't turn her head. Her face is quite dry, with a shine over it, like a plate's. She's got the pencil between two fingers, down by her side. She's had it ever since you've known her, and it's got little marks all along it from her teeth. You've knocked it on the floor more times than you could count, and that's allowed. It's nearly a joke.
 
 You take it out of her hand, and you run.
 
 "*What?*" says the captain.
 
-You stop at the top of the stair, so that she can see you've got it. You look her right in the eye. You bite down; and it goes *crack*.
+You stop at the top of the stair. You look her right in the eye. You bite down, and it goes *crack*.
 
 "Oh, you *little*..." says Captain Leyla; and then, over her shoulder, in a voice that you could hear at Haydarpaşa, "Ferit! Take the wheel!"
 
 "Me?" says somebody.
 
-You're already gone. You take the first flight in one. You can hear her behind you, those brisk hard heels, and you hadn't known that she could move like that. Along the top deck. Down again. "Excuse me!" she's saying. "Excuse me! Stop that *cat!*" You go between a policeman's boots. You go over the cake. There's cheering; somebody's shouting out odds again; and you go the long way round by the tea counter, to get her properly angry, so that she won't have any breath left to be proud with. "Uncle!" shrieks Şükran. Then it's down the last six steps, and round to the left, and into the dark, where the mops are. You stop so suddenly that you sit down.
+You're already gone. You take the first flight in one. You can hear her behind you, those brisk hard heels. You hadn't known she could move like that. Along the top deck. Down again. "Excuse me!" she's saying. "Excuse me! Stop that *cat!*" You go between a policeman's boots. You go over the cake. There's cheering, and somebody's shouting out odds, and you go the long way round by the tea counter, to get her properly angry, so that she won't have any breath left to be proud with. "Uncle!" shrieks Şükran. Then it's down the last six steps, and round to the left, and into the dark, where the mops are. You stop so suddenly that you sit down.
 
 You put the pencil on the blanket, in his lap. It's in two halves.
 
 She comes round the corner at a run. "Give me that this *instant*," says the captain; and then she sees whose lap it is.
 
-There's three hundred people on the boat, and every one of them's talking. It's peculiar how quiet it can be in the middle of that.
+There are three hundred people on the boat, every one of them talking. It's peculiar how quiet it can be in the middle of that.
 
 He's got the blanket up to his nose. He lowers it. He tries to do something about his hair.
 
@@ -1332,13 +1332,13 @@ She looks at it, sticking out in front there, big and white. She looks at the ch
 
 "Last night. On the steps. I'd gone back for a fish."
 
-"*Nobody told me*," she says. Her voice is quite ordinary. She says it again. "Nobody told me. I thought... I've been up there since five o'clock this morning. I've been thinking about all the things that I was going to say to you." She puts out her hand and takes hold of the stair rail. "Nobody told me," says the captain, for the third time, and it isn't ordinary at all.
+"*Nobody told me*," she says. Her voice is quite ordinary. She says it again. "Nobody told me. I thought... I've been up there since five o'clock this morning. I've been thinking about all the things I was going to say to you." She puts out her hand and takes hold of the stair rail. "Nobody told me," says the captain, for the third time, and it isn't ordinary at all.
 
 "I asked them to," says Cemal. "I did ask."
 
 He holds out his hand. He's got half a pencil in it. She takes that, and she looks at it, and then she sits down on the bottom step with a bump, as if somebody'd cut her string; and her knee's up against the wheel of his chair, and neither of them moves it.
 
-You wash. You feel it's the least that you can do. It's astonishing how much of a person there is, once you've got all the starch out: she smells of ironing, and lemons, and pencil, and of being fifty-five and up since five o'clock. She's put one hand down, without looking, on your back. It's never been there before. It doesn't know where to go.
+You wash. It's the least you can do. It's astonishing how much of a person there is, once you've got all the starch out. She smells of ironing, and lemons, and pencil, and of being fifty-five and up since five o'clock. She's put one hand down, without looking, on your back. It's never been there before. It doesn't know where to go.
 
 "He got me here," Cemal says. "More or less."
 
@@ -1346,31 +1346,31 @@ You wash. You feel it's the least that you can do. It's astonishing how much of 
 
 *Eek*, goes something, along the side deck.
 
-Your ears go round. There's still that. There's a wall being bent, twenty yards off, by a man with a crowbar; and what's behind it hasn't been signed yet. Cemal's heard it too. He's opened his mouth to tell her.
+Your ears go round. There's still that. A wall's being bent, twenty yards off, and what's behind it hasn't been signed yet. Cemal's heard it too. He's opened his mouth to tell her.
 
-And the deck leans. It isn't much. It's a little to the left, where she always pulls; but it doesn't come back. You look up. They're both of them down here. There's just the one light, two decks above, in the wheelhouse window, and against it somebody very long and thin with both his hands on the wheel, and, you're practically certain, his eyes shut.
+And the deck leans. It's only a little, to the left, where she always pulls, but it doesn't come back. You look up. They're both of them down here. There's just the one light, two decks above, in the wheelhouse window, and against it somebody very long and thin with both his hands on the wheel, and, you're practically certain, his eyes shut.
 
 > The locker, and that letter. There isn't much time. -> whistle
-> Leave these two alone. They've got forty years to catch up on, and so have you. -> ending-captain
+> Leave these two alone. They've got eleven years to catch up on, and so have you. -> ending-captain
 > Go up and see what that boy's doing with your boat. -> ending-wheel
 
 ## whistle
 [art: behind-locker | The gap, the crowbar, and somebody's shoes.]
 You go through three hundred people without meeting anybody above the knee.
 
-It's like swimming. There's boot, and boot, and skirt, a stick, somebody's shopping, a child on the floor who says "Cat!" and gets told not to be silly; and then there's a curtain of good dark cloth in front of you, and you go in underneath it.
+It's like swimming. You pass boot, and boot, and skirt, a stick, somebody's shopping, a child on the floor who says "Cat!" and gets told not to be silly, and then there's a curtain of good dark cloth in front of you, and you go in underneath it.
 
-He's got it a third of the way. The boards have started to come off the iron, and there's a long bright splinter standing out. He's sweating. He's got his cheek against the wall, and his arm in the gap up to the elbow, and he's talking to himself, under his breath, as you would to a horse. "Come on, my lovely. Come to Sırrı." His fingers are walking about, down there in the dark. They're about an inch off the corner of the tin.
+He's got it a third of the way. The boards have started to come off the iron. He's sweating. He's got his cheek against the wall, and his arm in the gap up to the elbow, and he's talking under his breath, as you would to a horse. "Come on, my lovely. Come to Sırrı." His fingers are walking about, down there in the dark. They're about an inch off the corner of the tin.
 
 You go in under his arm.
 
 "*Hey!*" says Sırrı.
 
-You know the way. He doesn't. There's one shoulder, and then the other, and you pour yourself down past that large pink hand, giving it a thought or two as you go by; and there you are at the bottom, where it's warm, with the button, and the moth, and the tin. And the paper's lying up against it, folded in three. You've got it. You've got the loop of the ribbon right behind your back teeth, where you'd hold a rat.
+You know the way. He doesn't. There's one shoulder, and then the other, and you pour yourself down past that large pink hand, giving it a thought or two as you go by; and there you are at the bottom, where it's warm, with the button, and the moth, and the tin. And the paper's lying up against it, folded in three. You get the loop of the ribbon right behind your back teeth, where you'd hold a rat.
 
-It smells of his thumb. It's all right. It's all still there.
+It smells of his thumb. It's all right.
 
-You turn round, and that's not easy; and you go up, with the paper scraping after you, up past the pipe. There's the light. There's the edge. You've got both your front feet over it, and your head out, and the cold air, and the lamps; and then something takes hold of your tail.
+You turn round, which isn't easy, and go up, with the paper scraping after you. There's the light. There's the edge. You've got both your front feet over it, and your head out in the cold air, and then something takes hold of your tail.
 
 Nobody has ever had you by the tail.
 
@@ -1378,9 +1378,9 @@ There were kittens who thought about it. There was a baby once, but it saw your 
 
 "Now, now," says Sırrı, quite softly, behind you. He's breathing hard. "I don't want to hurt you, Lunch Box. I've got nothing against you. You just drop that, there's a good fellow. Drop it, and I'll let go. It's only a bit of paper! What does it matter to you? You could live in my yard. You'd have liver." He gives a little pull. "She's an old boat. They all go, in the end. Somebody's got to do it. I always say something nice to them first."
 
-You've got your claws in the wood. They're slipping, all eighteen, one by one. You could turn round and have his hand to the bone. But you'd have to open your mouth to do it.
+You've got your claws in the wood. They're slipping, one by one. You could turn round and have his hand to the bone. But you'd have to open your mouth to do it.
 
-And you can see Cemal. There's a gap, for a second, among the coats, all the way down to the end; there's a bit of blanket, and a white leg. He's got himself half up out of the chair. He's holding on to the stairs. He can't see you. He's looking the wrong way.
+And you can see Cemal. For a second there's a gap among the coats, all the way down to the end, and a bit of blanket, and a white leg. He's got himself half up out of the chair. He's holding on to the stairs. He can't see you. He's looking the wrong way.
 
 Then, right over your heads, she whistles.
 
@@ -1392,7 +1392,7 @@ You feel it in your *tail*. And so, you think, does he, for just that moment the
 
 And you're loose.
 
-It won't last. He's blinked. He's looking down again, and here's the hand coming. You've got the letter, and there are two ways to go. There's up. You could be on the back of the bench in one jump, and from there it's all laps, and hats, a whole deck of them, right the way down to the stairs.
+It won't last. He's blinked. He's looking down again, and here's the hand coming. You've got the letter, and there are two ways to go. You could go up. You'd be on the back of the bench in one jump, and from there it's all laps, and hats, right the way down to the stairs.
 
 But next to your foot there's a brass mouth, as wide as a bucket, that sucks: it's the ventilator, and it goes down to the engine room. You've dropped things in there before. It takes them, *whoop*, just like that. And he'd be sure to go in after it.
 
@@ -1407,11 +1407,11 @@ You'd like to say you touched every one of those three hundred people only once.
 
 The boat bumps. That's Karaköy. They throw the ropes.
 
-There's a tug lying at the end of the quay, low and black, with its engine turning over. There's a crowd, and all of them have come down to see. And under the lamp at the foot of a flight of stairs is a thin man in a buttoned jacket, as stiff as a ruler. That's Nurettin Bey, the harbour-master; he's got a stamp in one hand, and a paper in the other, and a look of utter misery. Just over his head's the window of his office. It's open, and he's had his clocks put out on the sill, three of them, side by side, so that there shan't be any argument.
+There's a tug lying at the end of the quay, low and black, with its engine turning over. There's a crowd, come down to see. And under the lamp at the foot of a flight of stairs is a thin man in a buttoned jacket, as stiff as a ruler. That's Nurettin Bey, the harbour-master; he's got a stamp in one hand, and a paper in the other, and a look of utter misery. Just over his head's the window of the ticket office. He's had his three clocks brought down and put out on the sill, side by side, so that there shan't be any argument.
 
 "Wait!" somebody's shouting. It's Ferit, in the bow. It's the first time that anyone's ever heard him shout. "Wait! There's a letter! *Wait!*"
 
-They carry Cemal down the gangway, chair and all. Captain Leyla's got hold of the handles. However it was that she found him, and by now there are several versions of it going round, she's got her cap on crooked, and she isn't going to let go of that chair for anybody. The people come down after them. They make a ring. It's so quiet that you can hear the tug dripping.
+They carry Cemal down the gangway, chair and all. Captain Leyla's got hold of the handles. However it was that she found him, and by now there are several versions of it going round, her cap's on crooked, and she isn't going to let go of that chair for anybody. The people come down after them, and make a ring. It's so quiet that you can hear the tug dripping.
 
 "I can't see to read it," says Cemal. "I haven't got my glasses." He's shaking too much to undo the bow.
 
@@ -1421,11 +1421,11 @@ They stand her on a fish box. She does it slowly, on account of the long words, 
 
 No one breathes. They all look at the harbour-master.
 
-He's gone quite white. He comes forward, one step, and takes the paper from her, and he reads it through himself, and he turns it over to look at the back. "This is in order," says Nurettin Bey. It's hardly a voice at all. "This is the correct *form*." He looks up at the window, and down again, and his face does something complicated. "It's four minutes to," he says. "Sign it. Sign it, man! What are you waiting for?"
+He's gone quite white. He comes forward, one step, and takes the paper from her, and reads it through himself, and turns it over to look at the back. "This is in order," says Nurettin Bey. It's hardly a voice at all. "This is the correct *form*." He looks up at the window, and down again, and his face does something complicated. "It's four minutes to," he says. "Sign it. Sign it, man! What are you waiting for?"
 
 "What with?" says Cemal.
 
-There's a terrible pause. Then three hundred people start to go through their pockets. There's a comb. There's half a pencil, but it won't do, it's got to be ink. "It's in my office!" cries Nurettin Bey, and goes up two stairs, and comes down again, because of the clocks. A pen's coming. Somebody's got one, right at the back, a doctor, or a poet; it's being handed over people's heads from one to the next, and it keeps on stopping while they ask what it's for. The letter's been laid out flat upon a hatch cover, with the lamp on it. Hasan's there, up from his engine, black to the eyes. He's put down a bucket, to stand the lamp on. It's tar. You've stepped in it.
+There's a terrible pause. Then three hundred people start to go through their pockets. They find a comb, and half a pencil, but it won't do, it's got to be ink. "It's in my office!" cries Nurettin Bey, and goes up two stairs, and comes down again, because of the clocks. A pen's coming. Somebody's got one, right at the back, a doctor, or a poet; it's being handed over people's heads, and it keeps on stopping while they ask what it's for. The letter's been laid out flat upon a hatch cover, with the lamp on it. Hasan's there, up from his engine, black to the eyes. He's put down a bucket, to stand the lamp on. It's tar. You've stepped in it.
 
 And up on the sill the first of the clocks strikes twelve.
 
@@ -1433,7 +1433,7 @@ It's got a high, quick little strike, like someone running upstairs. It gets to 
 
 The second one begins.
 
-You're sitting in the middle of the ring, on the cold stones. You've brought it all this way. There's nothing more that you can carry. You look round at them, all those large kind people with their mouths open; and Cemal, who's got his hand held out for a pen that isn't there yet. The second clock stops. There's one more. It's the slow one, on the end: you can see something swinging in it, to and fro, with a gleam on it, *tack*, and *tack*. It's gathering itself.
+You're sitting in the middle of the ring, on the cold stones. There's nothing more you can carry. You look round at them, all those large kind people with their mouths open; and Cemal, who's got his hand held out for a pen that isn't there yet. The second clock stops. There's one more. It's the slow one, on the end: you can see something swinging in it, to and fro, with a gleam on it, *tack*, and *tack*. It's gathering itself.
 
 And there's the paper. No one's looking at it. It's lying on the hatch in the lamplight, all by itself, perfectly flat, perfectly clean, and it's still a bit warm.
 
@@ -1447,17 +1447,17 @@ It's the most natural thing in the world.
 [art: cat-ribbon | Behind the locker, day two.]
 You turn round three times, which takes some doing, and lie down on the letter.
 
-They try a broom first. It's Ferit's idea, and you bite the end off it. They try a hook on a string. They try a sardine, at which you look for a long time. Şükran gets down on the deck and sings to you, the whole of a song about a nightingale, and there's a request for her to stop.
+They try a broom first. It's the idea of that boy who sneezes, and you bite the end off it. They try a hook on a string. They try a sardine, at which you look for a long time. Şükran comes from the tea counter, and gets down on the deck, and sings to you, the whole of a song about a nightingale, and there's a request for her to stop.
 
 Eleven o'clock comes, and midnight. She whistles for the last time, and bumps against Karaköy. The tug's there.
 
 "You can't take her," says Hasan's voice. "There's a cat in the wall."
 
-There's a silence. Somebody runs up some stairs, and somebody runs down. And then you hear a dry, exact, trembling sort of voice reading aloud from a very old book. "'No vessel,'" it says, "'shall be broken, sunk or burned, while there remains aboard her any living member of the ship's company.' Section nine! It's section *nine!* It's from 1911!" It's the harbour-master. You've never heard anybody so happy in your life.
+There's a silence. Somebody runs up some stairs, and somebody runs down. And then you hear a dry, exact, trembling sort of voice reading aloud from a very old book. "'No vessel,'" it says, "'shall be broken, sunk or burned, while there remains aboard her any living member of the ship's company.' Section nine! It's section *nine!* It's from 1911!" It's Nurettin Bey, the harbour-master. You've never heard anybody so happy in your life.
 
-"It isn't a member of the company," says Sırrı. "It's a *cat*."
+"It isn't a member of the company," says the man with the shiny shoes. "It's a *cat*."
 
-"It's been raised with me twice," says Nurettin Bey, "that it isn't on the list. I've just put it on."
+"I've raised it twice myself," says Nurettin Bey, "that it isn't on the list. I've just put it on."
 
 By the second day there's a crowd on the quay. By the evening there are chestnut sellers. A gull goes up and down the Bosphorus, screaming the news to anyone with a sandwich. They lower down your dinner in a tea glass. It's in the paper, with a drawing that doesn't do you justice.
 
@@ -1511,13 +1511,13 @@ You don't want it. You never have. You put your chin down on his wrist instead, 
 [art: wheelhouse | Ferit at the wheel.]
 "I don't know what I'm *doing*," Ferit's telling the ceiling, when you come in.
 
-His eyes are shut. He's holding on to the wheel as though it were the only thing on the boat that floated. You jump up on the shelf, and take a look out of the front; and there's Karaköy with its lights, where it ought to be. There's also a tanker. It's as long as a street, and as high as a mosque, and it's coming down the strait from the left, without any hurry, with one green eye.
+His eyes are shut. He's holding on to the wheel as though it were the only thing on the boat that floated. You jump up on the shelf, and take a look out of the front; and there's Karaköy with its lights, where it ought to be. There's also a tanker. It's as long as a street, and as high as a mosque, and it's coming up the strait from the left, without any hurry, with one green eye.
 
 You say something to him. He opens his own eyes, and sees it, and makes a noise like the kettle.
 
 Well, somebody's got to do it.
 
-You've been up here every day of your life. You've sat on that chart until it's gone soft. You know what she does, and what makes the captain's shoulders go tight; and you know precisely which part of the paper it is where everybody always shouts at you to get off. You walk across it. You turn round once. You sit down on the tanker.
+You've been up here every day of your life. You've sat on that chart until it's gone soft. You know what she does, and what makes the captain's shoulders go tight; and precisely which parts of the paper you get shouted at for sitting on. You walk across it. You turn round once. You sit down on the tanker.
 
 Ferit looks at you. He looks at the chart, and the bit of it he can't see.
 
@@ -1531,7 +1531,7 @@ He turns the wheel away from you. She thinks about it; she leans. Slowly, slowly
 
 You bring them home between you, three hundred people, and a cake, and two on the bottom stair who haven't noticed a thing. There's a buoy, and you sit on that. There's somebody's rowing boat. When there's nothing but the quay left you go and lie down on the place where Cemal had a fig once, and the boy lets out his breath, and pulls the cord for the landing, and she whistles; and he lays her up against the tyres like an egg into a cup.
 
-It wants ten minutes to midnight. There's a letter still to be got out; and they get it out, in the end, with Hasan's arm, and Sırrı's own crowbar, and it's signed on the captain's back. But that's their story. You were busy.
+It wants ten minutes to midnight. There's a letter still to be got out; and they get it out, in the end, with Hasan's arm, and the rust man's own crowbar, and it's signed on the captain's back. But that's their story. You were busy.
 
 She lies by the quay now, with a brass plate on. The captain never did find out about the tanker.
 
@@ -1548,7 +1548,7 @@ He goes on to the ferry, and there's Hasan the engineer, sitting on Cemal's benc
 
 Home's over the yard. You feel the stairs. He hangs up the coat on a nail, puts on a light, and goes to fill a kettle. You get out.
 
-It's one room. You'd thought there'd be more of it. It's clean, and it's got one chair. One cup. One plate, in a rack. There's a window with all the dead boats in it. He's put down a bit of carpet, just as long as the bed, and swept it. There's nothing on the walls except a picture; you get up on the pillow to look. It's old. It's got a boat in it, with one tall funnel. On the deck there's a deckhand, quite a young one, with a bucket; and he's got hold of the hand of a fat small boy, who's got a sweet in his cheek and is looking up at the funnel as though it was Paradise.
+It's one room. You'd thought there'd be more of it. It's clean, and it's got one chair. One cup. One plate, in a rack. There's a window with all the dead boats in it. He's put down a bit of carpet, just as long as the bed, and swept it. There's nothing on the walls except a picture; you get up on the pillow to look. It's old. It's got a boat in it, with one tall funnel. On the deck there's a deckhand, quite a young one, with a bucket; and he's got hold of the hand of a fat small boy, who's got a sweet in his cheek and is looking up at the funnel as though it were Paradise.
 
 Sırrı turns round with the kettle, and there you are.
 
@@ -1560,7 +1560,7 @@ You were going to do something dreadful. You'd got it planned. There was the ink
 
 You're rather tired, though, and it's a warm pillow. You turn round, and lie down.
 
-It's a long time before he says anything. The clock ticks. It goes past ten, and past eleven. "I have them all, you know," says Sırrı. "The whistles. I give them a rub on Sundays." He puts out one finger, the one with the scratches. He's never done it before; he starts at the wrong end. "Nobody's ever stopped here," he says. "I hadn't really noticed."
+It's a long time before he says anything. The clock ticks. It goes past ten, and past eleven. "I have them all, you know," says Sırrı. "The whistles. I give them a rub on Sundays." He puts out one finger, on the hand with the scratches. He's never done it before; he starts at the wrong end. "Nobody's ever stopped here," he says. "I hadn't really noticed."
 
 At ten to twelve he gets up and goes down to the telephone. You can hear him through the boards. "The tug's off," he's saying. "All of it. Yes, I *know* what I paid. I've changed my mind." There's a pause. "I can't," he says, and he sounds quite astonished. "I've got a cat."
 
@@ -1583,7 +1583,7 @@ It's very cold, the ground.
 
 "There, Smokey," says the waiter. He wipes his eyes on his napkin, and he moves your cushion a bit closer to the stove.
 
-So that's how it's done. Nobody ever decides on it. You're the cat at the tea garden. They've painted a name on a dish for you, and you come to it, for it's not worth arguing. You've got fat. You've got a kitten or two under your eye, from the kitchen, and you've taught them about string. In the mornings, very early, before it's light, something wakes you up, and you listen. It's only the new boat. It goes *peep*.
+So that's how it's done. Nobody ever decides on it. You're the cat at the tea garden. They've painted a name on a dish for you, and you come to it, for it's not worth arguing. You've got fat. There's a kitten or two in the kitchen, and you've taught them about string. In the mornings, very early, before it's light, something wakes you up, and you listen. It's only the new boat. It goes *peep*.
 
 He comes in the winter. There's snow on the tables. You hear it from the stove: a step, and a stick, and a step, and a stick. He sits down at the end of the garden, where you can see the landing. He's got thin. He asks for a glass of tea, and he gets something out of his pocket in a piece of paper.
 
@@ -1616,7 +1616,7 @@ They look up at you. You're right on the top with the moon behind you. You've go
 
 So it's put off until the morning. In the morning you're still there. It's put off for a week. One of them drops a hammer on his foot, and he swears that you'd looked at him. They try it with the yellow one, next door, and that night you go and sit on *her*. And after a month there's nobody in the whole of the Horn who'll put a flame to any boat in that yard, not for double pay; and there's nothing in the book to say what can be done about it.
 
-That was eleven years ago. There are nineteen of them now, all in a row, and they've stood them up straight. He's planted geraniums. People come at the weekends and pay to go up the ladders, and he takes the money at the gate, in a peaked cap, and tells them all how many tonnes. The dog shows them round. He hasn't got a chain; he's never worked out where to put it.
+That was a good while ago. There are nineteen of them now, all in a row, and they've stood them up straight. He's planted geraniums. People come at the weekends and pay to go up the ladders, and he takes the money at the gate, in a peaked cap, and tells them all how many tonnes. The dog shows them round. He hasn't got a chain; he's never worked out where to put it.
 
 On Sundays an old man comes, with a stick and a heavy walk, and goes up on the *Güvercin* by himself, and has his breakfast on the bench. He leaves an olive on top of the locker. He says it's for the management.
 
@@ -1625,7 +1625,7 @@ You look at it every time. You're still thinking about it.
 
 ## ending-dog
 [art: dog-chain | Off the chain.]
-Out it comes, *pop*, like a cork.
+Out it comes, *pop*.
 
 Zeytin looks at the end of the chain lying in the mud. He puts his nose down and moves it a little. He looks at the gate. You're on the back of his neck by now, with a good grip.
 
@@ -1693,7 +1693,7 @@ You lean forward, and you put your nose against the middle of it. It's cold for 
 [art: red-ribbon | News, travelling north.]
 "MINE!" screams Martı. "MINE! *NEWS!*"
 
-She's got it by the bow. She goes straight up. The hand with the ring on closes on nothing, and there's Sırrı, and Elif, and a deck full of people, all with their heads back, watching a letter from the ministry go flapping off up the Bosphorus with yellow feet.
+She's got it by the bow. She goes straight up. The hand with the ring on closes on nothing, and there's the man with the shiny shoes, and Elif, and a deck full of people, all with their heads back, watching a letter from the ministry go flapping off up the Bosphorus with yellow feet.
 
 It strikes you that you may have made a mistake.
 
@@ -1738,9 +1738,9 @@ Somebody comes to the door, and looks, and goes away on his quiet expensive shoe
 
 He tells you. You've had it before, in bits, but he's never told it from the beginning. She was thirty-five by then, and he was twenty-eight, and he'd slipped on the gangway and gone in up to his neck. He tells you about the captain they had, with the parrot. He tells you about the night when she took nine hundred people off the quay in the big fire; and a baby who was born by the tea counter, and they called him Pigeon, poor child. He tells you about his wife. She had a blue scarf. She'd got on at Karaköy every Tuesday for a year, and she'd never needed to go to Üsküdar at all.
 
-His hand's going slower. The strings have stopped creaking. Under you, his heart's quit skipping about. It's got into step with yours.
+His hand's going slower. The strings have stopped creaking. Under you, his heart's stopped skipping about. It's got into step with yours.
 
-It gets quite dark, and you hear her.
+It gets late, and you hear her.
 
 It's the bell for eleven. It's the long note, with the crack in the middle. It comes in across the roofs, and into the ward, and somebody in one of the other beds turns over. You feel Cemal hold his breath until it's done.
 
@@ -1822,7 +1822,7 @@ He goes to the window. There are some rings going out on the water, with lamplig
 
 At midnight a tug hoots under the window, twice. He puts out his head. "I'm so sorry," he calls. "She's Awaiting Clarification!"
 
-She's been Awaiting Clarification for eleven years. She goes over and back, every day, with a full head of steam, in case they should want to clarify her. The old deckhand was down on the quay on his two sticks before the month was out. He had a letter to hand over, with a ribbon on; he'd fetched it out of a wall. Nurettin Bey read it. He shook hands with him. He said that it was a very fine letter, and that he'd be delighted to stamp it, as soon as ever he'd got a stamp.
+She's been Awaiting Clarification for nine years. She goes over and back, every day, with a full head of steam, in case they should want to clarify her. The old deckhand was down on the quay on his two sticks before the month was out. He had a letter to hand over, with a ribbon on; he'd fetched it out of a wall. Nurettin Bey read it. He shook hands with him. He said it was a very fine letter, and he'd be delighted to stamp it, as soon as ever he'd got a stamp.
 
 You had your breakfast on the desk that day, the three of you. He gave you the lid of the ink-pad for the olive. You knocked it off.
 [end: Awaiting Clarification]
@@ -1897,7 +1897,7 @@ You sit down in the bow, next to the old man with the clarinet, and you don't do
 
 He plays something slow. You've no idea what it is. Somebody begins to hum it, and then they stop talking, a bench at a time, all the way down the boat. The smell goes by, or you go by it. You breathe it in.
 
-You ought to be off that one side of it by now, and into the coal smoke. You wait. It doesn't come.
+You ought to be out the other side of it by now, and into the coal smoke. You wait. It doesn't come.
 
 Your ears turn round. It's the engine. It's got slower, and it's sighing, and it isn't thumping any more; there's only the water, going past, and then there's not even that. Up in the lit window the captain's standing with both of her hands flat on the brass handle that says *stop*. She can't do it. She's put this boat against that quay every night for eleven years, and she can't.
 
@@ -1928,7 +1928,7 @@ They're not saying anything much. She's still on the bottom step, with half a pe
 
 You see Cemal hear it. You see him remember. It comes up in his face, the whole thing: the ribbon, and the year that it took him, and the tin. He's got his mouth open. "Captain," he says, "there was..."
 
-She looks round at him. Her hair's coming down, and there's a smear of tar over her eyebrow. She's laughing at something he'd said about a nurse. In eleven years you've never once seen her with nothing on her face but what she was feeling.
+She looks round at him. Her hair's coming down, and there's a smear of tar over her eyebrow. She's laughing at something he'd said about a nurse. You've never once seen her with nothing on her face but what she was feeling.
 
 He looks at her for what seems to you a very long time.
 
@@ -1963,7 +1963,7 @@ It's gone, wax and ribbon and all. You hear it go flapping round the first bend.
 
 You'll say this for him: he doesn't hesitate. He drops the crowbar. He gets both his arms down that brass throat, and his head, and his good coat; and he kicks, and he wriggles; and he goes in very well indeed, right down to his third button. And there he stops.
 
-He tries going on. He tries coming back. There's a kind of a booming noise. All that's left up on deck is a pair of trousers with a stripe, and two very shiny shoes, waving.
+He tries going on. He tries coming back. There's a booming noise. All that's left up on deck is a pair of trousers with a stripe, and two very shiny shoes, waving.
 
 You sit down beside them. Somebody ought to.
 
@@ -1975,11 +1975,11 @@ There is, as it happens. The other end of that pipe comes out over the furnace, 
 
 "Give me that," says the face.
 
-Hasan's a slow reader. He never had much schooling. He does it with one black finger, and he goes back whenever he's lost his place. "'With... reference... to your letter,'" he reads. It takes him eleven minutes to get to *kept*. When he gets there he puts the paper down on his knees and he cries for a bit. Then he starts it again from the beginning, for the pleasure of it.
+Hasan's a slow reader. He never had much schooling. He does it with one black finger, and he goes back whenever he's lost his place. "'With... reference... to your letter,'" he reads. It takes him ten minutes to get to *kept*. When he gets there he puts the paper down on his knees and he cries for a bit. Then he starts it again from the beginning, for the pleasure of it.
 
 "All right," says the face. It's gone dark red. "All *right!* I heard! She's a museum! Get me out!"
 
-"It's got to be signed," says Hasan. He's thinking. It's a thing he does well, if you give him time. He goes to the foot of the ladder, and he shouts; and there's feet, and a good deal of talk. They carry Cemal down on their hands like a sultan. He signs it on the tool chest. It's three minutes to twelve, and they've sent up the steps for the harbour-master; and he comes down the ladder backwards, holding on to his stamp.
+"It's got to be signed," says Hasan. He's thinking. It's a thing he does well, if you give him time. He goes to the foot of the ladder, and shouts, and there are feet, and a good deal of talk. They carry Cemal down on their hands like a sultan. He signs it on the tool chest. It's three minutes to twelve, and they've sent up the steps for the harbour-master; and he comes down the ladder backwards, holding on to his stamp.
 
 "There should be a witness," says Nurettin Bey. "An independent person. Someone with an interest in the vessel." He looks round. He looks up.
 
@@ -2076,7 +2076,7 @@ He isn't looking at them. He's looking down.
 
 "You came all that way," he says. "On those little feet."
 
-You close your eyes. It's been a long day. You'd say that you'd be glad to get back to normal.
+You close your eyes. It's been a long day. You'd be glad to get back to normal.
 
 They let him stay on her that night, chair and all, by the locker, with a policeman's coat over him. You had the end of the coat. In the morning somebody'd left half a sesame ring on the rail, and he shared it with you. But it was off the wrong stall, and there wasn't an olive, and then the hospital came for him with a van.
 

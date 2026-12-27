@@ -269,7 +269,7 @@ You're about to tell him the name. You have the feeling that he's waiting for it
 
 "Candle Halt, Sir Hector. We always stop at Candle Halt."
 
-"Then don't dawdle at it," says Sir Hector Vane. He sweeps a smile over you, as though he were passing a photographer, and goes back the way he came. Nobody from this line could mistake him. There was an engraving of him, in a black frame, in the booking hall at Arle. He was chairman of this line, and he went down with it.
+"Then don't dawdle at it," says Sir Hector Vane. He sweeps a smile over you, as though he were passing a photographer, and goes back the way he came. Nobody from this line could mistake him. There was an engraving of him, in a black frame, in the booking hall at Arle. He was its chairman, and he went down with the last train.
 
 Neither you nor the guard says anything until the door has shut.
 
@@ -530,7 +530,7 @@ You let down the window and lean on it. The cold has got sharper. There's a smel
 
 "Is this the Marrowby train?" somebody says.
 
-He's below you on the platform, looking up. He's nineteen at the most, with ears that stick out under his cap, and he's got a mouth-organ in his top pocket. "Private Pell," he says, and salutes, and spoils it by grinning. "D'you mind if I come up by you? I don't care who I sit with, only I don't want to sit with the sergeant."
+He's below you on the platform, looking up. He's nineteen at the most, with ears that stick out under his cap, and he's got a mouth-organ in his top pocket. "Private Pell," he says, "Danny," and salutes, and spoils it by grinning. "D'you mind if I come up by you? I don't care who I sit with, only I don't want to sit with the sergeant."
 
 You open the door for him. He comes up the step, limping, and drops his kitbag, and himself on top of it.
 
@@ -629,7 +629,7 @@ He has left the door of his compartment open. It's all blue plush in there, with
 
 You knock on the panel.
 
-"Ah," says Sir Hector Vane. He looks you over, and decides on something. "The press. Capital. You'll have been wanting a word before the dinner. Sit down; don't mind the flowers. I can give you as long as you like, so long as you don't make us any later."
+"Ah," says Sir Hector Vane. He looks you over, and decides on something. "The press. Capital. You'll have been wanting a word before the dinner. Shut the door and sit down; don't mind the flowers. I can give you as long as you like, so long as you don't make us any later."
 
 "I wanted to ask you about the light," you say.
 
@@ -896,7 +896,7 @@ You slide the red across. It turns his face red, and his white hair. Below you t
 
 You both have your hands on it. He hasn't let go of the handle, and nor have you.
 
-> Let go. Put it into his hands, and walk down in front of him, to break the wind. -> ending-relieved
+> Let go. Put it into his hands, and walk down in front of him, to keep the wind off. -> ending-relieved
 > Keep hold of it. "Stand behind me," you say. "Tell me when." -> ending-old-light
 
 ## approach
@@ -1144,7 +1144,7 @@ The train has stopped, short of the river. There's a lane. Mr Quint gets down, a
 
 You watch the tail lamp go away round the bend. You don't hear anything after that. There's only the wind. You walk back along the line until it's morning.
 
-It takes until the spring to find them. It's a white house, out past Lowmoor. There's a Mrs Alder, who was a Bell, and she's been paying the rent to a solicitor since she was a girl. She has the deeds on the kitchen table in front of her, and she's read them twice.
+It takes until the spring to find Harry Bell's people. It's a white house, out past Lowmoor. There's a Mrs Alder, who was a Bell, and she's been paying the rent to a solicitor since she was a girl. She has the deeds on the kitchen table in front of her, and she's read them twice.
 
 "But who's it *from?*" she keeps saying.
 
@@ -1294,7 +1294,7 @@ It's a very good place. You wouldn't have believed that you could fit. The straw
 
 "No peeping!" says Flora. "*One. Two.*"
 
-She counts beautifully. You put your head down on your arms. *Nineteen, twenty.* It's days since you have sat still. *Forty.* You hadn't known how tired you were. *Seventy-seven.* You can hear the guard's voice, a long way off, and doors, and someone calling a name; and boots, running, some small and some bigger. There's laughing. You press your lips together. You nearly laughed yourself.
+She counts beautifully. You put your head down on your arms. *Nineteen, twenty.* It's days since you have sat still. *Forty.* You hadn't known how tired you were. *Seventy-seven.* You can hear the guard's voice, a long way off, and doors, and someone calling a name; and boots, running, some small and some bigger. There's laughing. You press your lips together. You nearly laugh yourself.
 
 She has stopped counting.
 
@@ -1486,7 +1486,7 @@ He turns round to you then. He gives you the lamp. He pulls down his jacket, and
 
 He goes over on the footplate, with the boy showing him the fire. You hold up the green for them. It's all lights, over on that side.
 
-Then you climb the twenty-two steps. There's not much of the box left, only a floor, and the dawn coming in. But the signal register's there, open on the desk. The last line is in his writing, thirty-three years old, with a blot after it. You find the place, under the blot, and you fill in the time.
+Then you climb the twenty-two steps. There's not much of the box left, only a floor, and the dawn coming in. But the signal register's there, open on the desk. The last line is in his writing, thirty-three years old, with a blot in the middle of it. You find the place, underneath, and you fill in the time.
 
 *Train passed,* you write; and you sign for it.
 
@@ -1548,7 +1548,7 @@ There's something in your glove. It's a stiff green card. You had been carrying 
 
 "I will," you tell him. "I'll do it tonight. I had it here just now." You look under the seat. "I only put it down for a minute."
 
-"Yes," says the guard. He clips nothing. He pulls up the blanket over your knees. "There's plenty of time," he says.
+"Yes," says the guard. He clips nothing. He pulls a blanket up over your knees. "There's plenty of time," he says.
 
 ## ending-box
 [art: arle-box]
@@ -1640,7 +1640,7 @@ He blows his whistle. You're at a window in the front, with the glass let down. 
 
 They've been waiting for thirty-three years, on that platform, and they've got their good clothes on. You never heard such a noise. They're calling out names. There's a band, or some of one. All the doors have come open at once; and there are hats in the air, and people being held at arm's length, and looked at, and held again. Sir Hector Vane stands on the step with his speech in his hand. He tears it across, and gets down, and asks a porter, humbly, if there's anything he could carry.
 
-You're looking for the last coach. You have to go against the crowd. The steam's in your eyes, and when it clears there's an old man in a navy suit, on the platform, with his hat on. He's looking about him. He has grey gloves, and one of the thumbs is too long.
+You're looking for the last coach. You have to go against the crowd. The steam's in your eyes, and when it clears there's an old man in a navy suit, on the platform, with his hat on. He's looking about him. He has on the grey gloves you knitted him when you were eleven, and one of the thumbs is too long.
 
 "Well, I'm blowed," says Josiah Lunn. "They've painted it."
 
@@ -1683,7 +1683,7 @@ There are three red sparks, and two, and one. You hear a cheer go up on the othe
 
 It's morning, and there's ice on the grass. There are the old piers, going out into the river, with a gull on each. You lower your arms at last. They won't straighten. You've got something between your fingers, a bit of green card. You had given it to the guard; you know you did.
 
-It's been clipped. And there's writing on it, after all, though not yours. It's square and careful, like the lid of a jam jar.
+It's been clipped. And there's writing on it, after all, though not yours. It's the square, careful writing you know from the lids of his jam jars.
 
 *Seen across. Much obliged. J.L.*
 
@@ -1708,5 +1708,5 @@ The lamp goes out then. It's not the wind. It's just that it has finished.
 
 There's a town there by day, or a few streets of one, and a man who's milking. He's surprised to see you. "How did you get over?" he says. "There's no way over. It's nine miles round by the road."
 
-You thank him. It's a fine cold morning. You set off along it, swinging the lamp, and you find you've still got the tune.
+You thank him. It's a fine cold morning. You set off along the road, swinging the lamp, and you find you've still got the tune.
 

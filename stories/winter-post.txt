@@ -8,7 +8,7 @@ start: skarra
 [art: skarra-hut | Skarra, the second week of the dark.]
 The sled came down on Aud Renning's leg at four in the afternoon. You heard the bone go from across the yard.
 
-By six you have her on the table in the hut, with the leg between two lengths of harness wood. She hasn't made a sound. She has bitten through the stem of her pipe. She's sixty-six years old and has driven the Winter Post for thirty of them, a hundred and forty miles out along the Skarra Coast and a hundred and forty back, in the nine weeks when the sun doesn't rise and nothing else moves. She has never lost a letter. She lies there looking at the roof beams with sweat running into her ears.
+By six you have her on the table in the hut, with the leg between two lengths of harness wood. She hasn't made a sound. She has bitten through the stem of her pipe. She's sixty-six years old and has driven the Winter Post for more than thirty of them, a hundred and forty miles out along the Skarra Coast and a hundred and forty back, in the nine weeks when the sun doesn't rise and nothing else moves. She has never lost a letter. She lies there looking at the roof beams with sweat running into her ears.
 
 "What time is it?" she says.
 
@@ -501,4 +501,191 @@ The water has reached your belt.
 
 > Lie flat. Hold on to the line. Shout for Magistrate. -> kettle
 > Get the knife. Cut the dogs free, and let the sled go. -> ending-nothing
+
+## comb
+[art: the-comb | The Comb.]
+There's a trick to the Comb. You go from pole to pole.
+
+You can't see the trail. You can't see your hands. You stand with your arm round one telegraph pole, and lean out, and wait; and in the end there's a gap in the snow, for about as long as a blink, and there's the next. You point the dogs at that. You run beside them with your shoulder down. You don't think about the one after.
+
+You've counted sixty when you lose your hat. You've counted ninety when Bosun decides that it's uphill.
+
+He isn't tired. He's just formed a view. He sits, and the line sits with him, and you walk back, bent double, and shout into his big flat face. He listens politely. You put your shoulder under his rump and heave. You offer him your own dinner. In the end it's Nuisance who does it, who's never been the least use to anybody; he leans over and bites Bosun in the ear; and Bosun goes up the next quarter of a mile with a roar, looking for someone to blame.
+
+You laugh. It's a mistake. The cold gets in at your teeth and goes right down to your boots. You sober up, and feel for the parcel. It's all right. It's the only part of you that is.
+
+Somewhere past the hundredth pole the ground stops climbing. This must be the top. The wind is so strong here that it's got corners on it. You crouch down behind the sled with an arm over Soot, or it might be Cinder, and get your breath, and look back at the way that you've come. You don't know why. There's only black there, streaming by.
+
+There's a light.
+
+It's a long way down. It's behind you, on the inland side, where the old trail comes in from the south to join this one; nobody's used that in years. It is very small, and a dirty yellow. You watch it. It comes on for perhaps a minute; it stops. It goes out, and you think, *that's that, it was a star.* And there it is again. It's come a little nearer. It stops.
+
+Nobody's down there. There's nobody *to* be. Hask went by the shore. Aud's in her chair.
+
+It isn't a sled. You know how a sled light goes, it swims. This is jerking, up and down, up and down. It's on somebody who is walking. Or it's a trick of the ice. People see all sorts of things up on the Comb. Aud saw her mother, once, with a tray.
+
+It's stopped for longer this time.
+
+You've got a hundred poles still to do. It's downhill, and with this at your back you'd be in Kettle by the middle of the morning. That's what you came for. You said yes to it. You can feel your own heart, going against the wax. You couldn't wait here for long, in any case, not standing about; you'd have to move, or get down out of it. There's a drift on the lee side of these rocks that's as deep as a house. You could be inside it in a quarter of an hour, with all seven, and put your lantern up on the brake pole for a mark.
+
+The light gives a jerk. It has started again. It's slower.
+
+> Wait. Whoever it is, they're coming to you. Swing your lantern. -> joren
+> Go on. It's eleven children against a trick of the ice. -> kettle
+> Dig in, out of the wind, and leave a lamp up on a pole. -> snow-hole
+
+## snow-hole
+[art: snow-camp | Inside the drift.]
+You dig with a frying pan.
+
+It takes longer than you'd thought, and it warms you. You cut in, and then up, the way that you've been shown, so that the cold will drain out by the door. You pull in the sled for a gate. You post the dogs through, one at a time, like parcels. Then you go out again with the brake pole, and ram it upright in the top of the drift, and lash the lantern to it. It'll burn for four hours. It lights up about as much as a match in a cathedral.
+
+And then you're in, and you've got the bag across the hole, and it's *quiet*.
+
+You hadn't realised. You've been shouting for hours without knowing. There's no wind at all in here. The walls are blue. There's a candle stuck in a niche; and there are seven dogs breathing, and it's so warm, after a time, that you undo your collar. Old Tam puts his chin on your knee. You chew some fish with him, turn about. You get out the letters, for no reason, and look at them, and put them away.
+
+It's the most comfortable that you've ever been. That's the thing you've got to watch. You know that. Aud told you what it's like; it isn't cold, she said, it's *kind*. It tells you that you've done enough. You pinch the back of your hand. You say the names of the dogs, forwards, and then you do it from the other end. You think about a room, at Kettle, with a stove in it. You'll just close your eyes for as long as it takes to count to...
+
+*Thump.*
+
+You sit up so fast that you put your head through the roof.
+
+The candle's gone out. You've no idea how long it has been. Your feet have gone somewhere without you. All the dogs are standing up. There was something, wasn't there? Something hit the drift, just above you, and slid. Magistrate's got his nose to the hole.
+
+You dig your way up. It comes away in your face. You put your head out into the dark; and there isn't a breath of wind. It's all blown over. You never saw so many stars. The whole of the Comb is lying there as bright as a plate, every rock with its own shadow.
+
+It was the pole. It has come down. The lantern's on its side in the snow with its glass cracked, and it's out. You don't know when that was. It could have been a minute ago. It might have been out all night.
+
+You stand there, and turn slowly round. You look down the inland side, at the old trail. It's white, and quite empty. There's no light on it. You *had* seen one, though. You'd have sworn. It stopped, and went on, and stopped. If there had been somebody, and they'd been steering by your lamp, then what have they been steering by since?
+
+You rub your legs until they hurt. The parcel's still warm. It's downhill to Kettle, and there's no wind, and the dogs are all rested; it'd be like sliding down a banister. There's nothing to stop you.
+
+You've still got half a pint of oil.
+
+> Put the pole up again, and light it. Give it one hour. -> joren
+> Harness up, and go down to Kettle as fast as they'll take you. -> kettle
+
+## line
+[art: pole-wire | The break.]
+You can't do it in mittens. You find that out in the first minute.
+
+It's a fallen pole, and forty feet of slack. You've dragged the one end over your shoulder through the drifts until it'll meet the other, or nearly. There's a gap about as long as your arm. It's got to be bridged with the copper from the tool roll; and it's got to be scraped bright first, and bound round, and pulled up tight. That wants fingers. So you take your hands out, for as long as you can stand, and count. You get to twenty. You put them in under your arms, and swear, and stamp, and take them out again. You leave some of yourself on the wire each time. You don't look.
+
+All the while the sky's going on over your head like a great silk skirt. Every so often a thread of it comes down the line. It bites. The first time it threw you on your back.
+
+You make the last turn with your teeth.
+
+You've got Aud's sounder out of its tobacco tin. It's a small brass thing, like a cricket. You clip it on. You kneel down there, in the lee of the drift, with your hood pulled over the two of you and your ear against it, and wait to hear nothing.
+
+*Tick.*
+
+You stop breathing.
+
+It's slow. It's been slow all along, you think; he must have been sending it like this, over and over, the same few words, to a line that he knew quite well was dead, on the chance. You've only got thirty words. You scratch them down on the back of the tobacco tin with a nail. *ONE LETTER... WRITTEN IN ERROR... DO NOT DELIVER... REPEAT NOT.* There's the gap. You've got both hands clamped over the splice, to keep it still. You can smell your mittens burning. *HE IS.*
+
+*Go on,* you say to it. *Go on. Go on.*
+
+*L,* it says. *I. V.*
+
+You've got it before he does. You put your forehead down on the snow. You kneel there, and you listen to it right through to the end, one letter after another, as if it was music. HE IS LIVING.
+
+There's just the one in your bag with a black edge.
+
+It begins again. *POST SKARRA. MOST URGENT.* He doesn't know. He's sitting there at the other end, whoever he is, and he has no idea that there's a soul listening. You could tell him. There's a little key on the side of this thing, no bigger than a shirt stud. You could ask him who. There's a station at Kettle, on this same wire, and there's one at Nettle Bay; if you held this together, if you just went on holding it, everything you sent would be heard on every kitchen table from here to Cape Sorrow.
+
+You look at the splice. It's going blue. It isn't going to last. You'd have to keep hold of it with your bare hands, for as long as it took; and up above you the whole northern half of the sky has turned from green to red, and it's starting to come down.
+
+You know what you need to. It's enough. You could run.
+
+> Take off your mittens. Hold the wire together, and send. -> ending-wire
+> Let go, and run for the dogs. Kettle first, and then Nettle Bay, by the shortest way there is. -> known
+
+## known
+[art: shore-night | The shore road, at night.]
+It burns through behind you before you've got back to the sled. You see it go; one white spark, and all the poles go dark.
+
+It doesn't matter. You've got it. You've got three words, and they're the best thing you ever carried. You shout it to the dogs. You shout it all the way up over the Comb, into the teeth of the wind, and down again on the far side, with your burned hands stuffed up your sleeves. *He is living!* Pepper thinks it's a song. You don't remember very much else about that crossing.
+
+It's mid-morning, and still as black as a boot, when you come down into Kettle. You don't unharness. There's a long low hut with a lamp, and a woman comes to the door of it in an apron, grey with tiredness, holding out her hands; you undo your shirt, there on the step, and give it to her. She lays it against her cheek. "It's warm," she says. Then she sees your fingers. "Come in here. I can see to those. When did you last sleep?"
+
+"I can't stop," you say. "There's a man who isn't dead."
+
+She looks at you. She doesn't ask you to explain it. She winds a clean bandage round each hand, there and then, while you stand there jigging up and down, and she pushes some bread inside your coat, where the parcel used to be. "Go on, then," says Dr Vann.
+
+It's thirty miles by the shore, if you miss out the Cape. You've given the dogs an hour. You ought to have given them six. They've caught it from you, though. Magistrate's going like a three-year-old. You sing to them. You tell them what she'll say. You've never even met her, Marit Osk; you only know what everybody does, that she makes nets, and she's got a big laugh, and in October the *Fulmar* didn't come home. She's got a lamp in her window. They say you can see it from the Point.
+
+The hours go. The cold comes down, as hard as iron. There's the sea, on your right hand, smoking.
+
+You come up on the Point a bit before midnight, and there is a light. But it isn't in a window. It's in front of you, on the trail, and it's low, and yellow, and it's moving about.
+
+It's a man on skis. He's got a storm lantern tied to his belt. He's a quarter of a mile ahead, and he's going badly; he goes ten strides, and leans on his poles. You see him look up. You see what he's looking at. Far off, round the curve of the bay, there's a speck as small and steady as the head of a pin.
+
+He begins again. Ten strides.
+
+There's only one person that it could be. It goes through you like hot tea. He's *walking*. He has walked the entire way; and he's an hour from his own front door, and he can't feel his feet, by the look of him, and he's never going to stop.
+
+You could have him on the sled in two minutes. They'd never forget it at that house, not as long as they lived. But it'd be slow, with him aboard. The dogs are nearly finished. If you went by, now, at a run, you could be there a good hour in front of him; and you're thinking of that lamp. She's been sitting beside it since October. Every hour's an hour.
+
+> Pick him up. Let her have it all at once. -> ending-together
+> Go by him with a shout, and get there first. She's waited long enough. -> ending-warned
+
+## joren
+[art: man-on-skis | Out of the dark.]
+He comes up into the light of your lantern on his hands and knees.
+
+He's got skis on. One's a good deal longer than the other. He's got a sack over his shoulders, on top of a coat that was made for somebody fat; there's so much ice in his beard that you can't see his mouth. He stops when he sees the dogs. He looks at them, one after another. He puts out his hand to the big grey one with the single ear.
+
+"Hello, Magistrate," says the man. "Have I been good?"
+
+Magistrate gets up. He walks to the end of his line. He puts his forehead, quite slowly, against the man's chest; and you have never in your life seen him do that to anyone.
+
+"I used to help Aud feed them," the man says. "When I was small. Where is she? You're not her. Is that the winter bag? Is it? Have you been to Nettle Bay?" He has got hold of the front of your coat. "Tell me you've not been to Nettle Bay."
+
+"Not yet," you say.
+
+"Oh, thank God." He sits down. "I'm dead, you see," says the man. "It's in there. It'll have a black edge on it. I'm Joren Osk."
+
+You get him in behind the sled, out of whatever wind there is, and you get some hot fish-water into him, and he tells you, with his teeth knocking on the cup. The *Fulmar* had gone down off the ice in October. He was in the water for ten minutes, and on a hatch cover for three days. There was a whaler; they'd been going the other way. She put him ashore in Grimsund on Monday. And he'd walked up to the Harbour Office, to ask for his wages.
+
+"He looked me up in the book," says Joren. "The clerk did. He's got lovely writing. He said, 'I'm very sorry, Mr Osk is deceased.' I said, 'I'm Mr Osk.' He said he'd already *sent the letter*." He begins to laugh. It hurts him, he's got to hold his face. "He was so upset. He kept on turning over the page. He'd posted it a week ago; he'd stamped another one the same day, some letter of Lofty's that had been following me about. It would've gone up on the last boat. I made him send a wire. He sent it for two days, he never went home. But it wouldn't go through. You could see it, it just kept on falling off the end. And I thought, she'll open it. She'll be standing there in the kitchen, and she'll wipe her hands." He's stopped laughing. "I couldn't just sit there," he says. "I got these off a man in a pub."
+
+He's come a hundred and thirty miles, by the old inland trail, by himself, on odd skis. He'd have been home by now. The wind on the Comb had kept him in a hole for a whole day.
+
+You look at his boots. There's something the matter with how his feet are sitting in them. He sees you looking.
+
+"They're all right," says Joren. "I can't feel them at all."
+
+It's ten miles down to Kettle. You've got the serum, and you've got seven dogs. You could get him on to the sled, on top of everything, and take him there with you; it'd be heavy, and it would be slow. Or there's another way. You look at him, with his hand sunk in that grey ruff. He knows these dogs. He knows every yard of this trail. If he had the sled he could be in Nettle Bay by breakfast.
+
+It's only ten miles. You've got two good legs, and all that you'd need to carry is one small parcel.
+
+> Get him on the sled. Lash him down. You'll all go together. -> with-joren
+> Give him the reins, and the letter with the black edge. You'll walk the serum in. -> ending-relay
+
+## with-joren
+[art: man-on-skis | Overloaded.]
+He's lashed on like a rolled carpet, with the bag for a pillow. You run behind. You've got the brake in one hand and the back of his coat in the other.
+
+"Left at the split rock!" shouts Joren. "Mind the dip! Tell Bosun he's a disgrace!"
+
+He never stops. You've an idea that he doesn't dare to. He tells you about the hatch cover; there'd been a gull on it, and they'd come to an arrangement. He tells you about his sister Tove, who can splice a rope faster than any man in the bay, and has a tongue like a gutting knife. He tells you how he'll do it. He's had days to think about that. He's going to walk in, and hang up his hat. He'll say, *What's for supper?* He goes over it four or five different ways, and he does his mother's voice. Then there'll be a silence; and you look down, quickly, and he's got his face turned into the bag.
+
+You come down off the Comb with the sky going blue at one edge. It's noon, or what passes for it. Below you there's a bay full of ice, and a scatter of roofs, and one long hut with a lamp in the window. It's Kettle.
+
+"Eleven," Joren says, when you've told him. He's quiet for as long as it takes to go a furlong. "Well, that's first, then. There's no two ways about that."
+
+There aren't. But there's what you do when you've done it. You stand on the brake, at the top of the last slope, to let the dogs blow.
+
+It's thirty miles by the shore from here to Nettle Bay. You could hand in the serum at the door, and never even stop the runners. You'd be there by midnight. The dogs have had no rest; nor have you; and there's a man here who's not had his boots off in four days. You've seen feet like that. There's a doctor down there with a stove and a pair of scissors, and an hour now might be worth a good deal to him later on. It might be ten toes.
+
+"It's nothing," says Joren. "It's only feet. *Please.*" He has got up on his elbow. He's looking past the roofs, and away along the shore, to where there's a headland sticking out black against the ice. "It's just round there," he says. "You can see our window from the Point. She'll have the lamp lit. She does it every night until I'm home; she did it for my dad." He swallows. "She doesn't *know* that I'm dead yet. It's only that she'll be starting to think it."
+
+There's another thing, too. You hadn't wanted to say it to him. That letter's in your bag, underneath his ear. It's not going anywhere. As long as it's with you, nobody will ever have to open it. There's no hurry, is there? If you went by the calendar there isn't any hurry whatever.
+
+You look at him. You look at the headland.
+
+Magistrate's sitting in the snow, at the front, with his back to the pair of you. He has turned his ear round.
+
+> "Feet first. She'd say the same. Nettle Bay can have you tomorrow, on ten toes." -> ending-serum
+> Hand it in at the door, and don't stop. Go on, tonight. -> ending-together
 

@@ -26,6 +26,7 @@ const art = require("./gen-art.cjs");
 const ROOT = path.join(__dirname, "..");
 const PER_DAY = 30; // the free quota is about 80 a day, and is shared with other projects
 const TRIAL = 3;
+const MAX_WAITING = 5; // with this many stories on the list, no new ones are started
 
 const readJson = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
 const writeJson = (f, v) => fs.writeFileSync(f, JSON.stringify(v, null, 2) + "\n");
@@ -267,8 +268,9 @@ async function main([command, ...args]) {
           for (const x of p.notes) console.log(`  - ${x.date}${x.try ? `, try ${x.try}` : ""}: ${x.text}`);
         }
       }
-      if (!ids.length) console.log("The list is empty.");
-      console.log(`\nDrawn today (UTC): ${q.data.drawn[today()] || 0} of ${PER_DAY}`);
+      const waiting = Object.keys(q.data.sets).length;
+      console.log(`\nStories waiting for pictures: ${waiting}. ${waiting >= MAX_WAITING ? `NO ROOM: don't start a new story (the limit is ${MAX_WAITING}).` : "There's room to start a new story."}`);
+      console.log(`Drawn today (UTC): ${q.data.drawn[today()] || 0} of ${PER_DAY}`);
       return;
     }
     case "sheet": {

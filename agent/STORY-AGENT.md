@@ -13,6 +13,10 @@ the story's `log.md`.
 - **Mind the clock.** Run `node tools/draft.js clock` before each new step. When it says STOP, push
   what you have and end the run, even mid-story. Also check it first whenever you resume after a
   pause. Only a prompt that says "ignore the clock" lifts this rule.
+- **No new story while 5 or more are waiting for pictures.** `node tools/art-queue.cjs status`, on the
+  art queue's branch, counts them and says whether there's room. This beats everything else here, and any
+  prompt that says to start the next story or to keep working until the clock stops. With no room,
+  review pictures, publish, finish drafts already begun, and then end the run, however early it is.
 - **Unfinished work never reaches `main`.** It lives on the story's own branch,
   `claude/story-<id>`. The only thing you ever push to `main` is a finished story, using the
   steps under "Publish".
@@ -32,7 +36,8 @@ the story's `log.md`.
 4. **Draft found:** check out that branch, tracking the remote one, and merge `origin/main` into it.
    With more than one draft, take the one whose status shows the least left to do. Pass over stories
    that are only waiting for pictures on the art queue.
-   **No draft to work on:** start one, as described under "Start a new story".
+   **No draft to work on:** if there's room (see Rules), start one, as described under "Start a new
+   story". If not, end the run.
 5. **Make sure you're alone.** If the branch's last commit is under 15 minutes old, another run may
    still be working. Wait 10 minutes and fetch again. New commits mean it is: end this run. No new
    commits mean it was cut off: carry on.
@@ -54,6 +59,8 @@ Do the `NEXT` item from `status`, commit, push, and repeat until you're cut off 
   `node tools/draft.js read <id> <passage before it>` for one route that leads there.
 
 ## Start a new story
+
+Only when fewer than 5 stories are waiting for pictures (see Rules).
 
 1. Take the top idea from `agent/ideas.md`. If the list is empty, invent one that's unlike the
    published stories in setting, genre and mood.
@@ -139,7 +146,7 @@ If that conflicts, `git rebase --abort`, `git reset --hard origin/claude/art-que
    its own look with a block under `styles`. `art/inkwold-art-review.md` shows what goes wrong when prompts
    leave out the defining details. Describe a character in the same words every time they appear.
 2. `node tools/art-queue.cjs add <id> --from <the story's checkout>`. Commit and push both branches.
-3. If pictures are all that's left, note it in `log.md` and go on to another story.
+3. If pictures are all that's left, note it in `log.md`. Go on to another story only if there's room.
 
 ### Review the pictures
 
@@ -186,7 +193,7 @@ Only when `status` says READY.
 5. After two or three minutes, confirm it's live:
    `curl -s https://ryangano.github.io/make-your-way/stories/index.json` should list the new id.
    Leave the story's branch on GitHub: cloud runs aren't allowed to delete branches.
-6. Time left? Start the next story.
+6. Time left, and room for another (see Rules)? Start the next story.
 
 ## End of a run
 

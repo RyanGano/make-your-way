@@ -641,3 +641,365 @@ Madam Orsolo has begun telling her story to a circle of people with notebooks. S
 > Go down the line to number eight hundred and twelve. -> pim
 > Have a look at Madam Orsolo's rooms, while she's busy. -> gallery
 > Go with the Captain, and see for yourself. -> engine
+
+## pim
+[art: pim-queue | Number eight hundred and twelve.]
+"It isn't my turn," says the boy.
+
+"I know," you say. "I'm not serving. I'm on my break." You sit down on the floor of the Concourse, next to his boots, with the hatbox in your lap. "I'm only sitting here."
+
+He considers this from all sides. He can't find anything in it that's against the rules. After a while he sits down too. The coat goes on standing for a bit, and then folds up around him.
+
+"I'm Pim," he whispers.
+
+"You needn't whisper. Nobody minds."
+
+"Sorry," whispers Pim. "It's just that we do. At home. When you can't see who's there you don't like to shout." He's still got the drawing pressed against his front. He's looking at the hatbox, and then not looking at it. "Is it all right in there? Does it mind the lid?"
+
+"I think that it's tired. It's only just woken up."
+
+"I would be," says Pim.
+
+He tells it in little pieces, with long gaps, and you don't help him. It's a small town on a small moon. They had a sun, an old one. His gran could remember when it was yellow. It got to be orange, and then red; and one afternoon, when he was six and three-quarters, he was out on the step with a jam sandwich, and it went *pip*.
+
+"What did you do?"
+
+"I finished the sandwich," says Pim. "I thought it would come back on."
+
+That was three years ago. They've got candles, on Sundays. They've got a string that runs all down the High Street to hold on to. They grow mushrooms, and a sort of white potato. You get good at knowing people by their feet. And the Mayor had written off for a new lamp straight away. She'd filled in the forms, and they'd had an answer, a proper one, with a stamp on it. *Your lamp has been dispatched by hand.*
+
+"We put the chairs out," says Pim. "The whole town did. We sat on the hill." He picks at his cuff. "We put them out every night for quite a long time."
+
+The box has shuffled round on your knee. You can feel it do it. It's got itself up against the side that's nearest to him, and it's pressing there, and the stripes have started to glow.
+
+"So then they thought, someone had better go and ask," Pim says. "We drew lots, with matches, and I got the short one. My gran said that it ought to be a grown-up. But it wouldn't have been *fair*." He turns back the front of the coat. Sewn into the lining there's a list, in very big wool stitches, so that you could read it with your fingers. It's of trains. He's got eleven of them. "I've been nine days," he says. "I told them I'd be back in ten. I didn't know that there'd be a queue."
+
+He's nine, and he's crossed eleven lines alone in the dark, by feel. And he got to the right counter; and somebody'd told him to take a number.
+
+"Why didn't you say?" you ask him. "Just now, when it came out? You'd got your mouth open."
+
+"She had a ticket." He's hardly making any sound. "I haven't got anything. I've only got a drawing, of what we thought. It mightn't be ours. That man's got three hundred people, and we've only a hundred and sixty." He looks at you, sideways, out of those huge black eyes. "And it still wasn't my turn," says Pim.
+
+You can feel it. It's so strong that you've got to put a hand on the floor. You've had hats that wanted to go home, and umbrellas. You've never had anything like this: that whole small whispering person's one great gap, from his collar to his boots, a hundred and sixty people wide; and a foot away from him in a striped box there's a thing humming like a top, and leaning.
+
+You aren't allowed to say so. *Somebody comes, and says that it's theirs.* It's got to be him that says it, at the nineteenth bell. He's got to do it out loud.
+
+"When did you last eat?" you say.
+
+He has to think. You've got the last half of a biscuit in your pocket. He looks at that for so long, with so much respect, that you could cry.
+
+*Bong*, begins the station. It gets as far as seventeen. And all at once there's a bustle over by the barriers, and porters running, and a voice like a bucket of gravel calling out of the roof: *last ordinary train of the day, all stations to Sallow, Little Sallow, Marsh End, change at Marsh End for...*
+
+Pim's lips are moving. He's put his finger on the bottom stitch of his list, and he's reading it backwards. "That's mine," he says. "That's my first one home." He doesn't get up. He's holding tight to his number. "There isn't another until the morning," says Pim, "is there?"
+
+There isn't. In the morning there won't be a you, either, or a box.
+
+You look at the barrier. A ticket collector's got his hand on the gate.
+
+> There's time to feed him before anything else. The tea stall. -> tea
+> He's come all that way, and he's hardly seen it. Lift the lid for him. -> dome
+> Eleven changes. Take his hand, and *run*. -> ending-elevenchanges
+
+## gallery
+[art: orsolo-gallery | Madam Orsolo's rooms at the Terminus Hotel.]
+The porter at the Terminus sees your badge and lets you up. You find the door open. She's the sort who would. Who'd steal from a collector?
+
+You stand on the mat, and take your cap off.
+
+She'd told you the truth about the velvet, and she'd told you the truth about the lighting. The rooms run one into another, the whole width of the hotel, and each has got glass cases from the carpet to the ceiling, and in all of the cases, on small black cushions, beautifully lit, are the things that nobody came for.
+
+You know some of them. You'd stamped the cards. There's the harp. There's the cradle, with a spotlight on it. There's a whole wall of rings. They've a drawer for first teeth, each one in its own little box with a date. A wooden leg stands by itself in an alcove like a saint. You go by a long frame, with sheets of notepaper pinned out in it like moths, and you've read a bit before you can stop yourself: *and so, my dearest, whatever they tell you, you must always*; and that's the end of the page. They're all last pages. She's got forty of them.
+
+Under every one's a card, with a price on it.
+
+The hatbox has gone quiet. When you put your hand on the lid it's hardly warm. You hold it closer.
+
+Everything's leaning. That's what is wrong with the place. In the office you get one thing at a time, and then someone walks in, and it stops. Here there's nobody to walk in. They're all of them straining away on their cushions, at the walls and the window, towards people who are nine lines off and have given up; and no one ever hears it apart from you. It makes your teeth hurt. You go on to the next room with your fingers in your ears.
+
+In the bathroom you find a small printing press, on a board across the bath. It's a neat little thing, with a brass handle. A string's been hung from the taps to the shaving mirror, and pegged along it, drying, are eleven new tickets. *One hatbox, striped. One hatbox, striped, with contents. One round lamp or similar.* She must have done it over until she got one that she liked. And on the end by itself is a card in a much nicer type. You turn it round to the light.
+
+*One clerk*, it says. *Medium. Do not touch the glass.*
+
+You don't know why it should be that. You'd kept quite calm about the Chute.
+
+The last room's round, and there isn't a case in it. It's all mirrors. Overhead hangs a chandelier as large as a rowing boat, all hoops and drops. Each of the drops, when you look, is something that someone cried over: she's got thimbles up there, and lockets, spectacles, the glass out of a watch. Not one of the candles is lit. And right in the centre she's left a place. It's a gilt cage, about as big as you'd want for an orange. Its door's open.
+
+The tall glass case is standing underneath. You recognise that too. It's got a stool.
+
+Something bumps your hip. It's the box. It bumps again, crossly; and through the crack beneath the lid there comes a thread of light, not gold any longer, but a thin hard white. It's had enough. You know how it feels.
+
+And then a key goes into a lock, three rooms away.
+
+"...*devastated*," someone's saying. "I said to the gentleman from the *Echo*, it's not the value, it's the memory. Do come in, don't mind the wooden leg. The others will be along at the half-bell. I'm having just a few friends, to celebrate." Necklaces are being taken off, and dropped in a bowl. "I've left the middle for *last*."
+
+You look round. All of the mirrors look round as well, with their mouths open. You see a small square hatch by the skirting board, with a smell of soap coming through it: that'll be the laundry. Whatever's behind it, you can hear a bucket clanking. You see the chandelier, with a gilt chain running up to it from a hook on the wall; you could be up there in no time, and who'd ever look?
+
+Or you could simply stand here. You've thought of something that you'd like to ask her. You've been thinking of it since you saw the teeth. *There's a gap in you with moss on it*, you'd like to say. *What was it?*
+
+The box gives a jump, and the strap creaks.
+
+> The hatch. -> backstairs
+> Never mind hiding. It wants to come out, and you'd like it to: undo the strap, and open the window. -> dome
+> Up the chain, box and all, to the empty place in the middle. -> ending-chandelier
+> Stay where you are, and ask her what she lost. -> ending-magpie
+
+## engine
+[art: griselda-engine | The heart of the Patient Griselda.]
+The frost squeaks under your boots all the way up the gangway. When you breathe in, it hurts.
+
+"Mind the rail," says Captain Brack. "You'll leave your glove on it."
+
+They'd heard him coming. They're lined up along the passage, both sides, to see him in. You never saw so many people wearing so many clothes. They've got curtains round their shoulders. One old man's in a hearthrug. Behind them you can hear the choir, somewhere farther in, a long soft steaming sound, doing it in four parts: *Broad beans, long-podded; beetroot, globe; cabbage, early...*
+
+Nobody asks him. They look at his face, and at the box on your hip. Then something travels down the line. You see it go. It's like when you walk through barley. They've put out their hands, just a little way, from under the rugs and the curtains, with the palms turned towards you. You don't think that they know that they're doing it.
+
+A small girl's asleep in a heap of other children on a stair. She rolls over as you go by, and smiles, and doesn't wake.
+
+The engine's right down at the bottom. He has to put his shoulder to the door.
+
+It's as big as a church. You'd expected wheels. It hangs there in the dark in a great cradle of ribs, dull red and folded, taller than a house, and you think, *a heart, more like*; that's what he'd said, or else you've only now seen it. Frost has grown on it an inch deep. An engineer's sitting underneath on an upturned bucket, with both her hands laid flat on the side of it, and her cheek. She doesn't get up.
+
+"Eleven days," she says. "I talk to it. I tell it what we're having for supper."
+
+You undo the strap. You hold the box up, with your arms straight, and tip the lid.
+
+The light goes over the ice like honey down a spoon. You hear it. It ticks; it ticks all over, a thousand tiny clocks, and a drop falls, and one more, and a sheet of white slides off with a sigh. The red under it's wet, and dark, and looks almost soft. And way down inside there's a sound that you more think than hear. It's like someone turning over in bed in a house next door.
+
+The engineer's stood up. She's got both her hands over her mouth.
+
+"*There* you are," she says to it. "There you are, my old love."
+
+"How long?" says Captain Brack.
+
+She has to wipe her face before she can answer. "A day and a night. It'd want that held up close, and not taken away. A quarter of a bell's no good to it. You'd only be waking it up to put it out." She's looking at you now, not at the box. They all are. They've come down the ladders after you, they're along all the galleries, in their curtains; they've stopped singing. You can see every one of their breaths.
+
+You've got two bells and a bit.
+
+Your arms are getting tired. You could go on standing here. No one would come and take it off you. Miss Ply would write something in a book. It'd be the easiest thing you ever did, not to move.
+
+Except that it's had a label sewn on to it by somebody, once, or it must have; people don't just *leave* a sun. And you keep on seeing a piece of paper with a yellow circle on it. *SMALL HOURS.* He'd shut his mouth, and stepped back into line.
+
+"It isn't yours to give," Captain Brack says.
+
+He's put his hand on your arm. He's brought it down, quite gently, till the box is resting on the rail. He closes the lid himself. The dark comes back; and it's his own three hundred people that he's done it in front of, and not one of them makes a sound.
+
+"I said that I'd only ask," says the Captain. "I'd not be able to look at it. Not if it was some other poor devil's." He's got to stop for a moment. "You find out whose it is. And then perhaps you'll tell them about us."
+
+The engineer's gone back to her bucket. She's put her cheek against the wet place.
+
+You're buckling up the strap, and your fingers won't work. You're thinking so hard that you nearly miss it: up on the top gallery, among the hearthrugs, a man in a very good dry overcoat. He's got a notebook. He isn't cold. He looks at you, and at the box, and he shuts the notebook, and starts to come down the ladder. You've seen that overcoat. It carries Madam Orsolo's parcels.
+
+There's a coal hole just behind you. Something in it's going *clank, clank*, like a bucket.
+
+> They want something hot, at least. Go and see what the tea stall can do, and think. -> tea
+> The coal hole, before he gets to the bottom of that ladder. -> backstairs
+> "Captain, what if it wasn't anybody's? What if it was *lent?*" -> ending-loan
+
+## tea
+[art: concourse-tea | The tea stall, under the clock.]
+Rain's coming down in the middle of the Concourse. It does, around the seventeenth bell, when all the breath of the day has got up into the roof and turned round. People put up their umbrellas without looking.
+
+The tea stall's under the clock, in a ring of yellow light. It has a striped awning and a copper urn. Mrs Abernathy-Osk, who keeps it, is about nine feet tall, and has a second pair of eyes in the back of her head; so you never can tell, when she's got her back to you, that she isn't looking.
+
+"Three hundred cups?" she says, when you've told her. "On the *Griselda?* I can do that. Sugar?" She's already ringing for the boys with the trolley. "And a bun in a bag, for whoever you've got that's not eating. There's always someone. How's yourself?"
+
+"I'm all right."
+
+"You're not," says Mrs Abernathy-Osk, polishing a cup. "I read the lists."
+
+You put the hatbox up on the counter. The rain hisses where it hits the lid. She looks at it with the front pair, and then she turns away to the urn, and looks at it with the back.
+
+"Well, I'm blest," she says. "You've still got it, then."
+
+You think you must have heard wrong. "Still?"
+
+"The hatbox. You'd got it with you the last time. Don't tell me you've forgotten? A year ago, it was. It'd be a year ago yesterday." She fills up the cup, and slides it across to you, without spilling. "I never forget a customer. I've had everybody through here, once. Mostly it *is* once. You came up from the Sallow line, in a great hurry, with your scarf undone. You bought two buns. You'd one for yourself, and you had one for the hatbox."
+
+There's quite a lot of noise in the Concourse. All of it seems to have gone off to one side.
+
+"What did I say?" you ask her.
+
+"You said, did it want butter."
+
+"To *you*."
+
+She leans her elbows on the counter. She's got a good, plain, tired face, and she looks at you out of the front of it, and you can see her going back to fetch it. "I said, are you going far? And you said that it was the last leg. You'd only the one more train. You'd a lamp to deliver, you told me, to some people who had been waiting, and you'd promised them, and you were late. You were ever so happy about it. You were hopping. I said, you'll want to rest, and you said, no, no, you were only passing through." She wipes a ring off the counter. "I thought, well, there goes a person who knows what they're for."
+
+*There goes.* You've got both hands round the cup. You hold on to it. It's quite hot, and you're glad of that.
+
+"What was my name?" you say.
+
+"You never said, my love. They don't. I'm just the tea."
+
+You'd had a scarf. You'd been *late*. You've been so sorry for that person, on and off, for a year: that poor lost thing, asleep on a bench. It hadn't crossed your mind that they might have been hopping.
+
+And *people who had been waiting*. You put your hand on the box; and it nudges you, through the cardboard, in the palm. Well, then it isn't Madam Orsolo's. And it isn't nobody's. Somebody had been waiting for that, a year ago yesterday. They'd be waiting still.
+
+"Excuse me," says someone. "I'm so sorry to interrupt. Has there been a glove?"
+
+It's the lady at the next table. She's in a brown hat, and she's sitting very upright in the rain with a pot of tea for two. She comes to your counter once a week, always on the same day. She's lost a blue one, for the left hand. It's never been in. She puts out her right hand, to show you, and it's got its fellow on: a deep soft blue, much mended. "It's just that they said it was closing," says the lady. "I thought, if I was ever going to look for it *myself*."
+
+The urn sighs. Mrs Abernathy-Osk is untying her apron, and looking at it, first with the one pair of eyes and then with the other. "Forty years, I've been here," she remarks. "I've never been on a train. I've often thought, if I could find a person who listened..." She holds the thing out a little, by its strings.
+
+You're looking past them both, though. There's somebody standing out there by himself, on the wet tiles, where the light stops. He hasn't put up an umbrella. The rain's running down his spectacles. He's old, and slow, and he's got his cardigan on over his waistcoat; and he has one broad hand pressed flat to the pocket, as you've seen him do it a hundred times.
+
+He's been standing there for a while, you think. He's heard.
+
+> Go out to him, in the rain. "Superintendent. What have you got in your pocket?" -> envelope
+> Take the apron. -> ending-teastall
+> "Where did you last have it, madam? The glove?" -> ending-glove
+
+## backstairs
+[art: dolly-stairs | Behind the walls of Halfway.]
+You come out on your hands and knees, with soap in one ear and coal dust in the other, for on Halfway all of the small doors lead to the same place. Someone's got hold of your sleeve.
+
+"Up you get," says Dolly. "Mind your head. Mind the other side of your head."
+
+It's the back of everything. You've lived a year on the front of it. Here are all the pipes, lagged in old blankets, and the wrong side of the wallpaper; here's a ladder going up into the dark, and hung along it, ticking, the behinds of a dozen clocks. Laundry goes by on a wire. Dolly's off along a plank with her bucket, as quick as a thought, with a candle end stuck on her hat, and you trot after her with the hatbox banging against your leg.
+
+"They'll not follow," she says over her shoulder. "They never do. They'd have to have noticed there was a door." She stops at a corner, and listens, and nods. "Thirty years I've been in here. You see them all from the back. It's a great leveller, is the back."
+
+She lets you sit down on a pipe to get your breath. It's a nice place. She's put a scrap of carpet there, and a jam jar with a paper flower in it. And along the pipe above it, in a row, very neat, she has set out some buttons. You count forty or so. There's a marble, and a doll's shoe. The end of a red pencil. They've all been polished.
+
+"I ought to have handed them in," says Dolly. She's gone pink about the nose. "I know I ought. But I thought, they'll not come for a *button*. They'd be put on a shelf, and it'd be a year and a day, and then they'd be... So I just didn't say. I give them a rub, of a Sunday."
+
+You pick up the marble. It has a twist of blue in it. You can't feel it leaning, not any more. It's as peaceful as an egg.
+
+"I think they're all right here," you say.
+
+She's so pleased that she's got to blow her whiskers. She sits down by you and puts her paws in her lap. You can see that there's something on its way; she's looking at the hatbox, and moving her feet.
+
+"There's a thing that I never told you, my lamb," says Dolly. "It was me found you. You know that. I found the box, and I handed it in. But there'd been something else, that night. It was right in under the bench. It was an envelope." She holds up her paws, to show you how big. "It was just a plain one, and it was stuck down. It hadn't an address. It'd got two or three words on it, in pencil, ever so faint, in the corner where they'd generally put what's in a thing. I can't read much. I can do *Gentlemen*, and *Mind the Step*. So I'd to work it out by the letters."
+
+The clocks go on, up the ladder. They're all a bit behind each other.
+
+"What did it say?" you ask her.
+
+"It said *One name*," says Dolly.
+
+You've still got the marble. You put it back in the row, between the buttons. It takes you two or three tries to make it stay.
+
+*One name.* You'd thought that you hadn't got one, that was all. Some people haven't. You'd thought it had rubbed off somewhere, like the paint on a gate. And it was in an envelope. It was as big as that. It had been in the same building.
+
+"I gave it in with the rest," Dolly's saying, "over the counter, to himself. And he took it, and I saw his face. I never saw it on a shelf. I've dusted them all. I said to myself, he'll have his reasons. But I've seen you, going up to people. *Is it yours?*, and *Is it yours?* And tonight I thought, well, it isn't my place. And then I thought, it isn't anybody's place, that's the *trouble* with places." She wipes her eyes on the corner of her apron. "He's had it on him all this time. He's got it on him now."
+
+She points with the broom.
+
+The plank runs on a little way beyond the pipe, and it ends at a door. It's low, and it's painted brown. A line of light's showing along the bottom. You can hear a gas fire popping; and somebody going up and down, up and down, very slowly, in carpet slippers.
+
+"That's the back of his office," whispers Dolly.
+
+The hatbox hums. It's hot against your side. You've not got long. You ought to go straight up to that door and hammer on it.
+
+But you haven't got up. It's warm in here. You can smell soap, and candle. No one's got a list of what's behind the walls; there isn't a card for you, or a bell. Miss Ply's never been in here in her life, and she never will, for she'd never notice the hatch. They could look for item 417 until the stars went out.
+
+"You could always stop here," Dolly says. She says it to the bucket. "There's room on the pipe."
+
+> Knock at the brown door. -> envelope
+> "Budge up, then." Stay. -> ending-dolly
+
+## dome
+[art: great-roof | Daylight in Halfway.]
+You take off the lid; and it goes.
+
+You'd thought that it might sit on the edge for a bit. It goes straight up, wobbling, like a bubble in a glass. You make a grab, and get a handful of warm air. It's over the heads of the crowd, it's as high as the clock. A pigeon looks at it, and falls off a ledge. Up it goes, past the signal lamps and the gantries, through a small grey cloud, which turns pink; and it comes out at the top, a quarter of a mile over your head, under the glass. It bumps against it. It looks about. Then it shakes itself, and gets down to business.
+
+Noon falls on Halfway like a dropped tray.
+
+It's got corners. You'd never thought that it had corners. There are carvings, all the way up, fruit and faces and little stone trains, that nobody can have seen since the mason packed up his tools. There are *colours*. Somebody shrieks, and jumps in the air; and you see her pointing at the floor, where there's a flat black person joined on to her by the feet. And then they've all got one. They're lifting up their arms and legs. A whole platoon of clerks from the ticket office is waving at itself on the tiles.
+
+The cloud can't stand it, and rains. The rain comes down through the light, every colour there is, in a hoop from Platform Two to the Left Luggage. An old man next to you's got his hat in both hands. "I'd forgotten," he keeps on saying. "I'd forgotten all about it."
+
+You laugh out loud.
+
+You don't stop until you hear the glass. *Tick.* It's a long way up. *Tick, tick.*
+
+It's bigger. You put your hand up, and squint. It was like an orange; and it's like a cartwheel now, and there's a haze round it. It's having a lovely time. All over that roof the panes have started to creep in their frames, and there are nine acres of them, with ten thousand people standing underneath, looking up, with their mouths open.
+
+"Come *down!*" you shout.
+
+It gives you a wave.
+
+There's an iron ladder that goes up the nearest pillar. You've got the box on your back, and you're on the ladder. You don't recall deciding to. It's only when you've gone up a hundred rungs or so, and you look at your hands, that it strikes you there's something funny about them. They aren't gripping. They're going up like somebody on their own stairs. You've never climbed higher than the top shelf, you'd have said you were nervous of it; and here you are swinging out round a bracket, with nothing under you, and your foot's gone to the next hold and found it before you've looked.
+
+It comes out at a gantry, a thin iron walk, right along the spine of the roof. There's a winch there, with a big rusted handle, and a plate that says VENTS. You'd bet no one's touched it for a hundred years. It's like the inside of an oven. You walk out along the iron, to the middle, and stand up.
+
+You don't call it. You open your mouth, and what you do is hum.
+
+*One, two, three.* And then the bit that comes after; and the bit after that. You've never got as far as this before. It has a second part to it. It goes down, and turns, like a stair, and it's got a place in it to breathe. Your hands have come up on their own. They're making a shape, a sort of basket, with the thumbs crossed. It isn't a thing you'd think of. Someone would have to have shown you.
+
+The great gold thing at the top of the roof stops blazing, and listens.
+
+It comes down to you a bit at a time. It gets smaller as it comes. It's sulking, rather. It goes once round your head, and then it lands in your two hands, about the size of an orange, puffed, and as pleased with itself as a puppy that's been in a pond. It's hot, and it doesn't burn you. You notice that as well.
+
+You've done this before. You've done it a *lot*.
+
+You stand there, a quarter of a mile up in the air with the sun in your hands. You ought to be happy, and you are, but your knees have gone. All year long you've been wondering who you were. It hadn't occurred to you that you might have been good at it.
+
+It's still daylight down there, just the last of it, draining off along the platforms. They're so small. They're all looking up at you. And in the middle, where there's a space, is somebody in a cardigan. He's got his spectacles off. He's seen the ladder, and he's seen the shape that your hands made; and he's very old, and he's no good at hiding things, and from right up here you can see that he isn't surprised.
+
+There's a hand on his waistcoat pocket.
+
+The sun shifts in your palms. It looks up. It *liked* it here. It's got a point; so did they. You think of all those faces. And there's the winch, with its handle: you could wind back the roof, and there'd be nothing for it to crack, only the sky.
+
+> Take it down with you, and ask him. -> envelope
+> Take hold of that handle, and open up the roof. Let it stay. -> ending-noon
+
+## envelope
+[art: thrip-envelope | The Superintendent's office, a quarter past eighteen.]
+"You'd better come in to the fire," says Superintendent Thrip.
+
+It's a little brown room behind the counter, and it smells of gas, and ginger nuts. He gives you his own chair. He stands on the rug with his back to you, looking at the calendar. Then he unbuttons his waistcoat pocket; it takes him three goes; and he lays two things down on the blotter, side by side, and squares them up.
+
+One is a luggage label, with a cut string. The other's an envelope.
+
+"Item 9,000,419," says the Superintendent. "It's yours. I ought to have said so a year ago yesterday. I've been going to say it every day since. I'd get as far as the biscuits."
+
+You don't touch it. It's quite plain, and it's sealed down. In the corner, in faint grey pencil, someone's written *One name, second-hand.*
+
+"There's a line that goes from the old platform," he tells the calendar. "The Nought line. It'll take you to the places that the others don't. It has a fare, and it's the thing you'd least like to leave behind you, and you pay it on the step. It isn't a cruel sort of thing, it's just what it costs. Most people have a ring on them, or a photograph. I think that you hadn't got anything. I think you'd only what you were carrying, and lamps go free. So it took your name. And I suppose that all the rest was tied on to it. And there you'd be, with one foot in the air, and no idea what the train was for. It went without you. When a fare isn't used, it's left where it was paid."
+
+The fire pops.
+
+"How do you know?" you say.
+
+"I'd a cousin in the signal box." He takes off his spectacles. "I didn't know about the *sun*. I beg you to believe that. I read the card, and I thought, it's a lamp. I read the label. I thought, I'll send it on in the morning. But then you'd have to go with it, d'you see, or you'd want to. And you'd done the umbrellas." His voice wobbles. "You'd done them by *temperament*. Nobody had ever thought of that. I thought, I'll just keep them until the end of the week."
+
+He turns round. He's crying, in the slow way that he does everything.
+
+"There've been people sitting in the dark," says Superintendent Thrip. "A whole year. Because I liked having somebody to give a biscuit to."
+
+You turn the label over. It's in your own handwriting; you'd know it anywhere, it's on nine thousand cards. *BY HAND. The Mayor and People of Small Hours. This way up.*
+
+"That's us," says a whisper.
+
+The door's open a crack, and he's standing in it: a very small boy, in a very big coat, with a drawing. He's come out of the queue. You'd not have thought there was anything in the world that would make him. "I followed the humming," says Pim. "I'm sorry. I've lost my place." He's looking at the label, and it's a while before he can go on. "That's where we *live*. It's a hundred and sixty people. It's been dark for three years. We put the chairs out." He takes a step into the room, on to the rug. He looks up at you, right up. "Was it *you?*" says Pim. "Were you the one who was coming?"
+
+You open your mouth to say that you don't know.
+
+But you do. It's all there on the blotter. You're one of the people who carry the new ones out to where the old ones have stopped. You'd got as far as Halfway; you'd nearly done it. You'd only the one more train.
+
+"I was late," you say. "I'm so sorry."
+
+"That's all right," says Pim.
+
+*Clack.* The Index has had itself wheeled up against the other side of the wall, by the sound. A slip comes through the keyhole. *The ticket presented by Madam O. is a forgery. I have known since the thirteenth bell. I was not asked. I am asking myself, now, whether that is a good enough principle.* And a second, close behind it. *Captain Brack's engine requires a day and a night of heat. 304 aboard. This is also not a thing I was asked.*
+
+So there it is. You've got a town with no morning, and a ship with a stopped heart, and a lady who's after a lampshade. You've got one small sun, and it's in a striped box, humming. You've got less than two bells. There aren't any ordinary trains until tomorrow, and by then it'll be Disposal, for the both of you.
+
+And you've got an envelope.
+
+You pick it up. It hardly weighs a thing. You can feel it, though. It's leaning so hard that it's trying to climb up your sleeve. If you tore it open now you'd know everything, and you'd be that other person, with the scarf, who was only passing through. They mightn't care much about umbrellas. You aren't sure you'd be able to look at him in the same way: an old tortoise, on a rug, with his hands hanging down.
+
+Not yet. You put it into your pocket, behind the badge.
+
+"What do we do?" says Pim.
+
+*We*, he says. You find that you've got hold of his hand. It's like holding a small cold bird.
+
+"The hearing's at nineteen," the Superintendent says. He's blowing his nose. "She's a fair woman. She's exceedingly fair. That's what worries me. The old platform's down the goods stairs. I can't tell you if there'll be a train. And there's..." He doesn't say it. He looks at the plate on his desk, that's got crumbs on it. He looks at the wall, where on the other side there's a round brass door. "I've sometimes thought," says Superintendent Thrip, "that it can't be such a bad place. I couldn't tell you why. I dropped a sandwich down there once, by mistake, and it came back with a bite out of it."
+
+> The hearing. If it's Pim's, he ought to be able to say so. -> hearing
+> Platform Nought, with Pim, now, before anybody can tell you not to. -> thirteen
+> With a *bite* out of it? Go and open that door. -> chute
+> Take the envelope out again, and give it back to him. -> ending-unopened

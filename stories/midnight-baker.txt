@@ -580,7 +580,7 @@ He opens the case on his knees. There's a lot of paper in it, very neat, and on 
 
 The Lodger's lid gives one tiny rattle, like a teacup when a lorry goes by.
 
-It's a funny thing. You'd have expected to dislike him more. He says it all so reasonably. But he's sitting six feet from a pan of soup and a rack of currant buns, at one in the morning, thin as a rake, with his nostrils pinched shut; and once, just once, when he thinks you're looking at the cheque, you see him turn his head towards the buns, with an expression you can't make out at all.
+It's a funny thing. You'd have expected to dislike him more. He says it all so reasonably. But he's sitting six feet from a pan of soup and a rack of currant buns, at half past twelve at night, thin as a rake, with his nostrils pinched shut; and once, just once, when he thinks you're looking at the cheque, you see him turn his head towards the buns, with an expression you can't make out at all.
 
 He clears his throat.
 
@@ -687,4 +687,283 @@ It's a fair question. You've no idea what the answer is, and you've a feeling th
 
 > "I think that if I were your dad, I'd want to be wished." -> ending-dad
 > "I think I'd want to be asked. You could write to him. And I could do with a hand here, if you're looking for a job." -> ovens
+
+## own-wish
+[art: warm-roll | Nobody watching.]
+"The papers come in on the ten past one," says Wilf, tugging his cap straight. He can't quite take his eyes off the pan. "I've got to sort them, and count them, and there's always one lot that's gone to Little Snedding by mistake. I'll be hours. You will save me one?"
+
+"I'll save you two."
+
+He goes out the way he came in, by the coal hole, though there's a perfectly good door. You hear his boots go off down the alley. Then you don't hear anything.
+
+You've got sixty loaves lying in the trough, waiting to be cut and weighed and shaped. You've got two ovens to light. You've a list in Dorrit's square handwriting, and one of the lines on it is *Dont eat the bread*, and you've never in your life been so aware of six rolls.
+
+It's the smell. You've worked here for a month, and you thought you'd got used to it, but that was daytime bread, with the door open and people coming in and out. This is one o'clock in the morning. It's butter and toast, and a warm coat, and being carried up to bed. You've had a sausage since noon, and a biscuit.
+
+You pick one up, just to see if it's done. You tap it on the bottom, the way she does, and it makes the right noise.
+
+What would you even ask for?
+
+You've stood behind that counter for three weeks and watched other people do this, and you've had the usual thoughts. Everyone in the town's got a list by now. But what people come in and ask for, in your experience, is what they've been thinking about on the way. And what you've been thinking about, all this long night, isn't gold or a house by the sea. It's that there's twelve stone of dough in that trough, and you've two arms, and you can't feel either of them.
+
+And there's the crock, up on its shelf.
+
+You can hear it in there, going *blip*. It's been doing that on and off ever since you put the lid back: *blip*, and then a gap, and then *blip, blip*, like somebody in the next room who keeps starting a sentence. A hundred and forty years it's been up there. It has heard everything that's ever been said in this kitchen. If there's anyone alive who knows what's the matter with Dorrit Pask, and where she really goes when she says that she's going to her sister's, it's sitting four feet away from you with its lid on.
+
+You break the crust.
+
+The steam comes out. The inside's white and soft, and pulls apart in long threads. You weren't really going to, you were only looking, but it's in your hand, and then it isn't, it's in your mouth, and it's so good that you have to hold on to the table.
+
+*It does what you said,* says Dorrit's voice, in your head. *Not what you meant.*
+
+Two arms. One crock. The first thing you say is the one you'll get. You swallow, carefully, and choose your words.
+
+> "I wish I could understand the Lodger." -> understand
+> "I wish I'd another pair of hands." -> ending-hands
+
+## understand
+[art: warm-roll | An hour or two, a thing that size.]
+You wish it, with your mouth full, and nothing happens at all.
+
+You're just thinking that you must have got the wording wrong when somebody behind you says, "*Mind your backs.*"
+
+You spin round. There's nobody there. There's the shelf, and the crock, and the chipped lid going gently up and down.
+
+"*Hot pan,*" it says. "*Coming through. Who's had my good knife?*"
+
+It isn't one voice. It's a great many voices, men's and women's, some of them with accents you've only heard from very old people, and each scrap comes out exactly the way that someone must have said it once, right here, with their sleeves rolled up. You suppose it hasn't any words of its own. How would it? All it's got is what's been left lying about.
+
+"Hello," you say weakly.
+
+"*Oh, there's a love,*" says the Lodger, in the voice of a stout woman dead for ninety years. "*Come in, come in, shut that door. I thought you were never coming.*"
+
+It takes a bit of getting used to. It's like talking to somebody through a drawer full of old letters. You ask it how it is, and it says, "*Can't complain. Nobody'd listen.*" You ask it how old it is, and it says, "*Older than your teeth.*" It plainly thinks that's a good one. It says it again, in a different voice, and all the bubbles shake.
+
+You're laughing yourself when you ask it about Dorrit.
+
+The bubbles stop. When it speaks again it's got a voice you know. It's a younger one than you've ever heard her use, but there isn't any mistaking it.
+
+"*Evening, you,*" says the Lodger, as Dorrit Pask. "*Well, you'll never guess who I saw.*"
+
+And then it does another, and another. "*Evening, you. My feet.*" "*Evening, you. They've painted the bus shelter, it's a horrible green.*" "*Evening, you. It's snowing, I wish you could see it.*" There's forty-one years of them, and you can hear her getting older. It has kept every one. And at last there's one that sounds very tired, and says only, "*Evening, you,*" and after it there's a gap; and the gap goes on.
+
+"And that was three weeks ago," you say.
+
+"*What've I done?*" asks the Lodger. That one's in a child's voice, some apprentice's, from long ago. "*I never touched it. Please, miss. What've I done?*"
+
+You have to look at the ceiling for a little while.
+
+It comes out in bits after that, all in the wrong order. Nobody was talking to it. But if it listened hard, it could hear them out there, in the shop and further off, in kitchens, wherever there was a crust with a bit of it in. They were all asking for things. "*What can I get you, dear?*" says the Lodger. "*We aim to please.*" So it had tried to be helpful. It'd thought that perhaps, if it was helpful enough, somebody would say good evening.
+
+"You've done very well," you tell it. Your voice isn't quite right. "You did a mouse a lovely armchair, I shouldn't wonder. But she isn't cross with you. I'm sure she isn't. I don't know what it is. I don't even know where she's gone."
+
+"*Sat out there in the cold,*" says the Lodger promptly, "*like a parcel.*"
+
+"What? Where?"
+
+"*Is that the bus? There's that flask of hers, she never does the lid up, you can hear it a mile off. Sat out there in the cold. She'll catch her death.*"
+
+You go to the window in the shop and look, and across the square, on the south side, there's the bus shelter; and round the edge of it there's a wisp of steam.
+
+"*And mind the step!*" it calls after you. It's a man's voice this time, dry and careful, with a pencil behind its ear. "*Mind the step. It's all in order, it's under the step. Third one down. Somebody ought to know.*"
+
+"What's under the step?"
+
+"*It's all in order,*" it says again, unhappily. That seems to be all there is of that one.
+
+You stand there and look at the thing in your hand. There's only a bit of the roll left, and you mustn't finish it, and it's cooling already. You've an hour, if that. Nothing's going to rise in this place tonight, that's certain, not with the Lodger in this state; you could leave dough lying in that trough until Christmas. So there's no hurry about the bread. There's no bread to hurry about.
+
+> "What about you? What is it that *you* want?" -> ask-want
+> Go down to the cellar, and look under the third step. -> cellar-step
+> Go out to the bus shelter and get her. -> shelter
+
+## ask-want
+[art: lodger-crock | Thinking about it.]
+"*Beg pardon?*" says the Lodger.
+
+"What do you want? You, yourself. Never mind the customers."
+
+"*What can I get you, dear?*"
+
+"No," you say. "It's the other way about. What can I get *you?*"
+
+There's a silence. You've the feeling that you've said something in a foreign language, and that it's going through all the voices it owns, one after another, a hundred and forty years of them, to see if anyone ever said that before. A bubble comes up and doesn't break.
+
+It tries one on. "*I could murder a cup of tea.*"
+
+"Is that you, though? Or is it one of theirs?"
+
+*Blip.* It puts that one back.
+
+"*A sit-down,*" it suggests. "*Five minutes with my feet up.*" You point out, as kindly as you can, that it hasn't any feet. It sees the force of that. "*A bit of hush. A rise in wages. A nice young man with his own shop.*" It goes on for quite some time. It's like watching somebody try on the whole of a jumble sale. All those bakers, in the small hours, leaning on that table and telling the wall what they'd have if they could have anything. It has got them all by heart. It never knew that you were meant to have one yourself.
+
+You light the lamp, and make yourself some tea, and let it think.
+
+"*The seaside,*" it says presently. It's a girl's voice, sleepy and a bit hoarse. "*I should like to see the sea. Just the once. They say you can hear it before you get there.*"
+
+It says that one twice.
+
+"Is that it?" you ask.
+
+"*You can hear it before you get there,*" says the Lodger, wonderingly. And you think that perhaps it is, or it's one of them. It can't see. It's spent its life in a jar on a shelf, listening. What would it make of a thing like that, that never stops talking?
+
+"*Or,*" it says.
+
+"Go on."
+
+It's a long time coming. The voice, when it does come, is Dorrit's again, and the words have got a crackle in them. It's going, you realise. You've had the best of an hour, and what's left of the roll's gone hard along the edge, and between one word and the next now you can hear the bubbles; just bubbles, with no one in them.
+
+"*Night off,*" says the Lodger. "*...forty-one years, you'd think that... never once, any of us, a night... all have a...*" *Blip.* "*...our Dorrit, to say something. I don't mind what. She could read me the...*" *Blip, blip.*
+
+"The what? Read you the what?"
+
+*Blip.*
+
+It's gone. There's a crock on a shelf, with some dough in it. The lid tilts up at one side. It's still looking at you, in the way that it does without any eyes. It's waiting to see what you'll do.
+
+There's one roll set aside on the table, a whole one, with its crust unbroken. You'd baked it along with your own, in case. You look at that, and then at the Lodger. It must have done two or three hundred wishes by now, for anyone who walked in and asked. You wonder if anybody's ever offered it a bite.
+
+And by the back door there's the timetable for the milk train, that goes at ten to four, and gets to the coast for breakfast.
+
+Or there's the bus shelter. That's the plain answer. It's just across the square, and it has a tartan flask in it.
+
+> Break the roll and hold a piece out to the Lodger. It's its turn. -> ending-lodger-wish
+> Wrap the crock in your coat and catch the milk train to the sea. -> ending-change-of-air
+> Go and get Dorrit. She can say something. You don't mind what. -> shelter
+
+## cellar-step
+[art: rent-book | Under the third step.]
+The third step is a slab of slate, and it's heavier than it looks. You get your fingers underneath and heave, and it comes up with a grating noise, and leans back against the wall, as neatly as the lid of a desk.
+
+There's a hole. In the hole there's a flat tin, of the sort that you'd keep a good tablecloth in. There isn't a speck of dust on it.
+
+You sit down on the step below with the torch between your knees, and get the lid off.
+
+On the top is a red account book with a pencil on a string. You open it in the middle. It's ruled in columns, in the neatest handwriting you've ever seen, each figure sitting up straight. *Week ending. Rent due: 7 loaves. Rent received: 7 loaves. Paid in full. A. Farthing.* It says so on every line, and there are pages of it. You turn back and back, and it's years, it's thirty years, and before that there's another hand, with loops, and before that another in brown ink. Then you go forward again. It stops in the spring. There's *Paid in full, A. Farthing*, one more time, a bit shaky; and then nothing. It's just ruled lines, waiting.
+
+Arthur Farthing did the accounts for Pask's. You've heard Dorrit speak of him: old Arthur, who came in on Fridays, and died in April.
+
+But rent for what? Who on earth pays rent in loaves?
+
+What's underneath is a sheet of parchment, folded in three, gone the colour of tea. You unfold it on your knee.
+
+It's a lease. It has a proper seal on it. It was drawn up between Jessamy Pask, Baker, of Great Snedding, and *the Party in the Crock*.
+
+You read it twice, with your lips moving. Jessamy Pask, whoever she was, had a sense of humour, and she'd also had a good solicitor, and it's impossible to say where the one leaves off and the other begins. The Lodger, it says, is to have its crock, and the shelf that the crock stands on, for as long as it lives. The rent's one good loaf a day. It shall not be moved off its shelf against its will. No person shall bake with it, whoever may come to own the house, unless it be willing. And there's something for the landlord to do, as well.
+
+*The Landlord shall bid the Lodger good evening, every evening, and tell it the news. For it cannot see out.*
+
+It was only ever a joke, you think. It was a young woman with a new shop, being funny with a friend. But they'd signed it, and they'd meant it. It's called the Lodger because it *is* the lodger. And everyone who's had the bakery since has kept it up, a loaf a day in the book, and good evening at the shelf, for a hundred and forty years.
+
+One more thing falls out of the rent book as you go to close it. It's a letter, on thick grey paper, with last month's date. It's from Mr Conrad Lisle, of Lisle's Loaves. He's pleased to confirm his offer *for the premises, goodwill and culture*, and the papers can be signed at nine o'clock in the morning on Saturday.
+
+That's today, or as good as.
+
+So Dorrit's selling. You read it again, and it goes on saying so. And she's been here. She's had this up, not a month since, and sat where you're sitting, and she put his letter in on top of that clause and shut the lid on the pair of them. She'd know what it said. She must know it by heart.
+
+You take the tin upstairs with you. You think better with a table to lean on. But you don't get as far as the table, because of the window.
+
+It's across the square, on the south side, in the bus shelter. Something's moving in there. It's the lid of a flask, catching the light from the lamp post; and behind the flask there's a hat, and a man's overcoat that comes down almost to the ground. She's supposed to be five miles away, at her sister's. She's sitting on the bench with her knees together, in the freezing dark, and she's looking straight at the bakery.
+
+Then somebody knocks at the shop door, three soft knocks, evenly spaced.
+
+Through the glass you can see grey gloves, and a flat leather case, and a thin and very tidy man with his hat already in his hand. It can only be Mr Lisle. It's hours and hours till nine.
+
+You've the tin under your arm. You look at the front door, and then you look at the back one.
+
+> Let Mr Lisle in. You'd like a word with him, and so would Jessamy Pask. -> confront
+> Slip out by the yard, and round, and take the tin across to Dorrit. -> dorrit-lease
+
+## dorrit-lease
+[art: bus-shelter | A view of the window.]
+"You've left the shop," says Dorrit.
+
+"You've left the bus," you say.
+
+She thinks about that, and moves up. You sit down on the bench. It's the coldest thing that you've ever sat on. There's a good view of the bakery from here, you notice; it's a very good view. There's the big front window, all yellow, with the shelves in it, and through the door behind you can see a slice of the bakehouse, with a corner of the table. If you were to sit here for a while with a flask, you'd be able to see pretty nearly everything that anybody did.
+
+You put the tin in her lap.
+
+Dorrit looks at it. She doesn't open it. She lays her two hands flat on the lid, and you see them properly for the first time, without a pan in them or a cloth. She has got her gloves off, to manage the flask. They look like something that's been dug up.
+
+"That was under the step," she says.
+
+"Yes."
+
+"I said it rocked."
+
+"You did say."
+
+The steam goes up from the cup. Over the way, the thin man in grey has stopped knocking and is standing with his back to the door, as if he'd been put there to mind it. The queue's got a mouth organ going. Dorrit pours out some tea for you, and it takes both hands, and a good deal goes on the bench, and neither of you remarks on it.
+
+"It was June, the left one went," she says. "I thought it'd come back. You get bad weeks. Then it was the right. I've been shaping with my wrists. I don't suppose you'd notice, you've not seen it done properly." She sniffs. "He's offered a fair price. Conrad Lisle. I could have a little place, and a wireless. Connie says I'd go mad in a week, and I said, well, it'd be a change."
+
+"And the Lodger?"
+
+She doesn't answer. There's a muscle going in her cheek.
+
+"You've stopped talking to it," you say. "Three weeks ago."
+
+"I've told that thing everything," says Dorrit. She says it across the square, to the window. "Since I was twenty-seven. When our mother went. When there was the flood. Who was courting, who was dead. Every night, I hang my coat up and I say, *Evening, you,* and off I go. It's a jar of flour and water. I know what it is. And I came down that night with his letter in my pocket, and I got as far as *Evening*." She stops. "Well, what was I supposed to say? I couldn't *not* tell it. I've never not told it a thing. And I couldn't tell it. So I thought, if I just keep my mouth shut. It's only for a week or two."
+
+She opens the tin then. She doesn't need to hunt about. She unfolds the lease, holds it out at arm's length to get the light, and reads it aloud, in the voice that she uses for reading you lists.
+
+"*'The Landlord shall bid the Lodger good evening, every evening, and tell it the news.'*" She breathes in through her nose. "*'For it cannot see out.'*"
+
+A bit of frost ticks down off the shelter roof.
+
+"I'm in breach," says Dorrit Pask. "Forty-one years. And I'm three weeks in breach, and Arthur not here to write it down."
+
+You've some tea, because it's something to do. It's stewed black. The clock over the Town Hall strikes, four minutes late, and she looks up at it with dislike.
+
+You've been turning the lease over in your head. It's a clever bit of paper; you'd like to have met that solicitor. *Whoever may come to own the house,* it says. It doesn't say Pask. It doesn't say Pask anywhere in that bit at all. You wonder if Mr Lisle knows what he's buying. You wonder if she's thought of that.
+
+But she isn't looking at the lease now. She's looking at the window, with her cup halfway, and an expression on her as if somebody was standing in it and waving.
+
+> "It isn't too late for tonight's. Come in and say good evening." -> ending-good-evening
+> "Read me that bit about the house again. If you sold it to him, who'd have to say good evening?" -> ending-rent-day
+
+## confront
+[art: lisle-case | Early.]
+"I'm afraid that I'm early," says Mr Lisle.
+
+"You're expected at nine," you say.
+
+"Yes. I couldn't sleep." He wipes his feet, very thoroughly, for the second or third time in his life that he's needed to; they're the cleanest shoes you've ever seen. He has a soft voice, so that you've got to lean in for it. He's thin, thinner than a man ought to be who owns a bread factory. The flat case is held against his chest in both arms, and he looks over your shoulder, into the bakehouse, towards the shelf.
+
+Then he sees the tin.
+
+He doesn't start. It's more that he stops: a sort of stillness starts at his hat and goes down.
+
+"Ah," says Mr Lisle.
+
+"I found it under the step."
+
+"I'd wondered if it was real. There used to be a story, when I was a boy here. The other children said that the bread had a lawyer." He lays his case on the scrubbed table, exactly square to the edge. "I'm sure that Miss Pask meant to mention it. She'll have been embarrassed. One would be. A contract with a pudding."
+
+On the shelf, the Lodger's lid goes up a quarter of an inch.
+
+"It isn't a pudding," you say. "It's a sitting tenant."
+
+You hadn't known that you were going to say that. It sounds rather good. You've got the lease open in your hands, and you put a floury thumb on the place. "It's got the shelf for life. Nobody's to move it if it doesn't want to go. Nobody's to bake with it, unless it's willing, and that's no matter who owns the place. It's got a seal."
+
+"May I sit?" says Mr Lisle.
+
+He dusts the chair, and sits, and lines up the fingers of his gloves. He doesn't seem angry. You'd know where you were with angry. He only looks tired, and extremely polite.
+
+"You're loyal," he says. "I'd be glad of that, in one of my own people. But I wonder if you've quite thought it through. Miss Pask can't work. Her hands are finished; she told me so herself, in writing, and I don't believe that she's told anyone else. If I don't buy, there's no bakery. There's a shut shop, and an old lady upstairs, and a crock. Who's going to feed it, then? What becomes of your tenant when there's no landlord?"
+
+It's a horribly good question. You can hear the Lodger not bubbling.
+
+"I'd look after it," says Mr Lisle. He's looking at the crock again. There's something wrong with how he does it. You've seen people look at the bread all sorts of ways, these three weeks, greedy and hopeful and sly. He looks at it like a man outside a hospital. "You may believe that or not. I would take the very greatest care of it. I've more reason to than anybody."
+
+And then he seems to hear himself, because he sits up, and is all grey gloves and business once more.
+
+"However, a document's a document. I don't say that it's worth nothing. I don't say it's worth anything. It's a hundred and forty years old, and it wants looking at by someone who understands these things." He holds his hand out across the table, palm upwards, perfectly steady. "If you'd let me see it for a moment? I expect I could tell you directly how it stands. We might save Miss Pask a good deal of unpleasantness."
+
+It's a reasonable thing to ask. He's been reasonable from start to finish. There's a rack of yesterday's buns by his elbow, and he has turned his chair, just slightly, so as not to have to look at them.
+
+> Keep hold of it, stand up straight, and read it to him. All of it. Out loud. -> ending-tenant
+> Let him see it. He does understand these things, and you don't. -> ending-vacant
+> Put it down on your side of the table. "Mr Lisle, what do you *really* want it for?" -> taste
 

@@ -20,7 +20,7 @@
       "id": "bench",
       "summary": "The framer's workshop, shutters closed, just you and the Girl. You read her as a framer: hand-cut nails, one replaced; the canvas; the bite in the lemon. She's right; every inch is right. The back of the frame has been opened and closed many more times than it should have been: worn screw holes, a groove polished by a thumb. For a picture that's been behind a wardrobe for thirty-one years that's peculiar. There's no dust on her. You wrap her in a tablecloth to carry to the others, meeting at the dance school. Choices: walk through the square, like an honest person; go over the back walls, like Lalla said.",
       "words": 850,
-      "art": "lemon-girl",
+      "art": "frame-hands",
       "to": [
         "tombolo",
         "rehearsal"
@@ -70,7 +70,7 @@
       "id": "beniamino",
       "summary": "Beniamino Costa, a folding chair, a flask. He says that he isn't supposed to discuss the pictures. He asks if you're any relation to the Signora Zita who had the flat over the Via dei Limoni; you've got her hands. He read about it in the newspaper. He's been here for forty years, in the night. He says the third window along sticks, and hasn't been latched since 1931, and he can't think why he's telling you. He looks at the picture, and then at the ceiling. The Count would like him to retire. You go back and see the Girl safely into Nando's van, in the broken ice-cream chest. Choices: the van; the front door.",
       "words": 850,
-      "art": "guard-chair",
+      "art": "long-gallery",
       "to": [
         "van",
         "gala"

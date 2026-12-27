@@ -1171,7 +1171,7 @@ There's a scuffling. They're both of them putting on their coats, you can hear i
 
 "Mine," says Miss Enid. "She's to hold the lamp. I can't see after sundown."
 
-"And she's to do the wheel," says Miss Olive. "I've a bad wrist. You needn't tell her, Exchange. I'll tell her." Then you hear her do it. She puts down the telephone, and opens her front door, and walks along the verandah, eleven steps. She knocks on the other one. It's the first time in twenty years; and you've no time to listen to it.
+"And she's to do the wheel," says Miss Olive. "I've a bad wrist. You needn't tell her, Exchange. I'll tell her." Then you hear her do it. She puts down the telephone, and opens her front door, and walks along the verandah, a dozen steps. She knocks on the other one. It's the first time in twenty years; and you've no time to listen to it.
 
 "Pick up Mr Finch on the way," you shout, in case anyone's still there. "Put him at the paddock gate, where the road comes in by the station! With a lantern! They've got to turn in there. He's to make sure that they turn in!"
 
@@ -1404,3 +1404,184 @@ There isn't any brown in it at all. It's just a voice. It might be anybody's.
 > Stay where you are. Somebody's got to be at the board. -> stay
 > Take the leather case, and go down to the bridge. -> river
 > "They're all on, Mr Voss. Go ahead." -> ending-voss
+
+## stay
+[art: wet-blankets | The board, ten o'clock.]
+"I'm sorry, Mr Voss," you say. "I haven't time. Go down to the pond. Get in it." And you pull out his cord, and push up the shutter.
+
+You put the leather case back on its hook. Then you see to the room.
+
+There are two blankets. You soak them in the fire bucket, and you hang the one across the window and the other across the door. You put your feet in what's left of the water, boots and all. You tie your handkerchief over your nose. It smells of ink. Then you sit back down on the stool, put the headphones straight, and look at the board. It's got fourteen shutters up.
+
+"I take it that you're still there," says Mrs Cope.
+
+"Yes, Mrs Cope."
+
+"I see," she says. And after a bit, "Are the blankets wet?"
+
+"Yes."
+
+"Then you'll want to do them again every ten minutes. Put your chair away from the wall. If the paint begins to run on the inside, tell me." You hear her settle herself. "It ran on the inside in '16," she says. "In the flood, I mean. It was the damp."
+
+"I didn't know that you were here for the flood."
+
+"Nobody does. It wasn't a thing that one mentioned. I was on that stool for two days, with the water over the second rung. They'd given me leave to go." She sniffs. "I shall read to you," says Mrs Cope.
+
+And she does. It's the *Rules for Telephonists, Country Exchanges*. She's got it by heart. It comes along twenty-six miles of wire, thick, and correct, and a bit muffled on the left side. *Rule One. The telephonist shall be punctual, clean and civil.* You dip the blanket. *Rule Nine. Subscribers shall not be addressed by their Christian names.* There's something coming in underneath the door. They're small and red, and they run along the floorboards like mice. You put your boot on them. *Click*, goes the bank. That's thirteen.
+
+*Rule Fourteen.* The glass of water's got a skin of ash on the top. You drink it anyway. The wall on the street side's ticking. You lean over, and lay your hand on it, and take it away again.
+
+*Click.* The bakery. *Click.* The doctor's.
+
+You'd never thought that you'd know them by the sound. The bank's got a dry sort of a click. The doctor's sticks a little and then goes all at once. They've been talking to you every day like that, for nearly a fortnight, and all that time you'd thought that you were only listening to the people. Nine. *Rule Twenty-two. In case of fire*, reads Mrs Cope, and she stops. "I don't think we need that one," she says.
+
+"What does it say?"
+
+"It says to inform the postmistress."
+
+You laugh. It turns into coughing. When you've finished, she's waiting for you.
+
+"I was quite wrong about your voice," says Mrs Cope.
+
+*Click.*
+
+Seven lines. They're all joined up to one another. You can hear them all in there together, like people in a dark church: someone's murmuring, and somebody's got a cough, and a long way down at the back there's water dripping. They can hear you too. You've stopped saying things that mean anything. You say, "I'm still here." You say what time it is.
+
+The blankets are steaming. There's a line of light down the edge of the door like a hot wire. Up above, there's something walking about on the roof, in small quick feet, *tick, tick-tick*, and then a lot of them; and then there's a soft kind of *whump*, and the ceiling over by the stamp cupboard begins to turn brown, very gently, from the middle outward, as if someone had spilled their tea on it.
+
+"What was that?" says Mrs Cope.
+
+You tell her.
+
+She doesn't say anything for as long as it takes you to breathe in.
+
+"Get out of that building," says Mrs Cope. It's the voice. It's the one with the railings on. "This instant. By the back. That is not leave; it's an instruction."
+
+And right on top of it, you notice something else. It's that blanket. It's been sucking in and out of the window like a lung, ever since you hung it up.
+
+It's stopped.
+
+It's hanging straight down, and dripping. The line of light by the door has gone steady. There isn't a sound out in the street.
+
+It's sixteen minutes past ten.
+
+> It's stopped. The wind's stopped. Talk to them: everybody who's left. -> change
+> Do as she says. Out by the back, with whatever you can carry. -> ending-boots
+
+## river
+[art: bridge-pole | The bridge, and Con's pole.]
+"I'm sorry, Mr Voss," you say. "Get in the pond." You leave him in with all the others; he can say it to them, if he wants to. Then you take off the headphones, and lay them on the shelf.
+
+It's the quiet that you notice. You put your hand on the board. It's warm, like the side of an animal. "I'm only going down the road," you tell it.
+
+You run.
+
+You'd forgotten there was a town. You've been thinking of it as forty bits of brass. There's the bakery. It's got a *door*. It's red, and it's got a cat asleep, painted on the window, and all the glass is alight with something that's behind you. You don't look round. The heat's leaning on your back like a hand. There's a hat lying in the middle of the road. The hall's got its lamp on still. And there's ash coming down, big soft flakes, quite slowly, and nobody in the whole of Main Street but you, with a strap over your shoulder, running along the white line.
+
+The bridge is at the bottom. There's a hum coming up from under it, and you think it's a wire; and then you get to the rail, and look over, and it's people.
+
+You've never seen them before in your life.
+
+They're in the water, right up to their necks. There are fifty or sixty of them, in the swimming hole. They've all got wet blankets over their heads. There's a lamp hung on a willow, and it shines on the tops of the blankets, and the smoke; and there's a horse, standing in the middle, up to its chest, with four children on it. The others are across on the cricket ground. You can see them all lying down in rows. Somebody's counting. It's a clear, steady, schoolroom sort of voice, and you know it at once.
+
+"Mrs Pruett!" you shout.
+
+All the blankets turn round. They're looking up at you: a lot of black, tired, dripping faces. There isn't a sign on any of them that they've the least idea who you are.
+
+"It's all right," you say. "It's only the Exchange."
+
+You'll remember that till you die. You'll remember the noise that they made.
+
+"There's the voice," says somebody, right over your head. "I'd have thought you'd be bigger."
+
+He's at the very top of the pole, against the sky, with his boots dug in, and a belt round him. He's a small man. You hadn't expected that either. He's got a wire in each hand, and he isn't letting go of them. When he looks down at you he's grinning, and his face is all wet; and you see that it's because of his hands.
+
+"Con," you say.
+
+"Now, they look worse than they are," says Con Doyle. "It's what comes of picking up a wire when it's got a hot end. Clip on, will you? There's a loose tail hanging down there, by the rail. That's it. Red to the left. Mind, it nips."
+
+You open up the case. It's got a handle in it, and a mouthpiece like an egg cup. You get down through the rail, on to the stones at the edge, where there's water round your ankles, and you sit with your back up against the bridge, and clip on the red one, and clip on the black. You hold it up to your ear.
+
+There they are.
+
+They're all in it. It's as if you'd got hold of the whole of the valley in a shell. There's dripping, and there's a wind, and somebody's cough; there's a clock; and there's someone a long way off saying, very firmly, over and over, "Mundy's Creek. Mundy's Creek. Are you there, Mundy's Creek?"
+
+"I'm here, Mrs Cope," you say.
+
+She doesn't answer. You hear her blow her nose.
+
+You tell them what time it is. You tell them that you're in the creek, and it's cold. Fourteen lines, there were. It's got to be nine by now, then eight. They go out like people leaving a room. Along the road the light's jumping about on the undersides of the smoke. You've got your knees drawn up. You find that you can do it perfectly well with your eyes open.
+
+Something falls past you, and goes *plop*. It's a spanner.
+
+"Sorry," Con says. There's a funny sound to it. "It's a bit slippery. I don't know that I can..." You look up. He's got one arm round the pole. There's a wire swinging, and it goes by, and by again, in front of the lamp. It isn't joined to anything. Your ear's gone dead.
+
+There's a splash from the other side, and a scream. That horse has moved. There were four of them up there on its back. There are three.
+
+And you look round, for the lamp's gone still. The willow's stopped. There was smoke pouring over that bridge like a river. It's standing straight up.
+
+It's sixteen minutes past ten.
+
+> "Con! Get your boot on it! Just touch it together!" You've got to talk to them. *Now.* -> change
+> Drop the telephone. Go in after that child. -> ending-swimming
+> Con's done all that he can. Take his belt, and climb. -> ending-joint
+
+## change
+[art: wind-turns | Sixteen minutes past ten.]
+Nothing moves.
+
+You'd never have thought there was so much noise in the world until somebody took it away. It's been blowing since breakfast. It's been in the walls, and under the doors, and behind everything that anybody's said to you. It's stopped, like a clock stopping.
+
+There's a crackle in your ear, and a hum; and they're there. The wire's holding. There aren't so many now. You don't know who you've got. They're all listening, and it's very dark, and they know what it is as well as you do.
+
+"This is the Exchange," you say. "It's here."
+
+You hadn't got anything ready. You open your mouth, and it's just a matter of telling them one thing, and then the next.
+
+"It's gone still. You'll have noticed that. There's going to be a wind in a few minutes, and it'll come from the other side. It'll be cool. It'll feel like the best thing that ever happened to you. Don't stand up. Don't anybody stand up to feel it. If you're in the water, then get your head down till there's only your nose. If you're on the ground, on the bare ground, lie flat, with your face in the dirt, and pull the wool over you, and tuck it in under your toes. If you've got somebody little, put them underneath. Hold hands with the next person. If there isn't a next person, hold on to the ground."
+
+No one says a word. You can hear them doing it.
+
+"It's nineteen minutes past ten," you say.
+
+And you feel it.
+
+It's on the wrong side of your face. It's the *other* cheek. It's just one breath, as if someone had come up quite close to you and sighed. It's cold. It's so cold, and so clean; and it smells of salt, and rocks, and wet sand, of a beach that's a hundred miles away. Your eyes fill up with water. And down the wire there's a sound that goes from one to another, all along, like a string being plucked. They've got it too. Somebody's started to sob. "Oh, thank God," says a woman's voice, "oh, isn't it *lovely*..."
+
+"*Don't stand up*," you say.
+
+Then you hear it.
+
+It's to the west, behind the station. It's ten miles long. There's a noise like a great many people getting to their feet. It's all been lying down there, all the evening, quietly burning along the hills with its back to you, and you hear it turn over. You hear it get up. It takes one breath, a long one, inward. All the air goes past you, towards it. And there's a roar.
+
+"Stay down," you're saying. "It's coming now. It's going to be loud. Stay down. I'm here. It's coming over the top of the hill, and it'll go very fast, it'll be over you before you can count to three hundred. Count. Start now. *One.* Put your face in the ground. *Two.* Breathe through the wool. *Three.*"
+
+You don't tell them that it'll be all right. You promised them that you wouldn't say anything you didn't know.
+
+"*Nineteen. Twenty.* If your blanket's hot, then it's working. Leave it where it is. Don't run. Nobody's to run. *Twenty-six.*"
+
+It's got so loud now that you can't hear your own voice. You can only feel it, in your chest. There's light coming through your eyelids. You've got your arms wrapped over your head, and the mouthpiece is right against your teeth; and you go on. You do the forties. You tell them the bit about the toes again. There's a crash, near by, and something goes over, a chimney, or a tree. "*Seventy-one*," you say. "I'm still here. It's only noise. *Seventy-two.*" Someone's counting with you. It's a man, very deep; and there's another one, thin and dry, a half a second behind. There's a child doing it out of order. "*Ninety.*"
+
+*Click.*
+
+There isn't a hum.
+
+You press it hard against your ear. There's nothing in it. It's like listening to a brick. You can't tell when it went. It could have been just this second, or you might have been talking to nobody ever since you got to fifty.
+
+But then it might be only your end. You can't know. It might be that they can hear you perfectly well, and it's just that you can't hear them.
+
+So you don't stop.
+
+"*Ninety-one*," you say. "*Ninety-two.* Keep your heads down."
+
+You say all three hundred. You say them right up to the last one. And you say it's twenty-seven minutes past ten; and you're there; and you say, "Hold the line, please."
+
+There's no telling how long it is, after that, before you notice. You're shivering. You've got ash in your mouth. You're curled up as small as you'll go, holding on to a dead telephone with both of your hands; and the light's going down behind your eyelids. There's still a roar, but it's got its back to you. It's away over there. It's in the north-east. It's on the far side of everybody.
+
+You're alive. That's one.
+
+There were two hundred and eleven.
+
+> Call the roll. Start at the top of the list, and don't leave off till they've all answered. -> ending-roll
+> Stop talking. Lift up your head, and listen. Something's making a noise that isn't fire. -> ending-rain
+> There's a voice in your ear. But that line's dead. -> ending-wrongnumber

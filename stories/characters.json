@@ -125,7 +125,7 @@
   "dragons": {
     "ottoline": {
       "name": "Miss Ottoline Prudence",
-      "role": "founder of the Prudent Mutual, and a dragon",
+      "role": "a dragon, and a very old member of the Prudent Mutual",
       "voice": "Six hundred years old, large, green, arthritic, with half-moon spectacles, a shawl and a cough. Talks like a retired governess with a legal mind: dry, light, exact, courteous, and quietly funny. Calls people 'dear'. Loves small print, footnotes and cake, and remembers every claim she ever paid. Never complains outright, and would rather change the subject than ask for help. Calls the reader 'you' or 'the assessor' and never guesses whether they're a man or a woman.",
       "at": ["ottoline", "ledger", "audit"]
     },

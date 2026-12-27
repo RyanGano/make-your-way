@@ -32,7 +32,7 @@ So if the Countess's tower was burned down by a candle, or lightning, or an anar
 
 You take that out, too. It's Form 9. It has a space for the date. It has a space for your name. In the middle is a single printed line, *Was it a dragon?*, with a small box for Yes, and a small box for No. Beneath that is a dotted line about as long as your finger. It says *Remarks*.
 
-It has to be signed at noon on Thursday. After that the claim is suspended until the assessor has finished reading. There are claims in Records that have been suspended since Queen Maud.
+It has to be signed by noon on Thursday. After that the claim is suspended until the assessor has finished reading. There are claims in Records that have been suspended since Queen Maud.
 
 As for Schedule 4, there isn't one. You asked in Records. They were quite sharp about it. There's a Schedule 3, *Moats*, and a Schedule 5, *Bees*, and between the two there's only a little brown stain where some glue used to be.
 
@@ -40,7 +40,7 @@ You had also asked what became of the last assessor who was sent out to a dragon
 
 "He did very well out of it," said the clerk in Records. "He got a plaque."
 
-You've been thinking about Mr Pym, too. You've bought some thicker gloves. You have in your satchel one official tape measure, two dozen envelopes, a penknife, a ruler, a spare shirt, and the *Handbook for Assessors in the Field*, which was written by nobody knows whom, and is the only thing the Mutual ever printed that you've read twice for pleasure.
+You've been thinking about Mr Pym, too. You've bought some thicker gloves. You have in your satchel one official tape measure, two dozen envelopes, a penknife, a ruler, a spare shirt, the Society's *Published Accounts*, which nobody has ever finished, and the *Handbook for Assessors in the Field*, which was written by nobody knows whom, and is the only thing the Mutual ever printed that you've read twice for pleasure.
 
 "Well," you tell Dobbin. "It isn't going to assess itself."
 
@@ -56,7 +56,7 @@ She's on the top step, under an umbrella with three ribs. She is eighty at the l
 
 She hasn't got any eyebrows.
 
-"It was *enormous*," says the Dowager Countess of Thrupple. "It came from the *west*. Do you want to sit down for this? I've got it all by heart."
+"It was *enormous*," says the Dowager Countess of Thrupple. "It came from the *west*. That's my granddaughter Philippa, we call her Pip, you needn't ask *her* anything. Do you want to sit down for this? I've got it all by heart."
 
 The hall behind her is vast, and dim, and hung with pictures of Thrupples. There's one over the fireplace that's bigger than all the others. It has been turned with its face to the wall.
 
@@ -240,7 +240,7 @@ It is a very tidy shed. Every tool hangs on its own nail, with its outline paint
 
 The rake hangs at the end. It has five teeth.
 
-You take it down. You get out the official tape. From the first tooth to the second is four inches. You go along it, to be fair to the rake. Somebody has washed it, and oiled the handle, and hung it up with care; but whoever did that was in a hurry, or getting on in years, or crying, for they'd missed the roots of the teeth. There's stone dust there. There's a little crumb of mortar. You tip it into an envelope and write on the front, *Claw.*
+You take it down. You get out the official tape. From the first tooth to the second is four inches, and so it was on the wall. You go along it, to be fair to the rake. Somebody has washed it, and oiled the handle, and hung it up with care; but whoever did that was in a hurry, or getting on in years, or crying, for they'd missed the roots of the teeth. There's stone dust there. There's a little crumb of mortar. You tip it into an envelope and write on the front, *Claw.*
 
 So there it is. Fraud, Form 16, in triplicate. The handbook has a whole chapter on how it feels. *The assessor may be conscious of a certain elation.* You wait for that. The rain drums on the roof.
 
@@ -345,7 +345,7 @@ You'd never have thought that so many people could look at the ceiling at once.
 [art: castle-dinner | Turnip, four ways.]
 The table is forty feet long, and there are three of you at it, all up at one end, like people in a very large boat.
 
-There's turnip soup. There's a turnip in a sauce. Mr Crake lifts a silver dome off a silver dish, with an air of quiet pride, and beneath it there's a turnip that's been carved to look like a duck. It's an excellent dinner, considering. You begin to think you know what they've been spending the money on, and that it wasn't dinner.
+There's turnip soup. There's a turnip in a sauce. Mr Crake, the butler, lifts a silver dome off a silver dish, with an air of quiet pride, and beneath it there's a turnip that's been carved to look like a duck. It's an excellent dinner, considering. You begin to think you know what they've been spending the money on, and that it wasn't dinner.
 
 The Countess is wonderful company. She tells you about the time that the Archbishop fell in the moat. She does the Archbishop, and she does the moat. She has shed the gardening gloves and put on some long white ones, with a hole in the thumb. She's asked you about your work, and about Quill Street; she's even asked about the man with the cow. "And was he?" she says. "Was he *really* struck by it?" You admit that he was. It had fallen out of a loft. "There, you see!" cries the Countess. "One should always *look*!" And she gives a sort of a start, and has some more turnip.
 
@@ -440,7 +440,7 @@ You've got your notebook out. You hadn't noticed yourself doing it. There's the 
 
 You look at her. She's fourteen. She has told you the truth, the whole of it, and a good deal more than that, for no better reason than that you asked her. You've sat in an office for eleven weeks. You hadn't known that they still made them.
 
-You could ask the next thing. It's hanging there. You could leave it alone; you could go down, and tick Yes, and say nothing to anybody. They'd get their forty thousand crowns. It wouldn't hurt a soul. Or you could think about what the Mutual most conspicuously hasn't got, on any one of its four floors. It hasn't got a single person who can't tell a lie.
+You could ask the next thing. It's hanging there. You could leave it alone; you could go down, and tick Yes, and say nothing to anybody. They'd get their forty thousand crowns. It wouldn't hurt a soul. Or you could think about what the Mutual most conspicuously hasn't got, on any one of its nine floors. It hasn't got a single person who can't tell a lie.
 
 > "Who's *she*, Pip?" -> cellar
 > Shut the notebook. "It was a dragon, then," you say. Tick Yes. -> ending-yes
@@ -488,7 +488,7 @@ And there's a footnote. You've only just seen it. It's right down at the bottom 
 [art: castle-library | See note 2.]
 Note 2 is on the inside of the cover. *"Dragon" to have the meaning in Schedule 4,* it says. *But see note 3 as to the comma.*
 
-Note 3 is about the comma. It is a page and a half long. It's in that sloping hand, in ink gone brown as tea, and it is signed *O.P.* She feels that the comma was a mistake. She feels it strongly. Beneath it, in a different hand and a blacker ink, somebody called *Septimus Glass, Chairman,* has replied that the comma was perfectly good enough for his father. Beneath that is a single line. *Then see note 4, Mr Glass. O.P.*
+Note 3 is about the comma. It is a page and a half long. It's in that sloping hand, in ink gone brown as tea, and it is signed *O.P.* She feels that leaving it out would be a mistake. She feels it strongly. Beneath it, in a different hand and a blacker ink, somebody called *Septimus Glass, Chairman,* has replied that doing without it was perfectly good enough for his father. Beneath that is a single line. *Then see note 4, Mr Glass. O.P.*
 
 You look at the dates. There's eleven years between the one and the other.
 
@@ -577,7 +577,7 @@ You've been looking at chimneys. It's an assessor's habit. There are forty-four,
 
 You walk along to it. You put your hand up against the brick. It's as warm as toast.
 
-"There aren't any fires in the kitchen," you say. "I looked. Which grate does this go down to?"
+"There isn't any smoke," you say. "Which grate does this go down to?"
 
 She's gone purple.
 
@@ -592,7 +592,7 @@ The big wings lift, and tug at their ropes. The wind's just right. It won't be f
 
 ## cellar
 [art: dragon-cellar | The lower cellar.]
-You go down by yourself. It seems to be the custom.
+You go down by yourself. It seems to be the custom. Somebody has left the door at the top on the latch.
 
 There's a wine cellar, with no wine. There's a coal cellar. There's a stair after that, that isn't in any plan of the house, and it's a great deal older; it's been cut in the rock, and the treads are twice as deep as they've any need to be, and worn in the middle like spoons. You count a hundred and four. It gets warmer. You undo your coat. There's water, all the same; it's running down one wall, in a thin bright sheet, and somebody has put down a row of buckets, and somebody has lost count.
 
@@ -631,7 +631,7 @@ It moves a stack of ledgers off a chair. It dusts the chair with the end of its 
 [art: dragon-tea | Miss Ottoline Prudence.]
 "Prudence," says the dragon. "Miss. Ottoline, if we get on. How do you take it?"
 
-Mr Crake has come in behind you with the tray. You never heard him. He pours out from the bucket, into something like a font, for her; and there's a cup and saucer for you, very thin, with a rosebud on it. He gives you a look as he puts it down. It isn't a warning, exactly. It's how you'd look at a stranger's dog, if you'd got a baby in your arms.
+Mr Crake, the butler, has come in behind you with the tray. You never heard him. He pours out from the bucket, into something like a font, for her; and there's a cup and saucer for you, very thin, with a rosebud on it. He gives you a look as he puts it down. It isn't a warning, exactly. It's how you'd look at a stranger's dog, if you'd got a baby in your arms.
 
 You drink your tea. It's excellent. You're having tea with a dragon.
 
@@ -653,7 +653,7 @@ You are. You hadn't noticed. You hold it out to her. She doesn't snatch; but she
 
 She's settled her shawl. She has put out one foot, to feel for the crossword, and thought better of it. She's looking at you with her head on one side; and it's so hungry, that look, and so polite. She'd have you there until Christmas. She'd never say so.
 
-It's warm. There's another scone. It must be getting on for daylight, up there; and there's a great deal that you ought to be thinking about, and you can't do it here.
+It's warm. There's another scone. You've no idea what time it is, up there; and there's a great deal that you ought to be thinking about, and you can't do it here.
 
 > "How long have you had that cough?" -> cough
 > Thank her for the tea. Go up, and have a look at it all by daylight. -> wednesday
@@ -669,7 +669,7 @@ You know who she is. You've never spoken to her. When she goes by on the second-
 
 "Dust," you say. "From the library."
 
-"Not mud? Good. Then you've looked at the paper before you've looked at the property. Most of them do it the other way about, and spend the rest of the case trying to be right." She's about forty. She's got a plain, pale, square face, like a well-kept clock. She sits down on a chest, with her umbrella across her lap, and looks you over. "I've been sent after you," she says. "I left on Saturday, a day behind. I don't care to be sent after people. I wondered why. I've been wondering for ninety miles."
+"Not mud? Good. Then you've troubled to look at the paper. Most of them only look at the property, and spend the rest of the case trying to be right." She's about forty. She's got a plain, pale, square face, like a well-kept clock. She sits down on a chest, with her umbrella across her lap, and looks you over. "I've been sent after you," she says. "I left on Sunday, a day behind. I don't care to be sent after people. I wondered why. I've been wondering for ninety miles."
 
 She takes an envelope out of her glove. It's cream, and very thick, and the wax on it is stamped with a private seal.
 
@@ -728,7 +728,7 @@ You take an arm. You lower the King's Dragon-Slayer, by degrees, on to about nin
 
 "I dare say that something can be arranged," says Miss Prudence.
 
-There's a teapot. There's a table; and you see that it isn't a table, it's a chessboard, about six feet across, with half a game on it, and dust on one side. There'd be a very big turnip, too, somewhere in the kitchens; you noticed it. Or you could leave them to it. They appear to have forgotten you. You've been awake for a long time, and you'd give a good deal, at the moment, for some fresh air, and a clear idea.
+There's a teapot. There's a table; and you see that it isn't a table, it's a chessboard, about six feet across, with half a game on it, and dust on one side. There'd be a very big turnip, too, somewhere in the kitchens; in this house there's bound to be. Or you could leave them to it. They appear to have forgotten you. You've been awake for a long time, and you'd give a good deal, at the moment, for some fresh air, and a clear idea.
 
 > "Do you play, Sir Bors?" -> ending-bors
 > "It needn't be *her* head," you say slowly. "Has anyone ever seen one?" -> ending-head
@@ -774,9 +774,9 @@ It's still raining. It's a thin grey unhurried sort of rain, that looks as if it
 
 You've slept for three hours, in a bed with an umbrella over it. You've been given a boiled turnip. Now you're on the roof with a tape measure, looking down through a hole as big as a billiard table; and Lady Philippa's lying on her stomach next to you, with her chin on her fists.
 
-"You've *seen* her," Pip says. "You've got it all over your face. You look as if someone had read you a poem. Do you like her? Everybody does. Isn't she *old?*" She rolls over. The rain falls into her open mouth. "You know that it was me," she says to the sky. "Don't you? The tower. It was my flying machine. It had a pump, with lamp oil in it, and it went off. I've been wanting to say so to everybody that I meet. I said it to the postman."
+"You've *seen* her," Pip says. "You've got it all over your face. You look as if someone had read you a poem. Do you like her? Everybody does. Isn't she *old?*" She rolls over. The rain falls into her open mouth. "You know that it was me," she says to the sky. "Don't you? The tower. It was my flying machine. It had a pump, with lamp oil in it, and it went off. Granny only did the claw marks, with the garden rake. She was up till three in the morning. I've been wanting to say so to everybody that I meet. I said it to the postman."
 
-You tell her that you've got it in your notes.
+You tell her that it's gone in your notes. She finds you a wing nut, for evidence, that still smells of lamp oil, and you put it in an envelope.
 
 "She offered, you know. She said that they could put it down to her. I think that's the nicest thing that anybody ever did." She scowls. "I *hate* it," says Pip.
 
@@ -786,7 +786,7 @@ It all goes to the same place. There are forty-one leaks in the roof of Castle T
 
 "That's why she's got a cough," says Pip in a small voice. "It's *us*. It's the house."
 
-You sit there on the coal. You do the sum. You do it on the back of the form. There'd be lead, and there'd be slates, and timber; there'd be eleven men for a summer. You put a line under it.
+You sit there on the coal. You do the sum. You do it on the back of an envelope. There'd be lead, and there'd be slates, and timber; there'd be eleven men for a summer. You put a line under it.
 
 It comes to thirty-nine thousand, eight hundred and ninety crowns.
 
@@ -893,7 +893,7 @@ There's a formula, for heaps. It's at the back of the handbook, along with *Hay*
 
 "I *am* in," says Miss Prudence.
 
-It takes all night. You chalk numbers on the wall. She calls out the coins to you by the feel of them, without looking: "That's an Osric. That's a Maud, she's clipped. That one's a button, it was the priest's, he was a dear man, but one had to watch him." You find a hundred and thirty-four teaspoons, which is three more than she'd thought, and she's so pleased that you have to stop for a minute. You find a wedding ring, in a twist of paper, with a note to say whose it was, and which hard winter she'd left it as security, and that it'd been paid off, and she had died before she could come for it. *Keep safe,* it says. It's dated two hundred and sixty years ago.
+It takes all night, and a good piece of the morning. You chalk numbers on the wall. She calls out the coins to you by the feel of them, without looking: "That's an Osric. That's a Maud, she's clipped. That one's a button, it was the priest's, he was a dear man, but one had to watch him." You find a hundred and thirty-four teaspoons, which is three more than she'd thought, and she's so pleased that you have to stop for a minute. You find a wedding ring, in a twist of paper, with a note to say whose it was, and which hard winter she'd left it as security, and that it'd been paid off, and she had died before she could come for it. *Keep safe,* it says. It's dated two hundred and sixty years ago.
 
 You think about that, for a good while, while you're doing the north side. This is where the Mutual comes from. She founded it, three hundred years ago; it was all her idea. All those people had put what they had into the one heap, and gone home, and *slept*. They'd trusted each other. It was because there was somebody down here, in the dark, with one eye open, who never took so much as a crown.
 
@@ -913,7 +913,7 @@ She doesn't say a word for such a long time that you think she can't have unders
 
 "There'll be a widow," says Miss Prudence at last. "There's always a widow. She'll have paid it in, every month, and gone without her tea to do it. And one day there's a storm; and she'll go to them, with her bit of paper." She's looking at a small, scratched, worn old teaspoon that she's got in her palm. "I ought to have *asked*," she says.
 
-There's a grey light at the top of the stairs. It's Thursday. You've got chalk in your hair, and gold dust up to the elbows, and in the whole of your life you were never so certain of a sum.
+There's a grey light at the top of the stairs. It's Thursday, and it's gone eleven. You've got chalk in your hair, and gold dust up to the elbows, and in the whole of your life you were never so certain of a sum.
 
 And you both hear wheels. They're on the gravel, over your heads. It isn't a farm cart. It's something with springs. There are six horses, and somebody's shouting for somebody to come and hold an umbrella.
 
@@ -931,7 +931,7 @@ The Countess has on a riding habit and a fresh tiara. Lady Philippa has been scr
 
 And at the corner, very upright, with nothing on her plate but one slice of dry toast, cut into nine, is a woman with an umbrella.
 
-"Miss Stamp," says Miss Stamp, and she gives you her hand. You know quite well who she is. Every clerk in Quill Street knows it. She's the best assessor they've ever had. She found the Marquess of Tew's lost diamonds, in the Marquess of Tew. "I was sent after you. I've an envelope." She lays it down by the toast. It's cream, and thick, and there's a private seal on it. "I've been carrying that for six days, and I don't like it. I was told that I should open it if you found anything. I'd want witnesses for that. I count four." Her pale eyes go round the table. "*Did* you find anything?"
+That's Miss Verity Stamp. You know quite well who she is. Every clerk in Quill Street knows it. She's the best assessor they've ever had. She found the Marquess of Tew's lost diamonds, in the Marquess of Tew. "The assessor was sent here, and I was sent after," she tells the table. "There's an envelope." She lays it down by the toast. It's cream, and thick, and there's a private seal on it. "I've been carrying that for six days, and I don't like it. I was told that I should open it if you found anything. I'd want witnesses for that. I count four." Her pale eyes go round the table. "I ask it formally. *Did* you find anything?"
 
 There's a clatter. It's Pip. She's dropped the salt.
 
@@ -957,7 +957,7 @@ You put down the pen.
 
 It's five past ten. They're every one of them looking at you, over the rims of their cups; and nobody's asked you what you're going to do. You wish that they would. It'd be nice to hear what you'd say.
 
-> Go down to the gate. You'd sooner meet him out there, on your feet. -> glass
+> Go out and meet the coach. You'd sooner do it out there, on your feet. -> glass
 > Stay where you are, among the crumbs. Have another cup of coffee, and wait for noon. -> noon
 
 ## glass
@@ -976,7 +976,7 @@ You'd had a speech. It's gone straight out of your head. "You *know* her?"
 
 "She hasn't been well," you say.
 
-"No? I'm sorry to hear that." He is, too, for about as long as it takes to say it. He's stopped, just by the gatepost. He's looking at the bill that's pasted there; and he taps it, very lightly, with the end of his cane. "It's a dreadful thing, that. It's quite barbarous. I'd hate for anyone to see her. They'd come here with *axes*. And after that there'd be auditors." He sighs. "But then, on the other hand. If it *should* be that somebody, one of these days, were to do what it says there; well, then there'd be nobody left to say how much there was. Would there? One would just put a wall up. One might say that it was a million." He turns that smile on you. It's like having a lamp held up to your face. "I don't say so. I only think aloud. I've brought you something."
+"No? I'm sorry to hear that." He is, too, for about as long as it takes to say it. He's stopped, just by the yard gate. There's another of those bills pasted to it; and he taps it, very lightly, with the end of his cane. "It's a dreadful thing, that. It's quite barbarous. I'd hate for anyone to see her. They'd come here with *axes*. And after that there'd be auditors." He sighs. "But then, on the other hand. If it *should* be that somebody, one of these days, were to do what it says there; well, then there'd be nobody left to say how much there was. Would there? One would just put a wall up. One might say that it was a million." He turns that smile on you. It's like having a lamp held up to your face. "I don't say so. I only think aloud. I've brought you something."
 
 It's a pen. It's gold, and it's got a little umbrella on the clip.
 
@@ -1058,7 +1058,7 @@ But it's a funny thing about a *yes*. You'd thought of it as staying where you p
 
 There's been a dragon, you see. It's official; it has a number. The Palace has got a copy. It's in the *Gazette* by Friday: there's an engraving. By the summer there's a camp at the bottom of the drive. There are four hundred men, with spears. There's a stall. There's a pamphlet, *The Dragon Peril*, and another, *Dragons: Where Are They Now?* There's a tax. They're digging a moat round the capital. A gentleman in the Lords has seen one in his orchard.
 
-Pip writes to you, once a week. *Dear Assessor. They came into the garden and stuck a pike in the compost. Granny has told them that it was a green one and it went NORTH. O. says it's all very interesting. She's moved into the back scullery of the cellar and we've bricked up the front. She hasn't had any visitors. She doesn't cough now. She's quite dry. She asked me if you were well.*
+Pip writes to you, once a week. *Dear Assessor. They came into the garden and stuck a pike in the compost. Granny has told them that it was a green one and it went NORTH. SHE says it's all very interesting. She's moved into the back scullery of the cellar and we've bricked up the front. She hasn't had any visitors. She doesn't cough now. She's quite dry. She asked me if you were well.*
 
 You do what you can. You get rather good at it. You spend your Sundays in the shed. You cut them out of roofing slate, and paint them, and put a thin gold line round the edge; you take a coach, and leave them where they'll be found. They've been found in Tew. They've been found on two separate mountains. The army goes off to look, with drums; it's always going north. It's been three years now. You've got the whole of it to keep up, by yourself, and you daren't stop.
 
@@ -1148,7 +1148,7 @@ There's a gust. There's a sort of a *twang*, as three ropes go at once. The end 
 
 "It's *WORKING!*" screams Pip.
 
-It is. That's the dreadful part. You're lying along the spar on your stomach, with your arms and your legs wrapped round it, and your hat's gone; and it's as steady as a church. The castle goes by beneath, with all its buckets winking. There's a small figure on the step, waving a tiara. There's the village; there's the entire public bar of the Slain Worm, stood out in the road, with its mouth open. You hear the landlord yell something about tuppence.
+It is. That's the dreadful part. You're lying along the spar on your stomach, with your arms and your legs wrapped round it, and your hat's gone; and it's as steady as a church. The castle goes by beneath, with all its buckets winking. There's a small figure on the step, waving a tiara. There's the village; there's the entire public bar of the Slain Worm, stood out in the road, with its mouth open. You hear the landlord yell that it's got five legs.
 
 You've checked those sums. There's one that you hadn't thought to do. "*Pip!*" you shout. "*How do we get DOWN?*"
 
@@ -1213,7 +1213,7 @@ You think sometimes that you ought to have *done* something. There must have bee
 
 It takes her four hours. You've got your notebook. You fill it, and start on your cuffs.
 
-She doesn't *do* anything, that's what's so extraordinary. She walks about. She goes round the tower once, with her hands behind her, and picks up a wing nut; and she says, "Ah," and puts it down. She stands in a doorway for ten minutes, listening to the drips. She asks eleven questions, from beginning to end. She asks Mr Crake what time he gets up. She asks Lady Philippa if it had *flown*. One of them was to Dobbin. He answered it.
+She doesn't *do* anything, that's what's so extraordinary. She walks about. She goes round the tower once, with her hands behind her, and picks up a wing nut; and she says, "Ah," and puts it down. She stands in a doorway for ten minutes, listening to the drips. She asks eleven questions, from beginning to end. She asks the butler what time he gets up. She asks Lady Philippa if it had *flown*. One of them was to Dobbin. He answered it.
 
 She goes down a very long stair, and she knocks; and what they said to each other, down there, you couldn't hear. You were holding the umbrella. But when she came up again she'd taken off her gloves. You'd never seen her hands. She'd got a teaspoon in one of them, and she was carrying it as you'd carry an egg.
 
@@ -1225,7 +1225,7 @@ She gives you the last sheet to blot. It's the report. It's three pages; there i
 
 "But I didn't do *any* of it," you say.
 
-"You read the paper before you looked at the property. You had dust on your knees." She's furling the umbrella; it goes in three. "You would have got there," says Miss Stamp. "It might have taken you till Thursday. Now you'll get there on a Tuesday." She looks you up and down. There's a very small movement, at the one side of her mouth. "Your tape's upside down," she says.
+"You troubled to read the paper. You had dust on your knees." She's furling the umbrella; it goes in three. "You would have got there," says Miss Stamp. "It might have taken you till Thursday. Now you'll get there on a Tuesday." She looks you up and down. There's a very small movement, at the one side of her mouth. "Your tape's upside down," she says.
 
 ## ending-bors
 [art: slayer-dragon]
@@ -1280,7 +1280,7 @@ She's in by the back door on Sunday. Mr Crake has brought the font.
 
 And she can hear. That's what you hadn't thought of. It's the pipes; they go all the way up. She can hear each word that's said, in every room in that building. She's got nothing to do all day, but lie there in the warm, with a pencil. She hears about Barns. She hears about Hats.
 
-She heard Sir Mortimer on the Monday. He was addressing the board. He'd got to the reserve; he said what he always says. It was a sort of a joke, he told them. Nobody ever *looked*. It was sitting in a hole somewhere, underneath a lizard. One could say that it was anything one liked.
+She heard Sir Mortimer on the second Monday. He was addressing the board. He'd got to the reserve; he said what he always says. It was a sort of a joke, he told them. Nobody ever *looked*. It was sitting in a hole somewhere, underneath a lizard. One could say that it was anything one liked.
 
 And there was a cough.
 
@@ -1316,11 +1316,11 @@ There was a bill. It went in under Form 22. *To attending one mare,* it says. *L
 ## ending-run-on
 [art: quill-street]
 [end: A Run on the Mutual]
-It's in the evening edition. They've used the big type.
+It's in the morning edition. They've used the big type.
 
 By Friday the queue has gone twice round Quill Street. They've got their policies with them. They'd all kept them in a drawer. There's a bank of them, right up the steps, and they aren't angry, that's the worst of it; they're so quiet. There's a man with a wooden leg, and a woman with four children, and she's got hers wrapped in oilcloth. "It's all right, isn't it?" she says to each clerk who comes out. "I've paid it. I've got the *stamps*."
 
-The Mutual falls on Saturday, at ten past two. They bring down the flag. Sir Mortimer had gone by the back way, on Thursday night, with a trunk. It was right, what you'd done. You stand there on the kerb. They'd had to be told. You'd just thought that when they had been told there would be something else.
+The Mutual falls on Saturday, at ten past two. They bring down the flag. Sir Mortimer had gone by the back way, on Friday night, with a trunk. It was right, what you'd done. You stand there on the kerb. They'd had to be told. You'd just thought that when they had been told there would be something else.
 
 And there's a noise. It's coming up from the river. It's cartwheels, a great many. The crowd has begun to turn round.
 
@@ -1347,7 +1347,7 @@ There was a sort of a pause. And you heard it go in: *clink*.
 
 "Well, it's *theirs*," says the dragon.
 
-So she writes a letter. It takes up the whole of Thursday. The Chairman's put in the drawing room, with a bucket. It's quite short, and it goes to every policyholder on the books, ninety thousand of them; Pip does the envelopes, and Sir Mortimer, as it turns out, has got a very nice clear hand, if he's stood over. *Dear Fellow Member. There is not as much as you have been told. I think that you had better come and see it. Bring sandwiches. O. Prudence (Dragon).*
+So she writes a letter. It takes up the rest of Thursday. The Chairman's put in the drawing room, with a bucket. It's quite short, and it goes to every policyholder on the books, ninety thousand of them; Pip does the envelopes, and Sir Mortimer, as it turns out, has got a very nice clear hand, if he's stood over. *Dear Fellow Member. There is not as much as you have been told. I think that you had better come and see it. Bring sandwiches. O. Prudence (Dragon).*
 
 You'd thought that there might be a few dozen.
 
@@ -1393,7 +1393,7 @@ It's a dry building, everybody says so. They can't think how you came by that co
 
 "It's a Form 9. It's for your coach. It *is* insured with us? Then it'll save time later on." You've put it on the lid of his trunk. You've got it all filled in, except for the box. "It's only that one's supposed to be sure that the policyholder believes in dragons. It's a formality."
 
-"My dear child," says Sir Mortimer, "I've *met* her." He laughs. He's still got the gold pen in his hand. He ticks *Yes*, with a flourish; he signs it. He's never been able to resist signing anything.
+"My dear child," says Sir Mortimer, "I've *met* her." He laughs. He takes back the gold pen. He ticks *Yes*, with a flourish; he signs it. He's never been able to resist signing anything.
 
 You blot it, and you take three large steps to the left.
 
@@ -1405,7 +1405,7 @@ She'd only had the one left in her. She'd been saving it up since April.
 
 It goes up like a rocket. It turns over, at the top, quite slowly and beautifully, a great gold-and-green blossom of a thing, and it comes down. It doesn't touch so much as a leaf of the ivy. It lands on the coach.
 
-When you can see again there are four wheels. There's a silver-topped cane, with a bit of a droop. There's Sir Mortimer Glass, sitting in the puddle, perfectly unharmed, in his combinations. And there's a trunk. It has burst. There's paper coming down out of the sky, all over the lawn, like snow; it's coming down on the Countess, and on Miss Stamp, who puts up her umbrella and catches a sheet of it, and *reads* it. "'Private,'" reads Miss Stamp. "'*True* figures.' Dear me."
+When you can see again there are four wheels. There's a silver-topped cane, with a bit of a droop. There's Sir Mortimer Glass, sitting in the puddle, perfectly unharmed, in his combinations. And there's a trunk. It has burst. There's paper coming down out of the sky, all over the lawn, like snow; it's coming down on the Countess, and on Miss Verity Stamp, the best assessor the Mutual's ever had, who was sent to keep an eye on you, and who puts up her umbrella and catches a sheet of it, and *reads* it. "'Private,'" reads Miss Stamp. "'*True* figures.' Dear me."
 
 They're under Clause 13, you explain to him. He's covered in full. He'll just have to stand up in court and swear that there's a dragon, and what it was she happened to be sitting on.
 
@@ -1416,13 +1416,13 @@ They're under Clause 13, you explain to him. He's covered in full. He'll just ha
 [end: Remarks]
 You dip your pen. *It is not so simple as that,* you write.
 
-It gets you to the end of the dotted line. You go on. You go up the margin. The clock strikes, all twelve of them, and nobody says a word, for you haven't stopped. You turn it over. You write down the wing nuts. You put in the rake, and who'd held it, and until what time in the morning; and what you thought about that. You put in the baker, and forty scones. You put, *There is a dragon. She did not do it. She said that she did not mind if people thought so.* You write down four years of rain. You've got to the bottom of the back. Mr Crake moves a candlestick; and you go on to the tablecloth.
+It gets you to the end of the dotted line. You go on. You go up the margin. The clock strikes, all twelve of them, and nobody says a word, for you haven't stopped. You turn it over. You write down the wing nuts. You put in the rake, and who'd held it, and until what time in the morning; and what you thought about that. You put in the butler, and that enormous tray. You put, *There is a dragon. She did not do it. She said that she did not mind if people thought so.* You write down forty-one leaks. You've got to the bottom of the back. Mr Crake moves a candlestick; and you go on to the tablecloth.
 
 You can hear Sir Mortimer. He's saying that this is most irregular. "Sit down," says Miss Stamp; and there's the sort of a click that an umbrella makes. He sits.
 
 *She has one hundred thousand crowns and four, that were lent to her to mind,* you write, *and has never spent the four.* You write what he'd told somebody, about the nine; and he's gone quite grey, for they're all of them reading it, over your shoulder. You put in the teaspoons. Your hand's like a claw. It's gone three in the afternoon when you come to the hem. You write your name; and then there's another one, underneath, small and square, *V. Stamp, witness*; and there's a great wobbly *Halloway*, and a *Pip*.
 
-It's the longest Form 9 that's ever been submitted. It had to be carried in by two ushers. They read it out, in the King's Court, and it took three days. You could've heard a pin. The judge was a hard old man, with a face like a nutcracker, and he'd sent better people than you to prison. He got as far as the wedding ring, that she'd kept for two hundred and sixty years in case somebody came. He asked for a glass of water. He said that he'd something in his eye.
+It's the longest Form 9 that's ever been submitted. It had to be carried in by two ushers. They read it out, in the King's Court, and it took three days. You could've heard a pin. The judge was a hard old man, with a face like a nutcracker, and he'd sent better people than you to prison. He got as far as the chair, that she'd kept dusted all those years in case somebody came. He asked for a glass of water. He said that he'd something in his eye.
 
 He struck out the bounty with his own pen. He gave Sir Mortimer nine years; it's one for each. And he asked if there was anybody who'd care to speak for the dragon.
 
@@ -1464,9 +1464,9 @@ It takes three of them, and a ladder. It hasn't been turned for forty years. Sir
 
 It comes round. The dust falls off it, like a curtain.
 
-It's a portrait. It's by somebody good. There she is, three hundred years ago, as green as a new leaf, sitting on the lawn, in the sunshine. She's got no spectacles, and she's trying not to smile. There are seven people standing round her. There's a miller, all over flour; there's a priest, and a widow with a basket. They've got their hands on her; you'd do it to a horse, or a friend. And down at the bottom there's a brass plate, that's gone nearly black. You have to stand on the table. You rub it with your cuff.
+It's a portrait. It's by somebody good. There she is, three hundred years ago, as green as a new leaf, sitting on the lawn, in the sunshine. She's got no spectacles, and she's trying not to smile. There are six people standing round her. There's a miller, all over flour; there's a priest, and a widow with a basket. They've got their hands on her; you'd do it to a horse, or a friend. And down at the bottom there's a brass plate, that's gone nearly black. You have to stand on the table. You rub it with your cuff.
 
-"'Schedule Four,'" you read out. Your voice isn't very steady. "'*Dragon*: the Founder Member; *and all who live under her roof*.'"
+"'Schedule Four,'" you read out. Your voice isn't very steady. "'*Dragon*: the Founder Member, *and all who live under her roof*.'"
 
 Nobody moves.
 
@@ -1474,7 +1474,7 @@ Nobody moves.
 
 "It isn't, you know," says Mr Crake. You'd never heard him interrupt. "It's in the deeds, my lady. It was only ever a lease. We pay it in scones."
 
-You're looking at Pip. They all are. She's in the middle of the floor. She's gone red, and white; she's putting it together, you can see it go across her face, like somebody running from window to window with a lamp. "I live under her roof," she says. "I *do*. So if it was me; then it was..." Her drawn-on eyebrows have shot right up into her hair. "I'm a *dragon!*" shrieks Lady Philippa Thrupple.
+You're looking at Pip. They all are. She's in the middle of the floor. She's gone red, and white; she's putting it together, you can see it go across her face, like somebody running from window to window with a lamp. "I live under her roof," she says. "I *do*. So if it was me; then it was..." She's drawn on a pair of eyebrows, in ink, and they've shot right up into her hair. "I'm a *dragon!*" shrieks Lady Philippa Thrupple.
 
 The clock strikes.
 
@@ -1482,5 +1482,5 @@ You sit down. You take up your pen. *Was it a dragon?* You put a tick in the box
 
 It comes out of the reserve, naturally. She got up herself, to count it out. And that's when they found out about the reserve, and the nine, and there was a very sticky half-hour for Sir Mortimer. But it's the bit before that you like to remember. It was after the last stroke. There was no sound but the rain. And there came up from out of the floor a small, dry, extremely satisfied voice.
 
-"I *told* Septimus," it said, "that we should need the comma."
+"I *told* old Septimus Glass," it said, "that we should need the comma."
 

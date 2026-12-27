@@ -44,6 +44,8 @@ And in January, Leonie Strand, who runs this place on satsumas and overdraft, we
 
 That's the story, anyhow. It was on the news. It's why there are critics coming tonight on actual trains.
 
+You were in the building when it happened. You'd come in to be interviewed for the hoovering. She came down the stairs with her arms full of brown paper, grey in the face, and sat on the bottom step and said, "It's all here." Bev cried. Lomax went and put the kettle on, which is the same thing. They read it out loud, there and then, in the foyer, with their coats on, and when they'd got to the end nobody wanted to be the first to speak. You remember thinking that it was the cleverest thing you had ever heard. You remember thinking, *Oh. Is that all it was?*
+
 "Right," says Lomax.
 
 She's come round the corner from the stage, headset pushed back off one ear. She's fifty, square, in black from neck to boots. In her hand there's a clear plastic wallet with some bits of paper in it.
@@ -1457,7 +1459,7 @@ The steel door's still hooked back. There's an old man standing in it, in a wet 
 "She'd have liked the dog," says Winslow.
 
 ## ending-ask-in
-[art: green-door-stage]
+[art: soaked-rider]
 [end: Come In, You're Soaked]
 There's a lad on the step. He's got a motorbike helmet on, and rain coming off him in strings; he's holding a big flat box.
 
@@ -1486,7 +1488,7 @@ It's never the same. That's the beauty of it. They keep the street door hooked b
 You never know. You just open it. You've got rather good at telling people that they're soaked.
 
 ## ending-winslow
-[art: green-door-stage]
+[art: winslow-latch]
 [end: Mr Winslow Opens the Door]
 You don't think he'll come.
 
@@ -1692,7 +1694,7 @@ They want him for the West End. He's been on the wireless. There's to be a statu
 But he always tells it the same, you've heard him. Somebody will ask him what the best night was. He'll think. "Well," says Gideon Pryce, "there was a Thursday, in Hull."
 
 ## ending-alarm
-[art: green-door]
+[art: paradise-row]
 [end: Everybody Out]
 You've always wanted to do it. It's a very satisfying little crunch.
 

@@ -320,7 +320,7 @@
       "summary": "You only meant to breathe. You're out in the wet in a grey cardigan, on Paradise Row, and a bus comes. There's a plain steel door in the wall there. Someone is knocking behind it. You run round to Winslow for the key and let Judith out. Then the two of you go back in, soaked, and she walks on in your place, in the same cardigan, wringing it out, and says the line you'd lost.",
       "words": 380,
       "art": "wings-dark",
-      "end": "Safety Curtain"
+      "end": "The Fresh Air"
     },
     {
       "id": "ending-paint",
@@ -382,14 +382,14 @@
       "id": "ending-ask-in",
       "summary": "You open the door, and there's a delivery rider there with a pizza for the fly floor. 'Come in,' says Harrow, 'you're soaked.' And the rider does. Gideon fetches a chair. It's the kindest ending anyone has ever seen and it's different every night of the run, depending on who's passing.",
       "words": 450,
-      "art": "green-door-stage",
+      "art": "soaked-rider",
       "end": "Come In, You're Soaked"
     },
     {
       "id": "ending-winslow",
       "summary": "You give him the latch. Seventy-eight, in a cardigan, never been on a stage in his life. He opens it as he's opened a door for people for sixty years. 'There you are, Daisy,' he says. There's nobody there, only the rain. It's enough.",
       "words": 450,
-      "art": "green-door-stage",
+      "art": "winslow-latch",
       "end": "Mr Winslow Opens the Door"
     },
     {
@@ -445,7 +445,7 @@
       "id": "ending-alarm",
       "summary": "The alarm. Four hundred people, in the rain, on Paradise Row, with their coats over their heads, all facing the back of the theatre because there's nowhere else to look. There's a green door there. Three slow knocks. You've run round with Winslow's key and you open the street door in front of all of them; and behind it the green one opens, and there's Judith, in Harrow's cardigan, with the empty lit stage behind her. Nobody who was there has ever agreed what play they saw.",
       "words": 430,
-      "art": "green-door",
+      "art": "paradise-row",
       "end": "Everybody Out"
     },
     {

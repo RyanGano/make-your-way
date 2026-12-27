@@ -322,7 +322,7 @@
       "summary": "He comes over the trestle, slowly, singing, and it goes down behind the guard's van like a set of matches. So there's a train in Mundy's Creek with no way out. He backs it into the railway cutting, all stone, with two hundred people in the trucks and the doors shut and the engine playing its hose on them. It smells of cattle and lasts for forty minutes. Mr Lovelock conducts. You're in the third truck with the receiver still in your hand. REVISED: A hundred people.",
       "words": 440,
       "art": "guards-van",
-      "end": "Eleven Cattle Trucks"
+      "end": "Nine Cattle Trucks"
     },
     {
       "id": "ending-tunnel",
@@ -343,7 +343,7 @@
       "summary": "Nell stays to the end, since you asked it of her. She gives you the front by bearings, minute after minute, and the whole valley moves by her voice, and everyone in it lives. Then she says, 'It's rather close. Good night, Exchange.' That's all. They name the lookout after her. You keep the line in the board, with its own shutter; you've never let them use it for anyone else. Sad and quiet, no description. The goat walks into town on the third day. REVISED: She stays past the last moment when she could reach the cleft.",
       "words": 440,
       "art": "fire-tower",
-      "end": "Bearing"
+      "end": "Good Night, Exchange"
     },
     {
       "id": "ending-goat",
@@ -371,14 +371,14 @@
       "summary": "She orders you out, in the voice, and you go, by the back, in wet boots, with the board under your arm: just the one strip of it, the twelve shutters for Low Road and Main Street. The post office goes down behind you. You sit in the horse trough with it on your knees. They set the new one round it. The scorch marks are still there. Mrs Cope says it's government property and that you should've had it signed for. REVISED: One strip of the board, for Main Street and Low Road.",
       "words": 430,
       "art": "wet-blankets",
-      "end": "The Door"
+      "end": "Government Property"
     },
     {
       "id": "ending-swimming",
       "summary": "You go down. You leave the wire. The change comes over the top; forty people and a horse and Con with his hands held up out of the water. You count heads, out loud, all night, instead of numbers. You don't know what's happened to anybody else. In the morning you all walk up the street in your wet clothes, and the first thing that you hear is a bell ringing in the ruins: the test set, hanging from the bridge, and it's Mrs Cope, who's been ringing it since eleven. 'Thirty-one minutes past five,' she says. 'You're late.'",
       "words": 440,
       "art": "bridge-pole",
-      "end": "The Swimming Hole"
+      "end": "Fifty-Nine, with the Horse"
     },
     {
       "id": "ending-roll",
@@ -406,7 +406,7 @@
       "summary": "You climb. The two ends of the wire are a hand's breadth apart, and there's nothing to join them with; so you hold one in each hand, and it goes through you: you can feel it, all the valley's voices, like bees. You hang there in Con's belt until dawn. You can't speak to anybody, or hear them. You're only the wire. They all got through to one another. Nobody ever knew it had been out. REVISED: You bridge the gap with the test set's own leads, so you've no telephone; you come down into the creek, and hear nothing.",
       "words": 450,
       "art": "bridge-pole",
-      "end": "Con's Pole"
+      "end": "A Yard and a Half"
     },
     {
       "id": "ending-rain",
@@ -420,7 +420,7 @@
       "summary": "It's a line that's been out for years: the old Sugarloaf post, number nineteen, burnt in '98. You plug it in. It's a very clear line. A voice, an operator's voice, tired and polite, says that everybody's down at the creek; she's sent them all to the bridge; is that all right? You say that it is. She says, 'Then I'll close the board.' Abel tells you afterwards who had the exchange in '98. Con says that there's no wire on nineteen. A light, eerie ending, kind and not frightening. REVISED: A voice simply comes up on the wire, and says that it's number nineteen. '08.",
       "words": 440,
       "art": "dropping-shutters",
-      "end": "Wrong Number"
+      "end": "Number Nineteen"
     }
   ]
 }

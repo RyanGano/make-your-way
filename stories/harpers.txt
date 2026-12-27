@@ -1,0 +1,196 @@
+title: The Place of Truth
+genre: Historical mystery · Ancient Egypt
+blurb: You're the youngest hand in the king's tomb, your village's wages are twenty days late, and a chisel has just gone through a wall that isn't on any plan. Somebody has been here before you. Somebody was here last night. And the Vizier arrives in two days.
+cover: harpers-cover
+start: wall
+
+## wall
+[art: harpers-wall | Black over red.]
+Nebre draws in red, and you follow him in black.
+
+That is how it's done. The master goes first along the white wall with a reed brush and a pot of ochre, and sketches in the gods; and the apprentice comes after with the lampblack and makes them final. He sets his left thumb against the plaster, to know where he is, and sweeps out the long line of a shoulder in one breath. It's a beautiful line. Nobody in the two lands has a hand like Nebre's.
+
+It misses the elbow by the width of two fingers.
+
+You wait until he has moved on. Then you load your brush and put the elbow where it ought to be. You've been doing this for a year now. He's never said anything about it, and neither have you.
+
+You are eighty paces down inside a mountain. Overhead there's a hill of yellow rock with the noon sun beating on it, but down here it's always the same hour, and that hour is measured in wicks. Each man is given two in the morning, twisted out of old linen and rubbed with salt to stop them smoking. When the first has burned out, you eat. When the second has, you go home. This is the king's house of eternity, where he'll live when he has finished being king, and sixty people from your village have been cutting and plastering and painting it for as long as you've been alive.
+
+Nobody has eaten today. The first wick burned out some time ago, and the men in the lower hall put down their mallets, and sat for a little in the dark with their backs against the wall, and then got up and went on.
+
+The village is called the Place of Truth. No one grows anything there; it's a box of white houses in a desert valley, with a wall round it. You're paid in grain, on the first day of the month, from the temple across the fields. This is the ninth day of the month. The grain didn't come on the first, and it didn't come on the first of the month before, or not all of it, and by the scribe's reckoning you're owed for twenty days. This morning Iyneferti, who is Nebre's wife, and who has fed you since you were seven, was sweeping out her flour bin with a feather.
+
+"Reed," says Nebre.
+
+It isn't your name. It's what they call you. You were a thin child.
+
+"What does this say to you?" He's standing back, with his head a little on one side, looking at a place on the wall just to the left of the god he's drawn. "Is he walking? Or has someone told him to stand like that?"
+
+"He's walking," you tell him.
+
+"Good." He wipes his brush on his ear. There's always ochre on that ear. "I thought that he was. The Vizier will be looking at this wall in two days' time. I should like it if—"
+
+There's a shout.
+
+It comes from the side chamber, across the passage, where Khnum is squaring off a corner. You all know Khnum's voice. He's the biggest man in the village, and the loudest, and he can't ask for the salt without being heard at the river. But this isn't like him. It stops halfway.
+
+You take the lamp. When you get there he's standing quite still, with his mallet hanging from his hand, staring at the end wall, and the dust is running down out of the air all round him, and running *sideways*. It's being drawn, in a long pale thread, into a hole beside his knee.
+
+"I only tapped it," says Khnum. He's whispering. You hadn't known he could. "It's solid rock. It's meant to be solid rock for forty cubits. I only gave it a tap."
+
+You kneel down. The hole's no wider than a dinner bowl, with fresh white edges. A breath is coming out of it, cool, and dry, and very old. You hold up your lamp, and the flame leans over.
+
+"Is there a floor?" says Nebre behind you. He's laid his hand flat against the wall, and he isn't asking you what you can see, you notice. "Khnum. Make it bigger. Quietly, if you know how."
+
+It takes a hundred taps. When it's as wide as a pair of shoulders they both turn round and look at you. They're not your shoulders, but it's plain whose they'd fit.
+
+You go in on your stomach, pushing the lamp ahead.
+
+There is a floor. You stand up on it. You hold the light over your head, and out of the dark, all along the wall, come the colours: a red like the inside of a fig, green, and a blue so deep that you put out a hand to it. There are gods there. There are reeds, and ducks getting up out of the reeds. And there's a king, twice as tall as you are, walking hand in hand with a goddess; and somebody's taken a chisel to him. They haven't touched the paint around him. They've only cut out his name. You go along the wall with your lamp, and each time it ought to have been there, there's a neat, deep, bitten hole.
+
+It's a house of eternity. It's older than this one, and it isn't on the plan; if it had been, no one would have dreamed of digging here. No one can have stood in this room for a hundred years.
+
+Then you turn round, and see the sacks.
+
+They're along the far wall, stacked as high as your chin. You count them without meaning to. It's something hungry people do. There are ten, and ten, and ten, and you go on until you've got to sixty. You put your palm against the nearest. It gives, just a little. It's full. There's a knot at the neck, with a lump of clay pressed over it, and pressed into the clay is a seal; and you've seen that on the first day of every month of your life. It's the seal of the granary at the temple.
+
+It's barley. It's wheat. It's sixty sacks of your own bread.
+
+The dust on the floor's all trodden. There's a flat stone, with a draughts board scratched on it, and a game half played. There's a scatter of dried fig stalks. There's a lamp in a niche with its wick pinched out; you touch it, and your finger comes away black and wet with oil.
+
+"Well?" says Khnum's whisper, at the hole.
+
+You can't think how to begin. You take hold of the clay on the nearest sack, and break it off, whole, and drop it into your brush-bag. You couldn't say why. It's only that you don't believe you'll be believed.
+
+And something scrapes, a long way above you.
+
+You look up. At the far end of the tomb, past the last pillar, there's a square black shaft that goes up into the roof. As you watch, high up in the middle of the black, a grain of light appears, as small as a seed. Dust comes sifting down. There's the creak of a rope with a weight on it.
+
+Somebody's coming down.
+
+> Pinch out your lamp, get behind a pillar, and see who it is. -> hide
+> Back through the hole, now, and tell Nebre what's in here. -> master
+> Wait in the dark till they're past you, and then go up the way that they came. -> shaft
+
+## hide
+[art: nameless-tomb | The king without a name.]
+You pinch out the wick, and the dark comes down like a lid.
+
+You've got a pillar at your back, square and cold. You slide down it until you're sitting on your heels. You hope that Khnum has the sense to keep quiet. A light's growing on the floor. It swings, and steadies, and it's carried in at about the height of a knee, so that the first thing you see of the two men who come in under it is their feet.
+
+One pair's bare, and broad, and splayed, with river mud dried grey between the toes. The other has sandals on. They're good ones. The left has been broken at the strap, and mended with a twist of red cord.
+
+"Sixty," says the one with the bare feet. He's got a hoarse, cheerful voice that sounds as if it were used to carrying over water. "You said sixty. I'll be low in the water with sixty."
+
+The other one answers him; but it's only a murmur. He's whispering. He doesn't sound frightened. It's more as you'd whisper in a house where there were children asleep.
+
+They go along the stack together. A hand pats each sack. You hold your breath, with your cheek against the stone, while the light creeps round the edge of the pillar and stops an arm's length from your foot. The hand has come to the sack at the end. It feels about at the neck of it, where there isn't any seal.
+
+"Mice," says the bare-footed man.
+
+There's a pause. A fig stalk drops on the floor.
+
+"When do I load, then?" he says. "It's all one to me. I can't lie up in those reeds for ever."
+
+"After the Vizier's gone," says the whisper. "By water. You'll be told."
+
+They turn back. But the sandals don't follow the feet. They come across the floor by themselves, unhurried, right up to the end wall; it's the one with the hole in it, low down, behind you and to the left. You wait for him to cry out. He's got his own shadow in front of him, and he doesn't look down. He puts up his hand to the painted rock and lays the palm flat against it. On the other side of that wall is the king's house of eternity, with all its gods new from your brush. He pats it. It's how you'd pat a donkey that you had just bought.
+
+"Forty years," he says, half aloud; he's talking to himself, or to the wall. "It might be fifty. I don't mind waiting."
+
+And he follows the light away. The rope creaks. There's a scrape, and the grain of light goes up, and up, and it's gone.
+
+You go on sitting there. You find that your hands have been holding on to something. It's the edge of the pillar behind you, low down, close to the floor. There are lines on it. You feel for the lamp, and your flint; it takes four tries, for your fingers won't do as they're told.
+
+It's a cat.
+
+It's a drawing, no longer than your hand, scratched in with a nail and then gone over in black, very quick and sure. There's a cat, standing on its hind legs, in a servant's kilt. It's holding up a fan. In front of it, on a chair, sits a fat mouse, in a wig, with a cup of wine; and the look upon the face of that cat is the look of every servant who's ever worked for anyone. Somebody drew that a hundred years ago, sitting just where you are. He'd have been bored, and tired, and probably his dinner was late.
+
+You laugh. It comes out as a hiccup. It's extraordinary how much better you feel.
+
+You crawl out through the hole into the king's side chamber, and Khnum takes you under the arms, and stands you up like a jar. You tell them everything. You tell them about the feet, and the river, and the sandal. As you talk, you see Khnum's face getting darker and darker. When you've come to *after the Vizier's gone* he opens his mouth, and Nebre puts a hand over it. He has to reach up.
+
+"Not here," says Nebre. "A voice goes a long way in a hill." He stands thinking, with his thumb against the wall. "Go up and tell them that it was a rockfall," he says to Khnum. "Say you've hurt your foot. Limp. They'll be glad to stop early, they've nothing in their stomachs." And to you he says, "I'm going to hang the plasterer's cloth across it. That'll do until dark. Then there'll have to be something better than a cloth."
+
+He has already begun feeling about for the lime. You could stay, and help him to close it, once the others have gone. But there's to be a meeting on the roofs this evening. Everyone will be there, all the feet in the village; and you'd know one of those sandals again.
+
+> Stay behind, and help Nebre close up the wall. -> plaster
+> Go down to the village, and look at people's feet. -> council
+
+## master
+[art: lamp-and-line | He asks what colour the ground line was.]
+You're through the hole so fast that you leave some skin on it. Khnum gets you by the wrists and pulls. "There's someone coming," you tell them, "on the other side, there's someone coming down," and Nebre reaches past you, and pinches out the lamp.
+
+The three of you stand in the dark, and listen.
+
+There are voices. They're too low to make out: one hoarse, one hardly more than a breath. A light moves about, on the far side, and slides across the edges of the hole. It seems to go on for a very long while. You can feel Khnum shaking. It isn't fear. You get hold of a fold of his kilt, and hang on. Then there's the creak of a rope; and after that there's nothing.
+
+Nebre lights the wick again himself, by feel, quite quickly.
+
+"Tell me," he says.
+
+You tell him about the sacks, and he nods. You bring out the seal from your brush-bag, and lay it in his palm; he doesn't look at it. He goes over it with his thumb, and his mouth gets thin. Khnum has started to say something, and it's going to be loud. "Go up to the light," Nebre tells him. "Go and make a noise there, about something else. Say that it was a rockfall. You've hurt your foot. Send them all home early."
+
+"They're *starving* us!" says Khnum. "It's sitting there! I've got three—"
+
+"I know how many you have. I was at their naming. Which foot?"
+
+Khnum looks down. "The left," he says presently.
+
+"Then limp on that one," says Nebre.
+
+When the great flat steps have gone away up the passage, he turns round to you. You expect him to ask you about the men. "What was on the walls?" he says.
+
+You tell him that, too. You tell him about the reeds, and the ducks; and the king whose name's been cut away.
+
+"What colour was the ground line?"
+
+It's a strange thing to be asked. You have to shut your eyes and look. "It was yellow," you say. "It had red under it. It was all one stroke, right down the wall, he never lifted his brush."
+
+He doesn't say anything for some time. He's turned his face away, towards the hole. "No," says Nebre, in a voice that you haven't heard before. "He never did."
+
+Then he sets his thumb against the wall, and he's himself again.
+
+"Listen to me," he says. "A wall that's opened has to be reported. That's the law. We've broken into one king's house out of another's; it's the worst thing that can happen in this valley. It'll be somebody's neck, or it'll be his good name, and they'll begin with the man who was holding the chisel. You saw that hole. You tell me if anybody's going to believe he only tapped it. And it's two days until the Vizier comes." He's found the plasterer's cloth. He shakes it out, and hangs it up across the hole, and it stirs a little, in and out, as though there were somebody asleep behind it. "On the other hand," says Nebre, "there are sixty sacks of wheat."
+
+"We could tell the foreman," you say.
+
+"We could. And how did it get in there? It was carried. It went up past the watch-posts, at night, month after month. Somebody who knows when the guard changes let it by. And someone knew there was a hole in this hill to put it in, and I've lived in this village for sixty years and *I* didn't." He's rolling the seal between his finger and his thumb. "So I ask myself, whom do you tell? When you can't be sure who's been eating it?"
+
+You'd never thought of that. You think about it now. You go down the street in your mind, from house to house, past all the open doors. You've known them all your life. You've been given bread in every one.
+
+"There's Amennakht," says Nebre at last. "He's the scribe. He's as timid as a hare; but I've never known him to write down a thing that wasn't so." He gives you back the seal, and folds your fingers over it. "Or we hold our tongues tonight. We close this up between us, you and I, so that nobody can see it's been open, and we give ourselves a day to think. I'd need you for that. It'll want a good eye."
+
+He says it lightly. He's facing just a little to the left of you.
+
+> Take the seal to the scribe. -> scribe
+> Stay, and close the wall. -> plaster
+
+## shaft
+[art: desert-shaft | The back of the hill.]
+You pinch out the wick, and get down behind a pillar, and you breathe through your sleeve.
+
+There are two of them. They go by an arm's length away from you, with the one small lamp between them held low, and you see feet, and the hems of two kilts, and that's all that you do see. They've stopped beside the sacks. There's a mutter, and the slap of a hand on full sacking. You think of what Iyneferti would say. She'd say, *Well? Are you waiting to be asked?* You go round your pillar on hands and knees, and along the wall, and you put your hand up into the shaft. There's a rope. There are footholds, cut in the rock, a forearm apart. They're all worn hollow, like steps in an old house.
+
+You climb. You count, because it's better than thinking. At forty your arms are trembling. At seventy you make the mistake of looking down, and there's a light on the floor of the world the size of a lentil. At a hundred and four you put up your hand for the next hold, and there's nothing there but heat.
+
+You crawl out on your stomach into a noon so white that it hurts.
+
+It's the back of the hill. No one comes here. There's nothing to come for: it's all broken yellow rock, and a dead thornbush. They've got a couple of planks to lay over the hole, and a mat to go on the planks, and a few stones to go on the mat. From ten steps off you'd walk straight by it. But they can't do anything about the ground. It's soft here, between the rocks, and it's all been cut up into a path, and the path goes winding down round the shoulder of the hill, the long way, towards the river. You put your hand in one of the prints.
+
+Donkeys. There must be hundreds. They'd be going up heavy, for they've dug in deep at the toe; and they come down light. They're old, some of them, and have blown half full of sand. Some aren't. There's one that you see again and again, small and neat, with a chip out of the front of the hoof on the near side. She always goes first.
+
+You sit back on your heels, and look at where you live.
+
+You can see the whole of it. There's the river, a long way down, flat and shining, and the green on either side as if somebody had drawn a line with a brush and filled it in. There are the temples along the edge of the fields. You can see the white domes of the granary from here. And down on your left, in its dry valley, there's the village. It's so small. It looks like a box that somebody has put seventy lumps of sugar in, and lost the lid. There isn't one thread of smoke coming from it. It's the middle of the day, and there's nobody baking.
+
+It would've been in the dark, then, on moonless nights. They'd have come past all five of the watch-posts. You think of sixty sacks, in twos and threes, over that rock, month after month, going up; and behind you, on the other side of the hill, all of you were lying awake with your stomachs growling, thinking that the grain was late.
+
+You don't stay long. You've no water, and they won't be down there for ever. You take the goat track home, and get in by the back way, over Khnum's roof, and he very nearly brains you with a jar. He's been up from the tomb for an hour. He's told everybody that there was a rockfall. He's limping, and keeps forgetting which foot. Nebre's still up there, he says; he's hung a cloth across the hole, and sat down in front of it like a dog. Khnum would like to know if you're all right. He'd like to know if he can hit someone yet.
+
+You tell him about the hoofprints. He frowns.
+
+"That's a water donkey," says Khnum. "They're the only ones that go up and down here. There's a girl who leads them, down at the lines; a skinny one, who whistles. She'd know whose foot that was. She'd know it like you'd know your own mother's." He's looking over the edge of the roof. The street's filling up, all down its length, though the sun's still high. People have come out to their doors, and they aren't talking. "There's a meeting," Khnum says. "At sundown. It's everybody. Reed, I'm going to say it. I don't know what I'm going to say. But I'm going to stand up, and it'll come out."
+
+> Go down to the donkey lines, and look at some feet. -> donkeys
+> Stay for the meeting. Somebody ought to be sitting next to Khnum. -> council

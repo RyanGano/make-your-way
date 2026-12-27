@@ -240,7 +240,7 @@
       "id": "offer",
       "summary": "Penanuket, in the torchlight, holding up his hem. Half the ration, tonight, carts at the gate; the rest will be looked into; and everyone goes back to work, and nothing's said about any other sacks or any other tomb. He's sweating. The children can smell it. Khnum looks at his own, asleep in a heap. It isn't a small thing, half. Two of Mentmose's men come down off the hill with Hay between them. Then a runner: the Vizier's boat's been seen, a day early. Choices: 'We'll wait for him'; take the half.",
       "words": 800,
-      "art": "half-ration",
+      "art": "night-torches",
       "to": [
         "vizier",
         "ending-half"
@@ -363,7 +363,7 @@
       "id": "ending-half",
       "summary": "You take it. It's bread tonight. The children wake up and eat. In the morning everyone goes back up the hill, and the hole is plastered over, and the Vizier walks through and admires it. The other half's being looked into. Months later it's still being looked into. Nobody's sorry, exactly. But there's a silence you've got into the habit of stepping round, like a stone in the road, and every time you pass that wall you put your thumb on it. It's cold.",
       "words": 420,
-      "art": "half-ration",
+      "art": "night-torches",
       "end": "Half"
     },
     {

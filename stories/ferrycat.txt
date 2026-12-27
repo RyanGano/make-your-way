@@ -708,3 +708,169 @@ On the rail the gull's eye is going round like a wheel. "GIVE IT ME!" she shriek
 > Back down the gap with it. Then stay aboard, go over the water, and find Cemal on his hill. -> hill
 > Back down the gap with it. Then ashore here, to fetch the harbour-master to it. -> harbour
 > Let the gull have it. She *is* fast. -> ending-fishwrap
+
+## yard
+[art: breakers-dog | Up the Golden Horn, where the old boats go.]
+You smell it a long time before you get there. It's as if somebody had cut open the inside of a bell.
+
+The gate's iron and it's shut, but it was made to keep people out, so you walk through. Inside there's black mud and puddles with rainbows on them. The Golden Horn lies along one side, as flat as soup. And all down the shore, with their noses pulled up out of the water, are the boats.
+
+You'd thought there would be bits of them. You'd got yourself ready for that. What you hadn't thought of is that they'd still look like boats.
+
+They're lying over on their sides, one behind another, the way dogs lie when it's hot. Some have got no decks. The next has no skin; you can see straight in between the ribs, and out at the far side, to where there's washing on a line. There's a man high up in one of them with a flame in his hand, and it spits, and a piece of her comes away, about as big as a door, and falls in the mud. It makes hardly any noise. He pushes up his mask, and lights a cigarette.
+
+You go along the row, with your feet getting heavier. You don't look at everything.
+
+You stop at the fifth one, because you know her.
+
+She's got half a funnel. It was yellow once, with a band. She used to pass you, every morning of your life, just at the place where the smell changes, you going over and she coming back; and Cemal would put up his hand, and she'd whistle. It was a high, silly whistle, like a kettle. One day she didn't come. You'd noticed. You'd thought she had gone somewhere nice.
+
+You put your nose against her. She's cold right through. You've never met a cold boat.
+
+So that's a breaker. It isn't a place that boats go to. It's a thing that's done to them, by a man with a sandwich in his pocket.
+
+There's a hut by the water, with a stovepipe, and a window that wants washing. The door's ajar. It smells of aniseed and good dinners, and there's nobody in it. You look round the edge. There's a desk, a telephone, a calendar with a ring drawn round one of the squares. And along the back wall there runs a shelf, and on the shelf, all in a row and polished till they shine like fruit, stand the whistles.
+
+There must be thirty. He's kept them all. There are fat ones, and tall ones, and a set of three that's joined together. At the end of the row is a little yellow-stained one you know. Beside that, there's a space. It's been dusted. He's put down a clean bit of cloth in it.
+
+You find you're growling.
+
+"I'm ever so sorry," says somebody.
+
+You go straight up in the air. When you come down you're on the roof of the hut and three times the size you were.
+
+There's a dog down there. You'd taken it for a heap of coal sacks. It gets up, and keeps on getting up, till its back's nearly level with the window-sill: black, with a grey chin, and feet like loaves. There's a chain that goes from its neck to a ring in the ground. It lifts its great head to look at you, and it does it slowly, as though it had been told off for looking at things.
+
+"I didn't mean to make you jump," says the dog. Its voice is so deep that you feel it in the tin. "I should have coughed. It's only that you were having a cry, and I didn't like to interrupt."
+
+"I was not," you say.
+
+"No," the dog agrees, at once. "I expect that it was the smoke." It thinks. "People do, though. When it's one they knew. There was a captain who came, in the spring. He stopped for the whole day. He gave me the skin off his sausage." It sits down again, and the chain rattles. "I'm Zeytin. It means Olive. You needn't tell me yours. I'm not supposed to have visitors. I'm supposed to bite them."
+
+"Do you?"
+
+"I've never liked to," says Zeytin.
+
+You look him over. He's a dog. You can't get round that. He's got a dog's breath, and a dog's hopeful eyebrows, and he's wagging the last two inches of his tail, very low, where he thinks you can't see it. You've been brought up to believe certain things concerning dogs. But he lives here, and he hears everything that's said in that hut; and nobody's asked him one question since a captain with a sausage.
+
+Far off, down the Horn, a clock strikes. The sun's well over. There's a man on a hill on the other side of the water, and it's a long way back.
+
+And they're so quiet, that's the thing, the boats. In all that row there isn't one of them with anybody aboard.
+
+> Come down off the roof, and ask the dog for help. Politely. -> zeytin
+> You've seen enough. Back to the landing, over the water, and up the hill to Cemal. -> hill
+> Somebody ought to stay with them. -> ending-yardcat
+
+## zeytin
+[art: dog-chain | Zeytin, who has never liked to bite.]
+You come down in stages, so that he shan't think you're in a hurry.
+
+"Good afternoon," you say. It costs you something. "I wonder if you'd be so kind as to tell me what you know about a boat called the *Güvercin*."
+
+The dog's whole face goes up. It's like watching somebody open a pair of shutters.
+
+"Oh! She's tonight," he says. "She's coming in tonight, on the tug, straight after twelve. He's told the men double pay. He's ever so pleased. He's been singing." Then he sees your ears. "Is she yours? Oh dear. Oh, I am sorry. Is she nice?"
+
+"She's warm," you say. You can't manage any more than that.
+
+Zeytin lies down with his chin on his paws, so as to be lower than you are. He thinks for a time; you can very nearly hear it, like furniture being moved upstairs.
+
+"There's a letter," he says. "I don't know if that's any use. He was on the telephone about it, with the door open. He gets a bit loud. There's an old man who had it, and he's in the hospital, over on the other side, and he doesn't know anyone's after it. And the master said, so long as the old man's kept nice and quiet till midnight, it won't matter if there's ten letters. He said that he'd take him some oranges himself." The eyebrows go up in the middle. "I thought that was kind, about the oranges. But he laughed. It wasn't a kind sort of laugh. I've been worrying about it."
+
+"And the tug? Who sends for the tug?"
+
+"That's the harbour-master. On the quay, by the big bridge, up the stairs. He's got to stamp the paper, or it can't go. The master doesn't care for him. He says that he's a man who'd ask a drowning person for a ticket." Zeytin sighs, and a puddle shivers. "That's all I've got. I'm sorry it's not more. I'm not really told things. I only hear them."
+
+He's told you more in one minute, that enormous humble creature, than all the people on the boat between them. It's disturbing. You wash your shoulder, to give yourself time.
+
+"You've been a great help," you say to the shoulder.
+
+There's a thumping noise. It's his tail.
+
+You look at the chain, then. You hadn't, before, not properly. It's as thick as your leg. It goes from his collar to an iron ring; and all that's holding the ring is a peg, a wooden one, shoved down into a pipe in the ground. It sticks up by about the length of a sardine. The mud round it's been worn into a perfect circle by his feet.
+
+"That comes out," you say.
+
+"What does?"
+
+"The peg. You'd only have to pull it."
+
+Zeytin looks at the peg. He looks for a good long while. "I always thought," he says, "that it went all the way down."
+
+"How long have you been here?"
+
+"Six years," says Zeytin. "It was a different ring, to begin with."
+
+Neither of you says anything. High up in the ribs of a boat the flame spits.
+
+"I could take you," he says. He's hardly breathing the words. "If I was off. I'm not fast, but I'm big. People get out of the way. I could take you right to where the ferry goes from, only I don't think I'd do for the ferry; I've seen what happens to boats. Or I could take you to the stairs, where the stamp is. I know the way. I've watched the road out of the gate every day, and I've got it all by heart, as far as the corner." He swallows. "And I'd just have a look at the rest. I wouldn't touch it."
+
+You've ridden on a good many things. There've been trolleys, and a coffin once. You've never been on a dog; and if Bıyık's lot under the bridge should ever come to hear of it you'll have to leave the city.
+
+You take hold of the peg in your teeth. It tastes of rust and mud and six years. It doesn't want to. You put all your feet against the pipe, and you think about a space on a shelf with a clean cloth in it, and you lean back.
+
+It gives a squeak, like a mouse.
+
+"*Oh*," says Zeytin.
+
+It's halfway. One more would do it. He's standing up. He's shaking so hard that all the links are ringing. He's looking over your head, at the gate, and the road, and the corner; and you can see that you could tell him where to go, and he'd go there, as straight as a tram, because he's never been asked to do anything before by somebody who said good afternoon.
+
+Or else you could pull it, and hold on tight, and for once in his life let him choose.
+
+> "The ferry, please." And over the water, and up to the hospital. -> hill
+> "The harbour-master's stairs, please." -> harbour
+> Pull out the peg, hold on, and let *him* say where. -> ending-dog
+
+## hill
+[art: eleven-streets | Eleven streets, and a dog in every one.]
+The hill behind the landing goes up in eleven streets, and every single one of them belongs to somebody.
+
+You're a boat cat. You've lived all your life on the flat. The first street's cobbles, and it's got a bad-tempered spaniel. You go by along the top of a wall. The second's all steps. In the third there's washing hung across from side to side, and you get over it on a balcony rail, past a canary, who has a good deal to say. The sun's getting low. It comes along the streets sideways, and all the windows have gone to fire.
+
+Fourth: a terrier. Fifth: two of them, brothers. You're in a drainpipe for some time.
+
+By the seventh your feet have begun to hurt. It's the *hardness*. Nothing here moves. You keep putting down a paw expecting the ground to come up a little to meet it, the way that a deck does, and it never does. How do they bear it? How do they ever get to sleep? You sit down on a doorstep to think about that. When you look back, there's the whole of the strait lying down there, gone pink, with the boats drawing lines across it; and one of the lines has a tall black funnel at the front. She looks about as long as your whisker. You've never seen her from the outside from so far away. You hadn't known that you could put her behind one paw.
+
+You go on.
+
+It's in the ninth street that you meet the bakery. The door's open. It comes out and takes you by the nose: hot stone, and butter, and sesame; and something in a tray with white cheese in it, just that minute out of the oven. There's a flour sack beside the door, slumped down in the warm in the exact shape of a cat. You haven't eaten properly since yesterday. You stand there with one foot in the air. Then you put the foot down again, in front of the others, though you wouldn't say that it was your idea.
+
+And at the top of the eleventh street is the hospital.
+
+It's long and pale and has a great many windows. It smells of nothing. That's the horrible part. Everything's been wiped off. You creep in by a side door, behind a trolley, and the floor's so clean that you can see your own chin, looking worried.
+
+"Feet," says a voice.
+
+There's a cat sitting at the foot of the stairs. She's white. You've seen white cats, but this one's been *ironed*. She has got one paw exactly beside the other. She doesn't get up.
+
+"I beg your pardon?" you say.
+
+"Your *feet*," says the white cat. "I am Hemşire. This is my hospital. There are no ferry cats in it. There are no visitors after five. There's a mat."
+
+You wipe your feet. You do all four. You can't think how she's made you.
+
+"I'm looking for a man," you say.
+
+"We have ninety."
+
+"He'd have come last night, late. He's got one light foot and one heavy one. He smells of engine oil and rope. And tea, and bread," and to your annoyance your voice does something, "and he'd have had a fish with him. It wouldn't have been for himself."
+
+Hemşire says nothing. Somewhere a bell rings twice, and soft shoes go hurrying. She looks at you, all the way from your torn ear to the end of your tail, which has got something on it from the fifth street.
+
+"What does he call you?" she asks.
+
+You've got as many names as the boat has rivets. You've been Pasha today, or Uncle, or Smokey, or Sir. You've let them all go by, like gulls. There's just one that you've ever got up for; and you've never told anybody that you did, and that it's yours.
+
+"Arkadaş," you say.
+
+The white cat's whiskers move. It's a very small movement. You have the feeling she doesn't make many.
+
+"He's asked for you since midnight," says Hemşire. "The night nurse went through the telephone book. We all supposed that it was a *person*." She stands up. She looks both ways along the passage; and she says, to the wall, rather fast, "Third floor. The bed by the window. It's against every rule we have. You'll walk behind me, and you will not touch anything, and if anybody asks, you're a consultant."
+
+She's started up the stairs. On the landing there's a window propped open, for the air, and outside it a ledge runs along the front of the building, as wide as a cat. It'd be quicker. You wouldn't meet anyone. You could see him before he saw you, and get your face straight.
+
+The smell from the ninth street has followed you all the way up. You hadn't noticed how hungry you were until you stopped.
+
+> Up the stairs, behind the white cat. -> ward
+> Along the ledge, outside. Just to look at him first. -> ending-window
+> Go back to the bakery. Only for a minute: you ought to bring him something. -> ending-bakery

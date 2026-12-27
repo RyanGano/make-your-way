@@ -686,7 +686,7 @@ It's perfectly silent. You could hear a coin slide. You've got your back flat ag
 
 "I'm sixty-one."
 
-"I'm six hundred and four. You're a Halloway," she adds. "It's the chin. I knew your great-great-grandfather. He got as far as the coal cellar. He'd a bad chest." It's a dry, light, precise sort of a voice. She takes off the spectacles, and rubs them. "Are you going to do it now?" she asks. "Only, I should like to finish the set."
+"I'm six hundred and four. Ottoline Prudence. Miss. And you're a Halloway," she adds. "It's the chin. I knew your great-great-grandfather. He got as far as the coal cellar. He'd a bad chest." It's a dry, light, precise sort of a voice. She takes off the spectacles, and rubs them. "Are you going to do it now?" she asks. "Only, I should like to finish the set."
 
 The sword's coming down. It isn't on purpose. It gets as far as his knees, and he makes a small sound, and goes grey. It's the disc. He's stuck. He's bent over like a hairpin, with both his hands on the hilt.
 
@@ -772,12 +772,12 @@ You walk down the drive to clear your head. There's a bill pasted on the gatepos
 
 So that's the lie of the land. You could cure her with a roof. The roof's a claim; and the claim's a lie, and it's a lie about her. If you say *yes*, there'll be men with spears here by the end of the month. If it's *no*, then it goes on raining.
 
-You've got until noon tomorrow. You go back up to the house in the last of the light. You're thinking about that voice, coming out of the dark. *You're from the office.* She had known the form. She'd known the size of the *box*.
+You've got until noon tomorrow. You go back up to the house in the last of the light. You're thinking about that voice, coming out of the dark. *From the office.* She'd known the crest on your buttons at a glance. She had known it as you'd know your own front door.
 
-She had said that she'd like somebody to read to her. You haven't got any novels. You've got the Society's Published Accounts, it's what they give you in place of a pillow.
+Her eyes aren't good, either; those spectacles are as thick as a bottle. It strikes you that she might like to be read to. You haven't got any novels. You've got the Society's Published Accounts, it's what they give you in place of a pillow.
 
 > Take her the accounts, and read to her. -> ledger
-> "Miss Prudence, how do you know so much about Form 9?" -> policy-one
+> "Miss Prudence, how do you know so much about the Mutual?" -> policy-one
 
 ## ledger
 [art: ledgers | The Published Accounts.]
@@ -828,7 +828,7 @@ You've got a tape measure in your pocket. It's brass-bound, and six feet long. I
 
 ## policy-one
 [art: founders | How it began.]
-"I drew it up," says Miss Prudence. "I should hope I know it. I drew up all of them. Do sit; you make me nervous."
+"Well, I began it," says Miss Prudence. "I should hope I know it. I drew up all the forms. Do sit; you make me nervous."
 
 She tells it well. She's had three hundred years to get it straight.
 
@@ -869,7 +869,7 @@ There's a formula, for heaps. It's at the back of the handbook, along with *Hay*
 
 It takes all night. You chalk numbers on the wall. She calls out the coins to you by the feel of them, without looking: "That's an Osric. That's a Maud, she's clipped. That one's a button, it was the priest's, he was a dear man, but one had to watch him." You find eighty-four teaspoons. You find a wedding ring, in a twist of paper, with a note to say whose it was, and which hard winter she'd left it as security, and that it'd been paid off, and she had died before she could come for it. *Keep safe,* it says. It's dated two hundred and sixty years ago.
 
-You think about that, for a good while, while you're doing the north side. She founded this. It was her idea. All those people had put what they had into the one heap, and gone home, and *slept*. They'd trusted each other. It was because there was somebody down here, in the dark, with one eye open, who never took so much as a crown.
+You think about that, for a good while, while you're doing the north side. This is where the Mutual comes from. She founded it, three hundred years ago; it was all her idea. All those people had put what they had into the one heap, and gone home, and *slept*. They'd trusted each other. It was because there was somebody down here, in the dark, with one eye open, who never took so much as a crown.
 
 You add it up. You add it up again, from the bottom. You hand her the paper; and she goes down it with her pencil, much faster than you had, and puts a tick.
 
@@ -896,4 +896,268 @@ And you both hear wheels. They're on the gravel, over your heads. It isn't a far
 > Go up, with chalk in your hair, and give him the figures. -> glass
 > There are ninety thousand people who ought to know. Send it to the newspapers. -> ending-run-on
 > "What did you do the first time?" you ask her. "When it all went wrong?" -> ending-reserve
+
+## breakfast
+[art: castle-dinner | Thursday, ten o'clock.]
+Everybody has come down. They're all up at the one end of that enormous table, and they've all got something on their minds, and nobody's going to be the first to mention it.
+
+The Countess has on a riding habit and a fresh tiara. Lady Philippa has been scrubbed. She has drawn on a pair of eyebrows, in ink, and they aren't level. Next to her there's a very large pink gentleman with a moustache, in a dressing gown made from a curtain; that's Sir Bors Halloway, who is Dragon-Slayer to the King, and he's having an egg. He's eating it with an oyster fork. You notice that he looks up, each time, just before anybody coughs.
+
+And at the corner, very upright, with nothing on her plate but one slice of dry toast, cut into nine, is a woman with an umbrella.
+
+"Miss Stamp," says Miss Stamp, and she gives you her hand. You know quite well who she is. Every clerk in Quill Street knows it. She's the best assessor they've ever had. She found the Marquess of Tew's lost diamonds, in the Marquess of Tew. "I was sent after you. I've an envelope." She lays it down by the toast. It's cream, and thick, and there's a private seal on it. "I've been carrying that for six days, and I don't like it. I was told that I should open it if you found anything. I'd want witnesses for that. I count four." Her pale eyes go round the table. "*Did* you find anything?"
+
+There's a clatter. It's Pip. She's dropped the salt.
+
+No one speaks. You can hear the rain. You look at the Countess, and the Countess is looking at a turnip. You've been carrying something, too. It's got very heavy. "Yes," you say.
+
+She breaks the seal with her butter knife.
+
+It's only one line. She reads it over to herself, first, and nothing moves in that square, plain face. She turns the paper round and puts it in the middle of the table, beside the marmalade, where everybody can see.
+
+*Whatever it is, it is not to have been found. M.G.*
+
+"Well," says Miss Stamp. "That's very badly expressed."
+
+"He's *coming*," Pip bursts out. "He's coming *here*. There was a boy, on a horse; he said to air a bed. Sir Mortimer Glass. He'll be here by eleven." She looks as though she'd like to get under the table. "Who's *he*?"
+
+"He's my Chairman," you say.
+
+You find that you've got your pen out. You've unfolded Form 9, there among the crumbs. There's the line, and the two small boxes. You could do it this minute; you could put your tick in one or in the other, and blot it, and have it over, and by the time his carriage had got to the gate there wouldn't be anything left for him to say. You've dipped it. There's a drop of ink hanging on the end.
+
+"It won't count," says Miss Stamp. She hasn't looked up. She's eating the fourth piece of toast. "It's to be signed at noon. On the stroke, before witnesses. It's in the handbook; it's one of the older rules. I always wondered about that. I believe that it's so nobody can be made to do it in a hurry."
+
+You put down the pen.
+
+It's five past ten. They're every one of them looking at you, over the rims of their cups; and nobody's asked you what you're going to do. You wish that they would. It'd be nice to hear what you'd say.
+
+> Go down to the gate. You'd sooner meet him out there, on your feet. -> glass
+> Stay where you are, among the crumbs. Have another cup of coffee, and wait for noon. -> noon
+
+## glass
+[art: chairman-coach | Sir Mortimer Glass.]
+It's a beautiful coach. It's midnight blue. It's drawn up beneath the kitchen wall, out of the wind, with six horses steaming in front of it; and a footman has let down the step, and is holding an umbrella out over a puddle.
+
+"My *dear* fellow!" says Sir Mortimer Glass. "Or, my dear young lady; I never can remember. Look at you! You've been *working*!"
+
+He's all silver. He's got a silver head, and a silver-topped cane, and that smile. He takes you by the elbow. He walks you up and down, in the lee of the wall, as though the pair of you had been friends for years. He doesn't once look at the tower.
+
+"I'm so proud of you," says Sir Mortimer. "I want you to know that. I said to them, 'Send me someone with *no* experience,' and I must say that you've surprised me. You've been down there. Haven't you? You've got it on your boots." You look. They're yellow, up to the ankle; it's in the seams. "How is the old girl?"
+
+You'd had a speech. It's gone straight out of your head. "You *know* her?"
+
+"I was taken to see her when I got the chair. She gave me seed cake. She wanted to talk about *commas*." He gives a small, fastidious shiver. "I thought, *here's this enormous heap of money; and no one's allowed to do anything with it.* It simply sits there. She sits on it. D'you know what one could do with a hundred thousand crowns, if one only *said* that one had it? One could write policies for nine. And I have! It's all perfectly sound. Everybody's covered. There'll be nothing whatever the matter, just as long as they don't all ask at once." He pats your arm. "People don't, you know. They like to have the paper. They put it in a drawer."
+
+"She hasn't been well," you say.
+
+"No? I'm sorry to hear that." He is, too, for about as long as it takes to say it. He's stopped, just by the gatepost. He's looking at the bill that's pasted there; and he taps it, very lightly, with the end of his cane. "It's a dreadful thing, that. It's quite barbarous. I'd hate for anyone to see her. They'd come here with *axes*. And after that there'd be auditors." He sighs. "But then, on the other hand. If it *should* be that somebody, one of these days, were to do what it says there; well, then there'd be nobody left to say how much there was. Would there? One would just put a wall up. One might say that it was a million." He turns that smile on you. It's like having a lamp held up to your face. "I don't say so. I only think aloud. I've brought you something."
+
+It's a pen. It's gold, and it's got a little umbrella on the clip.
+
+"Partner," says Sir Mortimer. "There's an office. It's got the carpet. You put a tick in the box that says *No*; there was never any dragon; it's the simple truth, she never touched that tower. And you come home with me, in the warm. It's not even a lie." He folds your fingers round it. His hand's as dry as paper. "One has to think what's *kindest*," says the Chairman.
+
+It's twenty to twelve. The rain has slackened. You can hear the horses, shifting their feet. You're standing there with that pen in your hand. And you happen to look up.
+
+There are forty-four chimneys on Castle Thrupple. There's one that's directly over your heads; it's a square one, over the kitchens. It's the only one of them that's warm. It goes straight down. There's a wisp of something coming out of it; and you hear, quite faintly, a long, long way below, a sort of a gathering, indrawn, helpless noise. It's just the noise that you'd make yourself, if somebody had got pepper up your nose.
+
+It's a very handsome coach. You wonder if it's insured.
+
+> "They'll be waiting for us, Sir Mortimer. It has to be signed in the hall." -> noon
+> Look at the pen. It's a lovely pen. Put it in your pocket. -> ending-chairman
+> "Would you like to move your coach?" you say. "No? Then perhaps you'd just fill in *this*." -> ending-coach
+
+## noon
+[art: form-nine | Was it a dragon?]
+It's the great hall, since it's the only room that has enough dry floor. They've put a table in the middle. They've put a cloth on it, and your form's on that.
+
+There's a tall clock against the wall. It says eight minutes to twelve.
+
+They're all here. There's the Dowager Countess, in her second-best tiara, bolt upright, with her hand through Mr Crake's arm; or it may be that he's got his through hers. There's Pip. There's Sir Bors Halloway, the King's Dragon-Slayer, on a chest, in a good deal of armour and a pair of borrowed slippers. There's Miss Stamp, who's the finest assessor in the kingdom, and was sent here to keep an eye on you; she's got her umbrella furled, and an open envelope in her other hand, and in it there's a note from the Chairman to say that whatever you'd found, you hadn't. And there's the Chairman. Sir Mortimer Glass has taken the one good chair. He's crossed his legs. He looks like a man at a school concert, who's been told that it won't be long.
+
+Nobody's talking. You sit down. You smooth it out with your hand.
+
+*Was it a dragon?* There's one small box for *Yes*. There's a small box for *No*.
+
+You've been over it. You've been over it till it's worn through. If it's *yes*, then the Mutual pays. It's forty thousand crowns. They'd have the roof on by the spring, and it'd be dry, right down to the bottom; and she'd get well. And it isn't true. It would be you who had said that there was a dragon, on an official form, with a number on it; and there's a bill on the gatepost, and there's a man over there with a sword. They'd come up that drive in hundreds.
+
+If it's *no*, that's the truth. It was lamp oil. You could put it in evidence, you've got it in an envelope. The claim fails; howsoever caused. There's no roof. It'll go on raining.
+
+It says six minutes to.
+
+And the old man in the good chair is watching you, and smiling. It strikes you that he doesn't mind which. He'd *like* it to be *No*. But if it was *Yes*, then somebody'd be along, with an axe, and tidy up for him. He's got nine promises out for every crown that there is, he told somebody so this morning, quite cheerfully. There's not a box for that.
+
+You look at the *Remarks*. It's one dotted line. It's about as long as your finger. *I never held with that,* somebody ought to have said. *It was the printer.*
+
+You look up. You couldn't say why; it's what you do with a sum, when it won't come out. There's the fireplace, big enough to drive a cart through; and above it, in a black frame about eleven feet high, there's that picture. It's got its face to the wall. It's been there the entire time. Everything else in this hall's a Thrupple. You've been wondering since Tuesday who it was that they'd fallen out with.
+
+Everybody hears it. It comes up out of the floor. She's trying to do it quietly.
+
+The Countess has shut her eyes. Sir Bors looks at the ceiling. "Boiler," says Miss Stamp, very clearly, to nobody.
+
+The clock gives a whirr. It's getting ready to strike.
+
+> Leave both the boxes empty. Start writing on the dotted line, and don't stop. -> ending-remarks
+> It wasn't. So tick *No*, and tell them why, and say you're sorry. -> ending-noon-no
+> "What does it *mean*, 'Dragon'?" you say. "It says, see Schedule 4. Mr Crake, would you turn that picture round?" -> ending-schedule
+
+## ending-no
+[art: garden-rake]
+[end: No]
+You tick it. It takes less than a second. The pen makes a small dry sound.
+
+"Quite right," says the Countess. She sees you off from the top step, among the buckets, with her umbrella. She doesn't reproach you with anything. She's put the rake back in its place. "Do go carefully," she calls. "The bridge is a bit of a *formality*."
+
+You're commended. You get a letter from the third floor, and a desk that's nearer to the window. In the second year you're given your own stamp. *No*, as it turns out, is what you're good at. You do a shipwreck; you do a flood. You get a name for never having been taken in.
+
+It comes in the post every October. It's a small, stiff packet, with a Thrupple postmark. There's nothing in it but a teaspoon, wrapped in a bit of clean rag. They're never the same. There's a slip of paper that goes with it, in a neat sloping hand. *With compliments, for your trouble.*
+
+You think that it must be the old lady. You think it's a joke, about the rake, though you can't see how it goes. You put them in the drawer. You've six of them, and then you've nine. You'd meant to write.
+
+There's a thing that you find yourself remembering. It's how she had held out that lantern. She'd used three matches.
+
+And there's an October when it doesn't come. You notice about the tenth. You think, *it's the post*. On the twentieth you catch yourself going down to look in the pigeonhole. By the first of November you've got the file out. It's a thin file. You turn over the pages, one after another, with your thumb. *Claw marks (?).* There isn't a single thing in it that's wrong.
+
+It's gone midnight. You're in the stable, with a candle, doing up a girth. Your fingers won't work. He's nearly thirty now. He looks round at you, and at the rain; he gives you his opinion.
+
+"I know," you tell him. "I *know*. But we could be there by Thursday."
+
+## ending-yes
+[art: form-nine]
+[end: Yes]
+You tick *Yes*. It has a flourish on it. It goes over the edge of the box.
+
+It's quite the kindest thing that you've ever done. You think so all the way home. The Mutual pays up, after a certain amount of screaming on the fourth floor. There's lead on that roof by the spring; there's a new tower. They name a bucket after you, and retire it.
+
+But it's a funny thing about a *yes*. You'd thought of it as staying where you put it.
+
+There's been a dragon, you see. It's official; it has a number. The Palace has got a copy. It's in the *Gazette* by Friday: there's an engraving. By the summer there's a camp at the bottom of the drive. There are four hundred men, with spears. There's a stall. There's a pamphlet, *The Dragon Peril*, and another, *Dragons: Where Are They Now?* There's a tax. They're digging a moat round the capital. A gentleman in the Lords has seen one in his orchard.
+
+Pip writes to you, once a week. *Dear Assessor. They came into the garden and stuck a pike in the compost. Granny has told them that it was a green one and it went NORTH. O. says it's all very interesting. She's moved into the back scullery of the cellar and we've bricked up the front. She hasn't had any visitors. She doesn't cough now. She's quite dry. She asked me if you were well.*
+
+You do what you can. You get rather good at it. You spend your Sundays in the shed. You cut them out of roofing slate, and paint them, and put a thin gold line round the edge; you take a coach, and leave them where they'll be found. They've been found in Tew. They've been found on two separate mountains. The army goes off to look, with drums; it's always going north. It's been three years now. You've got the whole of it to keep up, by yourself, and you daren't stop.
+
+There's a man who was carried off (short way) by one, last Tuesday. He's put in a claim.
+
+It has come to you, for assessment. It's you they all go to. You're the expert.
+
+## ending-apprentice
+[art: wings]
+[end: Premium Rates]
+"The next five *years?*" says Pip.
+
+"There's a stool. It's next to mine. It's four crowns a month, and you get your own tape."
+
+She stares at you. She's so astonished that it can't get on to her face, there aren't the eyebrows for it. "But I *burned down* a—"
+
+"That's just it," you say. "There are ninety people in that building, and I'm the only one who has ever seen a fire. I've only seen it afterwards."
+
+So the claim's withdrawn. She writes it out herself, in ink, on the kitchen table. *It wasn't a dragon it was me.* There are four pages, with diagrams; there's a section on valves. Nobody at the Mutual had ever received a voluntary confession with a bibliography. It goes all the way up to the third floor, and back down again, initialled by everyone, and somebody has written on it, *Who IS this?*
+
+You're the terror of Quill Street, inside a year. You look, and she *asks*. She just opens her mouth and it comes out. She said to the Duke of Marl, "But why did you put all the pictures in the coach *before* you smelled the smoke?" He cried. They've had to get in a special chair. No one can lie to Lady Philippa Thrupple. It isn't that she catches them. She looks so *sorry* for them.
+
+It isn't long until she's asked the wrong question of Sir Mortimer Glass. She'd met him on the stairs. "How much is there, really?" said Pip. You'd have paid money to have seen his face; and as it turned out, so would nine thousand policyholders.
+
+The roof of Castle Thrupple's done. She did that out of her wages, a slate at a time. You used to go down there on the Friday coach, to hold the ladder. She'd told you what was in the cellar before you'd even got your boots off; she had lasted a day and a half. It was a record.
+
+"I *said* that you'd like each other," says Pip.
+
+The Mark Nine's out on the lawn. It's got an umbrella over it, with a hand on.
+
+## ending-fineprint
+[art: castle-library]
+[end: P.T.O.]
+You turn over.
+
+*Note 61,* it says. *Well done. Most people stop at sixty. See the green volume, p. 9.*
+
+It's only just behind you. You can reach it without getting up.
+
+It's called *A Short History of the Comma in Marine Insurance*. It's by O.P. It's in nineteen volumes. You'd no idea; nobody's ever told you; you had thought it was only you. There's a footnote on page nine which makes you laugh out loud, by yourself, at half past four in the morning. It's about demurrage. It refers you to an appendix.
+
+They find you on the Friday. You're on volume six. You've got ink on your chin, and somebody has put a rug round you, and there's a cold scone. "It's gone *noon*!" Pip's saying. "It was noon *yesterday!* You didn't sign the form!"
+
+"No," you agree. "It'll be suspended. 'Until the assessor has finished reading.' It's Rule 11, there's a lovely note to it." You turn the page. "Could you move the lamp?"
+
+And as far as Quill Street's concerned, it's suspended still. They sent a letter; and in a year or so they sent another. Sir Mortimer didn't press it. It appeared to suit him quite well. You had your wages on the first of every month. There isn't anybody at the Mutual who could work out how to stop them.
+
+You're the librarian. You've got it all in order now. You've got the windows mended. You're on the Fs.
+
+There's a warm place on the hearthrug, and that's where you sit. You read out the good bits. You'd always done that, it was only to yourself; and one night, in your second winter, there was something about a Lighterman, and you said, "But surely he'd be *liable?*" and put down your book to think about it.
+
+"Not if it was at anchor," says a voice from underneath the floor. It's dry, and light, and precise. "I always thought that it was rather hard on him. Do go on, dear. You do the voices so well."
+
+## ending-certificate
+[art: slayer-arrives]
+[end: Certified Extinct]
+He looks at you with his mouth a little open.
+
+"*Could* I?" says Sir Bors.
+
+"Who else is there? If the King wanted to know, he'd have to ask you. It's on the card."
+
+You fetch the ink. He writes it at the hall table, breathing hard, with his tongue between his teeth. He's got a big round schoolboy's hand. *I, Bors Halloway, Knight, being the only person in the kingdom who is qualified to say so, do hereby certify that there are no dragons, and that there haven't been, for ages.* He looks up. "Shall I put 'ages'?"
+
+"Put 'two hundred years'."
+
+He puts it. He signs it; he does the seal, with his grandfather's ring. And he sits and looks at what he's done, and his big pink face begins to work. It takes you a moment to understand. There's no such thing as a Dragon-Slayer now. He's abolished it. There's no stipend, nor small house. There's no bounty, either; there's nothing for it to be *on*. He's got rid of the lot, with one sheet of paper; and that sword's leaning up against the wall, and nobody, ever again, is going to ask him to pick it up.
+
+"I've been so *frightened*," says Sir Bors. The tears are running down into his moustache. "I've been frightened since I was *nine*."
+
+And it follows, of course, that it can't have been a dragon that burned the tower. You take out Form 9. You tick *No*. You say that you're sorry, to the Countess; and she looks at the certificate, for a very long while, and she kisses the both of you. She'd take that over a roof. She says she'll have it framed.
+
+There's a cough. It comes up through the floor. All the armour shivers.
+
+Nobody breathes. Sir Bors wipes his eyes. He picks up his certificate, and he holds it out in front of him, by the two corners, like a shield.
+
+"*Boiler!*" he says, in a voice that you could've heard in the village.
+
+He's bought a cottage there, with his savings. He goes up on a Sunday, for his tea, to see to it. He's thought to be a sort of plumber. He takes seed cake.
+
+## ending-flight
+[art: wings]
+[end: Howsoever Caused]
+You'd like it to be noted that you only meant to hold the tail.
+
+There's a gust. There's a sort of a *twang*, as three ropes go at once. The end of the roof comes towards you a good deal faster than it ought to; and then it's behind you, and there isn't anything at all under your boots but the kingdom.
+
+"It's *WORKING!*" screams Pip.
+
+It is. That's the dreadful part. You're lying along the spar on your stomach, with your arms and your legs wrapped round it, and your hat's gone; and it's as steady as a church. The castle goes by beneath, with all its buckets winking. There's a small figure on the step, waving a tiara. There's the village; there's the entire public bar of the Slain Worm, stood out in the road, with its mouth open. You hear the landlord yell something about tuppence.
+
+You've checked those sums. There's one that you hadn't thought to do. "*Pip!*" you shout. "*How do we get DOWN?*"
+
+There's a pause.
+
+"*I was going to do that NEXT!*" she shouts back.
+
+It's a west wind. It's very reliable. It's ninety miles, to Quill Street, and Dobbin did it in three days; you do it in two hours and ten minutes. You come in over the rooftops, scattering pigeons. There's the Mutual, with its flag. There's its fine glass dome; it lets in the light upon the Claims Department. It's covered, you've time to think. It's under *Hail*.
+
+There are ninety clerks at their desks. They look up. You land in the *In* tray.
+
+It's a while before anybody speaks. A sheet of glass falls out of the ceiling, and breaks. A very old man in a green eyeshade has got to his feet. He's looking at eleven yards of oiled silk, and a girl with no eyebrows, who's laughing so hard that she's got hiccups. He reaches behind him, slowly, for the big book.
+
+"What was the *cause?*" says the Head of Claims.
+
+They're still looking. They've been through it from cover to cover. It isn't Fire. It isn't Storm; it isn't Horse. There's no clause that covers it, and there's none that excludes it. They've had to start a new page.
+
+You'd got as far as *No* on the other one. But it's Policy Number 90,001 that they'll remember you for. *Assurance against Falling Out Of The Sky.* There's a queue. You're the first name on it.
+
+## ending-run
+[art: dragon-cellar]
+[end: Page One]
+You're up a hundred and four steps before you've drawn breath. You're down the drive. It's in the handbook, page one! You did just what you're supposed to!
+
+You tick *Yes*. You tick it so hard that you go through the paper. You tell the ostler. You tell all of the people on the coach, and every soul at each of the inns; you say that it was as big as a barn, and you say there was *gold*. They stand you drinks. Your hands don't stop shaking until Friday. Somebody buys your story, for the papers.
+
+You're quite a figure, in Quill Street. You've got a scar, that you had from a door.
+
+It's only by degrees that you start to remember the rest of it. It comes at odd times. You're washing a cup. *Do wipe your feet,* you think. There'd been a mat. She'd had a chair put out; she had dusted it. She'd had her spectacles tied on with a ribbon. "Oh, *good*," she'd said.
+
+You were told how it had ended by a man in a pub. There'd been forty of them, with axes. They had broken down the door. There was nobody there. There was the lamp, still warm; and a heap of gold as big as a cathedral, and not one of them could think who it belonged to, and there's been a court case. There was a crossword, all but finished. She'd gone in the night, he said. She must have gone up through the coal hole. They found a tray of scones out on the step, with a cloth over.
+
+You saw her once. It was November. You were on a carrier's cart, out beyond Marl, on a flat grey road in the rain. There was somebody a long way off, across a ploughed field. You took it for a haystack. It had a shawl on. It had got a carpet bag in its mouth; and it was standing there, turning its head, first to the one side, and then the other. It was looking for somewhere dry to put it down.
+
+You shouted out to the man to stop. You shouted, and you ran. You ran right across that field, with the mud up to your knees, and your satchel banging.
+
+"*Miss!*" you were calling. "*Miss! I'm from the office!*"
 

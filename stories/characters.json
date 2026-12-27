@@ -5,37 +5,19 @@
       "name": "Ada Marrow",
       "role": "Principal Keeper of Gull Rock Light",
       "voice": "A small, tough woman in her sixties who has kept lights for forty years. Blunt, dry, swears freely but never cruelly, impatient with fuss, fiercely protective of her lamp and of ships at sea. Speaks in short sentences, 1950s British coast. Calls the reader 'the new one' and never guesses whether they're a man or a woman. Hides pain and fear behind sharp humour.",
-      "at": [
-        "teeth",
-        "douse",
-        "hide",
-        "flare",
-        "stall",
-        "wren",
-        "waveoff",
-        "fight",
-        "ada-first"
-      ]
+      "at": ["teeth", "douse", "hide", "flare", "stall", "wren", "waveoff", "fight", "ada-first"]
     },
     "tobias": {
       "name": "Tobias Wick",
       "role": "runs the mail boat out of Ferris",
       "voice": "A big, weathered, quiet man of few words. Gruff, evasive when uncomfortable, looks at the water rather than at people. Kind underneath and ashamed of something he won't name until the story has revealed it. 1950s British fishing-town speech, slow and plain.",
-      "at": [
-        "tobias",
-        "rescue",
-        "confront"
-      ]
+      "at": ["tobias", "rescue", "confront"]
     },
     "davy": {
       "name": "Davy Wick",
       "role": "a boy of about twelve from Ferris",
       "voice": "From the fishing town of Ferris on the mainland, not from Gull Rock.Eager, brave, talks fast when frightened, idolises Ada, embarrassed about his uncle. Has a twisted ankle and is trying not to show how much it hurts. Plain 1950s boy's speech, says 'Miss Marrow'.",
-      "at": [
-        "rocks",
-        "lamp-davy",
-        "shore"
-      ]
+      "at": ["rocks", "lamp-davy", "shore"]
     }
   },
   "inkwold": {
@@ -43,76 +25,37 @@
       "name": "Quill",
       "role": "a talking crow, made of ink",
       "voice": "Sardonic, fussy, a know-it-all who is secretly very fond of the reader, whom he calls 'Apprentice'. Complains constantly, gives advice whether wanted or not, brags about his wings. Short, witty lines. Afraid of the white, unmapped places, though he'd never admit it.",
-      "at": [
-        "follow",
-        "wood",
-        "tinker",
-        "lights",
-        "escape-hollow",
-        "redraw-hollow",
-        "river",
-        "pay",
-        "raft",
-        "crossroads",
-        "city",
-        "scrivener",
-        "stowaway",
-        "stair",
-        "stair-top",
-        "feast",
-        "raft-shore",
-        "ferryman",
-        "edge",
-        "orrin-pen"
-      ]
+      "at": ["follow", "wood", "tinker", "lights", "escape-hollow", "redraw-hollow", "river", "pay", "raft", "crossroads", "city", "scrivener", "stowaway", "stair", "stair-top", "feast", "raft-shore", "ferryman", "edge", "orrin-pen"]
     },
     "orrin": {
       "name": "Orrin Vell",
       "role": "the old mapmaker, the reader's master",
       "voice": "Elderly, gentle, absent-minded, precise about maps and vague about everything else. Speaks warmly and a little formally, calls the reader 'my dear apprentice'. Tired, short-sighted, quietly afraid he isn't equal to what's asked of him.",
-      "at": [
-        "library",
-        "together",
-        "archivist",
-        "blank",
-        "flee",
-        "orrin-pen"
-      ]
+      "at": ["library", "together", "archivist", "blank", "flee", "orrin-pen"]
     },
     "mabbet": {
       "name": "Mabbet",
       "role": "a travelling tinker who mends things",
       "voice": "Round, cheerful, practical old woman. Talks while she works, full of homely sayings, sniffs at nonsense. Generous with tea and plum cake, shrewd about people.",
-      "at": [
-        "tinker"
-      ]
+      "at": ["tinker"]
     },
     "fennick": {
       "name": "Fennick",
       "role": "a hermit who lives on Ammer Mountain with his goat",
       "voice": "Gruff, unhurried, speaks in as few words as possible. Long silences. Knows the mountain and the old ways. Fond of his goat.",
-      "at": [
-        "stair",
-        "hermit-advice"
-      ]
+      "at": ["stair", "hermit-advice"]
     },
     "bess": {
       "name": "Old Bess",
       "role": "the scrivener, who keeps a shop of words",
       "voice": "Tiny, very old, thick glasses. Loves words for their shapes and sounds, invents new ones, considers every question carefully before answering. Precise, a little whimsical, kind.",
-      "at": [
-        "scrivener"
-      ]
+      "at": ["scrivener"]
     },
     "ferryman": {
       "name": "the ferryman",
       "role": "who poles travellers across the River Lethe-Not for a fare paid in memories",
       "voice": "Tall, pale, solemn and courteous. Speaks slowly and softly, in old-fashioned formal sentences. Never hurries. Melancholy rather than menacing.",
-      "at": [
-        "river",
-        "pay",
-        "ferryman"
-      ]
+      "at": ["river", "pay", "ferryman"]
     }
   },
   "long-quiet": {
@@ -126,51 +69,31 @@
       "name": "Commander Okafor",
       "role": "station commander",
       "voice": "Calm, dry, economical, used to command. Says little and means all of it. Protective of her crew.",
-      "at": [
-        "wakecrew",
-        "escapeup",
-        "negotiate"
-      ]
+      "at": ["wakecrew", "escapeup", "negotiate"]
     },
     "haldane": {
       "name": "Dr Haldane",
       "role": "biologist",
       "voice": "Brilliant, intense, emotional, talks fast when excited about the life in the water. Torn between wonder and fear.",
-      "at": [
-        "wakecrew",
-        "escapeup",
-        "negotiate"
-      ]
+      "at": ["wakecrew", "escapeup", "negotiate"]
     },
     "rahal": {
       "name": "Sami Rahal",
       "role": "submersible pilot",
       "voice": "Easy-going, jokey, chews peppermint gum, plays guitar badly. Taught the reader to pilot the Remora. Brave in a casual way.",
-      "at": [
-        "wakecrew",
-        "escapeup",
-        "negotiate"
-      ]
+      "at": ["wakecrew", "escapeup", "negotiate"]
     },
     "novak": {
       "name": "Petr Novak",
       "role": "station engineer",
       "voice": "Practical, grumbling, swears when things break, endlessly resourceful with spare parts. Warm-hearted under the grumbling.",
-      "at": [
-        "wakecrew",
-        "escapeup",
-        "negotiate"
-      ]
+      "at": ["wakecrew", "escapeup", "negotiate"]
     },
     "bekele": {
       "name": "Dr Yusuf Bekele",
       "role": "station doctor",
       "voice": "Gentle, careful, a worrier. Keeps potted succulents. Asks how the reader's head is before anything else.",
-      "at": [
-        "wakecrew",
-        "escapeup",
-        "negotiate"
-      ]
+      "at": ["wakecrew", "escapeup", "negotiate"]
     }
   },
   "midnight-baker": {
@@ -178,42 +101,25 @@
       "name": "Dorrit Pask",
       "role": "baker, and owner of Pask's bakery in Great Snedding",
       "voice": "A short, square woman of sixty-eight who has baked every night for forty-one years. Talks in instructions and short flat statements, asks questions she already knows the answer to, sniffs at fuss. Never says thank you; the most she'll say is 'That'll do'. Kind underneath and would hate to have it noticed. Changes the subject if anyone mentions her hands. 1950s English small-town speech. Calls the reader 'you' and never guesses whether they're a man or a woman.",
-      "at": [
-        "shop",
-        "shelter",
-        "dorrit-lease",
-        "reunion"
-      ]
+      "at": ["shop", "shelter", "dorrit-lease", "reunion"]
     },
     "wilf": {
       "name": "Wilf Oddie",
       "role": "the paper boy, aged ten",
       "voice": "Small, quick, serious, in a cap too big for him. Speaks fast, in facts and exact numbers. Honest, and careful about sentences that are nearly lies. Lives with his gran, who is deaf. Loves finding the hole in an argument. Goes quiet and offhand about anything that really matters to him. 1950s English boy's speech.",
-      "at": [
-        "dough",
-        "wilf",
-        "ovens",
-        "dawn"
-      ]
+      "at": ["dough", "wilf", "ovens", "dawn"]
     },
     "lisle": {
       "name": "Conrad Lisle",
       "role": "owner of Lisle's Loaves, the sliced bread sold in forty towns",
       "voice": "Fifty-seven, thin, immaculate, grey gloves. Very soft-spoken, very polite, formal complete sentences, never raises his voice. Dry and precise about business. Always declines food and won't say why unless the story has already told it. Tired and a little sad behind the manners. Lived in Great Snedding for a time as a boy.",
-      "at": [
-        "gentleman",
-        "confront",
-        "taste"
-      ]
+      "at": ["gentleman", "confront", "taste"]
     },
     "lodger": {
       "name": "the Lodger",
       "role": "the bakery's sourdough starter, a hundred and forty years old, in a crock",
       "voice": "Has no words of its own. Speaks only in short scraps it has overheard from generations of bakers: 'Mind your backs.' 'Shut that door.' 'Oh, there's a love.' 'Who's had my good knife?' Strings two or three of these together to get its meaning across, one to three short phrases at a time. Hears everything and can't see at all. Kind, eager to help, anxious, very old, easily pleased.",
-      "at": [
-        "understand",
-        "ask-want"
-      ]
+      "at": ["understand", "ask-want"]
     }
   },
   "ferrycat": {
@@ -221,39 +127,25 @@
       "name": "Cemal",
       "role": "deckhand on the Güvercin for forty years",
       "voice": "Sixty-eight, slow, warm, serious. Talks to the cat exactly as he would to a respected colleague, and calls it Arkadaş, which means friend. He can't understand anything the cat says and never pretends to; he guesses from its face and tail, often nearly right. Short plain sentences, small jokes, the price of coal, the state of his knee. Tender about the boat, shy about himself. Apologises about the fish. Always asking what time it is.",
-      "at": [
-        "ward",
-        "nightward",
-        "landing",
-        "escape",
-        "crossing"
-      ]
+      "at": ["ward", "nightward", "landing", "escape", "crossing"]
     },
     "biyik": {
       "name": "Bıyık",
       "role": "one-eyed chief of the bridge cats",
       "voice": "A huge old tomcat who talks like a retired gangster: slow, courtly, slightly injured, full of 'I hear' and 'the boys tell me'. Never gives anything away for nothing, and mentions the price. Calls the boat 'your steam yacht'. Respects manners. Secretly soft-hearted, and changes the subject if it shows. Understands cats, gulls and dogs, and has a low opinion of the last two.",
-      "at": [
-        "bridge"
-      ]
+      "at": ["bridge"]
     },
     "zeytin": {
       "name": "Zeytin",
       "role": "the yard dog at the breaker's",
       "voice": "Enormous, lonely, humble, with a very deep slow voice. Apologises a great deal. Says 'I'm ever so sorry' and 'I'm not really told things, I only hear them'. Grateful for any question. Thinks carefully before he speaks, and takes everything literally. Has never been past the gate, and is curious about everything beyond it. Never sarcastic, never unkind.",
-      "at": [
-        "yard",
-        "zeytin"
-      ]
+      "at": ["yard", "zeytin"]
     },
     "hemsire": {
       "name": "Hemşire",
       "role": "the hospital's cat",
       "voice": "White, spotless, strict. Speaks like a head nurse, in short clipped sentences, often in the form of rules: 'Feet.' 'There are no visitors after five.' 'You will not touch anything.' Refers to it as her hospital. Never admits to bending a rule, though she'll look at the wall while it's bent. Underneath, she worries about every patient.",
-      "at": [
-        "hill",
-        "nightward"
-      ]
+      "at": ["hill", "nightward"]
     }
   }
 }

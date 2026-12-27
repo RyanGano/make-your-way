@@ -1,0 +1,114 @@
+title: The Ferry Cat
+genre: Animal tale · Istanbul
+blurb: You're the cat on an old steam ferry, and this morning the deckhand who shares his breakfast with you hasn't come. At midnight they're taking the boat away. You know something's wrong, you know what's in his breakfast tin, and nobody on two continents understands a word you say.
+cover: ferrycat-cover
+start: basket
+
+## basket
+[art: ferrycat-locker | Karaköy landing, before the sun.]
+You wake on the tin, and breakfast is late.
+
+This has never happened before. You keep your eyes shut and give it a chance to put itself right.
+
+Everything else is where it should be. The boat is under you, breathing. She's a steam ferry, long and white and older than anybody, with a tall black funnel that is the warmest place in the world. Her name is *Güvercin*, which means *pigeon*, and you have always thought that in poor taste. All day long she carries people over the water from one side of Istanbul to the other, and then, because people can't make up their minds, she carries them back. You've lived on her all your life. You are a grey cat with a torn ear and excellent whiskers. You don't belong to anyone.
+
+There is, however, the matter of Cemal.
+
+Cemal is the deckhand. He has hands like rope, and he smells of engine oil, tea and bread. Every morning, before the first crossing, he comes up the gangway with one heavy step and one light one, says, "Good morning, Arkadaş," and sits down on the bench beside his locker. You get down off the tin. He opens it. There's half a sesame ring in there, still warm, and a piece of white cheese, and one olive. He eats, you eat, and he tells you about things: the price of coal, the state of his knee. At the end he always holds out the olive. You don't like olives. You have made this plain every day for years. He eats it himself, and says, "Ah, well. Tomorrow."
+
+It isn't affection. It's an arrangement.
+
+You open one eye.
+
+The sky over the domes has gone the colour of milk. The gulls are up. Somebody is coming along the deck, and your ears go forward by themselves; but both the steps are light, and there's a sneeze in between.
+
+It's a boy. He's long and thin and smells of soap and worry, and he is wearing Cemal's cap.
+
+You look at that cap for some time. It comes down over his ears. It has forty years of Cemal in it, and underneath there is this *boy*.
+
+"Oh," he says. "Hello, puss. Are you meant to be..." And he sneezes again, so hard that he has to hold on to the rail.
+
+You turn your back on him. There's a great deal going on this morning that nobody asked you about. Two men are down by the engine-room door with a long yellow ribbon that rattles, holding it against things and calling out numbers. The tea lady has arrived, and she's crying into the sugar. And the captain goes by on her way up to the wheelhouse. Captain Leyla is always straight, but today she's as straight as a mast. She smells of ironing. She's holding a pencil between two fingers, the way other people hold a cigarette, and she stops beside the locker with her back to you, and looks at the empty bench.
+
+"Last crossing at eleven tonight," says the captain, to nobody. "At midnight she goes to the breakers. Forty years. You'd think he'd have come to say goodbye."
+
+You understand people quite well, when it's worth the trouble. You know *fish* and *down* and *not on there*. You know *midnight*. You don't know *breakers*. But you know what a voice sounds like when someone's holding it shut from the inside, and the fur along your spine gets up, one hair at a time.
+
+Then you smell rust.
+
+It's coming along the deck in a pair of very shiny shoes. Above the shoes is a good long coat, and above that a wide pink cheerful face with a sweet in one cheek. He's whistling. He taps the rail with his knuckles as he comes. He taps the bench. He taps the *funnel*. It's the way you might go along a fishmonger's slab, deciding where to start.
+
+"Good brass," he tells the men with the ribbon. "They don't make it like that. What's in here?"
+
+He has stopped in front of Cemal's locker. He tries the door, and it's shut. He looks up, and he sees what you're sitting on.
+
+"That'll be the old fellow's lunch box," he says. "Shift over, puss."
+
+A hand comes towards you. It's a large clean hand, with a ring on it. You consider the hand. It smells of aniseed, and other people's metal, and of wanting something. The odd thing is that it isn't wanting the locker, or the boat. It wants the tin.
+
+You sit harder.
+
+You're good at this. It's a matter of letting your weight go down through the bones until you become part of the thing. The hand gets hold of the corner of the tin and pulls. You remain. He says something about your mother, in a friendly tone, and pulls again, and you do what anyone would do.
+
+"*Ow!*" says the man who smells of rust.
+
+What happens next is quick. The tin tips. You go one way, straight up, and it goes the other; it slides across the top of the locker, hits the wall, and drops down behind, into the gap. You hear it go all the way to the bottom. It clangs. And then, when the clang has finished, there's another sound from down there, small and dry. Something has slid out. Something *crackled*.
+
+Half a sesame ring doesn't crackle. White cheese certainly doesn't.
+
+The man has gone down on one knee with his cheek against the wall. He can get four fingers into that gap, and no more. Nobody can get any more than that. There's one person on this boat who fits down there, and goes there, when it thunders; and that person is on top of the lifebelt box, looking the other way, washing.
+
+"Well, now," he says softly. He gets up, and dusts his knee, and sucks at the back of his hand. He isn't whistling. "I can always come back with a crowbar," he says.
+
+Overhead the whistle goes. It's a long, deep, rusty note with a crack in the middle, and there isn't another like it on the water; and you've heard it every morning of your life, and today it goes right through you and out at the end of your tail. They're letting go the ropes. The gap's opening between the boat and the landing, one paw wide, then two.
+
+He hasn't come. He isn't on the gangway, or running down the quay, holding on to where his cap ought to be. He has never once been late. And it comes to you, crossly, as if someone had put a cold hand on your stomach, that you haven't had your breakfast, and it isn't the breakfast that you mind.
+
+> Jump for it. If he's anywhere on this side, he's buying your fish. -> ashore
+> Go up to the wheelhouse, where they know things. -> aloft
+> The man with the shiny shoes is going below. So are you. -> below
+
+## ashore
+[art: bridge-cats | Karaköy, from underneath.]
+You land on the quay with all four feet and a certain amount of style, and nobody sees, because nobody ever looks down.
+
+It's a forest of legs. There are boots, and wheels, and the hems of coats. There are handcarts, whose drivers shout, and trams, which don't. You go along by the wall with your tail low. You know the way to the fish as you know the way to your own shoulder.
+
+There's a man with a blue box. He has a stool, and a bucket, and a lamp he hangs up in the winter. Every evening, when the *Güvercin* has tied up on this side, Cemal walks over here on his one heavy leg and his one light one, and says, "What've you got for my colleague?" And it's a small bluefish, or a couple of sardines, in a twist of newspaper. He puts it in his pocket. You pretend to be surprised.
+
+The man's there. The box is there. You sit down in front of it, where you can be seen, and curl your tail over your feet.
+
+"Look who it is," says the man with the blue box. "Where's your friend?"
+
+You look at him. You'd thought *he* was going to tell *you*.
+
+"He was here last night. It was tipping down. He got your fish and off he went." He scratches under his hat. "Then he comes running back, all the way from the boat. He's left it on the counter, hasn't he? He'd gone right over to the other side and got as far as the steps before he looked in his pocket. He'd come all the way *back* for it. I said to him, 'Cemal, it's a sardine.' And he says to me, 'I promised.'" He shakes his head. He seems to find it funny, and then to stop finding it funny. "He got the last boat over. I've not seen him since. He'd never paid me for it, either; that's not like him."
+
+He bends down and holds something out to you. It's only a head, but it's a good one. You're hungry; you've had no breakfast. You sniff at it, and find that your mouth has shut.
+
+He went back. In the rain. For *that*.
+
+You didn't even wait up. You remember it quite clearly. The rain was loud, and the funnel was warm, and you thought, *he's late*; and you went to sleep.
+
+"MAN FALLS!" screams something over your head.
+
+You flatten. It's only Martı, on the top of a post, with her yellow feet turned in. She's a gull. She's large and white, with a mad pale eye, and she has never in her life lowered her voice. "MAN FALLS! WET STEPS! MAN FALLS! WHO'S GOT CHIPS?"
+
+"What man?" you say.
+
+"BIG NEWS! *TERRIBLE* NEWS! SAW IT MYSELF! WHAT'S THAT, IS THAT A HEAD?"
+
+"Which steps?"
+
+She puts her own head on one side, and looks at you out of the one eye, and then she turns round, and looks out of the other, in case you should be any more generous from there. A gull can't tell you a thing until she's eaten, and once she's eaten she's forgotten it. You've got to catch her in between.
+
+"NOT FOR A HEAD," says Martı. "WANT A WHOLE ONE. WANT A *BIG* ONE. THEN I REMEMBER." She lifts her wings, and lets the wind have a look at them. "MARKET'S OPEN," she remarks, and she's gone, up over the masts, shouting it to somebody else.
+
+A whole one. The fish market's just along the quay. You can hear it from here, and smell it from a good deal farther. It's a serious place, with rules, and most of those are about cats.
+
+But there's somebody else who might know. You look along to the great grey bridge, with its row of fishermen leaning on the rail, all down its length, and its hundred thin lines hanging in the water. It's always dark under there. There are eyes in it. That's where the bridge cats live; and their chief is Bıyık, who's got only the one eye himself, and hears of everything that happens on this side of the water, and quite a lot that happens on the other. You've kept out of his way for years. He's never told anybody anything for nothing.
+
+You pick up the fish head after all. You don't want it. But it's as well not to go visiting with your mouth empty.
+
+> Take it to Bıyık, under the bridge. -> bridge
+> Go to the market, and get the gull a whole one. A big one. -> market

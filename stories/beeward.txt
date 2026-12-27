@@ -1,0 +1,208 @@
+title: Telling the Bees
+genre: Medieval mystery · Lincolnshire
+blurb: Audley Priory, 1185. The golden hand that holds the saint's finger is empty, the bishop comes tonight, and three counties of pilgrims are camped at the gate. You're only the beeward's prentice. But you and the bees are the only ones allowed on both sides of the wall.
+cover: beeward-cover
+start: garden
+
+## garden
+[art: beeward-garden | The bee garden, a little after sunrise.]
+You have to knock first. That's manners.
+
+Brother Simeon knocks on the straw with one knuckle, bends down to the little door, and tells them the news. "It's the eve of the feast," he says to Faith. "There'll be a great many boots about. You're not to mind it." He shuffles along to the next. "It's the eve of the feast," he tells Hope.
+
+You follow behind him with the smoke pot. The sun's just come over the wall. Seven straw skeps stand in a row on a long stone bench, under the lime tree, and they're named for the virtues: Faith, Hope, Charity, Prudence, Justice, Fortitude, and, down at the far end, Temperance, who stings everybody. You must tell your bees whatever happens in the house, or they'll take offence and leave. Everyone knows that. Simeon tells them more than most people would.
+
+"The baker's knee is worse," he says to Charity. "The grey cat's had five. And the saint's gone home."
+
+"Gone where, Brother?" you say.
+
+"Home," says Brother Simeon. He looks pleased about it. He's sixty-nine, and brown, and light as a wasp's nest, and his mind comes and goes like the sun on a windy day. When it's in, he knows more than anyone living about bees. He pats himself all over. "Have you seen my hat?"
+
+"It's on your head, Brother."
+
+"So it is," says Simeon to Prudence. "Good news, you see. It's not all boots."
+
+You've been his prentice for three years. The priory found you on its step in a basket, and has never quite decided what to do with you; you aren't a canon, and you aren't a nun, and no one's asked you to be. That matters here. Audley's a double house. The canons live to the south, and the nuns to the north, and a stone wall runs down between them, right through the middle of the church. Nobody crosses it. They sing on either side, like people calling over a hedge. But bees go where they please; and so the bee garden lies beyond the end of the wall, open to both; and so does the beeward, and so do you.
+
+"Somebody's been at Temperance," you say.
+
+She's crooked on the bench. She's been knocked half round, and she's in a fury about it, there's a sound coming out of her like a saw. You go round the back, slowly, with plenty of smoke, and set her straight. There's a trampled place in the thyme. When you come past the others again you stop, with your head on one side. They all have their own note, if you listen. Hope mutters. Fortitude hums like a man digging. One of them, this morning, is a bit sharp. You'd have liked to go back along the row, and find out which.
+
+But the bell starts, and it's the wrong bell.
+
+It isn't the hour for anything. Up in the lime tree a pair of dirty feet appears, and then the rest of Hob, the goose-herd, who's ten, and lives up there more or less. "They're *running*," says Hob. "Brother Porter's running. I never saw him do that." And a voice as big as a barn comes over the wall from the nuns' kitchen, wanting to know who's had her good napkin. That's Dame Thomasin. She'd shout if the sky fell in, and it'd be about the crockery.
+
+"Prentice!" someone's calling. "*Prentice!* You're wanted!"
+
+You run too.
+
+The east end of the church is the one place where the wall stops. There's an iron grille there, and behind that's the shrine. You've known it all your life. It's a hand, a right hand, made of gold, as tall as your arm from the elbow; it stands upright on the altar, as though it was asking everyone to wait. In the longest finger there's a tiny door of crystal, gone cloudy with age. And behind the crystal lies the finger of Saint Audle, who was the first holy person ever to live in this valley. The canons say that he was a man. The nuns say she was a woman. They've been arguing about it since the roof went on. But three counties come to kiss that hand on the feast day, and tomorrow's the feast.
+
+The grille's on the latch. The crystal door is open.
+
+"It's empty," says Prior Odo.
+
+He's a round man, bald, with ink up to the wrists, and he's holding on to the bars. He keeps the canons, and he keeps the accounts, and you've never known which he worries over more. "Four years' wool," he's saying, "we've spent four years' wool that we haven't sheared. If there's no feast there aren't any pilgrims. If there aren't any pilgrims, there's no priory. They'll sell the roof."
+
+"Then we'd better not shout," says somebody on the other side of the wall.
+
+You can only see one hand, on the end of the stones, small, and spotted, and quite steady. That's Dame Emeline, the prioress. They say that she's the cleverest person in the shire. She's certainly the shortest-sighted. "Who knows?"
+
+"You, and I. And Brother Anselm, he found it so." The sacristan's there in the shadows, as white as his candles. "And the porter. And the prentice, now."
+
+"The bishop comes at Vespers," says Dame Emeline. "Gervase, from the north; we've no bishop of our own this year. Tomorrow at Terce he's to bless the hand, and hold it up in front of everyone. If it's only blessed, well and good. If anybody should ask him to open it..."
+
+Neither of them goes on with that. A door has creaked, down at the west end. You all turn round. A tall lady in grey is coming up the nave, to pray, with a hawk on her wrist. Lady Maud de Cressy has all the land that the priory hasn't. A step behind her walks a man in soft shoes, with one hand tucked up into his sleeve. She bows to the prior. He's got his whole back pressed against the grille.
+
+"What a lovely morning," says Lady Maud. She looks at each of you in turn, and she goes down on her knees.
+
+Dame Emeline lowers her voice to a thread. "Nobody's going to notice a prentice," she says. "Nobody ever does. You can go on my side, and you can go on his. Look, and listen, and say nothing; and find it, child, if it's to be found. You've got until Terce."
+
+You bend down to look at the lock. It hasn't been forced. There isn't a scratch on it. But there's something on the lowest bar, that's come off on your thumb. You don't need to smell it, though you do. You'd know that anywhere.
+
+It's wax.
+
+From beyond the walls you can hear singing. They've been coming in since dawn, with their tents and their babies. There's a fellow at the gate, with red hair and a tray, selling saints. He's got a good loud voice. He sounds as if he hadn't a care in the world.
+
+> Begin where it was. Brother Anselm keeps the shrine, and he hasn't said one word. -> church
+> The kitchen, where all news goes in the end. And there's that napkin. -> kitchen
+> The gate. If you wanted to sell a finger, that's where you'd take it. -> gate
+
+## church
+[art: golden-hand | The golden hand, and Brother Anselm.]
+He's cleaning it. He has a soft cloth, and a pot of chalk, and he's going up and down the gold thumb as if it had a stain on it.
+
+"Brother Anselm," you say.
+
+He doesn't jump. He just stops. He's twenty-eight, and he's the kindest of the canons. He used to let you blow out the candles. This morning there's nothing in his face at all apart from the eyes, and those look as though someone had rubbed them in with a burnt stick.
+
+"You found it?"
+
+"I came in before Prime. The grille was on the latch. I looked, and it was empty." He says it slowly, setting down each word on its own. He might be carrying eggs.
+
+"Who's got the key?"
+
+"I have the key."
+
+"Then somebody must have picked the..."
+
+"No one has broken anything," says Brother Anselm.
+
+He's always been like this. He can't tell a lie. It isn't that he won't; he told you once that he'd tried it, as a boy, and been sick. If you ask him whether you sang in tune, he'll tell you. So you've got used to listening to him quite carefully; and you notice he's answered a question, just now, that you hadn't asked.
+
+"There's wax on the bars," you say.
+
+"There's wax on everything in here. I'm the sacristan." He looks at his cloth. He begins on the forefinger. All at once he says, quite loudly, so that it rings under the roof, "I don't know where it is. I'd give anything to know. I'd give my right hand." He's staring at the golden one. "I would like you to believe that," says Brother Anselm.
+
+You do. He couldn't say it if it weren't true. And you're so relieved that it takes you a moment to notice how he's shaking.
+
+"When did you last sleep?" you ask him.
+
+He counts. "Four nights," he says.
+
+*Four?* It was only gone this morning. You've got your mouth open to say so; but he's turned round, and looked at something, just for an instant, before he pulled his eyes away. It wasn't the door. It wasn't the shrine. He'd looked at the wall. It runs away from here down the whole length of the church, twice as high as a man, and goes out through the side of it to the cloisters. You know what's along there. There's the hatch.
+
+"Brother, do you think that..."
+
+*Dong*, goes the bell for Terce. He folds up the cloth, edge to edge. "I have to ring the second one," Brother Anselm says; and he's gone, almost running, with his sandals slapping on the stones.
+
+You're by yourself. You don't often get to be, in here. You go down on your hands and knees in front of the grille. That's wax, right enough: a proper long drip, from someone holding a candle, and bending over. It's good white wax, too. It's yours. You helped to pour it. They only burn that at the altar.
+
+But a bit farther up, at the height of a man's hip, something's caught on a rough place in the iron. You pick it off, and hold it to the light. It's a thread. It's soft and grey, and very fine. The canons wear white, and the nuns wear black and white, and it's all as rough as a dog. Nobody at Audley ever had a coat as good as that.
+
+So that's two people. One of them had an altar candle, and one had an expensive elbow. And neither of them broke a lock.
+
+It's cool, and it smells of incense. The golden hand's got its palm towards you. You've known it for so long that you've stopped seeing it. You used to think that it was telling you to stop. This morning it looks more as if it had been about to wave.
+
+You look up. There's a window over the altar, very narrow, without any glass. It's full of green. It's the lime tree. You can see right into the middle of it, from here; and if you could see the tree, then it stands to reason that anyone who was sitting in it could see you. He's always up there. He was up there last night: he sleeps in it, in the summer. As you look, a hand comes down out of the leaves, and scratches a foot.
+
+Then there's the wall, and what's on the other end of it. He hadn't wanted to look at that. He'd done it as you'd put your tongue to a bad tooth.
+
+> Follow the wall along to the turning hatch. -> hatch
+> Go and have a word with the tree. -> goose
+
+## kitchen
+[art: thomasin-kitchen | Dame Thomasin's kitchen, on the nuns' side.]
+"*Shut that door*, I've bread rising!" roars Dame Thomasin. "Oh, it's only you, my honey. Taste this."
+
+You taste it. You're made to taste the next thing as well. The kitchen's as hot as a forge, and there are nine girls in it, running, and in the middle, like a ship at anchor, there's Dame Thomasin. She's the biggest person you know. She cooks for both sides of the wall, and has done for twenty years. She's got forty pies on that table, a hundred loaves, and beans for five hundred, for it's the eve of a feast, and that makes it a fast.
+
+"Beans!" says Dame Thomasin. "All but the bishop. He's got leave to eat meat, if you please, for his *foot*. He sent on ahead. So I said to his man, what does he fancy? And he says, trotters." She kicks a tub. It's full of them, scrubbed, very pink. "So there'll be five hundred people with a bowl of beans watching one old man eat trotters. That's what I call a mortification."
+
+"What's this about a napkin?" you say.
+
+It's as if you'd put a match to her.
+
+"*Four dozen!* I've four dozen, and I counted them out, and I counted them in, and it's forty-seven! It's the good linen. I had it off my mother." She slaps down a lump of dough. "I put one in the hatch, every night, with the candle ends tied up in it. It's for Brother Simeon, poor old lamb. He melts them. He comes by for them before it's light, and he always brings the napkin back; he puts it on the sill there, folded, with a stone on. There's not been one day in ten years. And I came down this morning, and there's the stone. And there's no *napkin*."
+
+"Perhaps he forgot."
+
+"He forgets his *name*," says Dame Thomasin. "He never forgets my napkin."
+
+She's gone back to the dough. You eat a crust. It's the best place in the priory to find things out, if you can stand the noise. No one comes here on purpose to tell her anything. They only happen to be by the oven, and it comes out of them, like fat out of a goose. You learn that Sister Agace has had a vision, and it was wind. You learn that the red-haired man at the gate has sold three people the same tooth. You learn that Brother Anselm sent back his dinner on Tuesday, and Wednesday, and Thursday.
+
+"And her ladyship's man's been round," says Dame Thomasin, "looking like a wet week. That Guy. He came to the back step before I'd got the fire lit, wanting something for a sting. On his *hand*. It was up like a pudding. I said, what have you been putting that into? And he said that he'd leant on something." She stops kneading. She's enjoying it. "Well, now, I've seen people stung. They swear, or they cry. I never in my life saw a man look so *guilty* of it."
+
+"What time was that?"
+
+"Before Prime. It was black dark still."
+
+You stop chewing.
+
+He'd leant on something, in the dark. You think of a skep, knocked half round on the bench, and the thyme all trampled. There's only one road to the bee garden that wouldn't take you by the porter. It's through the church.
+
+"Did he say what he was..."
+
+"*NOT IN THE SOUP!*" bellows Dame Thomasin, over your head; and there's a crash, and one of the nine girls has burst into tears. It's no good asking any more. She's off, with a ladle, like the wrath to come.
+
+You help yourself to a pie. You think about it, out on the step, where the steam blows by.
+
+There's a napkin gone. It wouldn't be much of a clue if it belonged to anybody else. But you've seen her count. It had gone into the hatch last night, with the candle ends, just as usual, and it had been taken out. That's two things missing in one night; and here are you, looking for one that's as long as your finger, and it would need to be wrapped up in something.
+
+And there's a man over in the guest house who leant on Temperance before the sun was up. He's Lady Maud's steward. He walks a step behind her. She'd been in the church by the time you'd got there; and you'd never known her come to pray so early in her life.
+
+> Go and look at that hatch. -> hatch
+> Pay a call on Lady Maud. You could bring her some honey. -> lady
+
+## gate
+[art: pardoner-booth | Outside the gate, on the eve of the feast.]
+"Now here's a face I can do business with," says the man with the red hair.
+
+There must be five hundred of them out here by now. They've come from Louth, and Horncastle, and over the river. The field's all smoke and washing. There are people selling onions, and whistles, and ribbons with a small tin hand on the end; and right in the gate, where nobody can help falling over him, sits Fulk Merriman, with his tray round his neck.
+
+You look at the tray. You can't not. A small stoppered jar is labelled as a sneeze. It belonged to one of the prophets. Next to that he's got Saint Crispin's second-best shoelace. There's a square of grey cloth, folded very small.
+
+"What's that?"
+
+"That's the shadow of a palm tree," says Fulk. "Don't open it, you'd never get it back in." He looks you over. He has sandy eyelashes, and a nose that's been broken, and he's the most comfortable man you ever saw. "You'll be from inside. You've got straw in your hair, and you've got wax on your thumb. You're the bee child. I had a fever here, once, when I was on the road, years ago. The old fellow put honey on my chest. They never asked me for a penny." He moves over, to let you share his bit of wall. "And you've lost your finger," says Fulk.
+
+You very nearly look at your hands.
+
+"I don't know what you mean," you say.
+
+"No more you do. That's good, that's very good; do it again, but don't blink." He cracks a nut. "I had a visit, my duck. It was at sun-up. It was a canon. He'd got his hood pulled down, and there was ink all over his cuffs. He'd just happened to be passing. He just happened to be wondering, in a general way, what a finger might *fetch*. Not to sell. To buy. And in a hurry." He offers you half of the nut. "I thought, hello."
+
+Oh, poor Prior Odo. You can feel your ears going red.
+
+"You won't tell anybody?"
+
+"Who'd believe me? I'm a rogue," says Fulk. He isn't bragging, it's just what he does. "I sell people a bit of string, and they go off holding it as if it was a baby bird. I've seen them get up and walk. I used to laugh. I don't laugh so much now." He's looking out at them, over the field, with his eyes screwed up. "Listen. I'll give you a thing for nothing, for the sake of that honey. You're thinking that it's been stolen."
+
+"Hasn't it?"
+
+"Who by? You couldn't sell it. It's no good to you without the hand, it's only a bone. There's just four of us, this side of York, who'd know where to take a thing like that; and I'm the honest one. If that finger had been stolen last night, then it would have been through *my* hands by breakfast." He holds them up. They're clean, for once. "Not a whisper. So nobody's took it for money. That's what I'd be thinking about, if I was you. What else do people take things for?"
+
+You think about it. You can't think of a great many.
+
+"Somebody was sorry for it," you say. "Or somebody was cross."
+
+"There you are," says Fulk. "You've a head on you." He stands up, and hitches his tray, for he's seen somebody he knows. A page is coming down from the guest house, in grey, looking for him. "That'll be her ladyship," he says out of the corner of his mouth. "That's the second time. First she wanted to know how a person could tell a real one from a false. And now what does she want? I'll tell you what I don't like, my duck. I've been in this trade for twenty years; and I never yet had anyone ask me that question who didn't already know what the answer was going to be."
+
+He goes off, whistling, with his box under his arm.
+
+You stay on the wall. You've a view from there, right over to the lime tree. There's something up in the leaves that's flashing. It flashes twice. It's a bit of polished tin; and it's a boy, who's turning it in the sun, to shine in your eyes. When he sees he's got you he points: first at the church, and then at himself; and he rubs his finger and thumb together.
+
+Hob wants paying. And Hob never asks for money unless he's got something to sell.
+
+> The guest house. What does Lady Maud know? -> lady
+> The boy in the tree. -> goose

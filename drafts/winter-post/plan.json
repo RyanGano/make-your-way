@@ -1,0 +1,454 @@
+{
+  "title": "The Winter Post",
+  "genre": "Adventure · Arctic",
+  "blurb": "The sun won't be up for nine weeks and the old carrier has broken her leg. You've seven dogs, seven letters and a hundred and forty miles of ice. One of the letters must not be delivered. The wire went down before it could say which.",
+  "cover": "winter-post-cover",
+  "start": "skarra",
+  "passages": [
+    {
+      "id": "skarra",
+      "summary": "Skarra, the first dark week. Aud Renning has broken her leg under the sled. The bag must go: serum for the sick children at Kettle. She names the seven letters as she hands them over. She won't talk about the seventh, in her own writing, to 'The Post'. The telegraph wakes for eleven seconds: ONE LETTER IN YOUR BAG WRITTEN IN ERROR. DO NOT DELIVER. REPEAT NOT. HE IS. Then the aurora takes it. You're Post now. Choices: ten minutes with the letters under the lamp; ask Aud what she'd do; go now, while the shore ice is hard.",
+      "words": 1100,
+      "art": "skarra-hut",
+      "to": [
+        "sort",
+        "aud",
+        "shore"
+      ]
+    },
+    {
+      "id": "sort",
+      "summary": "The seven letters laid out in a row. What the outsides tell you: buff, black-edged, waxed, a Company bill, violet ink, one that's been a long way and been redirected, with a smudged stamp on the back you can't read, and Aud's. HE IS: that could be nearly any of them. You don't open any. The serum goes inside your coat. Leaving. On the trail, first stars and first trouble: a faster sled behind, bells on it. Choices: keep on to Halfway House; stop and let it come up.",
+      "words": 850,
+      "art": "seven-letters",
+      "to": [
+        "halfway",
+        "hask"
+      ]
+    },
+    {
+      "id": "aud",
+      "summary": "Aud, her leg in splints of harness wood. What's given to the Post is delivered to the hand it's written to. She has never failed. Then she says once she did. 1882. She was being kind, and she guessed wrong. She won't say more: 'It's in the bag.' She gives you her mittens. Then the trail, and the sled with bells behind. Same choices.",
+      "words": 850,
+      "art": "aud-chair",
+      "to": [
+        "halfway",
+        "hask"
+      ]
+    },
+    {
+      "id": "shore",
+      "summary": "You go now. The dogs, one by one; Magistrate and how to be led by him. Shore ice, blue dark, the runners singing. Pepper goes through a rotten patch to his chest and is hauled out. You learn to watch Magistrate's one ear. Then bells: a fast sled behind. Same choices.",
+      "words": 850,
+      "art": "shore-ice",
+      "to": [
+        "halfway",
+        "hask"
+      ]
+    },
+    {
+      "id": "halfway",
+      "summary": "Halfway House: Pieter Lund, his stove, his bread. The sled with bells has gone by. He knows the scent of violet ink before he sees it. He hasn't had a letter in eleven years. He only asks whether it's bad news. Choices: put it in his hand, it's his; tell him about the wire, keep it, and go on to the fork; sleep three hours in his byre with the dogs.",
+      "words": 850,
+      "art": "halfway-house",
+      "to": [
+        "pieter-reads",
+        "fork",
+        "camp"
+      ]
+    },
+    {
+      "id": "hask",
+      "summary": "Mr Hask of the Harbour Office, with nine matched dogs and bells. He's following letter number one, to see it reach Cape Sorrow; the light's to be put out on receipt. Correct, cold, tired. He'll take the letter himself if you'd rather. He was at the hut door when the wire came: 'An error is an error. Nobody will thank you for guessing.' He goes on ahead. Choices: stop at Halfway House, whose window you can see; drive through the night to the fork.",
+      "words": 800,
+      "art": "hask-sled",
+      "to": [
+        "halfway",
+        "fork"
+      ]
+    },
+    {
+      "id": "pieter-reads",
+      "summary": "He reads it standing up. She's changed her mind. He laughs, sits down and is afraid: what if it's this one that was the error? Eleven years ago she'd said no by letter too. Choices: 'Take two of my dogs and go and ask her'; tell him you'll carry his answer, and go on.",
+      "words": 700,
+      "art": "halfway-house",
+      "to": [
+        "ending-pieter",
+        "fork"
+      ]
+    },
+    {
+      "id": "camp",
+      "summary": "Three hours' sleep that isn't sleep. The bag's your pillow. Everybody else is asleep and there's a kettle. Seven letters, one of them a mistake, and steam. The seventh is addressed to The Post. That's you. Choices: open all of them, and know; open the one that's yours; leave them alone and harness up.",
+      "words": 750,
+      "art": "snow-camp",
+      "to": [
+        "ending-open",
+        "aud-letter",
+        "fork"
+      ]
+    },
+    {
+      "id": "aud-letter",
+      "summary": "Aud's letter to whoever takes over. 1882: a letter from the south for a fisherman, Nils; she'd guessed from the handwriting that it was a refusal, and held it back till after midwinter, to be kind. It was a yes, with a date on it. The date had gone by. He waited; he never asked; she never told him. 'You are not carrying what's in them. You are carrying that they come.' And: 'But a thing that isn't true is not a letter.' Choices: turn round now, and take it back to her; go on.",
+      "words": 800,
+      "art": "aud-letter",
+      "to": [
+        "ending-aud",
+        "fork"
+      ]
+    },
+    {
+      "id": "fork",
+      "summary": "The fork: two cairns, wind rising. Left, the Shelf: sea ice, forty miles to Kettle, dangerous. Right, the Comb: over the pass, sixty, long and windy. The telegraph poles go up towards the Comb and one of them is down. The serum's against your ribs; it won't keep for ever. Choices: the Shelf; the Comb; follow the poles to the break; turn back, because you can't deliver a bag you don't trust.",
+      "words": 800,
+      "art": "the-fork",
+      "to": [
+        "shelf",
+        "comb",
+        "line",
+        "ending-back"
+      ]
+    },
+    {
+      "id": "shelf",
+      "summary": "The Shelf: green ice, black leads, the sound of it. Magistrate refuses. You've been told he's never wrong. It would cost three hours to go round. Choices: make him; follow him the long way round; stop on the big floe till the moon's up.",
+      "words": 850,
+      "art": "sea-ice",
+      "to": [
+        "shelf-break",
+        "kettle",
+        "ending-adrift"
+      ]
+    },
+    {
+      "id": "shelf-break",
+      "summary": "It goes. The sled's back runners are in the water, the bag is floating, Pepper and Old Tam are swimming in their traces. Two hands and one knife. Choices: lie flat, hold the line, and let Magistrate do it; cut the dogs loose and let the sled go.",
+      "words": 750,
+      "art": "sea-ice",
+      "to": [
+        "kettle",
+        "ending-nothing"
+      ]
+    },
+    {
+      "id": "comb",
+      "summary": "The Comb: hours of wind, one pole at a time. Bosun won't pull uphill. Near the top you see a light below you on the trail, very small, that stops and comes on, stops and comes on. Somebody on foot, or a trick of the ice. Choices: wait for it; go on, children are sick; the wind's worse: dig in, and set your lamp on a pole.",
+      "words": 850,
+      "art": "the-comb",
+      "to": [
+        "joren",
+        "kettle",
+        "snow-hole"
+      ]
+    },
+    {
+      "id": "snow-hole",
+      "summary": "A hole in the snow with seven dogs in it. The best sleep of your life and the most dangerous. Your lamp on the pole outside. A thump: the lamp-pole has come down. The wind has dropped. Choices: put it up again, light it, and give it an hour, because you saw a light down there; harness and go down to Kettle.",
+      "words": 700,
+      "art": "snow-camp",
+      "to": [
+        "joren",
+        "kettle"
+      ]
+    },
+    {
+      "id": "line",
+      "summary": "The broken pole. A splice, bare fingers, sparks of aurora along the wire. You've a pocket sounder of Aud's and thirty words of code. For a moment it lives, and you hear it again, slow, from Grimsund: ... HE IS LIVING. Choices: answer it, hold the wire together with your own hands and find out who; the splice burns out in your hands before you can answer; that's enough: down to Kettle, fast.",
+      "words": 800,
+      "art": "pole-wire",
+      "to": [
+        "ending-wire",
+        "known"
+      ]
+    },
+    {
+      "id": "known",
+      "summary": "HE IS LIVING, and only one letter in your bag is edged with black. You hand the serum in at the Kettle door without stopping, and turn the dogs for Nettle Bay by the shore, all night. At the Point there's a light ahead of you on the trail, a man on skis, going badly. Choices: stop for him; go by, because you can be there an hour sooner and she's been in the dark since October.",
+      "words": 800,
+      "art": "shore-night",
+      "to": [
+        "ending-together",
+        "ending-warned"
+      ]
+    },
+    {
+      "id": "joren",
+      "summary": "He falls into your lamplight: Joren Osk, twenty-four, dead since October. The whaler, Grimsund, the clerk who wouldn't believe him; he made them send the wire, over and over for two days until it got through, and set out at the first try by the inland trail that joins the Comb, to beat his own death home. He has lost a day to the wind. Frostbite. He's funny about it. Choices: put him on the sled; give him the dogs and the black-edged letter, and walk the serum down to Kettle yourself.",
+      "words": 850,
+      "art": "man-on-skis",
+      "to": [
+        "with-joren",
+        "ending-relay"
+      ]
+    },
+    {
+      "id": "with-joren",
+      "summary": "Overloaded and heading down to Kettle, because there's no question about that. His feet are bad. You can hand the serum in at the door and go straight on through the night to Nettle Bay, or stop. Choices: get his feet seen to, and let Nettle Bay wait a day; hand it in and go on tonight, as he begs you to.",
+      "words": 800,
+      "art": "man-on-skis",
+      "to": [
+        "ending-serum",
+        "ending-together"
+      ]
+    },
+    {
+      "id": "kettle",
+      "summary": "Kettle. Dr Vann takes the parcel out of your coat and it's still warm. Nobody asks if it was the letter. Eleven children in one room. She hasn't slept for four days. Choices: stay the night and help; show her the wire, because she has a good head; go on for the Cape. True on every route: serum delivered; whatever you know or don't about HE IS is left unsaid here.",
+      "words": 850,
+      "art": "kettle-hut",
+      "to": [
+        "kettle-night",
+        "vann-wire",
+        "north-trail"
+      ]
+    },
+    {
+      "id": "kettle-night",
+      "summary": "The night. A boy who wants to know what the dogs are called. The crisis at four. He'll do. Dr Vann falls asleep standing up. In the morning she asks you, not looking at you, if you could stay: there's nobody else, and it means shutting the door till it's over. Choices: stay, and shut the door; go on, the post goes.",
+      "words": 750,
+      "art": "kettle-hut",
+      "to": [
+        "ending-quarantine",
+        "north-trail"
+      ]
+    },
+    {
+      "id": "vann-wire",
+      "summary": "Dr Vann reasons it out: with a lens she reads the smudged stamp on the redirected one: DECEASED. Two of these were stamped on the same day by the same clerk: that, and the black-edged one. Both rest on one line in a register. If that line's wrong. HE IS WHAT? She won't say it. 'I've told parents. I'd not do it on a guess. I'd not not do it on a guess either.' Choices: by the Cape, as the round goes; straight to Nettle Bay, missing out the light.",
+      "words": 750,
+      "art": "two-envelopes",
+      "to": [
+        "north-trail",
+        "south-shore"
+      ]
+    },
+    {
+      "id": "north-trail",
+      "summary": "The trail north to the Cape, noon twilight, black ice, and a sound of bells: Hask's fine sled on its side in a gully, a runner gone, his dogs in a knot, and Hask standing up to his thighs in snow trying to look as if he'd planned it. He's lost a glove. You dig him out. Choices: take him on to the Cape with you, with his dogs behind; give him the buff envelope and your spare runner, since it's between him and the keeper, and turn off for Nettle Bay.",
+      "words": 750,
+      "art": "overturned-sled",
+      "to": [
+        "cape",
+        "south-shore"
+      ]
+    },
+    {
+      "id": "cape",
+      "summary": "Cape Sorrow. Halvard Brekke, his horn, his brass, nineteen thousand nights. Hask comes up the stair behind you with his watch out. A sealer's due in tonight or tomorrow. The buff envelope. Choices: put it in his hand; tell Halvard what's in the wire and let him say; say to Hask that the round isn't finished, and go on to Nettle Bay with it still in the bag.",
+      "words": 850,
+      "art": "cape-light",
+      "to": [
+        "dark-light",
+        "brekke-knows",
+        "south-shore"
+      ]
+    },
+    {
+      "id": "dark-light",
+      "summary": "He signs for it. He reads it. He's a proud man: he puts out the light. You've never seen dark like it. Then a ship's horn, close in. Hask has gone very white. Choices: light it again, whatever the paper says; run the dogs down to the rocks with every lamp there is.",
+      "words": 750,
+      "art": "dark-light",
+      "to": [
+        "ending-relight",
+        "ending-dark"
+      ]
+    },
+    {
+      "id": "brekke-knows",
+      "summary": "Halvard thinks. He turns the envelope over. 'It might be the error.' 'It is not the error,' says Hask. A horn, far off. Choices: Halvard asks you for a pencil; you hand the envelope to Hask and ask him to put out the light himself.",
+      "words": 700,
+      "art": "cape-light",
+      "to": [
+        "ending-keeper",
+        "ending-hask"
+      ]
+    },
+    {
+      "id": "south-shore",
+      "summary": "The shore trail to Nettle Bay, by night, ice-fog, the dogs tired. A lead of open water alongside, black, a foot from the runner. The bag's on your knees and the black-edged one is on the top. Nobody would ever know. Far ahead, one lamp, low down, in a window. Choices: steer for the lamp; let one letter slip.",
+      "words": 750,
+      "art": "shore-night",
+      "to": [
+        "nettle",
+        "ending-dropped"
+      ]
+    },
+    {
+      "id": "nettle",
+      "summary": "Nettle Bay. Marit Osk's kitchen, nets, soup, a lamp in the window. She's glad of any post. She takes the Company's bill and laughs at it. She sees there's something else in the bag; she's known you were coming by the dogs. The black edge. Tove's looking at you. What's true on every route in: you've the black-edged letter and the redirected one, and you may or may not have worked it out; don't mention the buff one, Kettle or the Cape except as somewhere you've been. Choices: give it to her; tell her exactly what the wire said and nothing more; say that's all there is; go out to see to the dogs, because Tove's going out too.",
+      "words": 900,
+      "art": "nettle-kitchen",
+      "to": [
+        "ending-delivered",
+        "ending-told",
+        "ending-kept",
+        "tove"
+      ]
+    },
+    {
+      "id": "tove",
+      "summary": "The net shed. Tove, sixteen: 'It's Joren, isn't it.' She's been taking the lamp oil from her own share. She saw the envelope's twin when the Lofts' boy was lost. She wants it. She says she can carry it. Choices: let her decide; put the two letters side by side for her, and think aloud.",
+      "words": 700,
+      "art": "net-shed",
+      "to": [
+        "ending-tove",
+        "ending-told-two"
+      ]
+    },
+    {
+      "id": "ending-open",
+      "summary": "You open them all. You know everything on the coast before anyone it belongs to. You know which is the mistake, and you can't say how you know. You seal them again, badly. You deliver every one, and everyone looks at the flaps. They thank you. Nobody writes anything that matters down again; the bag gets lighter every year.",
+      "words": 430,
+      "art": "seven-letters",
+      "end": "Steam"
+    },
+    {
+      "id": "ending-aud",
+      "summary": "You turn round. You put it back in her hand: 'This one's written in error. It's thirty years late. That's an error.' She's furious; the bag, the children, and you tell her Pieter has gone on to Kettle with the serum; she takes the lines herself with a leg in splints, and you ride behind. You do the round together. She burns the seventh in Pieter's stove.",
+      "words": 430,
+      "art": "aud-chair",
+      "end": "The Seventh Letter"
+    },
+    {
+      "id": "ending-back",
+      "summary": "You can't deliver what you can't trust. Aud hears you out. She looks at your coat, where the serum is. She doesn't say anything. You turn the dogs in their own tracks and do the forty miles again, with eighty behind you, and get to Kettle a day late, and it's a day that mattered to one of them. You never turn back again.",
+      "words": 400,
+      "art": "skarra-hut",
+      "end": "The Post Comes Back"
+    },
+    {
+      "id": "ending-pieter",
+      "summary": "He takes Bosun and Old Tam and goes south in a borrowed sled, singing, terrified. You take his answer off the list. You go on with five. The rest of the round is made, and one of them turns out to have been in error, but it wasn't this. In spring there's a new curtain at Halfway House and two kinds of bread.",
+      "words": 430,
+      "art": "halfway-house",
+      "end": "Eleven Years"
+    },
+    {
+      "id": "ending-adrift",
+      "summary": "The floe goes to sea with you on it. Four days, seven dogs, a tin of Pieter's biscuits. The serum goes ashore on the first morning with a sealer's rowing skiff you hail. A whaler picks you up and lands you at Grimsund; and there on the quay's the clerk who has been trying for a week to stop a letter. Told lightly.",
+      "words": 420,
+      "art": "sea-ice",
+      "end": "The Floating Post Office"
+    },
+    {
+      "id": "ending-nothing",
+      "summary": "The dogs live. The bag goes down through green water, turning. You walk the serum in, in your coat, on foot, with seven dogs loose behind you. You go on round the coast with your hands empty and tell each of them to their face that there was a letter and you lost it. It's the hardest round there ever was. At Nettle Bay, the door opens behind you.",
+      "words": 420,
+      "art": "sea-ice",
+      "end": "Nothing to Deliver"
+    },
+    {
+      "id": "ending-wire",
+      "summary": "You hold the wire together with your hands. HE IS LIVING. WHO. JOREN OSK. WHERE. WALKING. Your fingers are never quite right after. You send on: KETTLE CAPE NETTLE. SOMEONE RUN AND TELL MARIT. A fisherman's boy at the Nettle key runs. Everyone along the wire hears it at once.",
+      "words": 430,
+      "art": "pole-wire",
+      "end": "Eleven Seconds"
+    },
+    {
+      "id": "ending-relay",
+      "summary": "He takes the lines; they were his friends as pups. You walk down to Kettle with the serum, ten miles, in the wind, arriving on your knees. He gets to Nettle Bay by breakfast. He puts the black-edged letter into his mother's hand himself: 'This came for you. It's wrong.'",
+      "words": 440,
+      "art": "man-on-skis",
+      "end": "Relay"
+    },
+    {
+      "id": "ending-serum",
+      "summary": "Joren says it before you do. He sits in the hospital hut with his feet in a bucket, telling eleven children how he was dead. The news goes on ahead with Hask, wrong. You both get to Nettle Bay a day later. The lamp's still in the window; she'd been told, and hadn't believed it.",
+      "words": 440,
+      "art": "kettle-hut",
+      "end": "First Things First"
+    },
+    {
+      "id": "ending-together",
+      "summary": "Four hours along the shore with a man on the sled singing to keep awake. The lamp. She opens the door for the Post. You say, 'There's a letter for you, Marit, but it's written in error,' and step out of the way. The fullest ending.",
+      "words": 470,
+      "art": "lamp-window",
+      "end": "Home Before the Letter"
+    },
+    {
+      "id": "ending-quarantine",
+      "summary": "You've got it. You shut yourself in with the eleven. The bag hangs on a nail for three weeks. In that time every letter in it changes its meaning. When you finally take them round, Joren opens the door at Nettle Bay himself. Late, for once, was right.",
+      "words": 420,
+      "art": "kettle-hut",
+      "end": "Kettle"
+    },
+    {
+      "id": "ending-relight",
+      "summary": "You strike the match, since you aren't employed by anybody but the coast. Halvard's hand comes down over yours and turns up the wick. The ship comes in past the rocks, close enough to hear someone laugh. Next day there's a tall man on skis on the shore trail, asking for the Post. Hask writes in his book that the letter was received a day later than it was.",
+      "words": 440,
+      "art": "cape-light",
+      "end": "Nineteen Thousand and One"
+    },
+    {
+      "id": "ending-dark",
+      "summary": "Lamps on the sled, seven dogs, up and down the ledge. She strikes, but softly. You get a line to her; everyone off, one by one, over the dogs' backs. Hask is in the water to his neck, hauling. The light at Cape Sorrow is never lit again. But that winter there's a lamp in every window from Kettle to Nettle Bay, all night, and ships learn to read it. One of the men you pull out asks if you've anything for the Osks.",
+      "words": 430,
+      "art": "dark-light",
+      "end": "Dark on Receipt"
+    },
+    {
+      "id": "ending-keeper",
+      "summary": "Halvard writes across the envelope, in a beautiful hand, *Addressee deceased. Return to sender,* and gives it back to you. 'I'm seventy,' he says. 'It's only a matter of time.' It takes four months to go south and come back. He does it again. Nine years. (A line: at Nettle Bay the black-edged one goes back the same way, by the same trick, in Joren's own hand.)",
+      "words": 430,
+      "art": "cape-light",
+      "end": "Addressee Deceased"
+    },
+    {
+      "id": "ending-hask",
+      "summary": "Hask goes up the stair to do it himself. He's gone a long time. The horn sounds. The light doesn't go out. He comes down in the morning with oil on his cuffs. He'd never been up in one before. He says that the instruction was unclear. He looks at the black-edged one too, and the stamp, and says there's a clerk he'd like a word with.",
+      "words": 430,
+      "art": "hask-sled",
+      "end": "By the Letter"
+    },
+    {
+      "id": "ending-delivered",
+      "summary": "You give it to her. You've never failed. She reads it. She thanks you, she gives you soup. After a while she gets up and puts out the lamp in the window. You're ten miles down the coast when you pass a man on skis in the dark, looking for a light that isn't there. You turn the dogs.",
+      "words": 440,
+      "art": "lamp-window",
+      "end": "To the Hand It's Written To"
+    },
+    {
+      "id": "ending-told",
+      "summary": "You say it exactly: one letter in error, do not deliver, he is. You don't say which. She looks at the black edge. She takes it, and props it, shut, against the lamp. They sit, all three, and don't open it, nor the other that came with it. It's nine hours. The dogs hear him first.",
+      "words": 450,
+      "art": "nettle-kitchen",
+      "end": "He Is"
+    },
+    {
+      "id": "ending-kept",
+      "summary": "'That's all there is.' It's the first lie the Post ever told on that coast. It weighs more than the bag. You take it with you. You meet him at the point, and he asks if you've delivered it. You give it to him. He laughs and can't stop. You never tell her, and she always knew.",
+      "words": 430,
+      "art": "lamp-window",
+      "end": "That's All There Is"
+    },
+    {
+      "id": "ending-tove",
+      "summary": "She holds it all night, in the shed, unopened. She fills the lamp in the morning from her own share and says nothing to her mother. She's worked out the trail he'd come by, and she skis out along it alone with the letter in her coat, and meets him at the Point. In ten years' time she's the Post.",
+      "words": 430,
+      "art": "net-shed",
+      "end": "Sixteen"
+    },
+    {
+      "id": "ending-told-two",
+      "summary": "Two letters, one date, one hand, one line in a register. Tove's quick. She gets there before you do and won't let you say it aloud. You go in together and tell her mother what you know, what you don't, and what you hope, in that order. She puts more soup on: enough for four.",
+      "words": 430,
+      "art": "two-envelopes",
+      "end": "The Same Clerk"
+    },
+    {
+      "id": "ending-warned",
+      "summary": "You get there first. You say it before you've your hat off: there's a letter in here that says he's dead, and he isn't. She hits you with a ladle, and then she holds on to you. When he falls in at the door an hour later she's got soup on, and his chair out, and she says 'You're late.' He's never forgiven you for it.",
+      "words": 440,
+      "art": "lamp-window",
+      "end": "Not Surprised"
+    },
+    {
+      "id": "ending-dropped",
+      "summary": "It slips. It floats for a bit, white, and goes under. You drive up to the lamp with your heart going. Marit wants to know what's for her. You feel in the bag. There, on the top, dry as a bone, is the black-edged one. You've drowned the Company's bill. You start to laugh and can't stop, and then you have to tell her everything.",
+      "words": 430,
+      "art": "shore-night",
+      "end": "An Accident of the Ice"
+    }
+  ]
+}

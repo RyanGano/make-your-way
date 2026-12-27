@@ -23,13 +23,21 @@ Grave, warm, close, luminous. Lamplight and noon glare. Dry village humour: ever
 ## The truth
 
 1. **The grain** has been leaving the temple granary every month, in full. The temple's books say *delivered*. The village's say *not received*. Both are honestly kept, by clerks who've never compared them.
-2. **Hay**, the deputy foreman, signs for it at the river and has it taken by donkey, at night, up the back of the hill and down a shaft into the forgotten tomb. He lends some of it back to the village, a little at a time, as a kindness, against their houses and tools; half the village owes him. The rest will go north by boat when the Vizier has been and gone.
+2. **Hay**, the deputy foreman, signs for it at the river and has it taken by donkey, at night, up the back of the hill and down a shaft into the forgotten tomb. He lends some of it back to the village, a little at a time, as a kindness, against their houses and tools; half the village owes him. The rest is to go north by boat on the night of day 10, before the Vizier comes.
 3. **The overseer of the granary, Penanuket**, takes a share and asks no questions.
-4. **The plan.** Hay has also borrowed the papyrus plan of the king's tomb. He knows how thin that wall is. He isn't a tomb robber yet. He's keeping the plan because one day the king will be dead and buried on the other side of it.
+4. **The plan.** Hay has also borrowed the papyrus plan of the king's tomb. He knows how thin that wall is. He isn't a tomb robber yet. He's sent the plan aboard the barge with his treasures, in case the Vizier searches houses. He wants it because one day the king will be dead and buried on the other side of it.
 5. **Why.** Hay was once hungry as a child, in a bad year, and lost a sister. He swore he'd never be without. He believes that he's the only provident man in the village and that he's looking after them. He's generous, funny and well liked. No one wants it to be him.
 6. **The older tomb** belonged to a king whose name has been cut out of every wall. Nebre's grandfather painted it. Behind a pillar he left the king's name, whole, very small, where no one would look, and a caricature of a cat waiting on a mouse.
-7. **Nebre is going blind.** He's the master draughtsman, the best there's been. For a year he's worked by touch and memory, and you've been correcting his line at night and saying nothing. He knows that you do. He's never said so.
+7. **Nebre is going blind.** He's the master draughtsman, the best there's been. For a year he's worked by touch and memory, and you've been correcting his line at night and saying nothing. He knows that you do, and had never said so before this story begins. Hay has noticed too.
 8. **What the Vizier wants.** A breach into the king's house of eternity is a sacrilege and a scandal. To wants it to go away: the hole sealed, the wall painted, nobody ever to speak of it. He'll pay the grain for that. He isn't wicked; he's tired, and there isn't as much grain in Egypt as people think.
+
+9. **The breach** is at the far end of the painted hall, where Khnum was starting the next stretch of corridor. (Not in a side chamber.) On the old tomb's side it's low in a corner, behind a pillar and the end of the stack.
+
+## Clock
+
+- Day 9: midday `wall`; afternoon `hide`, `master`, `shaft`; sundown `council`, `donkeys`; night `plaster`, `grandfather`, `scribe`, `hay`, `river`, `nighttomb`, `trapped`; late night `barge`.
+- Day 10: before dawn `sack`; dawn `walkout`; morning `temple`, `ledger`; midday `medjay`; late afternoon `dig` ends; day into night `road`; evening `sitin`, then `offer`, `ambush`, `pleads`.
+- Day 11: first light, the Vizier lands; morning `vizier`, `testimony`.
 
 ## People
 
@@ -60,11 +68,13 @@ Reed, Nebre, Khnum. The grain twenty days late. The wall, the hidden tomb, sixty
 ## Rules for the merges
 
 - Khnum and Nebre know about the hole from the start. The hole is hung with a plasterer's cloth when nobody's there.
+- **The way in.** By `nighttomb` the hole is closed and plastered on every route; the shaft is the only way in or out. Khnum always comes by the shaft.
+- **What `sitin` proves, and what it doesn't.** In public Amennakht proves the theft and the thief's sign. You, Nebre and Khnum hold back the place, and the hole, because it could cost Khnum his head. Mentmose is told quietly, and puts a guard on the shaft: temple-sealed grain can't be touched before the Vizier has seen it.
 - **Hay** isn't named as the thief to every reader until `sitin`, where Amennakht and Tabes lay it out in front of everyone. Before that, only passages whose routes all show it may assume it. In `council` everyone sees him being kind, eating figs, with red cord on his sandal.
 - By `vizier`, on every route, Mentmose has Hay in custody.
 - The people introduced to every reader by `sitin` get a phrase each when they first appear there, for those who haven't met them.
 - The proof: a clay seal broken off a sack. You take one in the opening, on every route, and have it in your brush-bag throughout.
-- Nebre's sight isn't spoken of aloud before `vizier` except in `plaster`; no later passage may say that you've talked about it.
+- Nebre's sight isn't spoken of aloud before `vizier` except in `plaster`; no later passage may say that you've talked about it, or that you haven't.
 - Pictures of gods and kings are described simply, with respect.
 
 ## Recurring

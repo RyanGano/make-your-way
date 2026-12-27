@@ -7,7 +7,7 @@
   "passages": [
     {
       "id": "wall",
-      "summary": "Midday, day 9, deep in the king's house of eternity. Nebre draws in red, thumb to the wall; you follow after, in black, putting right what's gone astray, and neither of you ever mentions it. The lamps, the wicks, the hunger: rations twenty days late. In the side chamber Khnum's chisel goes through. Cold air. You're the small one. You climb through with a lamp: painted walls, a king whose name's been hacked out everywhere, and sixty sacks with the temple's seal. Fresh soot, fig stalks, a game board. You break off one clay seal and put it in your brush-bag. Then a scrape overhead, a grain of light: somebody's coming down a shaft at the far end. Choices: put out the lamp and hide; go back through, quickly, and tell Nebre; go past, in the dark, and see where that shaft comes out, once they've passed.",
+      "summary": "Midday, day 9, deep in the king's house of eternity. Nebre draws in red, thumb to the wall; you follow after, in black, putting right what's gone astray, and neither of you ever mentions it. The lamps, the wicks, the hunger: rations twenty days late. At the far end of the hall Khnum's chisel goes through. Cold air. You're the small one. You climb through with a lamp: painted walls, a king whose name's been hacked out everywhere, and sixty sacks with the temple's seal. Fresh soot, fig stalks, a game board. You break off one clay seal and put it in your brush-bag. Then a scrape overhead, a grain of light: somebody's coming down a shaft at the far end. Choices: put out the lamp and hide; go back through, quickly, and tell Nebre; go past, in the dark, and see where that shaft comes out, once they've passed.",
       "words": 1150,
       "art": "harpers-wall",
       "to": [
@@ -18,7 +18,7 @@
     },
     {
       "id": "hide",
-      "summary": "Behind a pillar in the dark. Two men, a lamp at knee height; you see their feet. One has a sandal mended with red cord. Fig stalks. They count sacks. One's voice is a boatman's; the other whispers. 'After the Vizier's gone. By water.' The whisperer lays his palm on the wall between them and the king's tomb as you'd pat a donkey: 'Forty years, or fifty. I can wait.' Then they go. You've stood with your back against a drawing scratched low on the pillar: a cat in a servant's kilt, fanning a mouse. Choices: go back through the hole, where Nebre is already mixing plaster; go down to the village: there's a meeting tonight.",
+      "summary": "Behind a pillar in the dark. Two men, a lamp at knee height; you see their feet. One has a sandal mended with red cord. Fig stalks. They count sacks. One's voice is a boatman's; the other whispers. 'Tomorrow, after dark. Before the Vizier.' The whisperer lays his palm on the wall between them and the king's tomb as you'd pat a donkey: 'Forty years, or fifty. I can wait.' Then they go. You've stood with your back against a drawing scratched low on the pillar: a cat in a servant's kilt, fanning a mouse. Choices: go back through the hole, where Nebre is already mixing plaster; go down to the village: there's a meeting tonight.",
       "words": 850,
       "art": "nameless-tomb",
       "to": [
@@ -59,7 +59,7 @@
     },
     {
       "id": "plaster",
-      "summary": "By night you and Nebre close the hole with stone chips, lath and plaster, so that nobody will see it's been open. He works by touch. The plaster wants smoothing by eye. He asks you, in the end, how bad the line is. It's the first time it's been said. A year, he says; since the last flood. 'You draw like me,' he says, 'only better, because you're looking.' There's a gap left, just enough for one. He'd like to go through, once, and put his hand on the other wall: his grandfather painted it. Choices: take him through; leave him to finish, and go through by yourself to find out more.",
+      "summary": "By night you and Nebre close the hole with stone chips, lath and plaster, so that nobody will see it's been open. He works by touch. The plaster wants smoothing by eye. He asks you, in the end, how bad the line is. It's the first time it's been said. A year, he says; since the last flood. 'You draw like me,' he says, 'only better, because you're looking.' There's a gap left, just enough for one. He'd like to go through, once, and put his hand on the other wall: his grandfather painted it. Choices: take him through; close it, see him home, and go round by the hill, to the shaft, to find out more.",
       "words": 850,
       "art": "plaster-night",
       "to": [
@@ -69,7 +69,7 @@
     },
     {
       "id": "scribe",
-      "summary": "Amennakht's house, by one wick. He has twenty-nine years of days in jars. 'Not received', in red. You put the seal in his palm. He goes quite still. The temple's seal is this year's. So it did leave. So there's another book, somewhere, that says 'delivered'. He's a cautious man with a cough and a pension. He says one seal is a story and two books are a proof. He says he needs to know who signs. Choices: go back up tonight, for whatever they've left with writing on it; go over at daybreak with him, to the temple, and ask to see their book.",
+      "summary": "Amennakht's house, by one wick. He has twenty-nine years of days in jars. 'Not received', in red. You put the seal in his palm. He goes quite still. The temple's seal is this year's. So it did leave. So there's another book, somewhere, that says 'delivered'. He's a cautious man with a cough and a pension. He says one seal is a story and two books are a proof. He says he needs to know who signs. The men mean to walk out at dawn, he tells you; somebody will have to go in and speak for them. Choices: go up tonight, over the hill, for whatever they've left with writing on it; go over at daybreak with him, to the temple, and ask to see their book.",
       "words": 850,
       "art": "scribe-lamp",
       "to": [
@@ -100,7 +100,7 @@
     },
     {
       "id": "hay",
-      "summary": "Hay's house: a meat stew, cushions, a lamp in every room. He's delighted to see you. He tells you about the hungry year when he was six, and his sister, and he isn't lying. He knows that you correct Nebre's line. He's known for months; he's told no one. He'd hate the Vizier to notice. He's looking for someone with a good hand and good sense, he says, to keep a private tally. The sandal by the door: red cord. In the corner is a jar with a papyrus in it, and it's the wrong shape for letters. He goes to see to the wine. Choices: slip out, and down to the river, where he's told his man to be; go up to the old tomb while he thinks you're home in bed; say yes.",
+      "summary": "Hay's house: a meat stew, cushions, a lamp in every room. He's delighted to see you. He tells you about the hungry year when he was six, and his sister, and he isn't lying. He knows that you correct Nebre's line. He's known for months; he's told no one. He'd hate the Vizier to notice. He's looking for someone with a good hand and good sense, he says, to keep a private tally. The sandal by the door: red cord. In the corner is an empty jar, long and narrow, the kind that plans are kept in, labelled in Nebre's hand. He goes to see to the wine. Choices: slip out, and down to the river, where he's told his man to be; go up to the old tomb while he thinks you're home in bed; say yes.",
       "words": 850,
       "art": "hay-supper",
       "to": [
@@ -111,7 +111,7 @@
     },
     {
       "id": "grandfather",
-      "summary": "You guide Nebre through the gap. He puts both hands on the wall. He reads it with his fingers, the whole length, laughing under his breath: his grandfather's reeds, his grandfather's bad ducks. Every name has been cut out: 'They tried to make him not have been.' Behind a pillar, low down, is the cat waiting on the mouse; and under it, no bigger than a thumbnail, a king's name, whole. 'He never told us,' says Nebre. He tells you what a name's for. There's a voice up the shaft. Choices: get Nebre home, come back, and find out who that is; stay with him, and do what his grandfather did.",
+      "summary": "You guide Nebre through the gap. He puts both hands on the wall. He reads it with his fingers, the whole length, laughing under his breath: his grandfather's reeds, his grandfather's bad ducks. Every name has been cut out: 'They tried to make him not have been.' Behind a pillar, low down, is the cat waiting on the mouse; and under it, no bigger than a thumbnail, a king's name, whole. 'He never told us,' says Nebre. He tells you what a name's for. There's a voice up the shaft. They go away. Choices: get Nebre out, close the wall behind you, and go round by the hill to the shaft; stay with him all night, and do what his grandfather did.",
       "words": 850,
       "art": "cat-and-mouse",
       "to": [
@@ -121,7 +121,7 @@
     },
     {
       "id": "nighttomb",
-      "summary": "The old tomb, by night, by the shaft or through the wall. You've come for proof. You count: fifty-eight now. A tally on a potsherd in a good clear hand, with a list of the village's own names, and what each one owes. Khnum's is there; Iyneferti's; the loans are being made out of their own wages. You've your hand on it when the rope creaks. (Khnum's with you: he's followed you up, he couldn't sleep; he's too big for the gap and has come by the shaft.) Choices: stay, and hear who it is, though it means that the way out will be blocked; take the sherd and a sack, and go, while there's time; fetch everybody: sixty people, sixty sacks, one night.",
+      "summary": "The old tomb, at night, by the shaft, which is the only way now; the hole's been closed. Khnum has followed you over the hill; he couldn't sleep. You've come for proof. You count: fifty-eight. (Two have gone since noon; someone's been lent them.) In the niche, a tally on a potsherd in a good clear hand: a list of the village's own names, and what each one owes. Khnum's; Iyneferti's. The loans have been made out of their own wages. Khnum goes up to look out, and comes back: there's a lamp on the hill path, a long way off, coming this way. There's just time. Choices: stay, both of you, and hear who it is; take the sherd and a sack, and go; run and fetch everybody: sixty sacks, one night.",
       "words": 850,
       "art": "sixty-sacks",
       "to": [
@@ -132,7 +132,7 @@
     },
     {
       "id": "temple",
-      "summary": "The temple granary across the fields, morning of day 10: white domes, forty clerks, a smell of plenty. Amennakht's been let in, and you as his ink-carrier (he's come over by daybreak, or he's come in from the walkout to speak for them). Penanuket the overseer's plump and perfumed and will look into it. It's been delivered: it says so. He can't show you the book; it's being copied. You can see it. It's on the shelf behind his head. Outside, the men have sat down in the shade of the wall and they're singing. Choices: go out and find the captain, before the overseer sends for spears; cause a distraction, and let Amennakht read; get in among the clerks and look busy.",
+      "summary": "The temple granary across the fields, morning of day 10: white domes, forty clerks, a smell of plenty. Amennakht's been let in, and you as his ink-carrier to speak for the men, who've walked out at dawn and are sitting behind the old king's temple next door. Penanuket the overseer's plump and perfumed and will look into it. It's been delivered: it says so. He can't show you the book; it's being copied. You can see it. It's on the shelf behind his head. You can hear them singing. Choices: go out and find the captain, before the overseer sends for spears; cause a distraction, and let Amennakht read; get in among the clerks and look busy.",
       "words": 850,
       "art": "granary",
       "to": [
@@ -143,7 +143,7 @@
     },
     {
       "id": "river",
-      "summary": "The landing, at night, in the reeds. A broad old barge, riding high, waiting for a load; a boatman asleep on the steering oar. He thinks you've been sent. He's to be loaded tomorrow after dark, and he's been told sixty sacks, and he's to be at Abydos before the Vizier's boat has turned round. He's been promised a tenth. He doesn't know that it's anyone's wages; he goes quiet. There's a chest already aboard. Choices: get on, and open the chest; go up to the guard-house, and wake the captain; ask him if he could use a hand who can paint an eye on a prow.",
+      "summary": "The landing, at night, in the reeds. A broad old barge, riding high, waiting for a load; a boatman asleep on the steering oar. He thinks you've been sent. He's to be loaded tomorrow after dark, and he's been told sixty sacks, and he's to be at Abydos before the Vizier's boat has turned round. He's been promised a tenth. He doesn't know that it's anyone's wages; he goes quiet. There's a chest already aboard. Choices: get on, and open the chest; go up to the guard-house, and wait for the captain, who's out on the hill till morning; ask him if he could use a hand who can paint an eye on a prow.",
       "words": 850,
       "art": "river-boat",
       "to": [
@@ -154,7 +154,7 @@
     },
     {
       "id": "medjay",
-      "summary": "Captain Mentmose of the Medjay, at the guard-house by the valley road, washing his feet. He's had an order from the temple to clear the workmen away from the wall. He's reading it slowly. He's been here for twenty years; his wife's from the third house on the left. You give him the seal to hold. He says that he can't be seen to help. He says that if he were them, he'd lock up his house, and fetch his wife and children, and go and sit where it'd be very awkward to move him. He'd bring a harp. And as to who's been going up the back of that hill at night, he would very much like to meet him. Choices: go and tell the village what he didn't say; ask him to come up the hill with you tonight.",
+      "summary": "Midday, day 10. Captain Mentmose of the Medjay, at the guard-house by the valley road, washing his feet. The men walked out at dawn (said afresh for those who weren't there) and he's had an order from the temple to clear them away from the wall. He's reading it slowly. Twenty years here; his wife's from the third house on the left. You give him the seal to hold, and tell him, quietly, all of it. He can't be seen to help. He says that if he were them he'd lock up his house, and fetch his wife and children, and go and sit where it'd be very awkward to move him. He'd bring a harp. As to who's been going up the back of that hill at night, he'd very much like to meet him. Choices: go and tell the village what he didn't say; wait with him, and go up the hill together when it's dark.",
       "words": 850,
       "art": "captain-mentmose",
       "to": [
@@ -164,7 +164,7 @@
     },
     {
       "id": "ledger",
-      "summary": "Amennakht reads fast. Twenty lines, by heart, with his eyes shut, on the steps outside. Delivered, delivered, delivered; and a mark for whoever received it: a man's own sign, a little sheaf. He knows that sign. He's known it for twenty years, he's seen it on birthday presents. He sits down. It's Hay. He's godfather to one of his boys, near enough. He writes the two columns side by side on one sheet, and his hand is perfectly steady. Choices: take it to the people, in front of the temple; take it to the Vizier, who's a day away on the river, before Hay can; let him do it the way that he wants to: quietly, in the record.",
+      "summary": "You make your distraction: you upset a measure of wheat, off a gallery, on to forty clerks. While they're on their knees Amennakht reads the book over the overseer's shoulder: twenty lines, by heart. Outside on the steps he says them over with his eyes shut. Delivered, delivered, delivered; and the sign of whoever received it: a little sheaf. He's known that sign for twenty years; he's seen it on presents. He sits down. It's Hay. He writes the two columns side by side on one sheet, and his hand is perfectly steady. Choices: take it to the people, at the old king's temple; take it to the Vizier, who's a day away on the river, before Hay can; let him do it the way he wants to: quietly, in the record.",
       "words": 800,
       "art": "two-books",
       "to": [
@@ -175,7 +175,7 @@
     },
     {
       "id": "trapped",
-      "summary": "You stay, and listen; it's Hay. You know him by his voice, now he isn't whispering. He's sorry about it, he's saying to someone; there's to be a rockfall in the shaft, after tomorrow; no one will ever know. He finds your lamp, still warm. He says into the dark, 'Reed? I do hope that isn't you.' He waits. Then he goes up, and he takes the rope. You and Khnum, in the dark, with sixty sacks. He isn't a murderer, says Khnum; he'll come back in the morning when he's thought. You have grain, and water in a skin, and air. You've a chisel. Choices: the wall you closed, or that somebody's closed, back into the king's tomb; the other way: there's a draught from under the floor.",
+      "summary": "You stay, both of you, behind the pillars, and listen; it's Hay, by himself. You know him by his voice, now he isn't whispering. He finds your lamp, still warm. 'Reed? I do hope that isn't you.' He waits. He's sorry about it; he truly is. It's only until tomorrow night, he says into the dark, when the boat's gone. There's grain, and he leaves you his water-skin and his figs. Then he goes up, and draws up the rope, and drags the capstone across. Khnum can't shift it, and he tries. He isn't a murderer, says Khnum. No. But it's dark. You've a lamp, and a chisel. Choices: the wall that was closed this evening, back into the king's hall; the other way: there's a draught, coming up between two stones in the floor.",
       "words": 800,
       "art": "dark-tomb",
       "to": [
@@ -185,7 +185,7 @@
     },
     {
       "id": "sack",
-      "summary": "You and Khnum carry down a sack between you, before dawn, and the tally sherd in your brush-bag. Iyneferti opens the door. She doesn't ask. She puts her arm in the grain up to the elbow. She grinds; by daybreak the whole street can smell it. People come to their doors. It's the smell that does it. She reads the sherd, or you read it to her: what everybody owes, for their own bread. She puts on her good dress. Choices: show it to everybody, at the temple, where the men are sitting; keep it quiet for one more night, and catch him with his hands full; eat first.",
+      "summary": "You and Khnum carry down a sack between you, before dawn, with the tally sherd in your brush-bag. The men's voices are already going away down the road; Iyneferti's seen to it that they went without waiting for Khnum. She opens the door. She doesn't ask. She puts her arm in the grain up to the elbow. She grinds; by daybreak the whole street can smell it, the women, the children and the old. You read her the sherd: what everybody owes, for their own bread. She puts on her good dress. Choices: take it down to everybody, at the temple; keep it quiet for one more night, give the sherd to the captain, and catch him with his hands full; eat first.",
       "words": 800,
       "art": "first-bread",
       "to": [
@@ -196,7 +196,7 @@
     },
     {
       "id": "barge",
-      "summary": "In the chest: linen, good oil, a box with a child's bead bracelet in it, and a rolled papyrus. It's the plan of the king's house of eternity, every hall, in Nebre's own hand; it's been missing since the flood. There's a line drawn on it in another ink, very neat, from the side: a hand's breadth of rock. So that's what the forty or fifty years were for. Tabes has come down with her donkeys; she won't load a thing for him now. Choices: set a trap at the shaft with the captain; take the plan to the Vizier, whose boat's at the bend; there's something the matter with the mooring rope, and Vizier the donkey is standing on it.",
+      "summary": "In the chest: linen, good oil, a box with a child's bead bracelet in it, and a rolled papyrus: the plan of the king's house of eternity, every hall, in Nebre's own hand, missing since the flood. A line's drawn on it in another ink, from the side: a hand's breadth of rock. Whoever this belongs to meant to wait until the king was in there. Tabes, fourteen, who leads the water donkeys, has come down to see about tomorrow's load (introduce her), and when she's heard whose wages they are she won't load a thing for him. Choices: set a trap at the shaft tomorrow night, with the captain; take the plan to the Vizier, whose boat's a day downstream; there's something the matter with the mooring rope, and Tabes's donkey, who is called Vizier, is standing on it.",
       "words": 800,
       "art": "plan-chest",
       "to": [
@@ -207,7 +207,7 @@
     },
     {
       "id": "dig",
-      "summary": "Khnum, a chisel, and a wall. By feel. He talks the whole time; about his children; about the sound that stone makes. You find the place by the cold. You come out in the king's side chamber through a hand's breadth of wet plaster, white from head to foot, on the morning of day 10, and frighten Nebre, who's sitting there with a lamp he can't see by, waiting for you. Everybody's gone, he says. They've walked out. They're at the temple. Choices: go to them, just as you are; go to the captain, and be back at that shaft tonight, when Hay comes to see if you're all right.",
+      "summary": "Khnum, a chisel, and a wall. It takes all night and all day. By feel. He talks the whole time; about his children; about the sound that stone makes. You find the place by the cold. You come out in the king's hall, through a hand's breadth of new plaster, white from head to foot, in the late afternoon of day 10, and Nebre's there, by himself, with a lamp he hardly needs, waiting for you. Everybody's gone, he says; they walked out at dawn; they're at the old king's temple with their children. Choices: go to them, just as you are; go to the captain, and be at the top of that shaft when Hay comes tonight.",
       "words": 800,
       "art": "through-the-wall",
       "to": [
@@ -217,7 +217,7 @@
     },
     {
       "id": "sitin",
-      "summary": "Day 10, evening, for all. Behind the old king's temple: the whole village now, with wives, children, grandmothers, bedding, donkeys, and torches. Captain Mentmose's men stand round, facing outwards. (Everyone gets a phrase of introduction.) Amennakht gets up on a block. Your seal; what the temple's book says and what his says; the sign of a sheaf. Tabes says who gave her donkey figs. It goes quiet. Nobody looks at Hay. He's sitting among them, he's brought his cushions; there's red cord on his sandal; he gets up and he says that there's some mistake, and he'll go and see to it, and people make way for him, because they always have. It's Iyneferti who starts to cry. Choices: go after him: he'll be making for the shaft; stay: the overseer's come out, with an offer; stay where you are, and see the night through.",
+      "summary": "By the evening of day 10. Behind the old king's temple: the whole village now, with children, grandmothers, bedding, donkeys, torches. Mentmose's men stand round, facing outwards. (Everyone gets a phrase of introduction.) Amennakht went in today to speak for the men, and read the overseer's book over his shoulder. He gets up on a block. What the temple's book says, and what his says. You hold up the seal. The sign that's against every line: a sheaf. Tabes says who gave her donkey figs. Not a word about where it is: you, Nebre and Khnum keep that back, for Khnum's neck; you've told the captain, who's put a guard on the shaft: nobody can touch it till the Vizier's seen it. It goes quiet. Nobody looks at Hay. He's sitting among them; he's brought cushions. He says there's some mistake, and he'll go and see to it, and people make way for him, because they always have. Iyneferti starts to cry. Choices: go after him with the captain; stay: the overseer's come out, with an offer; stay where you are, with everybody, and see the night through.",
       "words": 950,
       "art": "night-torches",
       "to": [
@@ -228,7 +228,7 @@
     },
     {
       "id": "ambush",
-      "summary": "The top of the shaft, on the back of the hill, under the stars, night of day 10, with Captain Mentmose, who can sit so still that a fox walks over his foot. Hay comes, with a lamp, by himself. He isn't running away. He's come to get the grain up; there's a wind, and rain on it, he says, it'd rot. He sees you. He offers you a fig. The captain picks up his lamp, and looks at his sandals. Choices: ask Mentmose to give you a moment with him; take him straight down: the Vizier's boat has been seen, a day early.",
+      "summary": "The top of the shaft, on the back of the hill, under the stars, night of day 10, with Captain Mentmose, who can sit so still that a fox walks over his foot. (He's come by a shorter path.) Far below there's a ring of torches and singing: it's the whole village, sitting behind the old king's temple, asking for bread. Hay comes, with a lamp, ahead of donkeys that aren't coming. He's got a rope with him, a water-skin, and a loaf. He says it's for the grain; there's a wind getting up. He sees you. He offers you a fig. The captain holds the lamp to his sandals. Choices: ask Mentmose to give you a moment with him; take him straight down: the Vizier's boat's been seen, and he'll be here by first light.",
       "words": 850,
       "art": "red-cord",
       "to": [
@@ -238,7 +238,7 @@
     },
     {
       "id": "offer",
-      "summary": "Penanuket, in the torchlight, holding up his hem. Half the ration, tonight, carts at the gate; the rest will be looked into; and everyone goes back to work, and nothing's said about any other sacks or any other tomb. He's sweating. The children can smell it. Khnum looks at his own, asleep in a heap. It isn't a small thing, half. Two of Mentmose's men come down off the hill with Hay between them. Then a runner: the Vizier's boat's been seen, a day early. Choices: 'We'll wait for him'; take the half.",
+      "summary": "Penanuket, in the torchlight, holding up his hem. Half the ration, tonight, carts at the gate; the rest will be looked into; and everyone goes back to work. Then he murmurs something to you alone. He's had a word from Hay. He knows there's a hole. He'd hate to have to mention to the Vizier who was holding the chisel. The children can smell the carts. Khnum's are asleep in a heap. It isn't a small thing, half. Two of Mentmose's men come down off the hill with Hay between them. A runner: the Vizier's boat's been seen; he'll be here by first light. Choices: 'We'll wait for him'; take the half.",
       "words": 800,
       "art": "night-torches",
       "to": [
@@ -248,7 +248,7 @@
     },
     {
       "id": "pleads",
-      "summary": "Hay, on a rock, with his hands tied in front of him, very courteously. He isn't sorry about the grain. He's sorry it's you. He'd have shared it out, he says, in the bad year: there's always a bad year. He tells you about his sister. He had the bracelet made after. They were hungry, those children, this week, you say; twenty days. He opens his mouth to answer. He's never been asked that. The captain's got his back turned; he's looking at the stars; he's extremely interested in them. Choices: down to the Vizier; cut the cord, and point to the desert road; ask what he thinks he owes.",
+      "summary": "Hay, on a rock, with his hands tied in front of him, very courteously. He isn't sorry about the grain. He's sorry it's you. He'd have shared it out, he says, in the bad year: there's always a bad year. He tells you his sister's name, Meret, and about a bead bracelet he had made for her, thirty years too late. And the king's wall? 'I'd only have had to wait.' They were hungry this month, you say; Khnum's three. He opens his mouth to answer. He's never been asked that. The captain's got his back turned; he's looking at the stars; he's extremely interested in them. Choices: down to the Vizier; cut the cord, and point to the desert road; ask him what he thinks he owes.",
       "words": 850,
       "art": "hay-figs",
       "to": [
@@ -259,7 +259,7 @@
     },
     {
       "id": "road",
-      "summary": "You go to meet the Vizier's boat, on day 10, downstream, at the bend, in a borrowed reed skiff with Tabes, who can't swim, and her donkey, who can. A great gilded boat, forty oars; and another behind it, just as fine. Night. A tired man with his feet in a basin asks you what you want. He reads what you've brought. He says nothing at all for some time. Then he says that they'll row through the night. Choices: go with him, and be there when he sees it; you've a sudden feeling: which boat did you say this was?",
+      "summary": "You go to meet the Vizier's boat, on day 10, downstream, in a borrowed reed skiff with Tabes, who leads the water donkeys and can't swim (introduce her afresh), and her donkey, who can. By dark: two great gilded boats at anchor, both alike, forty oars each. On the first, the Vizier, To, a tired man with his feet in a basin, asks you what you want. He reads what you've brought. He says nothing for some time. He sends a runner ahead to the captain, to take hold of Hay, and he says they'll row through the night. Choices: sleep on the deck, and be there when he sees it; go back to your skiff, in the dark; it's this rail; or it's the other one.",
       "words": 800,
       "art": "vizier-boat",
       "to": [
@@ -269,7 +269,7 @@
     },
     {
       "id": "vizier",
-      "summary": "Day 11, morning, in the king's house of eternity, by lamplight. To, the Vizier: swollen feet, ink on his thumb. Hay's there, between two Medjay. (Whatever's been plastered has been opened.) He's seen the hole; the grain; he's sent it down to the village already, all sixty sacks, before he sat down. That was well done. Now he'd like it not to have happened. It's a breach in the king's wall; there are people who'd want heads for that, and they'd start with the man who held the chisel. He'd like the wall made good and painted by evening. By the master. He holds out a brush to Nebre. Nebre takes it, and puts his thumb to the wall, and everybody waits, and you're the only one who knows. Choices: tell the truth: about all of it; say that the wall can't be made good, there's a better way: turn the whole house aside; take the brush out of Nebre's hand, and say nothing.",
+      "summary": "Day 11, morning, in the king's painted hall, by lamplight. To, the Vizier: swollen feet, ink on his thumb. Hay's there, between two Medjay. Amennakht has laid his two columns on an upturned sack, and Mentmose has put beside them a tally that was found in the old tomb: what each house owed. (Whatever's been plastered has been opened.) He's sent every sack that was left down to the village, before he sat down. That was well done. He's asked the overseer, mildly, to bring him his book. Now he'd like it not to have happened. It's a breach in the king's wall; there are people who'd want heads for that, and they'd start with whoever held the chisel. He'd like the wall made good and painted by evening, by the master. He holds out a brush to Nebre. Nebre takes it, and puts his thumb to the wall. Nobody in charge knows. Hay looks at the brush, and at you, and says nothing. Choices: tell the truth, all of it; say that the wall can't be made good, but there's a better way: turn the whole house aside; take the brush out of Nebre's hand, and say nothing.",
       "words": 950,
       "art": "vizier-lamp",
       "to": [
@@ -280,7 +280,7 @@
     },
     {
       "id": "testimony",
-      "summary": "You tell him. The line first: that Nebre can't see, that it's been a year, that it's your black over his red. And the rest of it: twenty days, the names on the sherd, the two books. Nebre doesn't move. The Vizier listens properly. He looks at a year of wall. He can't find the join. 'Which of you did this?' 'Yes,' says Nebre. Then he puts his feet up on a sack, and says that he's come a long way, and there isn't as much grain in Egypt as people suppose; he can't promise next month. But he can give them one thing, today, that he won't have to take back. What do they want? They look at you. Choices: have it written, all of it, as it happened, and kept; a wall, for Nebre: something of his own, that he doesn't need to see; the right to do it again.",
+      "summary": "You tell him. The line first: that Nebre can't see, that it's been a year, that it's your black over his red. And the rest: twenty days, the names on the tally, the two books, the night by the temple. Nebre doesn't move. The Vizier listens properly. He looks at a year of wall. He can't find the join. 'Which of you did this?' 'Yes,' says Nebre. Then he puts his feet up on a sack, and says he's come a long way, and there isn't as much grain in Egypt as people suppose; he can't promise next month. But he can give them one thing, today, that he won't have to take back. What do they want? They all look at you. Choices: have it written, as it happened, and kept; a wall, for Nebre: something of his own, that he doesn't need to see; the right to do it again.",
       "words": 900,
       "art": "brush-and-wall",
       "to": [
@@ -305,21 +305,21 @@
     },
     {
       "id": "ending-name",
-      "summary": "You and Nebre stay all night, and go from wall to wall, and wherever it's been cut out you put the name back, thumbnail small, low down, behind things: forty times. No one will ever see. Hay's voice up the shaft goes away. The grain's found next day by Khnum's shouting. Nebre never works again; he doesn't need to. In the last lines, a very long time afterwards, somebody with a different kind of lamp kneels down behind a pillar and says a name out loud.",
+      "summary": "You and Nebre stay all night, and go from wall to wall, and wherever it's been cut out you put the name back, thumbnail small, low down, behind things: forty times. No one will ever see. The grain's found next day by Khnum's shouting. Nebre never works again; he doesn't need to. In the last lines, a very long time afterwards, somebody with a different kind of lamp kneels down behind a pillar and says a name out loud.",
       "words": 440,
       "art": "cat-and-mouse",
       "end": "The King Without a Name"
     },
     {
       "id": "ending-sixty",
-      "summary": "You wake the village. Sixty people, one night, a chain of hands from the shaft to the street, in silence, with the babies on their backs. By dawn there isn't a grain left in that tomb; Khnum has swept it. Hay comes to load his boat. In each doorway a woman's grinding. 'Good morning,' they say to him, one after the other. He walks the whole length of the street. Nobody ever mentions it. He's never asked to lend anyone anything again. The Vizier finds the crew at work and in excellent spirits.",
+      "summary": "You wake the village. A chain of hands from the shaft down the back of the hill, in silence, babies and all. By dawn there isn't a grain left in that tomb; Khnum has swept it. The next night Hay climbs down with his lamp, ahead of his donkeys, to a clean bare floor, and stands there. In the middle of it is one potsherd, in the best hand in Egypt. 'Received,' it says. Sixty times. He laughs till he has to sit down. Nobody ever mentions it. The Vizier finds the crew at work, and in excellent spirits.",
       "words": 430,
       "art": "sixty-sacks",
       "end": "Sixty Sacks"
     },
     {
       "id": "ending-delivered",
-      "summary": "You pick up a palette and look busy. By noon you've a desk. By evening you've been given a title. You're very good. Nobody ever asks who you are, since you're in the book. It takes you a month to get to the shelf, and in that time you alter one word, in the best hand in the building; next day sixty sacks are sent, by accident, to where they were supposed to go; and the month after. You can't leave: you're the only one who knows how it's done. Iyneferti sends you a loaf, addressed to the Overseer of Accidents.",
+      "summary": "You pick up a palette and look busy. By noon you've a mat and a palette of your own. By evening you've been given a title. You're very good. Nobody ever asks who you are, since you're in the book. It takes you a month to get to the shelf, and in that time you alter one word, in the best hand in the building; next day sixty sacks are sent, by accident, to where they were supposed to go; and the month after. You can't leave: you're the only one who knows how it's done. Iyneferti sends you a loaf, addressed to the Overseer of Accidents.",
       "words": 430,
       "art": "granary",
       "end": "Delivered"
@@ -333,21 +333,21 @@
     },
     {
       "id": "ending-twobooks",
-      "summary": "He wants to do it quietly. He does. He doesn't accuse anyone: he writes the two columns on one sheet, and copies it, forty times, over two nights, with you to rule the lines, and has a copy filed wherever there's a shelf. It takes eleven weeks. A clerk in Thebes lays one paper next to another. Hay's sent for, very politely. The grain comes on the first of every month after that, and nobody in the village ever knows why, except that Amennakht has started to whistle.",
+      "summary": "He wants to do it quietly. He does. He doesn't accuse anyone; he copies the two columns, forty times, with you to rule the lines, and has a copy filed wherever there's a shelf. It takes eleven weeks, and they're thin ones, on half rations; he can't tell anyone why it isn't hopeless; he still eats his supper with his friend. A clerk in Thebes lays one paper next to another. Hay's sent for, very politely. The grain comes on the first of the month. Nobody in the village ever knows why, except that there's one house Amennakht never walks past.",
       "words": 430,
       "art": "two-books",
       "end": "Two Books"
     },
     {
       "id": "ending-longway",
-      "summary": "You follow the draught. It goes down, and along; an old crack in the hill, water-worn, on your stomachs. Khnum tells jokes. You sleep. You come out, on day 11, in the ceiling of the king's burial hall, during the Vizier's inspection, through the painted stars. First a foot. Then Khnum. The Vizier looks up. 'I was told that this was finished,' he says. You've barley in your hair, and everything comes out, all at once, and he laughs till he has to be sat down.",
+      "summary": "You follow the draught. It goes down, and along; an old crack in the hill, water-worn, on your stomachs. Khnum tells jokes. You sleep. You come out, on day 11, in the ceiling of the king's painted hall, during the Vizier's inspection, through the painted stars. First a foot. Then Khnum. The Vizier looks up. 'I was told that this was finished,' he says. You've barley in your hair, and everything comes out, all at once, and he laughs till he has to be sat down.",
       "words": 440,
       "art": "dark-tomb",
       "end": "The Long Way Round"
     },
     {
       "id": "ending-bread",
-      "summary": "You eat first. The whole street does. It's the best morning that anybody can remember. They bake it all. Somebody brings out the harp. By noon there's no evidence left; there isn't a crumb. Hay comes along the street, and Iyneferti gives him a loaf, hot, and looks at him while he eats it. He can't finish. He goes home and brings out the rest, sack after sack, and puts it down in the road, and he can't say anything, and neither does she.",
+      "summary": "You eat first. The whole street does. It's the best morning that anybody can remember. They bake it all. Somebody brings out the harp, and the men come back up the road, because of the smell. Hay comes too, and Iyneferti gives him a loaf, hot, and looks at him while he eats it. He can't finish. He gets up, and goes to the donkey lines, and he's up and down that hill till dark, bringing it in, sack after sack, and setting it down at each door. He can't say anything. Neither does she. She gives him the other half of the loaf.",
       "words": 420,
       "art": "first-bread",
       "end": "Bread"
@@ -375,28 +375,28 @@
     },
     {
       "id": "ending-desert",
-      "summary": "You cut the cord. The captain goes on looking at the stars. Hay gives you the fig bag, and his good sandals, for he'll want to be slow. Nobody ever finds out, though Iyneferti looks at you for a long time. Years on, in every bad season, a donkey comes in by the desert road, without a driver, with two sacks on it, tied up in red cord. You've never been certain if you did right. There's a year when it doesn't come, and you go out to the last watch-post, and wait.",
+      "summary": "You cut the cord. The captain goes on looking at the stars. Hay gives you the fig bag. The grain's found in the morning, and paid out, to the last sack. Nobody ever finds out what you did, though Iyneferti looks at you for a long time. Years on, in every bad season, a donkey comes in by the desert road, without a driver, with two sacks on it, tied up in red cord. You've never been certain if you did right. There's a year when it doesn't come, and you go out to the last watch-post, and wait.",
       "words": 430,
       "art": "hay-figs",
       "end": "The Desert Road"
     },
     {
       "id": "ending-owed",
-      "summary": "He thinks. Then he asks for the sherd, and your reed, and he reckons it up, out loud, fairly, all night, what he's had from every house. It comes to more than he owns. He gives up the house and the cushions; he breaks the tally in front of all of them. The rest he works off. He carries water, on foot, up from the river, with Tabes to shout at him. It'll take nineteen years. He knows to the day. He's never again got a fig, and children come and give him theirs.",
+      "summary": "He thinks. Then he asks for a flake of stone, and your reed, and he reckons it up from memory, out loud, fairly, all night: what he's had from every house. It comes to more than he owns. In the morning he says it in front of all of them, before the Vizier can. He gives up the house and the cushions; he breaks his own tally under his heel. The rest he works off. He carries water, on foot, up from the river, with Tabes to shout at him. It'll take nineteen years. He knows to the day. He's never got a fig now, and children come and give him theirs.",
       "words": 440,
       "art": "hay-figs",
       "end": "What Was Owed"
     },
     {
       "id": "ending-wrongboat",
-      "summary": "It's the king's. The tired man with his feet in a basin is the king of Egypt, out for the evening air, since he can't sleep. He's rather enjoying it. He asks you what his tomb's like. Nobody ever tells him. You tell him: you tell him about the ducks, and the blue, and the corner that never gets the light; and about Nebre; and that the ones who are making it are hungry. He's very quiet. The grain's there before you are. He'd like, he says, if it isn't any trouble, for there to be a cat in it, somewhere.",
+      "summary": "You go over the wrong rail, on to the other boat. There's a man by himself in the stern, in a plain kilt, who can't sleep. He asks you what you do. You tell him. He asks what it's like, in there. Nobody will ever tell him, he says; they say it's splendid. So you tell him: about the ducks, and the blue, and the corner that never gets the light; and Nebre; and that the ones who are making it are hungry. He's very quiet. It isn't till the lamp's brought that you see the ring. The grain's there before you are. He'd like, he says, if it isn't any trouble, for there to be a cat in it, somewhere.",
       "words": 430,
       "art": "vizier-boat",
       "end": "The Wrong Boat"
     },
     {
       "id": "ending-bend",
-      "summary": "You draw it, in charcoal, on the floor. The axis moves: leave the old king his house; seal the breach; turn the whole corridor three cubits to the right, and go on. It'd mean another year. It's never been done; a house of eternity's as straight as a ray of light. Khnum looks at it, and starts to grin. The Vizier looks. 'And if I'm asked why?' 'Say that the king is a good neighbour.' It's there now. It's crooked, and nobody who walks down it knows why, and everyone puts out a hand to the wall just there.",
+      "summary": "You draw it, in charcoal, on the floor. The axis moves: leave the old king his house; seal the breach; turn the whole corridor three cubits to the right, and go on. It'd mean another year. It's never been done; a house of eternity's as straight as a ray of light. Khnum looks at it, and starts to grin. Nebre puts down the brush, and nobody asks him why. The Vizier looks. 'And if I'm asked why?' 'Say that the king is a good neighbour.' It's there now. It's crooked, and nobody who walks down it knows why, and everyone puts out a hand to the wall just there.",
       "words": 450,
       "art": "through-the-wall",
       "end": "The Bend in the Wall"
@@ -410,7 +410,7 @@
     },
     {
       "id": "ending-written",
-      "summary": "You ask for it to be written. Amennakht's hand shakes, for once. 'Year 29, second month of winter, day 10. On this day the crew passed the five walls, saying, We are hungry.' All of it, with everyone's names; Tabes insists on the donkey. It's put in a jar. The next month's late, and they walk out again, and that's written too. And a very long time from now, there's a room with glass in it, and people who bend down to look. They've come from the other side of the world. They read it slowly. They say it aloud. The fullest ending about the record.",
+      "summary": "You ask for it to be written. Amennakht's hand shakes, for once. 'Year 29, second month of winter, day 10. On this day the crew passed the five walls, saying, We are hungry.' All of it, with everyone's names; Tabes insists on the donkey. The Vizier asks for one line to be left out, about a wall, and Amennakht leaves a gap there, just the width of a line. It's put in a jar. The next month's late, and they walk out again, and that's written too. And a very long time from now, there's a room with glass in it, and people who bend down to look. They've come from the other side of the world. They read it slowly. They say it aloud. The fullest ending about the record.",
       "words": 470,
       "art": "scribe-lamp",
       "end": "Written Down"

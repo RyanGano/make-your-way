@@ -38,7 +38,7 @@ It gets very quiet. You wind your scarf round again. It's a grey one, his, a goo
 
 The station clock says two minutes to twelve when you feel it. It comes up through your shoes. Then the rails begin to tick, and then to sing, and a long way down in the fog there's a smear of yellow light.
 
-You think that it must be a goods. But it's slowing down. It comes in along Platform Two with a sigh of steam that wets your face, and it's a passenger train, and it's old: a tall black engine with a brass dome, six coaches the colour of dark plums, gaslight in the windows. The doors go by you, slower and slower. There's a board under the roof of each coach, white letters on black. You read it once as it passes you, and again on the next, and it still says what it said.
+You think it must be a goods. But it's slowing down. It comes in along Platform Two with a sigh of steam that wets your face, and it's a passenger train, and it's old: a tall black engine with a brass dome, six coaches the colour of dark plums, gaslight in the windows. The doors go by you, slower and slower. There's a board under the roof of each coach, white letters on black. You read it once as it passes you, and again on the next, and it still says what it said.
 
 MARROWBY.
 
@@ -62,7 +62,7 @@ You pick up your bag.
 [art: sock-knitter | She has got as far as the heel.]
 "Mind the step," says the woman in the straw hat. "It's higher than you think."
 
-It is. You pull the door shut behind you, and the train moves at once, so gently that it seems to be the platform that leaves. The lamp goes by, and the bench. Then there's nothing in the window but the two of you, on brown cushions, with a dark behind.
+It is. You pull the door shut behind you, and the train moves at once, so gently that it seems to be the platform that leaves. The lamp goes by, and the bench. Then there's nothing in the window but the two of you, on brown cushions, with the dark behind.
 
 "That's a cold night to be standing about," she says. "Sit in the corner, there's a pipe under it. Would you like a pear drop?"
 
@@ -96,7 +96,7 @@ There has been no camp at Lowmoor since you were a child. There's a stone there 
 
 You look at the pear drops, and the straw hat, which has a bunch of cherries on it. Your mother had a hat like that. It's in a photograph.
 
-You find that you aren't frightened. It would be hard to be frightened of her. What you feel is more what you'd feel in church, if you had come in late and everyone was already on their knees.
+You aren't frightened. It would be hard to be frightened of her. What you feel is more what you'd feel in church, if you had come in late and everyone was already on their knees.
 
 "I've got my ticket somewhere," says the woman. "He'll be along in a minute, he's very particular. Here we are."
 
@@ -125,7 +125,7 @@ There wasn't a breath of wind on the platform. You shut the door. The train draw
 
 He is sixty, perhaps, handsome and heavy. He has a fur collar on his coat and a white flower in his buttonhole, quite fresh, and he hasn't sat down. He's holding a gold watch, and seems to be waiting for it to say something else.
 
-"Eleven minutes," he tells you. "Eleven minutes late, on the night of all nights. They held us at Thornley for a hamper. I said to the fellow, I don't stop for hampers. I've told him that I don't want to stop again for anything short of the Last Trump." He shuts the watch and gives you a delightful smile. "You're the man from the paper? Or the lady; they send all sorts now. No matter. Sit down. You'll want to hear the speech."
+"Eleven minutes," he tells you. "Eleven minutes late, on the night of all nights. They held us at Thornley for a hamper. I said to the fellow, I don't stop for hampers. I've told him that I don't want to stop again for anything short of the Last Trump." He shuts the watch and gives you a delightful smile. "You'll be from the paper? They send all sorts now. No matter. Sit down. You'll want to hear the speech."
 
 You begin to say you're not from any paper. He has already taken some sheets out of his breast pocket.
 
@@ -184,7 +184,7 @@ Each of them has a label tied to it, and you tilt the nearest to the window. It'
 
 You look at the horse for a while.
 
-You read some of the others. You know that you shouldn't, any more than you'd read a letter, but you do. *When I've lost a bit of weight.* That's the dress. *To go to Norway in.* That's the boat. On a thick parcel of paper, tied up with tape: *Ch. 12 onward.* There's a birdcage, with its door open: *I meant to say sorry about the bird.* There are dozens. There must be hundreds, going back into the dark under the slope of the roof, each with its string and its scrap of pencil. The writing's all different. You notice there isn't any dust.
+You read some of the others. You know you shouldn't, any more than you'd read a letter, but you do. *When I've lost a bit of weight.* That's the dress. *To go to Norway in.* That's the boat. On a thick parcel of paper, tied up with tape: *Ch. 12 onward.* There's a birdcage, with its door open: *I meant to say sorry about the bird.* There are dozens. There must be hundreds, going back into the dark under the slope of the roof, each with its string and its scrap of pencil. The writing's all different. You notice there isn't any dust.
 
 The wheels tick over the rails. You have known this line all your life, and by now you ought to have felt the points at Thornley Bank. You haven't.
 
@@ -259,13 +259,13 @@ He doesn't move at all. The tickets slip in their case, and he doesn't put up a 
 
 "Was he?" says Thring. He's not looking at you. He is looking at his boots. "It's been well kept," he says.
 
-You're about to tell him the name. You have the feeling that he's waiting for it, and would give a great deal not to hear. But a door bangs open further up, and a large man in a fur collar comes along the corridor with a gold watch in his hand, filling it from side to side.
+You're about to tell him the name. You have the feeling that he's waiting for it, and would give a great deal not to hear. But a door bangs open further up, and a large man in a fur collar comes along the corridor, filling it from side to side, with a gold watch in his hand.
 
 "Eleven minutes, Thring!"
 
 "Yes, Sir Hector."
 
-"I said that I wouldn't stop again."
+"I said I wouldn't stop again."
 
 "Candle Halt, Sir Hector. We always stop at Candle Halt."
 
@@ -343,7 +343,7 @@ The train has started to slow. Along the corridor behind him there's a light com
 
 "Candle Halt," says Thring. "We don't stop long."
 
-He goes away from you down the swaying corridor. He is a big man, and he walks as though he were carrying something heavy, and had been told not to put it down.
+He goes away from you down the swaying corridor. He walks as though he had been given something heavy to carry, and told not to put it down.
 
 > Get to a door. After that cupboard, you want some air. -> candle
 > Go after Sir Hector, and ask him about the light. -> speech
@@ -359,7 +359,7 @@ But she doesn't.
 
 You look past her shoulder. Candle Halt is one wooden platform and a hedge. There's a lamp on a post. Under the lamp is a clock, a big plain one with a white face, and it says two minutes to twelve. The fog has thinned out here to a sort of shining dampness, and beyond the hedge you can make out a field, and some cows lying down.
 
-"Is there anyone there?" says the woman. She has shut her eyes. "I wonder if you would look for me. I find that I can't."
+"Is there anyone there?" says the woman. She has shut her eyes. "I wonder if you would look for me. I find I can't."
 
 She's about thirty. Her travelling dress is brown, with a great many small buttons, and a shape to it that you have seen only on a dressmaker's dummy in your grandfather's attic. It must have been the best that she could afford. She's wearing one glove. The other hand is bare and holds the strap so tightly that the knuckles are white.
 
@@ -369,11 +369,11 @@ She's about thirty. Her travelling dress is brown, with a great many small butto
 
 "Nothing. He's waiting. He has got a paper bag."
 
-She breathes in. "Chestnuts," she says. "He said that he'd bring some. He said, in case I should be hungry."
+She breathes in. "Chestnuts," she says. "He said he'd bring some. He said, in case I should be hungry."
 
 You wait. The engine sighs to itself at the head of the train. The man beneath the clock has his collar up. He's not handsome, or not from here, and his hat's too big for him. He takes a chestnut out of the bag, looks at it, and puts it back.
 
-"His name is Edwin Marsh," says the woman. "He is a seedsman's clerk. My brothers think nothing of him. We were to meet here, off this train, and be married in the morning at Lowmoor, where his aunt is. It's all arranged. I had only to get down." She opens her eyes, but she looks at the strap and not at the window. "I had my hand on the door, just like this. And I thought, *I've left my other glove at home.* It's a ridiculous thing. I thought, *I can't be married in one glove; it's a sign.* I thought that I'd go on to the next station, and send him a wire. I'd only be a day late. And I sat down."
+"His name is Edwin Marsh," says the woman. "He is a seedsman's clerk. My brothers think nothing of him. We were to meet here, off this train, and be married in the morning at Lowmoor, where his aunt is. It's all arranged. I had only to get down." She opens her eyes, but she looks at the strap and not at the window. "I had my hand on the door, just like this. And I thought, *I've left my other glove at home.* It's a ridiculous thing. I thought, *I can't be married in one glove; it's a sign.* I thought I'd go on to the next station, and send him a wire. I'd only be a day late. And I sat down."
 
 "And then?"
 
@@ -383,11 +383,11 @@ She has a ticket tucked in the front of her dress. You can read it from where yo
 
 You wonder when it was. Eighteen-eighty, by the sleeves. This halt has been shut for years. You have been past it often, in daylight, and there's nothing left but some posts and a heap of bricks.
 
-"I'm sure he's gone," says Miss Holloway. That's the name on the case. "Anybody would have. I'm sure that you've made a mistake."
+"I'm sure he's gone," says Miss Holloway. That's the name on the case. "Anybody would have. I'm sure you've made a mistake."
 
 "He's looking at the train," you tell her. "He's looking at all the windows, one after another."
 
-She sits down. It's quite sudden. She sits down on the little folding seat by the door with her back to the platform, and puts her bare hand in the pocket of her skirt, where it won't be seen. "I should have to explain about the glove," she says.
+She sits down, quite suddenly, on the little folding seat by the door, with her back to the platform, and puts her bare hand in the pocket of her skirt, where it won't be seen. "I should have to explain about the glove," she says.
 
 Along at the tail of the train the guard is standing on the platform with his lantern. He has seen this before. You can tell by how he waits. He looks at his watch, though it can't be of any use to him, and gives her a minute longer than he should, and then a minute longer than that.
 
@@ -422,13 +422,13 @@ You take one, to be polite. It burns your fingers. You stand there under the clo
 
 "She's lost a glove," you tell him.
 
-"Has she?" He looks concerned; and then you see him understand, not all at once, but steadily, as you would see a man reading a letter. "Is *that* what it is?" he says. "She'll be thinking that it's a sign. She's a great one for signs. She nearly didn't speak to me at all, in the first place, because of a magpie." He's smiling, but his eyes have gone very bright. "I don't mind about gloves," says Edwin Marsh. "I'd have her in a sack. I would go and tell her so. Only I said that I'd be under the clock, you see. I wrote it down for her. *Whatever happens, I'll be under the clock.* If I went off looking, and she got down at some other door, and I wasn't here..."
+"Has she?" He looks concerned; and then you see him understand, not all at once, but steadily, as you would see a man reading a letter. "Is *that* what it is?" he says. "She'll be thinking it's a sign. She's a great one for signs. She nearly didn't speak to me at all, in the first place, because of a magpie." He's smiling, but his eyes have gone very bright. "I don't mind about gloves," says Edwin Marsh. "I'd have her in a sack. I would go and tell her so. Only I said I'd be under the clock, you see. I wrote it down for her. *Whatever happens, I'll be under the clock.* If I went off looking, and she got down at some other door, and I wasn't here..."
 
 He can't finish it. He looks up at the big white dial over his head, and down again.
 
 "I shouldn't like her to think I hadn't waited," he says.
 
-You try to work it out. It's more than fifty years, by her sleeves. It's fifty years of ten minutes, with the same bag of chestnuts. You think of telling him. The guard asked you not to speak of it to the others; and you see now that it wasn't a matter of manners.
+You try to work it out. It must be more than fifty years. Fifty years of ten minutes, with the same bag of chestnuts. You think of telling him. The guard asked you not to speak of it to the others; and you see now that it wasn't a matter of manners.
 
 The whistle goes.
 
@@ -461,7 +461,7 @@ You sit. There's no reason not to. The lamp on the table has a red silk shade.
 
 You put it on the cloth, and he leans over, but he doesn't touch it. The cards have stopped moving.
 
-"Blank," he says very softly. "Look at that. He told me that there were such things." He looks at it as you have seen people look at the sea. "Do you know what one can do with that? Whatever you like. You'd just write on it. *Go home*, or *Start again*. I've got one, naturally. But mine's been filled in." He straightens his cuffs. "I'll play you for it," he says.
+"Blank," he says very softly. "Look at that. He told me there were such things." He looks at it as you have seen people look at the sea. "Do you know what one can do with that? Whatever you like. You'd just write on it. *Go home*, or *Start again*. I've got one, naturally. But mine's been filled in." He straightens his cuffs. "I'll play you for it," he says.
 
 "For the ticket?"
 
@@ -473,13 +473,13 @@ You were brought up by a signalman. He taught you to look along a line of things
 
 There's a bird with its beak open.
 
-It's in the top corner. On the next card it's shut; and the next. Then it's open again. The cards go by you slowly, over and back, and you begin to see the others. There's a leaf with an extra notch. There's a bird that has no eye. You watch for the length of time that it takes for the train to go over a bridge, some small bridge, with a hollow sound beneath it. And you could name him the queens.
+It's in the top corner. On the next card it's shut; and the next. Then it's open again. The cards go by you slowly, over and back, and you begin to see the others. There's a leaf with an extra notch. There's a bird that has no eye. You watch for as long as the train takes to go over some small bridge, with a hollow sound beneath it. By then you could name him the queens.
 
 You look up. He's still smiling. You can't tell from his face if he knows what you've seen; but then, you wouldn't be able to. It's what he does.
 
 "Just the one hand," says Mr Quint. "It passes the time."
 
-You've felt the train slowing again as you sat there. There are lights ahead, a whole row of them, low down, and you think that you can hear singing.
+The train is slowing again. There are lights ahead, a whole row of them, low down, and you think you can hear singing.
 
 > "One hand, then." You're not as green as you look. You know which are the queens. -> ending-cards
 > "There's a bird on that one with its beak open, Mr Quint." -> cards-honest
@@ -493,19 +493,19 @@ The cards stop. He holds them quite still in the air between his hands, bent, li
 
 "The beak. And there's one with no eye."
 
-"The knave. I was tired when I did the knave." He's silent for some time. And then all the breath goes out of him, and he leans back in his chair; and you see to your surprise that he isn't angry, he's not even ashamed. He looks like a man who's been let take off a tight pair of boots. "Do you know," says Mr Quint, "I don't believe that anybody's ever said so? They look, and then they look at my face, and then they play. You'd be astonished at what people will play against, sooner than be rude."
+"The knave. I was tired when I did the knave." He's silent for some time. And then all the breath goes out of him, and he leans back in his chair; and you see to your surprise that he isn't angry, he's not even ashamed. He looks like a man who has been allowed, at last, to take off a tight pair of boots. "Do you know," says Mr Quint, "I don't believe that anybody's ever said so? They look, and then they look at my face, and then they play. You'd be astonished at what people will play against, sooner than be rude."
 
 He pushes the pack to one side. Without it he doesn't seem to know where to put his hands.
 
-"I painted those myself," he says. "It took all of one winter. I'd a friend, Harry Bell. We were boys together. He had a farm out by Lowmoor, forty acres, and a white house. He wasn't a gambler. He would play a hand with me on a Saturday, for matches, because I was fond of it. And I had this new pack, and I wanted to see if it would do." He takes hold of the salt cellar and moves it an inch. "I only meant to try it. I was going to tell him, after. But it went so *well*, you see. We'd got to shillings, and then it was the cow. He kept on saying, 'Your luck must turn, Silas.' He thought that it was my luck he was up against. He was worried about me."
+"I painted those myself," he says. "It took all of one winter. I'd a friend, Harry Bell. We were boys together. He had a farm out by Lowmoor, forty acres, and a white house. He wasn't a gambler. He would play a hand with me on a Saturday, for matches, because I was fond of it. And I had this new pack, and I wanted to see if it would do." He takes hold of the salt cellar and moves it an inch. "I only meant to try it. I was going to tell him, after. But it went so *well*, you see. We'd got to shillings, and then it was the cow. He kept on saying, 'Your luck must turn, Silas.' He thought it was my luck he was up against. He was worried about me."
 
 You don't say anything. The row of lights has come up to the windows, and stood there for a while, with the singing, and slid away behind. Neither of you has turned to look.
 
-"He signed it over at that table in his own kitchen. His wife had gone up to bed. He shook me by the hand." He's looking down at the cloth. "I never lived there. I couldn't. I put a tenant in. I got as far as buying a ticket to go and tell him, one night, and I had the deeds in my pocket. There's a river in the way. I expect that you've heard."
+"He signed it over at that table in his own kitchen. His wife had gone up to bed. He shook me by the hand." He's looking down at the cloth. "I never lived there. I couldn't. I put a tenant in. I got as far as buying a ticket to go and tell him, one night, and I had the deeds in my pocket. There's a river in the way. I expect you've heard."
 
 He feels in his waistcoat, and lays his own ticket next to yours. His writing is small, sloping and elegant. *One honest hand.*
 
-"Harry isn't on this train," says Mr Quint. "I've looked. I suppose that he hadn't left anything undone. He wouldn't have." He tries to smile, and it doesn't quite come. "There's a new pack in that drawer behind you. It belongs to the company. The seal's never been broken; I haven't been able to trust myself with it. I wouldn't know what I was holding, you understand. I'd have to just look, and see, and put up with it. I've not done that since I was twelve."
+"Harry isn't on this train," says Mr Quint. "I've looked. I suppose he hadn't left anything undone. He wouldn't have." He tries to smile, and it doesn't quite come. "There's a new pack in that drawer behind you. It belongs to the company. The seal's never been broken; I haven't been able to trust myself with it. I wouldn't know what I was holding, you understand. I'd have to just look, and see, and put up with it. I've not done that since I was twelve."
 
 You put your own ticket back in your pocket, and pull open the drawer. They're there, under the spare corkscrews, in their paper: plain red backs, with no birds at all.
 
@@ -513,7 +513,7 @@ You've got it in your hand when you notice the glasses. They have started to rin
 
 "Ah," says Mr Quint. "That'll be the bend." He doesn't look out of the window. He has gone rather pale. "It's always sooner than you'd like. It's not far to the river, after the bend."
 
-He looks at the pack in your hand, and he looks up at you. He doesn't ask. You suppose that he's never had to.
+He looks at the pack in your hand, and he looks up at you. He doesn't ask. You suppose he's never had to.
 
 A hand of cards takes five minutes. You don't know if there are five. You have a lamp in your bag that was meant for this river; and Harry Bell might be somewhere up ahead, on the other side of it.
 
@@ -536,17 +536,17 @@ You open the door for him. He comes up the step, limping, and drops his kitbag, 
 
 "Have you hurt your foot?" you ask.
 
-"No, it's only cold. Look at this." He unlaces his left boot, there in the corridor, and pulls it off. His foot's bare. It's blue with cold, and there's a blister on the heel. On the other one, when he sticks it out next to it, there's a sock, thick and grey, and very well made. He wiggles the toes with deep satisfaction. "My mum does them," says Private Pell. "They're the best in the platoon. I've been offered ten Woodbines for this one. She sent me a parcel, and there was just the one in it, and a cake, and a note that says, 'Other to follow.' So I wear it on the bad foot one day, and next day I swap over."
+"No, it's only cold. Look at this." He unlaces his left boot, there in the corridor, and pulls it off. His foot's bare. It's blue with cold, and there's a blister on the heel. He pulls off the other boot, and sticks that foot out next to it, in a sock, thick and grey and very well made. He wiggles the toes with deep satisfaction. "My mum does them," says Private Pell. "They're the best in the platoon. I've been offered ten Woodbines for this one. She sent me a parcel, and there was just the one in it, and a cake, and a note that says, 'Other to follow.' So I wear it on the bad foot one day, and next day I swap over."
 
 "And has it followed? The other?"
 
 "Well, you know what the post is," he says.
 
-He rubs his foot, and puts the boot back on it, and you see that he's got his ticket stuck in the band of his cap, like a fisherman with a fly. The writing goes uphill. *Write to Mum and say thank you.*
+He rubs his bare foot, and gets both boots on again, and you see his ticket stuck in the band of his cap, like a fisherman with a fly. The writing goes uphill. *Write to Mum and say thank you.*
 
 He sees you looking, and turns red up to the ears.
 
-"I kept on meaning to," he says. "You think, I'll do it tonight, and then somebody gets the cards out. And we were off the next morning. She'll think that I never got them." He turns the mouth-organ over in his fingers. "I'm not much of a hand at writing. I'm all right if I can just *say* it."
+"I kept on meaning to," he says. "You think, I'll do it tonight, and then somebody gets the cards out. And we were off the next morning. She'll think I never got them." He turns the mouth-organ over in his fingers. "I'm not much of a hand at writing. I'm all right if I can just *say* it."
 
 Down on the platform they've started another song. There's one of the women in overalls holding a tin mug up to your window, and two or three of the men have come over behind her. "Come on down!" they're calling. "There's plenty! You've time for a cup of tea!" They've got such friendly faces. It's a long while since you have been so cold; and longer since anyone looked so pleased to see you. Somebody has saved you a place, on a bench by the brazier. He's dusting it off with his sleeve.
 
@@ -554,7 +554,7 @@ Down on the platform they've started another song. There's one of the women in o
 
 At the end of the train the guard's got down, with his lantern. He isn't hurrying them. He's looking along that whole bright, crowded platform with his cap in his hand.
 
-It comes to you that there's somebody on this train who knits. You have either seen her or heard her; there's a small steady clicking that has been going on somewhere, in one of the third-class coaches, beneath the noise of the wheels, ever since you got in.
+It comes to you that there's somebody on this train who knits. There's a small steady clicking that has been going on somewhere, in one of the third-class coaches, beneath the noise of the wheels, ever since you got in.
 
 > "Come along the train with me. I think there's somebody you ought to sit with." -> sock-match
 > Get down, and have a cup of tea with them. Only the one. -> ending-lowmoor
@@ -562,7 +562,7 @@ It comes to you that there's somebody on this train who knits. You have either s
 
 ## sock-match
 [art: sock-knitter | The very same wool.]
-She's alone in the second of the third-class coaches, under the lamp, a small neat woman with cherries on her straw hat. She has got four steel needles in her hands, and a sock on them, a man's, grey, finished down as far as the heel; and the needles are clicking, and not doing anything. The wool has run out. There are three inches of it hanging down.
+She's alone in the second of the third-class coaches, under the lamp, a small neat woman with cherries on her straw hat. She has got four steel needles in her hands, and a sock on them, a man's, grey, finished down as far as the heel; and the needles are clicking, and not doing anything. The wool stops short, a finger's length below them.
 
 You slide the door back. You had been thinking on the way about what you'd say.
 
@@ -582,7 +582,7 @@ He wipes them. He does it with great care, first the one and then the other, on 
 
 "I sent you a cake."
 
-"It was a good cake," says Danny. "We had it in one go. I had to fight them for it." He sits down across from her, with his big red hands on his knees. They look at each other. They're both of them sitting very upright. It's like watching two people carry something between them, a full bowl of something, across a room. "I was going to write," he says.
+"It was a good cake," says Danny. "We had it in one go. I had to fight them for it." He sits down across from her, with his big red hands on his knees. They look at each other. They're both of them sitting very upright. It's like watching two people carry a full bowl across a room between them. "I was going to write," he says.
 
 "I dare say you were busy."
 
@@ -600,11 +600,11 @@ And Mrs Pell is looking at you. She's looking at your neck.
 
 "That's double-knitting," she says. "That's Hobday's grey."
 
-You put your hand up to it. It's only his old scarf. He'd worn it every winter that you can remember, and you took it down off the hook this morning, because it was there.
+You put your hand up to it. It's only his old scarf, the one he wore every winter you can remember.
 
 "It's good stuff, that," she says. "You can't get it now. I'd know it anywhere. There's a gentleman in the last coach who has gloves of the very same." She has the end of the scarf between her finger and thumb by this time; she can't help herself. "He's in with the blinds down. He never comes out. I only saw his hands, when the guard passed him his tea. I thought to myself, somebody made those that was fond of him."
 
-You had made them. They were the first things that you ever finished. You were eleven, and there's one thumb longer than the other. You hadn't known where they were. They'd looked for them, on Tuesday, when they were getting him ready; and somebody said they must have been in his pockets.
+You made them. They were the first things you ever finished. You were eleven, and one thumb is longer than the other. You hadn't known where they were. They'd looked for them, on Tuesday, when they were getting him ready; and somebody said they must have been in his pockets.
 
 You unwind the scarf. It's still warm. You put it in Mrs Pell's lap.
 
@@ -635,7 +635,7 @@ You knock on the panel.
 
 It doesn't touch him. He simply goes on smiling, and turns to a new page, as if you'd asked him about the soup. "I deal with safety further on," he says. "It's a strong passage. I'll read it to you. 'In the building of it, no expense...'" He tips the paper to the gas. "'No expense...'"
 
-The carriage sways. Somewhere forward, outside, the whistle sounds for Candle Halt, and you feel the train stand for a minute, and move off again. He doesn't seem to notice it. He has read the same two words to himself four times. His lips move at the third, as if he'd got hold of it, and then it's gone.
+The carriage sways. Somewhere forward, outside, the whistle sounds for Candle Halt, and you feel the train stand for a minute, and move off again. He doesn't seem to notice it. He has read the same two words to himself four times. Each time his lips begin on the next, as if he'd got hold of it, and then it's gone.
 
 "It'll be *spared*, I should think," you say.
 
@@ -643,7 +643,7 @@ The carriage sways. Somewhere forward, outside, the whistle sounds for Candle Ha
 
 "'No expense was spared.' That's how it generally goes."
 
-"Yes," says Sir Hector slowly. "That's how it goes." But he doesn't say it. He has got his thumb against his collar, under the fur, easing it. "It was an admirable bridge. I won't hear it said that it was not. They wanted an inspector out there every month, with a boat, and three men. Every *month*. I said to the board, gentlemen, either it is a good bridge or it isn't." He laughs. He waits for you to laugh as well. "One has to have confidence. If the public once sees a man in a boat, looking up at the thing, and tapping it..."
+"Yes," says Sir Hector slowly. "That's how it goes." But he doesn't say it. He has got his thumb against his collar, under the fur, easing it. "It was an admirable bridge. I won't hear it said it was not. They wanted an inspector out there every month, with a boat, and three men. Every *month*. I said to the board, gentlemen, either it is a good bridge or it isn't." He laughs. He waits for you to laugh as well. "One has to have confidence. If the public once sees a man in a boat, looking up at the thing, and tapping it..."
 
 There's a letter in his breast pocket. You can see the top inch, where the speech has been pulled out from on top of it. It's in a long blue envelope, the sort that engineers use for drawings. It has been folded and unfolded so many times that the corner has gone soft, like cloth.
 
@@ -695,7 +695,7 @@ The wind has got up. You can hear it finding the gaps in the boards.
 
 He doesn't answer.
 
-"My grandfather said that there was. He was the signalman. He said he had a lamp, a red one, and he stood on the steps and swung it."
+"My grandfather said there was. He was the signalman. He said he had a lamp, a red one, and he stood on the steps and swung it."
 
 "No light was shown," says Amos Thring. "That was the finding."
 
@@ -711,7 +711,7 @@ You finish the tea. He tells you, when you ask, how the train's made up. There's
 
 It was four days ago that your grandfather died.
 
-He has put the black book back into its place. He stands there with one hand on the brass wheel; it's worn bright just there, in the shape of a palm. His cap's hanging on a nail beside him. You think that you have never in your life seen a man who needed so badly to sit down.
+He has put the black book back into its place. He stands there with one hand on the brass wheel; it's worn bright just there, in the shape of a palm. His cap's hanging on a nail beside him. You think you have never in your life seen a man who needed so badly to sit down.
 
 > Go and look behind the trunks. *You* might be playing. -> flora
 > Work your way forward, all along the train, and ask the driver what he saw. -> footplate
@@ -736,9 +736,9 @@ Through the side of the van you hear the wind, and the wheels, going over the jo
 
 "And did they stop?" you ask her.
 
-"I think that they went to get their tea," says Flora. "I expect they'll come back after."
+"I think they went to get their tea," says Flora. "I expect they'll come back after."
 
-You look at your hands. You know this one, too. Everybody does, on this line; there's a notice still, on the wall at Thornley, under all of the others, so old that you can't make out the face. *Missing since the 3rd of June.* She'd got into the van of a goods train, they thought. It was a hot day, and the doors were heavy. Your grandfather would never let you play near the sidings. He never told you why, he only took you by the hand and walked you home.
+You look at your hands. You know this one, too. Everybody does, on this line; there's a notice still, on the wall at Thornley, under all of the others, so old that you can't make out the face. *Missing since the 3rd of June.* She'd got into the van of a goods train, they thought. It was a hot day, and the doors were heavy. Your grandfather would never let you play near the sidings. He never told you why. He only took you by the hand and walked you home.
 
 There's a green ticket lying on the floor, with a boot-mark on it. She has done the letters in capitals, and pressed very hard. *WIN.* And that's been crossed out; and beneath it, in smaller ones, she's put, *get found.*
 
@@ -752,11 +752,11 @@ There's a small cold draught along the floor. You pull your coat round you, and 
 
 "That guard knows I'm here," she says. "He puts biscuits. But he can't find me, he isn't in it. It has to be done properly, or it doesn't count. Somebody has to shut their eyes, and do the whole hundred, and not skip. And say *coming, ready or not*. And they've got to look in some wrong places first." There's a silence. "You could be It," says Flora, "if you liked. Or I could. I could be It, and you could have my place. It's a very good one. No one would ever find you."
 
-Her voice is quite ordinary. You don't think that she means anything by it.
+Her voice is quite ordinary. You don't think she means anything by it.
 
 You're about to reply when the floor tilts. It's not much. All the luggage in the van leans over by an inch, and the straps creak, and somewhere in the dark a violin string gives a little by itself, and sounds. The wheels have dropped to a walk. You know where you are, for the first time tonight. There's only the one long curve on the whole of this line.
 
-A good hundred takes a minute and a half. It takes longer if you don't skip.
+A proper hundred takes a couple of minutes, if you don't skip.
 
 "What's that?" says Flora. "Why've we gone slow?"
 
@@ -766,17 +766,17 @@ A good hundred takes a minute and a half. It takes longer if you don't skip.
 
 ## footplate
 [art: footplate-fire | "I go by what I'm shown."]
-You go the whole length of the train. You go through the old coach, past the drawn blinds, and through the thirds, where somebody is knitting, and through a dining car, with all its glasses trembling. You go through the first-class, on the carpet. At the end of that there's a door with a bar across it, and beyond the door there's the night.
+You go the whole length of the train: the old coach, with its drawn blinds, and the thirds, where somebody is knitting, and a dining car, with all its glasses trembling, and the first-class, on the carpet. At the end of that there's a door with a bar across it, and beyond the door there's the night.
 
 It's like putting your head in a river. You hold on to a rail, and there's a ledge, and then a ladder; and you climb, with your bag on your back, up on to the coal, and over it on your hands and knees with the sparks going by. Then a hand comes up and gets hold of your sleeve.
 
 "Mind the pick!" shouts a boy. "Come down on this side! There! We never get anyone! Did you come over the *top?*"
 
-He's sixteen or so, and black from head to foot, and delighted. His name is Kit. He tells you that, and he tells you that he's been firing for four months, and it's the best thing in the world, and he wants to know if you've ever seen a fire like this one; and he hooks open the door to show you. You feel your eyebrows curl. It's white in there. It's like looking into the middle of the sun.
+He's sixteen or so, and black from head to foot, and delighted. His name is Kit. He tells you that, and he tells you he's been firing for four months, and it's the best thing in the world, and he wants to know if you've ever seen a fire like this one; and he hooks open the door to show you. You feel your eyebrows curl. It's white in there. It's like looking into the middle of the sun.
 
-"She's a beauty, isn't she?" yells Kit. "Mr Hallam says that she'll steam on wet newspaper!"
+"She's a beauty, isn't she?" yells Kit. "Mr Hallam says she'll steam on wet newspaper!"
 
-There's another man on the footplate. He's on the far side, at the regulator, with his hand on the long steel handle and his shoulder to you. He has got on a greasy cap, and a muffler. He's looking ahead of him through the round glass, at the dark, and he doesn't turn his head.
+There's another man on the footplate. He's on the far side, at the regulator, with his hand on the long steel handle and his shoulder to you. He wears a greasy cap and a muffler. He's looking ahead of him through the round glass, at the dark, and he doesn't turn his head.
 
 "Mr Hallam?" you say. "I wanted to ask you something."
 
@@ -884,7 +884,7 @@ You put it down on the bench, between you, and take off your gloves. It's heavy.
 
 "I can't," says Josiah. "Look at me. I can't do it, love, I'm all thumbs."
 
-He's more frightened than he was of dying. You were there for that, and he hadn't been frightened in the least; he'd been rather interested. But he's gazing at that small cold wick as if it had something to say to him. It's never once been lit, in all those thirty-three years. He had polished it and filled it, every Sunday, and put it back up on the shelf. You had used to wonder why he didn't light it. You were a child. You'd thought he was saving it.
+He wasn't like this about dying. You were there for that, and he was, if anything, rather interested. But he's gazing at that small cold wick as if it had something to say to him. It's never once been lit, in all those thirty-three years. You used to wonder why he didn't light it. You were a child. You thought he was saving it.
 
 You take the matches from him. You kneel on the floor, and pull your coat round you, the way he told you. The first one flares and catches; and there's a flame, a bead of yellow, and then it stands up straight. You shut down the glass. The whole box is full of light.
 
@@ -909,7 +909,7 @@ There's no fog here. There's a big, cold, rushing night with a moon in it, and y
 
 Past the box is the bridge. You look along it. It goes out over the water on its iron legs, very black and fine; one span, and two, and three; and then there's some sky, where you can see the stars right down to the river. A long way over on the other side it starts again.
 
-Your hands have gone numb. You hadn't known, until now, that you didn't altogether believe him. You'd stood up for him in the schoolyard. But there had always been a small quiet voice.
+Your hands have gone numb. You hadn't known, until now, that you didn't altogether believe your grandfather. You'd stood up for him in the playground. But there had always been a small quiet voice.
 
 "We'll have full steam on the straight, Thring," somebody says loudly, further up. "Full steam! I've told the driver."
 
@@ -933,7 +933,7 @@ There's a red handle over the window, with a chain. You reach up and pull. It co
 
 "That's no good past Lowmoor," says the guard.
 
-You've got the bag open. The lamp is cold, and heavier than it ought to be. You shake it, close to your ear, and there's oil in it. There are matches in your coat pocket, from doing the stove this morning. He had filled it every Sunday, and trimmed the wick, and polished it, and put it back up on the shelf unlit. *Take it to Marrowby. See me across.* You had thought that his mind was wandering.
+You've got the bag open. The lamp is cold, and heavier than it ought to be. You shake it, close to your ear, and there's oil in it. Of course there is. He saw to that every Sunday. There are matches in your coat pocket, from doing the stove this morning. *Take it to Marrowby. See me across.* You had thought that his mind was wandering.
 
 You think about him now, coming down those steps in the wind with it. He'd have been about forty. He'd told them all he had shown a light; and the only man left who might have seen it is standing in front of you, and can't say so.
 
@@ -951,7 +951,7 @@ You stand there for a moment, in spite of everything, holding on to the rail.
 
 He'd never told you that. He'd said, *I tried to light it again.* It hadn't occurred to you to wonder how many times.
 
-The door's on the latch. Inside, there's a stove, still warm, and a kettle pushed to the side of it. The levers stand in their row, twenty of them, with their handles shining. There is a duster folded over the last one, in three, just as he folds a tea-towel; and his mug on the window-sill, the one with the blue band that's hanging on a hook, this minute, in the kitchen at home. A chair's lying on its back. He'd got up in a hurry.
+The door's on the latch. Inside, there's a stove, still warm, and a kettle pushed to the side of it. The levers stand in their row, twenty of them, with their handles shining. There is a duster folded over the last one, in three, just as he always folded a tea-towel; and his mug on the window-sill, the one with the blue band that's hanging on a hook, this minute, in the kitchen at home. A chair's lying on its back. He'd got up in a hurry.
 
 The register's open on the desk. It is his writing, but thinner and quicker, a younger man's. You bend down to it in the moonlight.
 
@@ -969,7 +969,7 @@ You go to the one on the left. You can see her, coming round the bend, away acro
 
 You look at the levers. They've all got their brass plates on. You know what every one of them does; he taught you them at the kitchen table, with the knives and forks. *Bell first. Then your signal. Then your book.* That's how it ought to be done. It ought to have been possible to do it, that night, with a lamp on the post that would stay alight. There's a ladder up to it from the landing here. You could hang this one there, in the bracket, out of the wind, set the signal at danger, and ring the bell, and stay at your post. It'd be the first time in thirty-three years that anyone had been here to do it properly.
 
-Or there's the line. *I go by what's in front of me,* any driver would tell you that. There's a flat place at the bottom of the steps, where the sleepers are. He'd been half a minute too late to get there.
+Or there's the line. A driver goes by what's in front of him; any of them would tell you that. There's a flat place at the bottom of the steps, where the sleepers are. He'd been half a minute too late to get there.
 
 > Take the lamp down the steps, and stand on the line where they can't miss it. -> red
 > Stay in the box. Do it by the book: the bell, the lever, the lamp on its post. -> ending-box
@@ -998,7 +998,7 @@ It's a man's voice, not loud. It is coming from the cab. You can see him leaning
 
 "It is, Mr Hallam!" says another, a boy's. "It's a red! It's right in the road!" A black, astonished face has come up at the other side. "It's Kit," it tells you, as though that ought to be got out of the way. "The fireman. Is there something the matter with the bridge?"
 
-"Yes," you say. You find that you can't say any more than that.
+"Yes," you say. You find you can't say any more than that.
 
 The driver takes his hand off the regulator. He does it as if it were stiff. "I've been looking for that," he says.
 
@@ -1031,13 +1031,13 @@ He clears his throat.
 
 There isn't a sound from any of them.
 
-"I'd my hand on the brake," says Thring. "It's a wheel. It's a half a turn. I had hold of it. And I thought: *We're eleven minutes down. I've had my orders. He'll have seen a sheep on the line. It'll be nothing.*" He says that word with great care, as if it were made of glass. "And I let go. Then the lamp went out, and I thought, *There. It was nothing.*" He turns his cap round. "I had time to think that. I had just the time."
+"I'd my hand on the brake," says Thring. "It's a wheel. It's half a turn. I had hold of it. And I thought: *We're eleven minutes down. I've had my orders. He'll have seen a sheep on the line. It'll be nothing.*" He says that word with great care, as if it were made of glass. "And I let go. Then the lamp went out, and I thought, *There. It was nothing.*" He turns his cap round. "I had time to think that. I had just the time."
 
 You can't hold your arm up any longer. You let the lamp down slowly until it's against your knee. It lights up the stones, and everybody's shoes.
 
-"They found that there wasn't a light," says the guard. "I wasn't there to tell them. I'd have liked to. I've been wanting to tell somebody for..." But he doesn't finish that. He lifts his head, and looks over the people, all along the train to the last coach, where there's a blind up by the width of a hand. He speaks to that. He raises his voice, so that it'll carry. "There was a light shown," he says. "I saw it. It was as plain as day. He did all that a man could do, and it was me that didn't stop."
+"They found there wasn't a light," says the guard. "I wasn't there to tell them. I'd have liked to. I've been wanting to tell somebody for..." But he doesn't finish that. He lifts his head, and looks over the people, all along the train to the last coach, where there's a blind up by the width of a hand. He speaks to that. He raises his voice, so that it'll carry. "There was a light shown," he says. "I saw it. It was as plain as day. He did all that a man could do, and it was me that didn't stop."
 
-He's crying. He does it standing at attention, without paying it any heed.
+He's crying. He does it standing to attention, and takes no notice of it.
 
 They all look at Sir Hector then. He has his mouth open. His watch is in his hand, and you see him glance at it, and then he shuts the case; and he goes on standing there, with his thumb on the lid.
 
@@ -1070,7 +1070,7 @@ You lower the lamp by a foot, to see. The bridge gets shorter. You put it up aga
 
 They're getting back in. There's not any fuss about it. The guard is walking along the train with his leather case open, and he's stopping at every door. You hear him say something, and somebody answers him; and then there's the snap of the clippers. *Thank you. Thank you, madam. Mind the step.* It's going on all down the line, like crickets. By the van there's a little girl with one plait undone, hopping from foot to foot. "The fireman found me!" she's telling everybody. "He counted it and *everything!*" You see him come to Sir Hector Vane. Sir Hector has got a ticket after all. He holds it out like a boy with a bad report. Thring reads it, and looks at him, and clips it.
 
-On the other bank there's a station. You can see it now. It has got a long roof, with lamps under it, and there's a crowd of people standing along the edge of the platform. They're too far off for you to make out any faces. One or two are waving, not to anybody yet, just in case.
+On the other bank there's a station. You can see it now. It has a long roof, with lamps under it, and a crowd of people standing along the edge of the platform. They're too far off for you to make out any faces. One or two are waving, not to anybody yet, just in case.
 
 "That's Marrowby," says Kit. He says it the way you'd say the name of a girl.
 
@@ -1080,7 +1080,7 @@ The guard has come back to you. He's put his whistle ready, in his top pocket. T
 
 You take it out. It's a bit crushed. It's got clay on it, and a smear of oil; and there's still nothing written there, on the one side or the other.
 
-"This is the river," he says. "The living stay on this side, as a rule. I've never known it to be otherwise. It'd be quite in order for you to stop here, and show the light until we're over. We should be very much obliged." He rubs his whiskers. "But there's a bracket on the front of the engine, for a lamp. It would sit there. And I did say that you could write on that, if you'd a mind to. I've been through the book twice, and I can't see anything against it. Only I couldn't promise you what's on the other side. I've not been there."
+"This is the river," he says. "The living stay on this side, as a rule. I've never known it to be otherwise. It'd be quite in order for you to stop here, and show the light until we're over. We should be very much obliged." He rubs his whiskers. "But there's a bracket on the front of the engine, for a lamp. It would sit there. And I did say you could write on that, if you'd a mind to. I've been through the book twice, and I can't see anything against it. Only I couldn't promise you what's on the other side. I've not been there."
 
 "There's the other way," says Kit, hanging down from the cab by one hand. "When it was a new bridge, they always had a man walk in front. My dad did it. He'd a flag. He said you have to look at the sleeper you're on, and not at the next one."
 
@@ -1107,13 +1107,13 @@ You look at the backs. You go over them carefully, one after the other. It's a d
 
 The train stops. It isn't at a station. There's a gate, and a lane with the moon on it, and a long way up the lane there's a white house. Mr Quint gets down. He's left his hat behind. He walks a few steps, and then he starts to run.
 
-You go to follow him. You'd like to say that you tried. But it's a very comfortable chair; you hadn't noticed that before. It seems to have got used to you. There's the ham, and the lamp with the red shade. You think you will just sit for a minute, until your legs are rested.
+You go to follow him. You'd like to say you tried. But it's a very comfortable chair; you hadn't noticed that before. It seems to have got used to you. There's the ham, and the lamp with the red shade. You think you will just sit for a minute, until your legs are rested.
 
 The cards are on the cloth. You pick them up. They're cold, and extremely smooth, and they go from one hand to the other in a long soft arch, as if they knew the way. You've never been able to do that.
 
 Beyond the bend it gets cold, and the gas goes down. It's fog, then, and a platform. The clock says two minutes to twelve. The guard comes through, and when he sees you there he stands still for a moment with his lantern.
 
-"Ah," says Amos Thring, very sadly. He gives you back your own words, since he has to. It's a green ticket. There's one line on it, in your writing. *Just the one hand.*
+"Ah," says Amos Thring, very sadly. He gives you your ticket, since he has to. There's one line on it now, in your writing. *Just the one hand.*
 
 It isn't a bad sort of life. You've got quite good at the shuffle. You hear a great many stories. And one of these nights, in November, there'll be somebody at that door with clay on their shoes; you'll know it at once; you'll feel the warmth come in with them.
 
@@ -1140,7 +1140,7 @@ You put down your cards. You've got a pair of fours.
 
 He looks at them. Then he starts to laugh. He laughs until he has to hold on to the table; he laughs until the tears run down into his spotted tie. "*Beaten!*" he says. "By a pair of *fours!* Oh, Harry. Oh, you should have seen it." And there's Amos Thring at the end of the car with his clippers, and when he's clipped the ticket he shakes him by the hand.
 
-The train has stopped, short of the river. There's a lane. Mr Quint gets down, and then he comes back, and puts the pack into your hand, the blue one, with the birds. "Burn those," he says, "will you? And there's these. They're no use to me." It's a long envelope, tied up with tape. The guard says that you'd better get down as well, now, if you don't mind. It's getting late.
+The train has stopped, short of the river. There's a lane. Mr Quint gets down, and then he comes back, and puts the pack into your hand, the blue one, with the birds. "Burn those," he says, "will you? And there's these. They're no use to me." It's a long envelope, tied up with tape. The guard says you'd better get down as well, now, if you don't mind. It's getting late.
 
 You watch the tail lamp go away round the bend. You don't hear anything after that. There's only the wind. You walk back along the line until it's morning.
 
@@ -1148,7 +1148,7 @@ It takes until the spring to find them. It's a white house, out past Lowmoor. Th
 
 "But who's it *from?*" she keeps saying.
 
-You've thought about what to tell her. "He said that it was your grandfather's luck," you say. "It turned."
+You've thought about what to tell her. "He said it was your grandfather's luck," you say. "It turned."
 
 ## ending-clock
 [art: candle-clock]
@@ -1194,13 +1194,13 @@ He's good company. You wouldn't have thought it. He tells you about seeds. He sa
 
 You tell him about your grandfather. You hadn't intended to. He listens to all of it, with his head on one side.
 
-"He'd be glad that it was you who had the lamp," says Edwin.
+"He'd be glad it was you who had the lamp," says Edwin.
 
 By and by the sky gets paler behind the hedge. He has been speaking more and more softly, and you have to lean over to catch it. "You mustn't think I'm unhappy," he's saying. "It's a thing worth doing, waiting, if you do it properly. And there'll be another one along..." You can see the grass through his sleeve. He's smiling at something, over your shoulder, a good way down the line. You turn round to look. When you turn back there's only a bench, or the two brick ends of one.
 
 A platelayer finds you there at seven, and gives you some of his tea.
 
-The next year, on the fourteenth of November, you're there by eleven, in your good coat. It's perishing cold. You've brought a flask, and a rug. You have thought it all out. You've brought a pair of lady's gloves, brown kid, size six, in case that would be any use.
+The next year, on the fourteenth of November, you're there by eleven, in your good coat. It's perishing cold. You have thought it all out. You've brought a flask, and a rug, and a pair of lady's gloves, brown kid, size six, in case they're any use.
 
 And chestnuts. You've kept them inside your coat.
 
@@ -1215,7 +1215,7 @@ You couldn't say how long it lasts. The tea's as hot as ever, and you have been 
 
 You look for the train. There's only the rail, with some frost on it. You don't remember its going.
 
-"You're all right," says Tiny. "There's always another verse." He says it so nicely. You think that you've never been anywhere where you were so welcome; and that you could stay here; and that your feet don't hurt. It's this last that frightens you, a little. They ought to hurt. You can't feel them.
+"You're all right," says Tiny. "There's always another verse." He says it so nicely. You think you've never been so welcome anywhere; and that you could stay here; and that your feet don't hurt. It's this last that frightens you, a little. They ought to hurt. You can't feel them.
 
 "What's *that* one doing here?"
 
@@ -1229,18 +1229,18 @@ You walk. There's mud, and it's heavy. You hear them strike up behind you, not v
 
 It's getting light when you come to the gate. You climb up on it, and then you do look. There are eleven acres of turnips, and a grey stone in the corner. You go across, and you read all of it, every name.
 
-He's between Tranter and Tully. Somebody has carved it wrong. They've put *T. Tyne.*
+He's between Tully and Tyson. Somebody has carved it wrong. They've put *T. Tyne.*
 
 ## ending-sock
 [art: two-socks]
 [end: The Second Sock]
 It takes as long as it takes. You hold the wool, turn about with Danny. It comes out of the scarf all in small waves, like the sand when the tide's gone, and it goes in at the other end of Mrs Pell's needles, and it's a heel.
 
-She talks now. She can't stop. She tells him about next-door's pig. He gets out the mouth-organ, and plays the thing that he's been learning, and she says that it's very nice, but he wants to breathe. Nobody says anything about where he's been, or how long. Once she reaches over and rubs a smut off his cheek with her thumb, hard, and he lets her.
+She talks now. She can't stop. She tells him about next-door's pig. He gets out the mouth-organ, and plays the thing that he's been learning, and she says it's very nice, but he wants to breathe. Nobody says anything about where he's been, or how long. Once she reaches over and rubs a smut off his cheek with her thumb, hard, and he lets her.
 
 "Foot," says Mrs Pell.
 
-He sticks it out. She has the last of the stitches off, and she breaks the wool with her teeth. She does it herself, kneeling on the floor of the carriage with her hat crooked. She pulls it up over the blister, and smooths it at the heel. It fits like skin. There's a place at the ankle where the grey is a shade lighter, that has seen more weather than the rest.
+He sticks it out. She has the last of the stitches off, and she breaks the wool with her teeth. She puts it on him herself, kneeling on the floor of the carriage with her hat crooked. She pulls it up over the blister, and smooths it at the heel. It fits like skin. Where the scarf begins the grey is a shade lighter. It has seen more weather than the rest.
 
 He looks at them both, side by side. He wiggles the toes.
 
@@ -1250,7 +1250,7 @@ She stays down there a moment longer. "There," she says to the sock. "That wasn'
 
 You hear the clippers, twice. You don't know how long the guard's been standing in the door. "This will do for the three of you, I think," says Amos Thring. "The wind's dropped." And the train's not moving. There's a white road out there, between two hedges, and it's nearly day.
 
-You all get down. He's carrying her bag. She tells him to put his cap on straight. They set off along the road, she with her hand through his arm, talking, and he's walking quite differently, on both his feet. You go along behind them. You don't like to catch up. You think that they'll turn round at the corner, and wave.
+You all get down. He's carrying her bag. She tells him to put his cap on straight. They set off along the road, she with her hand through his arm, talking, and he's walking quite differently, on both his feet. You go along behind them. You don't like to catch up. You think they'll turn round at the corner, and wave.
 
 You come to the corner, and there's just the road.
 
@@ -1275,7 +1275,7 @@ So you lean over the edge, right over, till your head's upside down; and there s
 
 She shrieks. She comes out of there like a rabbit. "You were *ages!*" she says. She's furious. She's hopping. "You looked in the bath! I'm not *little!* You sat right on *top* of me!" She has got hold of your hand, and she's swinging on it. It's freezing, and then, little by little, it isn't.
 
-There's a click behind you. The guard has the ticket off the floor, and he's put a hole through it, just between the two words. He says that there's something in his eye. The train's drawing up. It hasn't reached the river; there's a yard, with a pump, and long yellow light on it, for all the world like a summer evening. And there are two big boys, bent over, with their hands on their knees, quite out of breath.
+There's a click behind you. The guard has the ticket off the floor, and he's put a hole through it, just between the two words. He says there's something in his eye. The train's drawing up. It hasn't reached the river; there's a yard, with a pump, and long yellow light on it, for all the world like a summer evening. And there are two big boys, bent over, with their hands on their knees, quite out of breath.
 
 "There she *is!*" one of them yells. "Flo! We looked *everywhere!* Where *were* you?"
 
@@ -1298,11 +1298,11 @@ She counts beautifully. You put your head down on your arms. *Nineteen, twenty.*
 
 She has stopped counting.
 
-She'll be looking for you now. You keep very quiet. She'll go to the bath first, you should think. The wheels go round. It gets cold for a bit, and then not so cold. Someone says, not far away, "Is there anything else in there?" and someone says that there isn't. A long time goes by. You don't move. You're winning.
+She'll be looking for you now. You keep very quiet. She'll go to the bath first, you should think. The wheels go round. It gets cold for a bit, and then not so cold. Someone says, not far away, "Is there anything else in there?" and someone says there isn't. A long time goes by. You don't move. You're winning.
 
 It occurs to you, quite slowly, that no one is looking.
 
-It's an extraordinary feeling. It's like putting your foot down for a stair that isn't there. You try to say *I'm here*, and find that you haven't any voice to do it with. You can't remember where your hands are. You think about a green ticket, with two words on it. You'd thought it was only a child's spelling.
+It's an extraordinary feeling. It's like putting your foot down for a stair that isn't there. You try to say *I'm here*, and find you haven't any voice to do it with. You can't remember where your hands are. You think about a green ticket, with two words on it. You'd thought they were only about a game.
 
 *Found you.*
 
@@ -1321,7 +1321,7 @@ You've straw in your hair. You think about it.
 [end: By What I'm Shown]
 "Not so much at once!" Kit yells. "Little and often! Under the *door!* That's it, *that's* it! Look at her go up!"
 
-You've never worked so hard. Your coat's off, and your collar. You turn from the hips. The first dozen go all over the floor, and then there's one that doesn't, it flies off the end of the shovel just as if it wanted to; and the fire takes it, and roars, and you feel the whole of her lean forward under your feet. You laugh out loud. You're black to the elbows. You haven't thought about anything since you took hold of the shovel.
+You've never worked so hard. Your coat's off, and your sleeves are rolled. You turn from the hips. The first dozen go all over the floor, and then there's one that doesn't. It flies off the end of the shovel as if it wanted to, and the fire takes it, and roars, and you feel the whole of her lean forward under your feet. You laugh out loud. You're black to the elbows. You haven't thought about anything since you took hold of the shovel.
 
 Then it gets quieter. The driver has shut the handle, and he's got his hand on the brake.
 
@@ -1335,11 +1335,11 @@ Then it gets quieter. The driver has shut the handle, and he's got his hand on t
 
 They go away along the curve, with the glow on the steam above them. You see it draw out on to the straight. You don't watch the rest.
 
-You walk home up the line, and in the morning you put on a collar and go down to the shed at Thornley. They tell you that they aren't taking anybody. You say that you'll sweep. You sweep until the spring.
+You walk home up the line, and in the morning you brush your coat and go down to the shed at Thornley. They tell you they aren't taking anybody. You say you'll sweep. You sweep until the spring.
 
 It's a good many years after that. It's a wet night, in November, and you're driving a goods, sixty wagons, with the glass all streaming. You're not looking behind you. You are just coming up to Thornley Loop; there's no signal there, there never has been; and out on the line in front of you, right down between the rails, somebody's swinging a red light.
 
-You stop. She takes a quarter of a mile to do it. Your fireman thinks that you've gone mad. He walks on ahead with a lamp, and he's gone a long time, and when he comes back he has got to sit down.
+You stop. She takes a quarter of a mile to do it. Your fireman thinks you've gone mad. He walks on ahead with a lamp, and he's gone a long time, and when he comes back he has to sit down.
 
 "It's the bank," he says. "It's all down over the road. How did you *know?*"
 
@@ -1354,7 +1354,7 @@ It's from an engineer. It's dated in the August. Sir Hector Vane holds it a long
 
 *...that the columns of the middle spans are cracked and have been filled with wax and lamp-black. I cannot in conscience pass them. I beg that you will close the bridge until...*
 
-"I wrote back to him," says Sir Hector. "I said that it was an admirable letter, but it wanted confidence."
+"I wrote back to him," says Sir Hector. "I said it was an admirable letter, but it wanted confidence."
 
 He sits down. He's never sat down before, that you've seen. The plush sighs. He turns over the sheets of his speech and looks at the back of them, where there's nothing written. "Have you a pencil?" he says.
 
@@ -1397,7 +1397,7 @@ By the time you've got to *Weather*, people have started climbing down. Nobody's
 
 "I shall put, *Fine night*," says Amos Thring, and he blots it.
 
-You wake up in the grass, with the sun in your face, and a sheep. And the bill comes in the following week. It's for five pounds, to be paid at Thornley. It has been receipted already, across the corner, in a slow, clear hand.
+You wake up in the grass, with the sun in your face, and a sheep. The bill comes a week later. It's for five pounds, to be paid at Thornley. It has been receipted already, across the corner, in a slow, clear hand.
 
 ## ending-guard
 [art: guards-van]
@@ -1410,7 +1410,7 @@ He's quiet for a bit. "It says that the guard may be relieved," he tells you, "b
 
 You put a blanket over him. You button up the coat; it's heavy, and it smells of lamp oil. The cap's too large, and then it isn't.
 
-You're good at it. That's what surprises you. You go along the train with his lantern on your arm, and you find that you know how to stand. "Tickets, please," you say. You see a brown dress, by a door, and give her a minute longer than you should. You take an old gentleman his tea, through a ventilator. There's a small foot that sticks out from behind a trunk, and you walk right past it, and remark that you can't think where she can be; and it's so pleased that it wriggles. You put out biscuits. You've been wondering all this week what in the world you were going to do. Now there's always the next door.
+You're good at it. That's what surprises you. You go along the train with his lantern on your arm, and you find you know how to stand. "Tickets, please," you say. You see a brown dress, by a door, and give her a minute longer than you should. You take an old gentleman his tea, through a ventilator. There's a small foot that sticks out from behind a trunk, and you walk right past it, and remark that you can't think where she can be; and it's so pleased that it wriggles. You put out biscuits. You've been wondering all this week what in the world you were going to do. Now there's always the next door.
 
 The gas goes down. It's cold for a while. Then you're standing on a platform, in some fog, and you shut the doors. There's time to do the book.
 
@@ -1418,9 +1418,9 @@ You rule the line. You dip the pen, and write it nice and clear, *Did not arrive
 
 It's a neat hand. There's a good deal of it. You'd have said it was one night.
 
-The stool's empty. There's a blanket on it, folded in four, and on top of that is a silver watch with its chain wound round it. It's going. It says that it's twenty past seven, and a fine morning, wherever he is.
+The stool's empty. There's a blanket on it, folded in four, and on top of that is a silver watch with its chain wound round it. It's going. It says it's twenty past seven, and a fine morning, wherever he is.
 
-You ought to mind it more. You think that you will, by and by. But there's someone on the platform, out at the end, standing beneath the lamp with a bag, and they look perished.
+You ought to mind it more. You think you will, by and by. But there's someone on the platform, out at the end, standing beneath the lamp with a bag, and they look perished.
 
 You blow the whistle softly. You give them a moment longer.
 
@@ -1439,13 +1439,13 @@ You get up, and sit down next to him, on the same side. You used to do that in t
 
 "Porridge," you say.
 
-You go straight through it. There's the porridge, with the salt. There's the rain, and the gate, and him standing there until you were in; you'd used to look back from the cloakroom window, and he'd be there still, with it running off his hat. There's the time that you broke the clock. There's his never saying a word about the lamp, and why he hadn't, and that you had known why. There's the year when there was no money and he told you that he'd gone off meat. You say it to the blind across from you. You say that you were never ashamed, not for one day. You had been cross, sometimes, that he wouldn't fight them. You say that you'd have liked to tell him so while he was up and about, and you had thought there would be time on Sunday.
+You go straight through it. There's the porridge, with the salt. There's the rain, and the gate, and him standing there until you were in; you used to look back from the cloakroom window, and he'd be there still, with the wet running off his hat. There's the time that you broke the clock. There's the lamp, and how he never said a word about it, and that you knew why. There's the year when there was no money and he told you that he'd gone off meat. You say it to the blind across from you. You say you were never ashamed, not for one day. You were cross, sometimes, that he wouldn't fight them. You'd have liked to tell him so while he was up and about, you say, and you thought there would be time on Sunday.
 
 He doesn't say anything. You look round in the end. He's scarlet. There's a drop on the end of his nose.
 
 "Well," says Josiah Lunn, "I don't know, I'm sure." He gets out his handkerchief. "You were no trouble," he says into it. And after a long while, quite cheerfully, "I did go off it, you know. I never liked mutton."
 
-His head goes down on your shoulder a bit later on. He weighs hardly anything. He always could sleep on a train. You listen to it going along, and you think that you wouldn't call the king your uncle.
+His head goes down on your shoulder a bit later on. He weighs hardly anything. He always could sleep on a train. You listen to it going along, and you think you wouldn't call the king your uncle.
 
 There's a tap on the glass. You can see the shape of a peaked cap.
 
@@ -1470,7 +1470,7 @@ You'll hear those wheels for the rest of your life.
 
 She stops four yards from him. She stands there and ticks. They all get down, and they stand along the bank, in their hats; he looks at them, one after another, and you can see his lips moving. It's their names. But no one is saying anything to him that he'd been afraid of. A soldier has saluted.
 
-The guard comes all the way up from the back. He walks as if the ground was deep. He halts in front of your grandfather, and takes off his cap.
+The guard comes all the way up from the back. He walks as if he were wading. He halts in front of your grandfather, and takes off his cap.
 
 "I saw it, Mr Lunn," says Amos Thring. He says it so everyone can hear. "I saw it that night. You showed me a red light, and I let go the brake. It was me. I've wanted to tell you."
 
@@ -1495,7 +1495,7 @@ Then you climb the twenty-two steps. There's not much of the box left, only a fl
 [end: Goodnight, Josiah]
 "Lift it a bit," he says. "That's the way. Don't grip."
 
-You are standing between the rails with your two arms up. He's right behind you. He has got one hand under your elbow, and the other's flat between your shoulders; you can't exactly feel the weight of it, only that it's there. It's how he had stood when you learned to ride a bicycle. He'd run the whole length of Station Road like that, puffing. You found out afterwards that he had let go at the pillar box.
+You are standing between the rails with your two arms up. He's right behind you. He has got one hand under your elbow, and the other's flat between your shoulders; you can't exactly feel the weight of it, only that it's there. It's how he stood when you learned to ride a bicycle. He ran the whole length of Station Road like that, puffing. You found out afterwards that he'd let go at the pillar box.
 
 "I can hear her," you say.
 
@@ -1503,7 +1503,7 @@ You are standing between the rails with your two arms up. He's right behind you.
 
 You swing it.
 
-He counts it for you, under his breath, up and over, up and over, and you think about nothing except that. There's all that iron coming, and the noise, and you'd run if he weren't there. "Stand still," says your grandfather. "She'll stop. I always thought that she'd have stopped." There are sparks, and the heat on your face. "There," he says. "*There* she is."
+He counts it for you, under his breath, up and over, up and over, and you think about nothing except that. There's all that iron coming, and the noise, and you'd run if he weren't there. "Stand still," says your grandfather. "She'll stop. I always thought she'd have stopped." There are sparks, and the heat on your face. "There," he says. "*There* she is."
 
 It's very quiet. After a time there are people. There's a big man in a long coat, who comes up into the light and stands there with his face working. "I saw it that night, Mr Lunn," he says in front of all of them. "You did show it. I was the guard. I saw it, and I never stopped her." He touches his cap, and holds his hand there.
 
@@ -1524,7 +1524,7 @@ It's burning, still; you can barely see it, in the daylight. You let it go on fo
 ## ending-bridge
 [art: broken-bridge]
 [end: Did Not Arrive]
-There's a seat by the window. You put your bag up on the rack. The man across from you moves his feet, and says that it's turned chilly, and you say it has.
+There's a seat by the window. You put your bag up on the rack. The man across from you moves his feet, and says it's turned chilly, and you say it has.
 
 You feel her come off the bend. The beat gets quicker. It's a cheerful sort of sound. Somebody in the next compartment is laughing. And it's nothing to do with you, after all; it was a very long time ago; people went into it thoroughly. You're tired. You've buried your grandfather. You've been up since seven.
 
@@ -1534,7 +1534,7 @@ The gas goes out.
 
 You'd thought there would be a fall. There isn't. There's only the cold; it comes up through the floor, and it goes on coming; and the sound of the wheels has stopped, although you're still moving. In the dark someone says, quite calmly, "Is this it, then?" You hold on to the edge of the seat. You think, very distinctly, *I had it in my bag.*
 
-And then there's some fog, and a yellow lamp, and a bench. It's a platform. You know this one. A big man goes along by the window with a lantern, shutting the doors, and the clock behind him says that it's two minutes to twelve.
+And then there's some fog, and a yellow lamp, and a bench. It's a platform. You know this one. A big man goes along by the window with a lantern, shutting the doors, and the clock behind him says it's two minutes to twelve.
 
 You look for your bag. It's up there on the rack where you'd put it. It feels light. You undo it, and there's nothing in there but a place, square, about nine inches each way, where something had been.
 
@@ -1553,7 +1553,7 @@ There's something in your glove. It's a stiff green card. You had been carrying 
 ## ending-box
 [art: arle-box]
 [end: Arle Box]
-Bell first. You give it six beats, *obstruction, danger*, and somewhere a long way up the line another bell, that has not existed since you were in your cradle, gives you six beats back.
+Bell first. You give it six beats, *obstruction, danger*, and somewhere a long way up the line another bell, gone these thirty-three years, gives you six beats back.
 
 Then your signal. It's the fourth lever from the left. You take the duster to it, so as not to mark the brass. It comes over like a gate in long grass. You go up the ladder with the lamp hooked over your arm, and hang it in the bracket on the post, and shut the little door on it, and it burns there, steady and red, as large as a plate. You come down. You stand at the window with your hands behind you.
 
@@ -1561,19 +1561,19 @@ She comes off the bend. She sees it.
 
 It's quite undramatic. She just slows, like any train; she draws up at the post with a sigh, and waits there. It's what they're for, signals. You can see the driver's elbow, and a boy, leaning out to look. All of the windows are lit. At the end a man has got down with a lantern, and he's staring up at the light. He stands there so long that you think he's going to come across and say something. He takes one step.
 
-But it's gone thin. You can see the hedge through the coaches. He lifts his arm; and it goes, the whole of it, a window at a time, from the back, and there's only a red lamp, shining on some nettles.
+But the train has gone thin. You can see the hedge through the coaches. He lifts his arm; and it goes, the whole of it, a window at a time, from the back, and there's only a red lamp, shining on some nettles.
 
 It isn't the end. You know that. You've stopped it, that's all.
 
 You sit down at the desk, and enter it in the book.
 
-The railway company thinks that you're cracked. They let you have it for four pounds a year. You put a roof on it, that spring, and get out the tree that had grown up through the stairs. You keep bees. People walk out there on a Sunday, and you show them the levers, and if they ask you about the light you tell them.
+The railway company thinks you're cracked. They let you have it for four pounds a year. You put a roof on it, that spring, and get out the tree that had grown up through the stairs. You keep bees. People walk out there on a Sunday, and you show them the levers, and if they ask you about the light you tell them.
 
 And on the fourteenth of November you trim the wick, and go up the ladder. It's always the same time. It's always the same sigh. But the year after, he took four steps, before it faded; and the next time he had got as far as the fence. Last year he was at the bottom of the stair. He had his cap off. He was looking up at you, and he'd opened his mouth.
 
 You've bought a second chair. You leave the door on the latch.
 
-He's a slow man, but he's thorough. You think that it might be this year.
+He's a slow man, but he's thorough. You think it might be this year.
 
 ## ending-turn-back
 [art: stopped-train]
@@ -1605,21 +1605,21 @@ They let you down at Platform Two. The fog's as thick as ever. There's a glow in
 [end: Evidence]
 He brings the book out, and rests it upon the buffer of the engine. Kit holds the ink. You keep the red on it, so he can see.
 
-He doesn't hurry. He puts the date: not this one; the real one. He writes it all down, the lamp, the steps, the man with no coat on, the brake; and he puts *I saw it plainly*, and he puts *I did not act.* He signs. *A. Thring, Guard.* He looks at it, and he holds out the pen, past you, to somebody else.
+He doesn't hurry. He puts the date, the real one. He writes it all down, the lamp, the steps, the man with no coat on, the brake; and he puts *I saw it plainly*, and he puts *I did not act.* He signs. *A. Thring, Guard.* He looks at it, and he holds out the pen, past you, to somebody else.
 
 Sir Hector Vane takes off his glove. There's a great deal of room left on the line, but he makes his name quite small.
 
-"It would be as well to have a witness," says the driver from his cab. So they come up, and sign it, all those that can write, and the ones who can't make a cross. It fills the page. *N. Pell (Mrs).* *S. Quint.* There's an *F*, very large, with a great deal of pressure behind it. The guard tears it out along the fold. He has never torn a page out of that book in his life, and you can see that it hurts him.
+"It would be as well to have a witness," says the driver from his cab. So they come up and sign it, all those who can write, and the rest put a cross. It fills the page. *N. Pell (Mrs).* *S. Quint.* There's an *F*, very large, with a great deal of pressure behind it. The guard tears it out along the fold. He has never torn a page out of that book in his life, and you can see that it hurts him.
 
 You put it inside your coat. Then you slide the green across, and hold it up. She goes by you, all those windows; you see him in the last one, leaning out, on the left side, where he always does.
 
 You wake in the grass by the river with your cheek on your bag. It's day. You daren't look. You feel for it, and there's paper.
 
-You go to the newspaper first. The editor has you wait in the passage; and then he comes out to you, holding it by its edges, and asks if you would care for a chair. There's a man from the university. He says that it's the right ink. He says that it's the right paper; it's from the same mill; and the signatures are all just as they should be, he's been to look at the parish books. He takes off his glasses and wipes them. "Only it's *damp*," he says. "It hasn't been dry a week."
+You go to the newspaper first. The editor has you wait in the passage; and then he comes out to you, holding it by its edges, and asks if you would care for a chair. There's a man from the university. He says it's the right ink. He says it's the right paper; it's from the same mill; and the signatures are all just as they should be, he's been to look at the parish books. He takes off his glasses and wipes them. "Only it's *damp*," he says. "It might have been written this week."
 
 The railway company sends you a letter. It's a very careful one. You use it to light the stove.
 
-You go to the churchyard last, by yourself, on a Sunday, after your dinner. The mason has been. You had told him he needn't bother with an angel. There's the name, and the dates, and *Signalman, Arle Box.* He'd asked you if there was to be a verse, and you had said no; just the two words, he could put them at the bottom.
+You go to the churchyard last, by yourself, on a Sunday, after your dinner. The mason has been. You told him he needn't bother with an angel. There's the name, and the dates, and *Signalman, Arle Box.* He asked if there was to be a verse, and you said no, just two words, at the bottom.
 
 *Light shown.*
 
@@ -1638,7 +1638,7 @@ He blows his whistle. You're at a window in the front, with the glass let down. 
 
 "*Marrowby!*" shouts the guard. His voice cracks right in the middle. "*Marrowby! All change!*"
 
-They've been waiting for thirty-three years, on that platform, and they've got their good clothes on. You never hear such a noise. They're calling out names. There's a band, or some of one. All the doors have come open at once; and there are hats in the air, and people being held at arm's length, and looked at, and held again. Sir Hector Vane stands on the step with his speech in his hand. He tears it across, and gets down, and asks a porter, humbly, if there's anything he could carry.
+They've been waiting for thirty-three years, on that platform, and they've got their good clothes on. You never heard such a noise. They're calling out names. There's a band, or some of one. All the doors have come open at once; and there are hats in the air, and people being held at arm's length, and looked at, and held again. Sir Hector Vane stands on the step with his speech in his hand. He tears it across, and gets down, and asks a porter, humbly, if there's anything he could carry.
 
 You're looking for the last coach. You have to go against the crowd. The steam's in your eyes, and when it clears there's an old man in a navy suit, on the platform, with his hat on. He's looking about him. He has grey gloves, and one of the thumbs is too long.
 
@@ -1646,11 +1646,11 @@ You're looking for the last coach. You have to go against the crowd. The steam's
 
 He had been behind that blind the whole night. You take hold of his arm. You can't say a word.
 
-"I heard him," he tells you. "I heard what the man said. I'd got the blind up." He pats your hand. He's watching something on the front of the engine, a small green star, that's getting paler, for there's light coming, over the roofs. "You kept it trimmed," says your grandfather.
+"I heard him," he tells you. "I heard what the man said. I'd got the blind up." He pats your hand. He's watching something on the front of the engine, a small green star, getting paler as the light comes up over the roofs. "You kept it trimmed," says your grandfather.
 
 "You did."
 
-"Ay, well. I thought that somebody might want it." He unhooks it, and gives it a rub with his cuff. "I'll hang on to this, love, if it's all the same to you. There's a box here wants a man."
+"Ay, well. I thought somebody might want it." He unhooks it, and gives it a rub with his cuff. "I'll hang on to this, love, if it's all the same to you. There's a box here wants a man."
 
 You feel something being taken out of your fingers. There's a snap. The guard has your ticket. He's punched it, very exactly, in the middle; and he turns it round and shows you the back, where there's a word that you could swear hadn't been there before. It's printed.
 
@@ -1679,11 +1679,11 @@ You can't call out. You've got no breath.
 
 He looks at the lamp, first. He would. He looks at how you've got it, up and forward, with the flame clear of the glass, and he gives a small nod. Then he looks at you. He puts up his hand, in a grey glove, and he takes off his hat to you; and he goes on holding it until he's too far away to see.
 
-There are three red sparks, and two, and one. You hear a cheer go up on the other side, no louder than a kettle. You hold it for a long time after that.
+There are three red sparks, and two, and one. You hear a cheer go up on the other side, no louder than a kettle. You hold the lamp up for a long time after that.
 
 It's morning, and there's ice on the grass. There are the old piers, going out into the river, with a gull on each. You lower your arms at last. They won't straighten. You've got something between your fingers, a bit of green card. You had given it to the guard; you know you did.
 
-It's been clipped. It's got writing on it, after all. It's not yours. It's square, and careful, like the lid of a jam jar.
+It's been clipped. And there's writing on it, after all, though not yours. It's square and careful, like the lid of a jam jar.
 
 *Seen across. Much obliged. J.L.*
 
@@ -1700,7 +1700,7 @@ You look at the one you're on. It's wood. It has got a grain to it, and a knot, 
 
 There's a clank under your boot. That's iron.
 
-The platform is full of faces. You don't go up on to it. No one's told you not to; you only know, as you'd know about a stranger's front door. You step off to one side, by a water tank, and stand with your lamp up, and let her go in past you. The last coach has got a man at the window. He's leaning right out, holding on to his hat.
+The platform is full of faces. You don't go up on to it. No one's told you not to; you only know, as you'd know about a stranger's front door. You step off to one side, by a water tank, and stand with your lamp up, and let her go in past you. There's a man at the window of the last coach, leaning right out, holding on to his hat.
 
 "You never *walked* it?" says your grandfather. "Over *that?* Well, of all the..." He can't get any further. You have never seen anyone look so proud. He's still looking when the steam comes down between you.
 

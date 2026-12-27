@@ -1,6 +1,7 @@
 {
   "reviews": {
     "plan": true,
-    "continuity": true
+    "continuity": true,
+    "prose": true
   }
 }

@@ -19,7 +19,7 @@ the one you answer to, though not at once.
 
 ## The truth
 
-1. **Cemal** isn't dead and hasn't left. He's sixty-eight. Last night, after the last boat, he slipped on the wet landing at the Asian side, in Üsküdar, while going back for your fish. He's broken his leg and he's in the hospital up the hill behind the pier. The stranger in his cap is a decent boy called Ferit, sent to fill in, who found the cap on the deck.
+1. **Cemal** isn't dead and hasn't left. He's sixty-eight. Last night, after the last boat, he slipped on the wet landing steps at Üsküdar, on the Asian side, where he lives. He'd left your fish (a treat for the last day's breakfast) on the fishmonger's counter in Karaköy, had gone all the way back over the water for it in the rain, and was running home with it in his pocket. The *Güvercin* spends the night tied up at Karaköy, with you aboard. He's broken his leg and he's in the hospital up the hill behind the pier. The stranger in his cap is a decent boy called Ferit, sent to fill in, who found the cap on the deck.
 2. **The boat.** The city is retiring the old steam ferries. The *Güvercin* was built in 1911. There's to be a final crossing tonight at eleven, and at midnight a tug takes her to the breaker's yard. It's signed and done, or everybody thinks it is.
 3. **The paper.** It isn't done. A year ago Cemal wrote, with a lot of help, to ask that she be kept as a museum boat. A reply came yesterday with a red ribbon and a seal: *yes*, provided it's signed by the boat's senior hand and handed to the harbour-master before midnight on the last day. Cemal put it in his breakfast tin, to
    show the captain in the morning. The tin is where you always sit. **You've been sitting on it since dawn.**

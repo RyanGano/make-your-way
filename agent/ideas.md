@@ -2,8 +2,6 @@
 
 The weekend story agent takes the top one. Reorder, edit, add or delete freely.
 
-- **The Last Train to Marrowby.** Gentle ghost story, 1930s. You board a night train that isn't in
-  the timetable. Every passenger is on their way to finish something, and the guard wants your ticket.
 - **Seven Bells at Saltpan.** Western. The town's well has gone dry, the surveyor has vanished, and
   you've ridden in wearing a dead marshal's coat.
 - **The Understudy.** Theatre mystery. The lead disappears an hour before opening night, you know

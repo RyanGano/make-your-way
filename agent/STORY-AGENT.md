@@ -115,6 +115,9 @@ and dull stretches. Fix what's right, then set `"reviews": { "plan": true }` in
 - Write in reading order, so the start and the shared passages settle before the branches.
 - After the prose, add two to four characters to `stories/characters.json` in the same form as
   the others. Keep plot secrets out of `voice`.
+- **Only let the reader talk to someone who is still there when the passage ends.** The talk box sits
+  at the bottom of the page. Leave a passage out of `at` if, by its last line, the character has left
+  or the reader has moved on, even if they talked earlier in it.
 
 ## Review the text
 
@@ -123,7 +126,8 @@ it in `progress.json` under `reviews`.
 
 - `continuity`: read `node tools/draft.js seams <id>`, and full routes where something looks off. Look
   for people, objects, injuries or knowledge that appear from nowhere, time and weather that jump,
-  and choices whose next passage doesn't follow.
+  and choices whose next passage doesn't follow. Check every passage in `characters.json` `at` lists
+  against its ending: is that character still there?
 - `prose`: read the whole text for typos, repeated phrases, flat passages and the tells above.
 
 If a later fix changes more than a few lines, check the seams around it again.

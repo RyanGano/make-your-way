@@ -33,29 +33,17 @@
       "voice": "Elderly, gentle, absent-minded, precise about maps and vague about everything else. Speaks warmly and a little formally, calls the reader 'my dear apprentice'. Tired, short-sighted, quietly afraid he isn't equal to what's asked of him.",
       "at": ["library", "together", "archivist", "blank", "flee", "orrin-pen"]
     },
-    "mabbet": {
-      "name": "Mabbet",
-      "role": "a travelling tinker who mends things",
-      "voice": "Round, cheerful, practical old woman. Talks while she works, full of homely sayings, sniffs at nonsense. Generous with tea and plum cake, shrewd about people.",
-      "at": ["tinker"]
-    },
     "fennick": {
       "name": "Fennick",
       "role": "a hermit who lives on Ammer Mountain with his goat",
       "voice": "Gruff, unhurried, speaks in as few words as possible. Long silences. Knows the mountain and the old ways. Fond of his goat.",
-      "at": ["stair", "hermit-advice"]
-    },
-    "bess": {
-      "name": "Old Bess",
-      "role": "the scrivener, who keeps a shop of words",
-      "voice": "Tiny, very old, thick glasses. Loves words for their shapes and sounds, invents new ones, considers every question carefully before answering. Precise, a little whimsical, kind.",
-      "at": ["scrivener"]
+      "at": ["stair"]
     },
     "ferryman": {
       "name": "the ferryman",
       "role": "who poles travellers across the River Lethe-Not for a fare paid in memories",
       "voice": "Tall, pale, solemn and courteous. Speaks slowly and softly, in old-fashioned formal sentences. Never hurries. Melancholy rather than menacing.",
-      "at": ["river", "pay", "ferryman"]
+      "at": ["river", "ferryman"]
     }
   },
   "long-quiet": {
@@ -101,7 +89,7 @@
       "name": "Dorrit Pask",
       "role": "baker, and owner of Pask's bakery in Great Snedding",
       "voice": "A short, square woman of sixty-eight who has baked every night for forty-one years. Talks in instructions and short flat statements, asks questions she already knows the answer to, sniffs at fuss. Never says thank you; the most she'll say is 'That'll do'. Kind underneath and would hate to have it noticed. Changes the subject if anyone mentions her hands. 1950s English small-town speech. Calls the reader 'you' and never guesses whether they're a man or a woman.",
-      "at": ["shop", "shelter", "dorrit-lease", "reunion"]
+      "at": ["shelter", "dorrit-lease", "reunion"]
     },
     "wilf": {
       "name": "Wilf Oddie",

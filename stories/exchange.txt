@@ -1,0 +1,91 @@
+title: Number, Please
+genre: Suspense · Bushfire country
+blurb: You're the relief telephonist in a small timber town, eleven days into the job, on the hottest day anyone can remember. There's smoke behind Sugarloaf, and somebody would rather you didn't mention it. You can't see any of it. But every voice in the valley goes through your hands.
+cover: exchange-cover
+start: board
+
+## board
+[art: exchange-board | Mundy's Creek exchange, two in the afternoon.]
+*Click.*
+
+"Number, please."
+
+"What time is it, please?" says a small voice.
+
+You look up at the clock over the door. "Four minutes past two, Billy."
+
+"Thank you," says Billy Marsh. He's eight, and he rings up every half-hour. "It's hot here. Is it hot there?"
+
+"It's a hundred and eleven."
+
+"June's asleep. I'm minding her. There's a frog in the sink." He thinks. "That's all," says Billy, and he hangs up, and his shutter waits for you to push it closed.
+
+It's a small room, at the back of the post office at Mundy's Creek, and there's one window in it, with a blanket over the glass to keep the sun out. There's a stool. There's a glass of water, warm as tea. In front of you is the board: forty little brass shutters in rows, a shelf of cords, and a set of headphones with a dent in it from somebody else's head. When a person in this valley winds the handle on their telephone, a shutter drops. You put in a cord, and say two words. They tell you who they want, and you ring, and put in the other end of the cord; and there are two people talking to each other who might be ten miles apart, and you did that.
+
+You've been doing it for eleven days. You're the relief. Hardly anyone knows your name, and nobody's needed it. On the wire you're called Exchange.
+
+Pinned up over the board there's a card, in a handwriting like a row of railings:
+
+*Never listen.*
+*Never repeat.*
+*Never leave the board.*
+
+That's Mrs Cope, the postmistress. She's thirty years in the job, and she took the early train to Warrigal this morning to have four teeth out. She looked at you for some time before she went. "You've a pleasant voice," she said. "That isn't the same as a firm one."
+
+*Click.*
+
+"Exchange! It's Dot!" You move the headphone off your ear. Dot Marrable cooks for the fourteen men at Number Two mill, nine miles up the timber tramway, and the line's so poor that she's got into the way of shouting over it. "Give us the store, love! I want flour! And tell him the last lot had a mouse in!"
+
+You give her the store. *Click, click.* That's both of the Misses Tuttle on Low Road, two short and three short, wanting nothing. They're twins, they're seventy-one, and they live in the two halves of the same house. Low Road's a party line: one wire, five farms. Whenever it rings in one house it rings in all of them, and everybody picks up. It's supposed to be a secret.
+
+"I was merely dusting the instrument," says Miss Enid.
+
+"She was not," says Miss Olive, to nobody in particular. They haven't spoken since 1919.
+
+*Click.* It's old Abel Finch, at the first house along, wishing to know why it rang. You tell him that it didn't. "Eh?" says Abel. You tell him again. "I'm not *deaf*," he says.
+
+*Click.* It's a whistle, two notes, up and down. "Testing," says Con Doyle, the linesman. He's at the top of a pole somewhere; he usually is. "How's my beautiful wire? You could fry an egg on this crossarm. I've been thinking about it for some time."
+
+"Where are you, Con?"
+
+"Up," says Con.
+
+*Click.* The stationmaster, Alby Quill, would like it noted that the two-ten is eleven minutes late, and that this is because of the rails, which have got longer. He'd like the time that you noted it.
+
+*Click.*
+
+It's the shutter at the end of the top row, a bit apart from the others. It doesn't drop often. You put in the cord.
+
+"Afternoon, Exchange," says a dry, unhurried voice. "Tower."
+
+That's Nell Dray. There's a hut on legs on the top of Mount Barrow, ten miles off to the north-east, and she's been sitting up in it by herself since November, with a telescope and a goat, looking at trees. You've never met her. You think that you'd know her anywhere.
+
+"I've got smoke," says Nell. "Behind Sugarloaf. I'd call that two-six-five. I'd like Mr Voss again, please. It's his timber."
+
+"*Again?*"
+
+"I've had him twice," says Nell. "He thanked me."
+
+You ring Garnet Voss for her. He owns both of the mills, and most of what's between them. You hear him say, "My dear Miss Dray," and you take out your key like an honest person, and stop listening, and look at the wall.
+
+The blanket over the window's moving. There's a wind getting up. It's been blowing from the north since breakfast, straight off a thousand miles of nothing, and it finds the gaps between the boards and leans in on you like somebody opening an oven to see if you're done.
+
+They've finished. You pull out the cords. And before you've even let go of them Mr Voss's shutter comes down again, all on its own.
+
+"Exchange," he says, "I'm so glad that it's you."
+
+He's got a beautiful voice, it's a brown sort of voice, like a good chair. He's never been anything other than kind.
+
+"I expect you couldn't help hearing. Miss Dray does a splendid job. But it's lonely, you know, up there. It gets so that every bit of dust's a catastrophe. We've been burning off a few tree-heads behind Number Two, that's all; it's perfectly in hand. What I shouldn't like is for it to get about. If people hear the word *fire* on a day like this they'll be out on the roads with their mattresses." He laughs a little. "So if anybody should ask, I'd take it as a kindness. For an hour, say. Can you do that for me?"
+
+There's a total ban on burning. It's painted on a board outside the hall. There's been one since the week before Christmas.
+
+You hear yourself say, "I'm not supposed to repeat things, Mr Voss."
+
+"*Exactly*," he says warmly. "And now would you give me Number Two? The foreman. Not the cookhouse."
+
+You've got the cord in your hand. Behind the blanket the light's a peculiar colour, like weak tea. You tell yourself it's just the blanket. All down the board the shutters are sitting quietly in their rows, forty of them, with the names on slips of card; and it comes to you that there's no one else in the whole valley who's heard what both of those people had to say.
+
+> Put him through, and then ring the tower, and ask Nell what she can really see. -> tower
+> Put him through, and then ring the District Fire Officer at Warrigal, kindness or no kindness. -> district
+> Put him through, and leave the key open, and listen. -> listen

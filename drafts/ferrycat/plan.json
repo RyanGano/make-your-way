@@ -28,12 +28,12 @@
     },
     {
       "id": "aloft",
-      "summary": "The wheelhouse, which is forbidden, so you go in and sit on the chart. Captain Leyla Hanım pretends not to see you. She talks to the wheel: forty years, and he hasn't even come to say goodbye. She thinks he couldn't face it. She's angry, by which you can tell that she isn't. Nobody's told her anything. You try to tell her: you do everything short of speech. She says, 'Not on the chart, Sir.' The smell changes: halfway. Choices: a child on the lower deck is staring straight at you, with a violin case; Şükran at the tea counter, who's never been known not to talk.",
+      "summary": "The wheelhouse, which is forbidden, so you go in and sit on the chart. Captain Leyla Hanım pretends not to see you. She talks to the wheel: forty years, and he hasn't even come to say goodbye. She thinks he couldn't face it. She's angry, by which you can tell that she isn't. Nobody's told her anything. You try to tell her: you do everything short of speech. She says, 'Not on the chart, Sir.' The smell changes: halfway. Choices: a child on the lower deck is staring straight at you, with a violin case; that boy, Ferit, who's got Cemal's cap on, and no right to it.",
       "words": 850,
       "art": "wheelhouse",
       "to": [
         "violin",
-        "teacup"
+        "cap"
       ]
     },
     {
@@ -58,21 +58,21 @@
     },
     {
       "id": "market",
-      "summary": "The fish market: noise, ice, scales, a hundred cats and rules between them. You steal a bluefish as long as yourself from under Sırrı's shiny shoes, which is a pleasure. The gull takes payment: 'OTHER SIDE! WET STEPS! BONE WENT CRACK! UP THE HILL!' The scrap dealer's on the telephone at the corner stall: he's asking someone at the hospital if an old man's been talking about a letter. He's laughing. He's bought a bag of oranges, as you'd take to somebody ill. Choices: Bıyık will know what it means, and you've half a bluefish left to pay him with; you know enough: back over the water, to the wet steps.",
+      "summary": "The fish market: noise, ice, scales, a hundred cats and rules between them. You steal a bluefish as long as yourself from under Sırrı's shiny shoes, which is a pleasure. The gull takes payment: 'OTHER SIDE! WET STEPS! BONE WENT CRACK! UP THE HILL!' The scrap dealer's on the telephone at the corner stall: he's asking someone at the hospital if an old man's been talking about a letter. He's laughing. He's bought a bag of oranges, as you'd take to somebody ill. Choices: he's going back to his yard, and there's room on the back of his van: go with him; back over the water, to the wet steps.",
       "words": 850,
       "art": "fish-market",
       "to": [
-        "bridge",
+        "yard",
         "stairs"
       ]
     },
     {
       "id": "violin",
-      "summary": "Elif, nine, with a violin case and an orange. She's the only one who's ever asked you a question and waited. She's noticed that Cemal isn't here, and that the boy's cap is too big. She lets you put your nose in her case. She tells you that last night she saw a white van from her window, over the landing, on the Üsküdar side. She thinks. She says, 'Are you looking for him?' You do the one thing that you've never done for anybody: you say yes, with your whole tail. She has to go to school. Choices: get off with her at the steps on the other side; the tea counter: more people, more ears.",
+      "summary": "Elif, nine, with a violin case and an orange. She's the only one who's ever asked you a question and waited. She's noticed that Cemal isn't here, and that the boy's cap is too big. She lets you put your nose in her case. She tells you that last night she saw a white van from her window, over the landing, on the Üsküdar side. She thinks. She says, 'Are you looking for him?' You do the one thing that you've never done for anybody: you say yes, with your whole tail. She has to go to school. Choices: get off with her, on the other side, and go to school in the violin case; the tea counter: more people, more ears.",
       "words": 850,
       "art": "elif-violin",
       "to": [
-        "stairs",
+        "school",
         "teacup"
       ]
     },
@@ -84,6 +84,26 @@
       "to": [
         "stairs",
         "locker"
+      ]
+    },
+    {
+      "id": "cap",
+      "summary": "The cap. It smells of forty years of Cemal, and it's on a boy who sneezes. You take it off him, from above, off a lifebelt rack, and run, and he comes after you, twice round the deck. He isn't angry. He sits down on a coil of rope, out of breath, and tells you he'd found it on the deck and had meant to give it back; the office had only told him that he was to stand in for the old man who fell. On the steps, at Üsküdar. He'd thought that everybody knew. He'd said so to nobody, since nobody had asked. He's nineteen; he's been sick twice. He holds out half his breakfast. It isn't the right breakfast. Choices: the steps, on the other side; hide the cap where he keeps his things, behind the locker, next to that crackle.",
+      "words": 850,
+      "art": "stolen-cap",
+      "to": [
+        "stairs",
+        "locker"
+      ]
+    },
+    {
+      "id": "school",
+      "summary": "You go to school in a violin case, on the Üsküdar side. Arithmetic smells of chalk. In the music lesson the lid's opened, and there's a silence, and you're a great success. The teacher's sister's a nurse up at the hospital: there's an old ferryman up there, she says, a new one, since last night, who does nothing but ask what time it is, and who's going to feed his friend. Elif looks at you. She's not allowed out till four. She opens a window. Choices: down to the landing first, to those steps, to be certain: a nose can't be told; straight up the hill.",
+      "words": 850,
+      "art": "school-violin",
+      "to": [
+        "stairs",
+        "hill"
       ]
     },
     {
@@ -99,12 +119,13 @@
     },
     {
       "id": "locker",
-      "summary": "You get down behind the locker, as only you can. The tin's sprung its lid. Cheese; the olive; and the thing that crackles, folded in three, with a red ribbon and a lump of wax. It smells of Cemal's thumb. You can't read. You know what a thing smells like when somebody's kissed it. It's no use to anyone down here. Nobody else can reach it. Sırrı's shoes go by. Choices: pull it out by the ribbon, and take it to somebody; leave it where nobody can get it, and find the man it belongs to.",
+      "summary": "You get down behind the locker, as only you can. The tin's sprung its lid. Cheese; the olive; and the thing that crackles, folded in three, with a red ribbon and a lump of wax. It smells of Cemal's thumb. You can't read. You know what a thing smells like when somebody's kissed it. It's no use to anyone down here. Nobody else can reach it. Sırrı's shoes go by. Choices: pull it out by the ribbon, and take it to somebody; leave it where nobody can get it, and find the man it belongs to; stay in here with it: let them try.",
       "words": 800,
       "art": "cat-ribbon",
       "to": [
         "ribbon",
-        "hill"
+        "hill",
+        "ending-gap"
       ]
     },
     {
@@ -131,12 +152,13 @@
     },
     {
       "id": "hill",
-      "summary": "The hill behind Üsküdar, late afternoon: eleven streets, each of them somebody's. You go by the walls, by the washing, by a bakery that you'll remember. (If the dog's with you, he waits at the gate.) At the top, the hospital: it smells of nothing at all, which is horrible. Hemşire, the hospital's cat, white, starched: no visitors; no ferry cats; wipe your feet. You name him, by smell: rope, bread, tea. She's silent. 'Third floor,' she says. 'He's asked for someone called Arkadaş all night. We thought it was a person.' Choices: up the stairs behind her; the window-ledge, outside, three floors up: you can see him.",
+      "summary": "The hill behind Üsküdar, late afternoon: eleven streets, each of them somebody's. You go by the walls, by the washing, by a bakery that you'll remember. (If the dog's with you, he waits at the gate.) At the top, the hospital: it smells of nothing at all, which is horrible. Hemşire, the hospital's cat, white, starched: no visitors; no ferry cats; wipe your feet. You name him, by smell: rope, bread, tea. She's silent. 'Third floor,' she says. 'He's asked for someone called Arkadaş all night. We thought it was a person.' Choices: up the stairs behind her; the window-ledge, outside, three floors up: you can see him; that bakery.",
       "words": 850,
       "art": "eleven-streets",
       "to": [
         "ward",
-        "ending-window"
+        "ending-window",
+        "ending-bakery"
       ]
     },
     {
@@ -163,12 +185,13 @@
     },
     {
       "id": "oranges",
-      "summary": "Sırrı, visiting, with a bag of oranges, all sympathy. What a pity about tonight. Did he happen to mean to write to somebody? He'd be happy to post it. He sits down on the bed. He's looking at Cemal's locker, at Cemal's coat. Cemal, who's nobody's fool, says that he's very tired, and that he put it somewhere safe. 'With my colleague,' he says. You're under the bed, next to a pair of very shiny shoes, with laces. Choices: tie him up in it, and get Cemal to the door; oranges roll.",
+      "summary": "Sırrı, visiting, with a bag of oranges, all sympathy. What a pity about tonight. Did he happen to mean to write to somebody? He'd be happy to post it. He sits down on the bed. He's looking at Cemal's locker, at Cemal's coat. Cemal, who's nobody's fool, says that he's very tired, and that he put it somewhere safe. 'With my colleague,' he says. You're under the bed, next to a pair of very shiny shoes, with laces. Choices: tie him up in it, and get Cemal to the door; oranges roll; get into the bag, and go home with him, and see to it from the inside.",
       "words": 800,
       "art": "orange-bag",
       "to": [
         "escape",
-        "ending-oranges"
+        "ending-oranges",
+        "ending-sirri"
       ]
     },
     {
@@ -216,12 +239,13 @@
     },
     {
       "id": "captain",
-      "summary": "You fetch the captain. You do it by being unforgivable: you take her pencil. She comes after you, down two decks, in a rage, through three hundred people, and round a corner, and there he is, in a blanket. Neither of them says anything for a moment. 'You're late,' says Leyla Hanım. 'I broke my leg,' says Cemal. 'Nobody told me,' she says; she says it three times. Who's got the wheel? Ferit's got the wheel. Choices: the whistle: somebody has to sound for the landing, and there's a letter to get; leave them to it.",
+      "summary": "You fetch the captain. You do it by being unforgivable: you take her pencil. She comes after you, down two decks, in a rage, through three hundred people, and round a corner, and there he is, in a blanket. Neither of them says anything for a moment. 'You're late,' says Leyla Hanım. 'I broke my leg,' says Cemal. 'Nobody told me,' she says; she says it three times. Who's got the wheel? Ferit's got the wheel. Choices: the whistle: somebody has to sound for the landing, and there's a letter to get; leave them to it; go up and see what Ferit's doing with that wheel.",
       "words": 850,
       "art": "captain-stairs",
       "to": [
         "whistle",
-        "ending-captain"
+        "ending-captain",
+        "ending-wheel"
       ]
     },
     {
@@ -244,6 +268,34 @@
         "ending-late",
         "ending-friend"
       ]
+    },
+    {
+      "id": "ending-gap",
+      "summary": "You stay in the gap, on the letter. They try a broom, a hook, a sardine, Şükran's singing. They can't break up a boat with a cat walled up in it: there's a regulation, Nurettin Bey finds it, he's delighted. It's three days. The whole city's heard of you. Cemal's carried aboard on a chair on the third day, and says, 'Breakfast,' in his ordinary voice, and you come out, dusty, with a ribbon round your neck, as though you'd been about to anyway.",
+      "words": 430,
+      "art": "cat-ribbon",
+      "end": "Where Nobody Can Reach"
+    },
+    {
+      "id": "ending-bakery",
+      "summary": "You go in for a moment. It's warm; there's a tray of something with cheese. You wake up, and it's morning, and there's been a whistle in your dream. You run. She's gone. But the baker's delivery goes up to the hospital every day at six, and you go up with it, in the basket, under the cloth, and get out on the third floor. He's awake. He'd thought that you had better things to do. You've brought him a simit. It's only got one bite out of it.",
+      "words": 420,
+      "art": "eleven-streets",
+      "end": "The Bakery"
+    },
+    {
+      "id": "ending-wheel",
+      "summary": "You go up. Ferit's got the wheel, and his eyes shut. There's a tanker. You sit on the chart, for once in the right place: right on top of where they ought not to go. He looks at you. He turns the wheel away from you. You move; he turns. The two of you bring three hundred people home through the fog, by the seat of a cat. The captain never knows. He's the captain himself now, on the new boat, and he won't sail till you've sat down.",
+      "words": 430,
+      "art": "wheelhouse",
+      "end": "Ferit at the Wheel"
+    },
+    {
+      "id": "ending-sirri",
+      "summary": "You get in with the oranges. He carries you home without knowing it. It's one room, over the yard, with a single chair, and it's very tidy; and on the wall there's a picture of a small boy on the deck of the Güvercin, holding somebody's hand, with a sweet in his cheek. He finds you on his pillow. He sits down on the bed. He tells you that he'd no idea he was lonely. At ten to twelve he telephones. 'The order's off,' he says. 'I've got a cat.'",
+      "words": 430,
+      "art": "orange-bag",
+      "end": "Sırrı's Cat"
     },
     {
       "id": "ending-tea",

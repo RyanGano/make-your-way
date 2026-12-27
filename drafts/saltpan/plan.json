@@ -51,7 +51,7 @@
     },
     {
       "id": "room",
-      "summary": "Constance Abney's room at the hotel. Everything squared away; she didn't pack. Boots and rope gone. A copybook with the draft of her letter to Marshal Coyle: 'the well is not dry; I believe it's been stopped'. A list: seven ticks and a question mark at the fifth. A page has been cut out neatly with scissors, sewing scissors. Choices: find out about seven of anything, from the old woman who keeps the bells; go down to supper with Mrs Pruitt.",
+      "summary": "Constance Abney's room at the hotel. Everything squared away; she didn't pack. Boots and rope gone. A copybook with the draft of her letter to Marshal Coyle: 'I have a question about the well that is not a railroad question, and I would sooner put it to the law.' A list: seven ticks and a question mark at the fifth. A page has been cut out neatly with scissors, sewing scissors. Choices: find out about seven of anything, from the old woman who keeps the bells; go down to supper with Mrs Pruitt.",
       "words": 800,
       "art": "surveyor-room",
       "to": [
@@ -82,7 +82,7 @@
     },
     {
       "id": "dace",
-      "summary": "The saltworks: white heaps, a stopped pump, Harlan Dace shouting because he's deaf in one ear. He's rude, and he lets you look at everything. His wells have dropped too. He has let his hands go with their pay. He says somebody ought to look uphill, not down. He gives Senator a bucket. Lanterns are coming along the road from town. Choices: stay, and meet whoever's coming; go out the back way and look uphill.",
+      "summary": "End of the afternoon. The saltworks: white heaps, a stopped pump, Harlan Dace shouting because he's deaf in one ear. He's rude, and he lets you look at everything. His wells have dropped too. He has let his hands go with their pay. He says somebody ought to look uphill, not down. He gives Senator a bucket. At dusk lanterns are coming along the road from town. He says they come every night, shout, and go home. Choices: stay, and meet whoever's coming; take him at his word and go out the back way, uphill.",
       "words": 800,
       "art": "saltworks",
       "to": [
@@ -92,7 +92,7 @@
     },
     {
       "id": "bells",
-      "summary": "Inés Baca on the bells: seven of them, a line of shafts, a tunnel the first families dug, water walking four miles from the red hills, a wheel and a bell at each. 'They stopped seventeen days ago. I told the deputy. He wrote it down.' It isn't dry; count the bells. Choices: see the old plan of it in the church; go now while there's light and ride the line.",
+      "summary": "Inés Baca on the bells: seven of them, a line of shafts, a tunnel the first families dug, water walking four miles from the red hills, a wheel and a bell at each. 'They stopped seventeen days ago. I told the deputy. He wrote it down.' She gives the tunnel, not a theory. It isn't dry; count the bells. Choices: see the old plan of it in the church; go now while there's light and ride the line.",
       "words": 800,
       "art": "dry-well",
       "to": [
@@ -102,7 +102,7 @@
     },
     {
       "id": "square",
-      "summary": "Evening in the square: the ration, a cup each, from Mrs Pruitt's barrels. A child gives hers to a dog. Tully Marsh says it: Dace. He has a rope over his shoulder and doesn't seem to know how it got there. Mrs Pruitt says quietly that nobody's going to do anything foolish; and doesn't stop them. Choices: go with the crowd, to be between it and Dace; or go in to supper with Mrs Pruitt, who has asked you.",
+      "summary": "Evening in the square: the ration, a cup each, from Mrs Pruitt's barrels. A child gives hers to a dog. Tully Marsh says it: Dace. He has a rope over his shoulder and doesn't seem to know how it got there. Mrs Pruitt takes the rope off Tully's shoulder, coils it and gives it back to him. He goes off along the salt road anyway, 'only to talk'. Choices: go with the crowd, to be between it and Dace; or go in to supper with Mrs Pruitt, who says they'll be home in an hour, they always are.",
       "words": 750,
       "art": "square-crowd",
       "to": [
@@ -112,7 +112,7 @@
     },
     {
       "id": "church",
-      "summary": "The church: whitewash, swallows, a painted board of 1741 showing the tunnel, with names at every shaft, her own among them. A page of Constance Abney's field notes tucked behind it: she'd been here. She measured the fall and marked a cross between the Fifth and the Sixth. Inés gives you a coil of rope and doesn't wish you luck; she says to listen. Choices: ride the line; first go and have a look at who's so sure it's dry, at supper.",
+      "summary": "The church: whitewash, swallows, a painted board of 1741 showing the tunnel, with names at every shaft, her own among them. Constance Abney's field book is there, left with Inés for safety: she measured the fall. The last page has been cut out, clean, in little even bites: sewing scissors. Someone was at church on Sunday with a workbag. Inés gives you a coil of rope and doesn't wish you luck; she says to listen. Choices: ride the line; first go to supper, and look at who sews.",
       "words": 700,
       "art": "empty-church",
       "to": [
@@ -133,7 +133,7 @@
     },
     {
       "id": "mob",
-      "summary": "Thirty people with lanterns at Dace's gate, Tully's rope, Dace bareheaded shouting 'What?' You are in the middle with a star. Nobody wants to be the first. Choices: fire a shot in the air; get Dace to take them to his own well and show them; arrest him, loudly, for his own good.",
+      "summary": "Thirty people with lanterns at Dace's gate, Tully's rope, the water wagon from Ransom stuck behind the crowd on the narrow road, Dace bareheaded shouting 'What?' You are in the middle with a star. Nobody wants to be the first. Choices: fire a shot in the air; get Dace to take them to his own well and show them; arrest him, loudly, for his own good.",
       "words": 800,
       "art": "rope-lanterns",
       "to": [
@@ -144,7 +144,7 @@
     },
     {
       "id": "shafts",
-      "summary": "You ride the line northward by the last light or the moon: Second Bell, Third, Fourth, each on its frame over a stone-lined shaft, dry, dust on the wheel ropes. At the Fifth the sand is trampled and there are breadcrumbs, and the shaft's own ladder has been pulled up and laid in the brush. Beyond, the ropes of the Sixth and the Seventh have been cut. Senator pulls north with his ears up. Choices: go down the Fifth on a rope; lie up in the rocks and see who comes with bread; let Senator have his head.",
+      "summary": "You ride the line northward (keep the light vague: evening going to night): Second Bell, Third, Fourth, each on its frame over a stone-lined shaft, dry, dust on the wheel ropes. At the Fifth the sand is trampled and there are breadcrumbs, and the shaft's own ladder has been pulled up and laid in the brush. You call down and there's no answer and no light. The Fifth is three miles out. A little beyond, you can see the Sixth, its rope cut and swinging. Senator pulls north with his ears up. Choices: go down the Fifth on a rope; lie up in the rocks and see who comes with bread; let Senator have his head.",
       "words": 850,
       "art": "bell-frame",
       "to": [
@@ -165,7 +165,7 @@
     },
     {
       "id": "porch",
-      "summary": "Mrs Pruitt on the porch in a shawl at three in the morning with a lantern, not surprised. She tells you all of it: the dam, the surveyor kept down the Fifth shaft, fed every night, to be let up at noon. She did it with her eyes open. She won't be frightened. About the marshal she didn't know until Cal came home without a word to say; she thinks you did not know either. Choices: tell her you're taking the letter to the town right now, tonight; ask her what the two children were called; say you'll see her at noon, in front of everybody.",
+      "summary": "Mrs Pruitt on the porch in a shawl at three in the morning with a lantern, not surprised. She tells you all of it: the dam, the surveyor kept down the Fifth shaft, fed every night, to be let up at noon. (Her dead husband and children, told again briefly for those who missed supper.) She did it with her eyes open. She won't be frightened. About the marshal she didn't know until Cal came home without a word to say; she thinks you did not know either. Choices: tell her you're taking the letter to the town right now, tonight; ask her what the two children were called; say you're going to fetch Miss Abney up now, and will see her at noon, in front of everybody.",
       "words": 800,
       "art": "hotel-porch",
       "to": [
@@ -176,7 +176,7 @@
     },
     {
       "id": "spring",
-      "summary": "Senator walks you to the Seventh Bell in the red hills: a pool under a rock, green, cold, brimming over its old lip and running to waste in the sand. Doves. The mouth of the tunnel is full to the roof. The Sixth shaft, on the way back, is full to the brim too. So it's stopped between there and the Fifth. You drink. You've two water-skins and a mule and no obligations. Choices: go down the Fifth; fill the skins and go on your way.",
+      "summary": "Senator walks you to the Seventh Bell in the red hills: a pool under a rock, green, cold, brimming over its old lip and running to waste in the sand. Doves. The mouth of the tunnel is full to the roof. The Sixth shaft, on the way, is full to the brim too, its rope cut. So it's stopped between there and the Fifth. You drink. You've two water-skins and a mule and no obligations. Choices: go down the Fifth; fill the skins and go on your way.",
       "words": 750,
       "art": "red-spring",
       "to": [
@@ -186,7 +186,7 @@
     },
     {
       "id": "down",
-      "summary": "Down the Fifth shaft, sixty feet, on your own rope with Senator as anchor. At the bottom a light, a woman with mended spectacles and a rock in her hand: Constance Abney. Broken ankle, six days, furious. Someone lowers a basket each night and won't answer. The tunnel upstream is stopped with timber and clay; she can hear the water behind it. She's worked it all out: the railroad, the deeds. Choices: get her up to daylight first; leave her the water and go and look at the dam; blow out the lamp and wait for whoever brings the basket.",
+      "summary": "Down the Fifth shaft, sixty feet, on your own rope with Senator as anchor. At the bottom a light, a woman with mended spectacles and a rock in her hand: Constance Abney. Broken ankle, six days, furious. She took you for him; that's why she didn't answer when you called. Someone lowers a basket each night and won't say a word but sorry. The tunnel upstream is stopped with timber and clay; she can hear the water behind it. She's worked it all out: the railroad, the deeds. Choices: get her up to daylight first; leave her the water and go and look at the dam; blow out the lamp and wait for whoever brings the basket.",
       "words": 800,
       "art": "deep-shaft",
       "to": [
@@ -207,7 +207,7 @@
     },
     {
       "id": "cal-talk",
-      "summary": "Cal thinks for a second you're Coyle. Then he tells you: he built the dam for his aunt, and rode out to turn the marshal back, and the gun was in his hand. The two of you bring the surveyor up out of the Fifth; she slaps him and then holds on to him, because of the ankle. It's near dawn. He'll do what you say. Choices: go down together and open the dam; let him take the good horse and go; have him come in with you and stand up at noon.",
+      "summary": "Cal thinks for a second you're Coyle. Then he tells you: how the tunnel runs, that he built the dam just above here for his aunt, and rode out to turn the marshal back, and the gun was in his hand. He puts the ladder back, and the two of you bring the surveyor up out of the Fifth; she slaps him and then holds on to him, because of the ankle. It's near dawn. He'll do what you say. Choices: go down and open the dam, while he and the surveyor hold the rope; let him take the good horse and go; have him come in with you, for noon.",
       "words": 800,
       "art": "night-camp",
       "to": [
@@ -218,7 +218,7 @@
     },
     {
       "id": "haul",
-      "summary": "You rig a seat; Senator hauls; Constance comes up into the dawn and is rude about the view. She explains the railroad and Mrs Pruitt. Somebody has to be in that hotel by noon; it's four miles. She wants a telegraph. Choices: ride for the signing; take her to the wire at the railhead instead, the other way, so the railroad hears it from her; ring the Fifth Bell by hand until somebody comes.",
+      "summary": "A lantern stops on the trail in the night, sees the mule, sets something down and goes back: a basket. You rig a seat; Senator hauls; Constance comes up into the dawn and is rude about the view. She explains the railroad and Mrs Pruitt. Somebody has to be in the square by noon; it's three miles. She wants a telegraph, and not Saltpan's: Mrs Pruitt hears everything that goes over that one. Choices: ride for the signing; take her to the wire at the railhead instead, the other way, so the railroad hears it from her; ring the Fifth Bell by hand until somebody comes.",
       "words": 750,
       "art": "mule-haul",
       "to": [
@@ -229,7 +229,7 @@
     },
     {
       "id": "tunnel",
-      "summary": "Along the tunnel, stooping, by her lamp: the old families' pick-marks, a child's handprint in the plaster. The dam: good timber, good clay, a boy's careful work, weeping at the edges. It hums. You go back and haul Constance up with Senator, since she can't be down here when it goes; she'll hold the rope. She has three sticks of blasting powder in her kit and isn't sure about any of them. It's getting light. Choices: take the dam down by hand, timber by timber; use the powder.",
+      "summary": "Along the tunnel, stooping, by her lamp: the old families' pick-marks, a child's handprint in the plaster. The dam: good timber, good clay, a boy's careful work, weeping at the edges. It hums. You go back and haul Constance up with Senator, since she can't be down here when it goes; she'll hold the rope, and you put the ladder back. A lantern has come and gone on the trail and left a basket. She has three sticks of blasting powder in her kit and isn't sure about any of them. It's getting light. Choices: take the dam down by hand, timber by timber; use the powder.",
       "words": 750,
       "art": "clay-dam",
       "to": [
@@ -239,7 +239,7 @@
     },
     {
       "id": "dam",
-      "summary": "You, alone at the dam, with a pick; the others are at the top of the shaft with the mule and the rope. One key timber, wedged; everything leans on it. The water talks. You cut most of the way and feel it shift. There's a line round your chest. Choices: tie the line to the key timber, get out, and have Senator pull it from above; knock it out yourself and trust the rope.",
+      "summary": "You, alone at the dam, with a pick; whoever's up top has the mule and the rope. Describe the dam afresh. One key timber, wedged; everything leans on it. The water talks. It takes all morning to cut most of the way. You feel it shift. There's a line round your chest. Choices: tie the line to the key timber, run it through the old wheel frame, climb out by the ladder, and have Senator pull it from above; knock it out yourself and trust the rope.",
       "words": 800,
       "art": "clay-dam",
       "to": [
@@ -249,7 +249,7 @@
     },
     {
       "id": "water",
-      "summary": "Up top. Senator leans into the collar and it goes. The ground shakes. The Fifth Bell gives one stroke, and another. You ride for town beside the sound: the Fourth, the Third, the Second; you're racing it, and it's walking pace and then it isn't. People have come out in the square. It's two minutes to noon and the pens are out. Choices: get down and stand by the well, and let the bell do the talking; or let go of the reins, because Senator hasn't had a drink since yesterday, and he's going to be first.",
+      "summary": "Up top. Senator leans into the collar and it goes. The ground shakes. The Fifth Bell gives one stroke, and another. You ride for town beside the sound: the Fourth, the Third, the Second; you're racing it, and it's walking pace and then it isn't. People have come out in the square. It's two minutes to noon and the pens are out. Choices: get down and stand by the well, and let the bell do the talking; or let go of the reins, because Senator has smelled it, and he's going to be first.",
       "words": 800,
       "art": "water-bell",
       "to": [
@@ -259,7 +259,7 @@
     },
     {
       "id": "noon",
-      "summary": "Noon, the hotel dining room: the long table, the deeds, a queue of people in their good clothes. You know it all: the dam, the railroad, who. Mrs Pruitt sees you and goes on pouring water. Cal's by the wall. The surveyor comes in on a stick. True on every route: you haven't got the water back yet. You have the floor. Choices: talk to Mrs Pruitt, not the room, and ask her to give them back; put it to the forty households to decide; put the coat and the star on the table and tell them about the man who wore it.",
+      "summary": "Noon, the square: tables from the hotel under the cottonwood by the well, the deeds, a queue of people in their good clothes. You know about the dam, the railroad and Mrs Pruitt. Do not say you know, or don't, who shot Coyle. Mrs Pruitt sees you and goes on pouring water. Cal's by the wall. The surveyor comes in on a stick. True on every route: you haven't got the water back yet. You have the floor. Choices: talk to Mrs Pruitt, not the room, and ask her to give them back; put it to the forty households to decide; put the coat and the star on the table and tell them about the man who wore it.",
       "words": 850,
       "art": "deeds-table",
       "to": [
@@ -270,49 +270,49 @@
     },
     {
       "id": "ending-cup",
-      "summary": "You shake on it. It's a good house. The water comes back within the week, a miracle; the railroad comes; Mrs Pruitt is never unkind. You're the only one who hears the bells and knows. She sends you a cup of water every morning. You drink it.",
+      "summary": "You shake on it. It's a good house. The water comes back within the week, a miracle; the railroad comes; Mrs Pruitt is never unkind. Miss Abney comes up from the shaft and tells everybody; but they've signed and gone, and it was witnessed, by you. She sends you a cup of water every morning. You drink it.",
       "words": 420,
       "art": "hotel-supper",
       "end": "The Hand That Holds the Cup"
     },
     {
       "id": "ending-ash",
-      "summary": "The deeds go in the stove. In the morning nobody owns or owes anything, and there's no water either. She looks at the ash and laughs, for once. No one can sign at noon; no one can prove a thing. So they have to sit down together and talk about where the water went, and Inés Baca clears her throat.",
+      "summary": "The deeds go in the stove. In the morning nobody owns or owes anything, and there's no water either. She looks at the ash and laughs, for once. No one can sign at noon; no one can prove a thing. So they have to sit down together and talk about where the water went, and Inés Baca clears her throat. By night they've ridden the line and brought the surveyor up.",
       "words": 400,
       "art": "sewing-box",
       "end": "Ash"
     },
     {
       "id": "ending-caught",
-      "summary": "She lets you go and shout. You hammer on doors with the letter; they come out in nightshirts. She comes behind you with a lantern and a tray, and reads it to them herself, kindly, with one word left out. You're on the water wagon to Ransom by six, with a sandwich. It's a very good sandwich.",
+      "summary": "She lets you go and shout. You hammer on doors with the letter; they come out in nightshirts. She comes behind you with a lantern and a tray, and reads it to them herself, kindly, and admits all of it, the dam too; Miss Abney will be up for breakfast. And she asks who'd still like to sell. They're tired. They look at the wagon and the money. You're on the water wagon to Ransom by six, with a sandwich. It's a very good sandwich.",
       "words": 400,
       "art": "hotel-porch",
       "end": "House Rules"
     },
     {
       "id": "ending-quiet",
-      "summary": "You ask what they were called. Nobody has, in nineteen years. She sits a long while. Then she gets her boots and a lantern, and the two of you drive out, and she takes the first timber out with her own hands. By morning the bells are going. She gives the deeds back door to door before breakfast. Nobody ever does get the whole story out of either of you.",
+      "summary": "You ask what they were called. Nobody has, in nineteen years. She sits a long while. Then she gets her boots and a lantern, and the two of you drive out and bring Miss Abney up, and Mrs Pruitt takes the first timber out with her own hands. By morning the bells are going. She gives the deeds back door to door before breakfast. Nobody ever does get the whole story out of either of you.",
       "words": 450,
       "art": "hotel-porch",
       "end": "Ruth and Samuel"
     },
     {
       "id": "ending-rope",
-      "summary": "You fire in the air; thirty people flinch; somebody else's gun goes off, and it goes through the water wagon. Nobody's hurt. They stand and watch the last of it go into the sand. It's so quiet. They take the rope off and use it to tie down their furniture. A town leaving in good order. Bleak, decent; Dace drives the first wagon.",
+      "summary": "You fire in the air; thirty people flinch; somebody else's gun goes off, and it goes through the water wagon, that was coming in from Ransom. Nobody's hurt. They stand and watch the last of it go into the sand. It's so quiet. They take the rope off and use it to tie down their furniture. A town leaving in good order. Bleak, decent; Dace drives the first wagon. The surveyor walks out of the hills on a stick two days later with Cal carrying her bag; there's no one to tell.",
       "words": 420,
       "art": "rope-lanterns",
       "end": "The Last Barrel"
     },
     {
       "id": "ending-boss",
-      "summary": "Dace shows them his well, thirty people round a hole with one lantern. It's as dry as theirs. 'I'd have SAID,' he bellows, 'if anyone had ASKED.' He has four hundred gallons in a cistern and he's been wondering how to offer it without being thanked. Supper on the salt at midnight. It buys them a week, and in a week somebody thinks to look uphill.",
+      "summary": "Dace shows them his well, thirty people round a hole with one lantern. It's as dry as theirs. 'I'd have SAID,' he bellows, 'if anyone had ASKED.' He has four hundred gallons in a cistern and he's been wondering how to offer it without being thanked. Supper on the salt at midnight. It buys them a week, and in a week somebody thinks to look uphill, and finds the surveyor first.",
       "words": 420,
       "art": "saltworks",
       "end": "One Deaf Ear"
     },
     {
       "id": "ending-custody",
-      "summary": "You arrest him and lock yourselves both in. It's a small cell. He snores. At four in the morning you notice that the floor's damp: the jail stands right over the old tunnel and it's seeping. By breakfast you and Dace have the flagstones up and are standing in it to the knees, and Tully's looking in at the window with his rope.",
+      "summary": "You arrest him and lock yourselves both in. It's a small cell. He snores. At four in the morning you notice cold air coming up through the flagstones: the jail stands over the old tunnel. You and Dace have the stones up and walk three miles in the dark, him complaining, and find a woman with a rock in her hand. In the morning Tully looks in at the window, and the cell's locked and empty.",
       "words": 420,
       "art": "jail-cell",
       "end": "Protective Custody"
@@ -354,21 +354,21 @@
     },
     {
       "id": "ending-ring",
-      "summary": "You ring it by hand. It carries. Inés hears it first and rings the First back. They come out along the line, all of them, with picks and prams, and by noon there's a chain of people from the Fifth Bell to the hill passing clay hand to hand. No one's at the hotel to sign. Mrs Pruitt drives out last, and takes a place in the line, and nobody makes room and then somebody does.",
+      "summary": "You ring it by hand. It carries. Inés hears it first and rings the First back. They come out along the line, all of them, with picks and prams, and by noon there's a chain of people down the shaft and along the tunnel passing clay hand to hand. No one's in the square to sign. Mrs Pruitt drives out last, and takes a place in the line, and nobody makes room and then somebody does.",
       "words": 430,
       "art": "picks-line",
       "end": "Four Miles of People"
     },
     {
       "id": "ending-powder",
-      "summary": "It isn't the dam that goes. It's the hillside, some of it. When the dust clears there's a lake round the Fifth Bell that wasn't there before, four miles from town, very pretty. The tunnel's finished. So they move the town. It takes a summer. Constance surveys it. They still call it Saltpan, though there's no salt and no pan.",
+      "summary": "It isn't the dam that goes. It's the hillside, some of it. When the dust clears there's a lake round the Fifth Bell that wasn't there before, three miles from town, very pretty. The tunnel's finished. So they move the town. It takes a summer. Constance surveys it. They still call it Saltpan, though there's no salt and no pan.",
       "words": 420,
       "art": "well-spout",
       "end": "Too Much Powder"
     },
     {
       "id": "ending-washed",
-      "summary": "The rope breaks. You go down four miles of tunnel at the front of the water, on a timber, past five bells, each one ringing as you go under it, and out of the well in the square at noon precisely, in front of everyone, in a marshal's coat. You've lost a boot. You say what there is to say. It's agreed to be the best entrance anybody ever made.",
+      "summary": "The rope breaks. You go down three miles of tunnel at the front of the water, on a timber, under four bells, each one ringing as you go under it, and out of the well in the square at noon precisely, in front of everyone, in a marshal's coat. You've lost a boot. You say what there is to say. It's agreed to be the best entrance anybody ever made.",
       "words": 430,
       "art": "well-spout",
       "end": "Down the Line"
@@ -389,21 +389,21 @@
     },
     {
       "id": "ending-deeds",
-      "summary": "You ask her, quietly, as if there were nobody else there, how many cups it would have taken. She looks down the line of people she knows by name. She turns the first deed round, and writes across it, and hands it back; and the next. It takes till three. Cal has taken a pick from the porch and gone. No one leaves. About sundown there's a bell.",
+      "summary": "You ask her, quietly, as if there were nobody else there, how many cups it would have taken. She won't. It's bought and paid for, she says, and tells them, for the first time, about the dry year and what it cost her. Then the first in the line puts down the pen, and says 'I'd have brought you a cup, Odessa. I didn't know'; and so does the next. By three there's a row of pens. Cal has taken a pick and gone. About sundown there's a bell.",
       "words": 430,
       "art": "deeds-table",
       "end": "Paid Back"
     },
     {
       "id": "ending-tried",
-      "summary": "You put it to them. It's the longest afternoon the town ever had. They don't hang her or thank her. The verdict: she'll keep the well, sweep the square, and hold the cup for every stranger that comes, free, for the rest of her life, with the bell going over her head. She says it's fair. She's good at it.",
+      "summary": "You put it to them. It's the longest afternoon the town ever had. They don't hang her or thank her. The verdict: she'll keep the well, sweep the square, and hold the cup for every stranger that comes, free, for the rest of her life, with the bell going over her head. She doesn't think she was wrong, and says so, every time. She never spills any.",
       "words": 430,
       "art": "deeds-table",
       "end": "Forty Households"
     },
     {
       "id": "ending-coyle",
-      "summary": "You put the coat down with the hole uppermost. You tell them about Dry Tank and what it's like to sit with somebody. Cal gets up from the wall and says 'That was me.' It all comes out by itself after that. A dozen people ride out to Dry Tank with a proper stone. You ride with them, cold, in your shirt; somebody hands you a blanket. Teague's wire comes: 'Red beard.' He writes back: 'Know him well.'",
+      "summary": "You put the coat down with the hole uppermost. You tell them about Dry Tank and what it's like to sit with somebody. Cal steps out from under the tree and says 'That was me.' It all comes out by itself after that. A dozen people ride out to Dry Tank with a proper stone. You ride with them, cold, in your shirt; somebody hands you a blanket. A wire comes asking after a tall man with a red beard, and Teague answers it himself: 'Arrived.'",
       "words": 450,
       "art": "coat-cross",
       "end": "The Marshal's Coat"

@@ -25,13 +25,14 @@ It should NOT sound like The Midnight Baker (chatty, comic) or Marrowby (hushed)
 roof on four posts. White salt flats to the south, where **Harlan Dace's saltworks** stand; red hills to the north. No tree but a cottonwood by the well, dropping its leaves.
 
 **The bells.** A hundred and fifty years ago the first families, the Bacas among them, dug a tunnel from a spring in the red hills down to the town, four miles, just steep enough for water to
-walk. They sank **seven shafts** along it, for air and to haul out dirt. At the bottom of each is a small paddle wheel, and at the top, on a frame, a bronze bell. When the water runs,
+walk. It's shallow at the town end, where it fills a stone basin a man can reach into, with a trough beside it, and deeper toward the hills. The Fifth Bell is three miles out, sixty feet deep. They sank **seven shafts** along it, for air and to haul out dirt. At the bottom of each is a small paddle wheel, and at the top, on a frame, a bronze bell. When the water runs,
 the wheel turns and the bell strikes, slowly, all day and night. The First Bell is in the square, over the well; the Seventh is at the spring in the hills. The town stopped hearing them long ago, as you
 stop hearing a clock. Seventeen days ago they stopped. People noticed the quiet before they noticed the well. Most have never known what the bells were for. Some thought it was the wind.
 
 ## The truth
 
-The well isn't dry. The tunnel has been **dammed**, between the Fourth Bell and the Fifth, with timber and clay. Above the dam the bells beyond (Fifth, Sixth, Seventh) should still ring; their ropes have been cut so they don't.
+The well isn't dry. The tunnel has been **dammed**, between the Fifth Bell and the Sixth, with timber and clay. The First to the Fifth are
+silent because the tunnel's dry. The Sixth and Seventh would still ring; their ropes have been cut so they don't.
 
 **Mrs Odessa Pruitt** did it. She owns the hotel, hauls water in from Ransom by wagon at her own cost, gives the children theirs free, and is buying up everybody's houses "so
 they'll have something to leave with". She learned from a guest that the railroad will put its water stop here and pay a fortune for a town with a sure supply. She's no monster: she buried a husband and two children in Saltpan in a dry year
@@ -79,3 +80,6 @@ stares at the coat; Coyle's last words.
 
 Hard sun and black shadow: bold brush-and-ink, big empty skies, white ground, strong silhouettes. The marshal's coat is long and pale, with a flat-brimmed hat; the reader is always seen from behind or far off.
 Senator is a gray mule with long ears. Each bell hangs in a plain timber frame over a stone-lined shaft. No lettering.
+
+The signing is at tables in the square, under the cottonwood by the well. Cal comes to the Fifth shaft with a basket every night after midnight. If he sees a mule there he leaves the
+basket on the trail and goes home.

@@ -31,9 +31,11 @@ never seen again. The script of the third act went with her. For ninety years pe
 3. **There is a real door.** She had it built in 1931 into the back wall of the stage: an ordinary green house door that opens straight on to the street behind, Paradise Row. On the first night Harold Ashcombe, who'd put up
    the money and wanted an ending with a murder in it, had it nailed shut an hour before curtain up. She got to it, in front of six hundred people, and it wouldn't open. That's why she stopped. She walked out by the stage door
    instead. He was sorry all his life. He never let anyone finish the play, and he left the theatre to a trust on condition that the back wall never be altered. Nobody has known why. He stole nothing.
-4. The door was painted over black in the fifties and there have been flats stacked against it ever since. Between it and the outer street door is a lobby about the size of a cupboard.
+4. **How the door works.** Two doors with a lobby like a cupboard between them. The *green door* is in the back wall of the stage and opens towards the stage. It was painted over black in the fifties, and flats have been stacked
+   in front of it for seventy years. Daisy drew the nails long ago, and Winslow has kept the hinges eased. The *street door*, on Paradise Row, is plain grey steel, locked, and only Winslow has a key.
 5. **Winslow wrote the notes.** He couldn't bear to see a false ending played, and couldn't say so without breaking his promise to Daisy.
-6. **Judith** got one of the notes, went to have it out with Winslow at 6:15, and he told her about the door. She went to look, by herself, squeezed behind the flats, got the green door open and went in. It swung shut. There's no handle on the inside. Her phone's in her dressing room.
+6. **Judith** got one of the notes, went to have it out with Winslow at five past six, and he told her there was a door, and (wrongly, to put her off) that it was nailed fast. At quarter past she went to look, with a torch. She squeezed behind the flats, pulled the green door
+   open a foot and went in. The stack slid, slammed it and pinned it. He thinks she's walked out, as Marguerite did. Her phone's in her dressing room.
    So she's been in there, in costume, ever since, **knocking**. Three slow knocks, and a rest. Everyone who hears it thinks it's the sound cue.
 
 ## People
@@ -50,13 +52,13 @@ never seen again. The script of the third act went with her. For ninety years pe
 
 **Noor.** Twenty-three, assistant stage manager and sound operator. Sees everything. The only one who'll say "That wasn't me" about the knocking.
 
-**Philip Ashcombe.** Harold's grandson, chairs the trust. Fifty-five, beautifully mannered, sweating. Has heard what's in Act Three and wants it stopped. He thinks it may be true.
+**Philip Ashcombe.** Harold's grandson, chairs the trust. Fifty-five, beautifully mannered, sweating. Has heard what's in Act Three and wants it stopped, but the other trustees outvoted him. He thinks it may be true.
 
 **Winslow.** Seventy-eight, stage door keeper; cardigan, kettle, budgie called Irving. Came as a boy of fifteen. Says "I couldn't tell you" when he means "I won't".
 
 ## What every reader knows after the opening
 
-Judith's missing since about 6:15, her phone, coat and bag are in her room, her costume isn't. There have been notes. Leonie "found" Act Three behind a radiator. Philip Ashcombe is in the building and unhappy. The back
+Judith's missing since about 6:15, her torch gone from its hook; her phone, coat and bag are in her room, her costume isn't. There have been notes. Leonie "found" Act Three behind a radiator. Philip Ashcombe is in the building and unhappy. The back
 wall may never be altered. You're going on unless she's found. You've heard three slow knocks somewhere and taken them for Noor testing the cue.
 
 ## Recurring

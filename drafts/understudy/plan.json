@@ -7,7 +7,7 @@
   "passages": [
     {
       "id": "half",
-      "summary": "6:35. You're hoovering the stalls carpet when Lomax's voice comes over the show relay asking Miss Farrar to call the stage door. The company corridor; everyone very calm. The play, its missing third act, Leonie finding it behind a radiator, the notes, Philip Ashcombe in the foyer. Lomax: 'You're going on unless she turns up. Do you know it?' You know all of it. Three slow knocks somewhere: Noor testing. You've got until the quarter. Choices: Judith's dressing room; ask at the stage door who's gone out; the prompt desk and Lomax's notes.",
+      "summary": "6:35. You're hoovering the stalls carpet when Lomax's voice comes over the show relay asking Miss Farrar to call the stage door. The company corridor; everyone very calm. The play, its missing third act, Leonie finding it behind a radiator, the notes, Philip Ashcombe in the foyer, outvoted by his own trustees. Lomax: 'You're going on unless she turns up. Do you know it?' You know all of it. Three slow knocks somewhere: Noor testing. You've got until the quarter. Choices: Judith's dressing room; ask at the stage door who's gone out; the prompt desk and Lomax's notes.",
       "words": 1100,
       "art": "dressing-corridor",
       "to": [
@@ -18,7 +18,7 @@
     },
     {
       "id": "judith-room",
-      "summary": "Judith's room: coat, bag, phone (nine missed calls), crossword with one clue left (Way out for one who waits, 4), satsuma peel that isn't hers, and a note in capitals: DON'T PLAY THE THIRD ACT. HE DESERVES BETTER. SO DOES SHE. She's gone in costume. Dust on the floor: black paint flakes with green on the back. Choices: get into the spare cardigan with Wardrobe while thinking; take the note to Leonie; ask Gideon, next door.",
+      "summary": "Judith's room: coat, bag, phone (nine missed calls), crossword with one clue left (Way out for one who waits, 4), satsuma peel that isn't hers, and a note in capitals: DON'T PLAY THE THIRD ACT. HE DESERVES BETTER. SO DOES SHE. She's gone in costume, and the torch is gone from its hook by the door. Choices: get into the spare cardigan with Wardrobe while thinking; take the note to Leonie; ask Gideon, next door.",
       "words": 850,
       "art": "judith-mirror",
       "to": [
@@ -61,12 +61,13 @@
     },
     {
       "id": "director",
-      "summary": "Leonie in the production office among satsumas. You ask about the third act. She's brilliant about it, too brilliant; she knows why every comma's there. A page on her printer with a line in it you know, but a word different: a draft. She sees you see it. Choices: say nothing, you've a show to do; ask her outright who wrote it.",
+      "summary": "Leonie in the production office among satsumas. You ask about the third act. She's brilliant about it, too brilliant; she knows why every comma's there. A page on her printer with a line in it you know, but a word different: a draft. She sees you see it. Choices: say nothing, you've a show to do; ask her outright who wrote it; go and find out why there's a wall nobody may touch.",
       "words": 850,
       "art": "satsuma-director",
       "to": [
         "beginners",
-        "confront-early"
+        "confront-early",
+        "back-wall"
       ]
     },
     {
@@ -102,7 +103,7 @@
     },
     {
       "id": "back-wall",
-      "summary": "Two minutes, in the dark upstage, behind the stacked flats. Black paint, flaking; green underneath; the shape of a door. Three slow knocks, from inside it. Lomax is calling beginners. The flats would take two people five minutes to shift, and they're holding the show for nobody. Choices: get the crew and shift them now, whatever it costs; decide it's the pipes, it must be the pipes, and go on. (No voice is heard here; you don't know it's Judith.)",
+      "summary": "Two minutes, in the dark upstage, behind the stacked flats. Black paint, flaking; green underneath; the shape of a door. Three slow knocks, from inside it. Lomax is calling beginners. The flats would take two people five minutes to shift, and they're holding the show for nobody. Choices: get the crew and shift them now, whatever it costs; tell Lomax, who sends a stagehand: the knocking has stopped, he finds nothing, and you're called. (No voice is heard here; you don't know it's Judith.)",
       "words": 800,
       "art": "back-wall",
       "to": [
@@ -112,7 +113,7 @@
     },
     {
       "id": "free-judith",
-      "summary": "The door opens. Judith Farrar, in costume, in a cupboard with cobwebs on her, forty minutes in the dark with a crossword clue. She tells you what Winslow told her: about the real door, and that the third act they've got is a fake. It's 7:29. Her hands are shaking; she can't stop them. Choices: 'It's your part. On you go.'; 'Then let's not either of us do it alone'; or there's the other door, the one to the street, and neither of you is any use to anyone like this.",
+      "summary": "The door opens. Judith Farrar, in costume, in a cupboard with cobwebs on her, an hour and a quarter in the dark with a crossword clue. The crew have opened a gap no wider than a person. She tells you what Winslow told her: about the real door, and that the third act they've got is a fake. It's 7:29. Her hands are shaking; she can't stop them. Choices: 'It's your part. On you go.'; 'Then let's not either of us do it alone'; or there's the stage door and the pub, and neither of you is any use to anyone like this.",
       "words": 750,
       "art": "green-door",
       "to": [
@@ -123,7 +124,7 @@
     },
     {
       "id": "confront-early",
-      "summary": "Leonie tells you. She wrote it, in four nights. The theatre has six weeks' money. She couldn't bear for it to have no ending. She says: go and tell them, then, or go and play it. The house is filling; you can hear it. Choices: tell Lomax, and stop the show; go to beginners, knowing.",
+      "summary": "Leonie half tells you: 'Ask me when it's over.' The theatre has six weeks' money. She doesn't say she wrote it and she doesn't say she didn't. She says: go and tell them, then, or go and play it. The house is filling; you can hear it. Choices: tell Lomax, and stop the show; go to beginners, knowing.",
       "words": 700,
       "art": "satsuma-director",
       "to": [
@@ -133,17 +134,28 @@
     },
     {
       "id": "beginners",
-      "summary": "7:30, held to 7:36. The wings. Lomax: 'Stand by, Harrow.' The announcement: at this performance the part of Harrow... The groan. It's you. Judith hasn't been found, or not by anyone who's told you. Gideon squeezes your arm. The curtain. This is where every route that hasn't found Judith meets.",
+      "summary": "7:30, held to 7:36. The wings. Lomax: 'Stand by, Harrow.' The announcement: at this performance the part of Harrow... The groan. It's you. Judith hasn't been found, or not by anyone who's told you. Gideon squeezes your arm. The curtain. Choices: leave it all as rehearsed; or ask Noor to cut the recorded knock, because you'd sooner listen to nothing.",
       "words": 850,
       "art": "wings-dark",
       "to": [
-        "act-one"
+        "act-one",
+        "act-one-live"
       ]
     },
     {
       "id": "act-one",
       "summary": "Act One. The light; the size of the dark; the first laugh, on the kettle. It goes well and you're beginning to enjoy it. The sound cue for the knock comes from the speaker. Then, a beat late, there's another, three slow ones, from behind you, that isn't in the book. The audience shivers. Gideon's eyes. A line goes out of your head. Choices: use it: turn round and look at the door as if Harrow had heard it too; or go for the line, and trust it to come.",
       "words": 900,
+      "art": "first-entrance",
+      "to": [
+        "act-two",
+        "dry"
+      ]
+    },
+    {
+      "id": "act-one-live",
+      "summary": "Act One, with no recorded knock. The first laugh. It comes to the place for the knock and there's silence, as you asked; you play the silence, and it's good. Then three slow knocks from behind you, that aren't in anybody's book. Choices: turn round and look at the door as Harrow would; or go for the next line, and trust it to come.",
+      "words": 850,
       "art": "first-entrance",
       "to": [
         "act-two",
@@ -162,7 +174,7 @@
     },
     {
       "id": "act-two",
-      "summary": "Act Two. It isn't funny now. The knocking keeps coming, and it comes nearer to the words than any cue could; it's answering you. The end of the act: Harrow's hand on the latch of the set door. Blackout. The interval: twenty minutes. Noor meets you in the wings, white: 'That wasn't me. None of it was me.' Choices: go straight upstage to the back wall; go and get it out of Winslow; stay in your room and get ready, as you've been told.",
+      "summary": "Act Two. It isn't funny now. The knocking keeps coming, and it comes nearer to the words than any cue could; it's answering you. The end of the act: Harrow's hand on the latch of the set door. Blackout. The interval: twenty minutes. Noor meets you in the wings, white: 'That wasn't me. None of it was me.' She gives you Lomax's plastic wallet of notes: she's matched the capitals with Winslow's signing-in book. Choices: go straight upstage to the back wall; go and get it out of Winslow; stay in your room and get ready, as you've been told.",
       "words": 900,
       "art": "act-two-table",
       "to": [
@@ -184,7 +196,7 @@
     },
     {
       "id": "interval-winslow",
-      "summary": "Winslow and the kettle. You've got the note and his signing-in book. He tells you: Daisy Sall was Marguerite Sallow; thirty-one years at the stage door; the nailed-up door in 1931. He wrote the notes. He didn't know where Judith had got to; he goes grey when you say knocking. He has the last page in Irving's seed tin. Choices: ask to read it; or tell him that he needn't break his promise, and you'll find another way.",
+      "summary": "Winslow and the kettle. You've got the notes. He tells you he wrote them, because the third act's a lie. He told Judith there was a door, and that it was nailed fast; he thought she'd walked out, as somebody else once did. He goes grey when you say knocking. He says Daisy, who had this chair before him, was Marguerite Sallow. She left one page, in Irving's seed tin, and he promised never to show it. Choices: ask him to break his promise; or tell him he needn't, and you'll find another way.",
       "words": 850,
       "art": "stage-door-keeper",
       "to": [
@@ -215,22 +227,23 @@
     },
     {
       "id": "found-interval",
-      "summary": "Crew, ushers, Philip Ashcombe in his shirtsleeves and Gideon with his sandwich in his teeth shift the flats in four minutes. The green door opens; Judith comes out, cobwebs and all. She knows about the real ending. Her hands won't stop shaking. Two Harrows, and three minutes to go. Choices as before: it's your part, go on; let's do it between us.",
+      "summary": "Crew, ushers, Philip Ashcombe in his shirtsleeves and Gideon with his sandwich in his teeth shift the flats in four minutes. The green door opens; Judith comes out, cobwebs and all. She knows about the real ending. Her hands won't stop shaking. Two Harrows, and three minutes to go. Choices: it's your part, go on; let's do it between us; or ask Philip Ashcombe, whose grandfather nailed it shut, whether he'd like to be the one to open it.",
       "words": 800,
       "art": "green-door",
       "to": [
         "judith-plays",
-        "two-harrows"
+        "two-harrows",
+        "ending-apology"
       ]
     },
     {
       "id": "true-page",
-      "summary": "The page. One stage direction and no lines: Harrow opens the door. *It must be a real door.* What's outside is whatever is outside. She'd never been able to do it. Winslow takes his cardigan off and says he'll see to the flats, he and the crew; he's had the key to the street side for fifty years. He goes to let Judith out by the street. Choices: play it; or keep it in your pocket and see what happens when you get there.",
+      "summary": "The page. One stage direction and no lines: Harrow opens the door. *It must be a real door.* What's outside is whatever is outside. She'd never been able to do it. 1931, and what Harold Ashcombe did with a hammer. Winslow has the only key to the outer door on Paradise Row. He lets Judith out that way, hooks it open, and Lomax, told, says 'Right', and has the crew clear the stage to the back wall. Leonie reads the page and sits down on the floor and nods. Choices: play it yourself; or give the page to Judith, who has come round by the stage door, wet through.",
       "words": 800,
       "art": "last-page",
       "to": [
         "act-three-true",
-        "own-ending"
+        "judith-plays"
       ]
     },
     {
@@ -267,7 +280,7 @@
     },
     {
       "id": "judith-plays",
-      "summary": "Judith goes on. You watch from the wings: how she does it, and what she does with fear. She's going to need telling how it ends. Winslow has come through from the stage door with a seed tin. The choice before the last scene: stay in the wings and prompt her from the page; or take the flats away behind the set while she plays, so there'll be a door there when she turns round. (Works from 7:30 or from the interval: only the last act is described.)",
+      "summary": "Judith goes on. You watch from the wings: how she does it, and what she does with fear. She's going to need telling how it ends. Winslow has come through from the stage door with a seed tin. The choice before the last scene: stay in the wings and prompt her from the page; or take the flats away behind the set while she plays, so there'll be a door there when she turns round. (Reached from before the show, from the interval, or after Judith was let out by the street: only the last act is described, and nothing is said about who played the rest.)",
       "words": 750,
       "art": "wings-watching",
       "to": [
@@ -277,7 +290,7 @@
     },
     {
       "id": "two-harrows",
-      "summary": "You go on together: two Harrows in two grey cardigans, one speaking and one not, changing over. Nobody's ever done it. The audience takes about four seconds to understand and then it's as if the play had always been like that. The last act. Two of you and one door. Choices: open the set door, one from each side, and meet; Judith plays the last scene, and you go behind to clear the way to the real one.",
+      "summary": "You go on together: two Harrows in two grey cardigans, one speaking and one not, changing over. Nobody's ever done it. Only the last act is described; say nothing about the first two. The audience takes it in, and then it's as if the act had always been like that. The last act. Two of you and one door. Choices: open the set door, one from each side, and meet; Judith plays the last scene, and you go behind to clear the way to the real one.",
       "words": 800,
       "art": "two-harrows",
       "to": [
@@ -287,7 +300,7 @@
     },
     {
       "id": "act-three-wings",
-      "summary": "In the dark behind the set, with Noor, the crew, Philip Ashcombe and Winslow's key, shifting ninety years of flats in your socks without a sound, while thirty feet away the last act's going on. The set's back wall has to go as well. Judith's nearly at the latch. Choices: get everyone clear and fly the whole set out in front of the audience; or just open the green door from behind and let the draught do it.",
+      "summary": "In the dark behind the set, with Noor, the crew, Philip Ashcombe and Winslow's key, clearing the whole width of it, seventy years of flats, in your socks without a sound, while thirty feet away the last act's going on. The set's back wall has to go as well. Judith's nearly at the latch. Choices: get everyone clear and fly the whole set out in front of the audience; or just open the green door from behind and let the draught do it.",
       "words": 750,
       "art": "back-wall",
       "to": [
@@ -297,14 +310,14 @@
     },
     {
       "id": "ending-cancelled",
-      "summary": "You tell Lomax. She stops the show. Four hundred people in the foyer; Leonie stands on the box-office counter and tells them the truth. Hardly anyone asks for the money back. They sit on the stairs and argue about who's at the door until midnight. Judith's let out by the fire brigade, who are thrilled.",
+      "summary": "You tell Lomax. She stops the show. Four hundred people in the foyer; Leonie stands on the box-office counter and tells them the truth. Hardly anyone asks for the money back. They sit on the stairs and argue about who's at the door until midnight. The knocking's the last thing left in the building; Winslow goes white and gets his key. It's the audience who carry her in on their shoulders.",
       "words": 400,
       "art": "foyer-chair",
       "end": "Tonight's Performance"
     },
     {
       "id": "ending-iron",
-      "summary": "You only meant to breathe. You're out in the wet in a grey cardigan, on Paradise Row, and a bus comes. There's a green door in the wall there, painted shut. You hear someone knocking behind it, and you've got the only free pair of hands in the street. You let Judith out. The two of you get chips.",
+      "summary": "You only meant to breathe. You're out in the wet in a grey cardigan, on Paradise Row, and a bus comes. There's a plain steel door in the wall there. Someone is knocking behind it. You run round to Winslow for the key and let Judith out. Then the two of you go back in, soaked, and she walks on in your place, in the same cardigan, wringing it out, and says the line you'd lost.",
       "words": 380,
       "art": "wings-dark",
       "end": "Safety Curtain"
@@ -318,42 +331,42 @@
     },
     {
       "id": "ending-promise",
-      "summary": "You don't make him. You play the third act they've got. Winslow lets Judith out by the street side and says nothing about any of it. He sends you a card on every opening night after that. He leaves you the budgie, and the seed tin. You haven't opened it. It's a promise.",
+      "summary": "You don't make him. He never says what's on the page and you don't ask. He lets Judith out by the street side. You play the third act they've got, and at the latch you don't go on. He sends you a card on every opening night after that. He leaves you the budgie, and the seed tin. You haven't opened it. It's a promise.",
       "words": 400,
       "art": "stage-door-keeper",
       "end": "I Couldn't Tell You"
     },
     {
       "id": "ending-ashby",
-      "summary": "You play it, and it brings the house down. Front pages. The theatre's saved; the Ashcombe name comes off the front. A year later a scholar finds one of Leonie's satsuma stains on the 'manuscript'. You know what the last line did to Philip's face, and you did it beautifully. Uneasy triumph.",
+      "summary": "You play it, and it brings the house down. Front pages. The theatre's saved; the Ashcombe name comes off the front. Judith's found at the curtain call, by the knocking. A year later a scholar finds one of Leonie's satsuma stains on the 'manuscript'. You know what the last line did to Philip's face, and you did it beautifully. Uneasy triumph.",
       "words": 420,
       "art": "act-three-latch",
       "end": "The Accusation"
     },
     {
       "id": "ending-swerve",
-      "summary": "You don't say the name. You look at Philip in the third row and say 'I don't know who it is. I never have.' It's Harrow's line, and it isn't in any script. Leonie, at the back, puts her satsuma down. Silence, then the noise. She rewrites the programme that night by hand: Act Three by L. Strand and the company.",
+      "summary": "You don't say the name. You look at Philip in the third row and say 'I don't know who it is. I never have.' It's Harrow's line, and it isn't in any script. Leonie, at the back, puts her satsuma down. Silence, then the noise. Judith's got out in time for the last bow. Leonie rewrites the programme that night by hand: Act Three by L. Strand and the company.",
       "words": 420,
       "art": "act-three-latch",
       "end": "Not Ashby"
     },
     {
       "id": "ending-silence",
-      "summary": "You leave it shut. Knock, knock, knock. Four hundred people hold their breath for a minute and a half. Then somebody in the circle knocks back, on the wood of the balcony. And somebody else. The whole house. Blackout. They do it every night after that; people come for it.",
+      "summary": "You leave it shut. Knock, knock, knock. Four hundred people hold their breath for a minute and a half. Then somebody in the circle knocks back, on the wood of the balcony. And somebody else. The whole house. Blackout. In the quiet afterwards there's one more, and Noor says into her headset, 'That's a person', and they fetch her out to the biggest round of the night.",
       "words": 420,
       "art": "act-three-latch",
       "end": "Three Knocks"
     },
     {
       "id": "ending-question",
-      "summary": "You walk down to the front and ask them. The house lights come up; Lomax has done it. 'My mum,' says a man in row F. It turns into the strangest twenty minutes in the history of the Ashcombe. A small girl's right. Funny, then not, then funny.",
+      "summary": "You walk down to the front and ask them. The house lights come up; Lomax has done it. 'My mum,' says a man in row F. It turns into the strangest twenty minutes in the history of the Ashcombe. A small girl says it's obviously somebody stuck; she's right. Funny, then not, then funny.",
       "words": 430,
       "art": "house-lights",
       "end": "Any Advance on the Milkman"
     },
     {
       "id": "ending-back-wall",
-      "summary": "You go through the set, and it falls over, and there's the wall. You don't know what's behind it, only that it's green and somebody's knocking. You put your shoulder to it. It opens. It's Judith Farrar in the same cardigan as you, blinking. Harrow opens the door to Harrow. It's not the author's ending. It's agreed to be very like it.",
+      "summary": "You go through the set, and it falls over, and there's the wall. You don't know what's behind it, only that it's green and somebody's knocking. Gideon drags the stack aside with you, Cobb and Harrow, in front of everyone. You pull. It opens. It's Judith Farrar in the same cardigan as you, blinking. Harrow opens the door to Harrow. It's not the author's ending. It's agreed to be very like it.",
       "words": 450,
       "art": "green-door-stage",
       "end": "A Real Door"
@@ -388,7 +401,7 @@
     },
     {
       "id": "ending-duet",
-      "summary": "One of you each side of it. Three knocks; that's you. She opens. You look at each other in two grey cardigans. Nobody had thought of that in ninety years: it was Harrow. Winslow, in the corner, says it isn't what Daisy wrote, but she'd have pinched it.",
+      "summary": "One of you each side of it. Three knocks; that's you. She opens. You don't look at each other. You look past, each of you, at the place the other's been; and you change over. She goes out where you came from, you come in where she was. The door's left open between two empty rooms. Winslow, in the corner, says it isn't what Daisy wrote, but she'd have pinched it.",
       "words": 430,
       "art": "two-harrows",
       "end": "Both Sides of the Door"
@@ -409,7 +422,7 @@
     },
     {
       "id": "ending-author",
-      "summary": "Leonie walks out through the curtain in odd socks with a satsuma in her hand and tells four hundred people there isn't a third act, there never was, there's a hole, and she filled it because she couldn't bear it. It's the best thing she's ever done on a stage. Somebody asks to see hers anyway. You do it, script in hand, credited.",
+      "summary": "Leonie walks out through the curtain in odd socks with a satsuma in her hand and tells four hundred people there isn't a third act, there never was, there's a hole, and she filled it because she couldn't bear it. It's the best thing she's ever done on a stage. Somebody asks to see hers anyway. You do it, script in hand, credited, and in the middle of it the wall knocks and somebody goes to look.",
       "words": 420,
       "art": "house-lights",
       "end": "Author"
@@ -430,10 +443,17 @@
     },
     {
       "id": "ending-alarm",
-      "summary": "The alarm. Four hundred people, in the rain, on Paradise Row, with their coats over their heads, all facing the back of the theatre because there's nowhere else to look. There's a green door there. Three slow knocks. It opens outward. It's Harrow, or it's you, with Judith behind you. Nobody who was there has ever agreed what play they saw.",
+      "summary": "The alarm. Four hundred people, in the rain, on Paradise Row, with their coats over their heads, all facing the back of the theatre because there's nowhere else to look. There's a green door there. Three slow knocks. You've run round with Winslow's key and you open the street door in front of all of them; and behind it the green one opens, and there's Judith, in Harrow's cardigan, with the empty lit stage behind her. Nobody who was there has ever agreed what play they saw.",
       "words": 430,
       "art": "green-door",
       "end": "Everybody Out"
+    },
+    {
+      "id": "ending-apology",
+      "summary": "Philip Ashcombe, in his shirtsleeves, who's never been on a stage. Judith goes back in behind the green door, by choice this time, with a lamp. Three knocks. He's got his grandfather's hammer out of the foyer display case. He says sorry to a door, in front of four hundred people, and opens it. Harrow's outside. 'You took your time,' says Judith.",
+      "words": 440,
+      "art": "green-door-stage",
+      "end": "My Discourtesy to a Door"
     }
   ]
 }

@@ -9,4 +9,4 @@ binding = "AI"
 
 [vars]
 SITE = "https://ryangano.github.io/make-your-way/"
-ALLOWED_ORIGINS = "https://ryangano.github.io"
+ALLOWED_ORIGINS = "https://make-your-way.ryangano.com,https://ryangano.github.io"

@@ -1,0 +1,206 @@
+title: Seven Bells at Saltpan
+genre: Western · Mystery
+blurb: The well has gone dry, the surveyor has vanished, and by noon tomorrow the whole town will have signed itself away. You've just ridden in on a mule, wearing a dead marshal's coat, and everyone's been waiting for the marshal.
+cover: saltpan-cover
+start: ridge
+
+## ridge
+[art: coat-rider | Four days from anywhere.]
+You didn't steal the coat. You want that understood, though there's nobody to understand it but the mule, and Senator has heard it before.
+
+Four days ago you came down to Dry Tank a little after sunup, hoping the name was a joke. It wasn't. There was a cracked mud floor with a horse standing on it, saddled, and a big man sitting against a rock in the only shade. He had a red beard. He had on a long canvas coat, buttoned to the neck in that heat, and when he saw you he undid the top button, very slowly, as if he'd been waiting for company before he did it.
+
+He'd been shot under the left arm. It was two days old. You pack freight for a living; you know mules and knots, and which kind of rock will hold a drill. You'd never sat with a dying man before. There wasn't much to it. You gave him your water, and he said it was good water. You held your hat so the sun was off his face.
+
+He talked some. A lot of it was to a woman named Bess. But toward evening he came up clear, the way they say people do, and took hold of your wrist.
+
+"It isn't dry," he said. "You tell them. Count the bells."
+
+"What bells?" you said.
+
+He looked at you as if you were slow. "Count them," he said.
+
+You buried him under the rock with your drill and your shovel. It took all night. The desert gets cold as iron once the sun's off it, and your blanket was around him. In the morning his coat was hanging on the saddle horn, where you'd put it, and you were shaking so hard you couldn't tie a hitch. So you put it on. That was all. It came down to your boots. The horse wouldn't be caught, and went off north by itself, and you let it.
+
+It was noon before you put your hand in the pocket and found the star.
+
+You've had four days to think what to do about that. You've thought you'd hand it to somebody. The nearest somebody is Saltpan, and here is Saltpan now.
+
+You stop the mule on top of the ridge. It isn't a big place. There's one street and forty or so houses, the color of the ground they're standing on. South of them the salt starts, flat and white all the way to the sky, with some sheds on the edge of it and a chimney. North there are hills, red ones, a long way off. In the middle of the town there's a square with a roof on four posts, and beside that a single cottonwood tree. The leaves are coming down off it, yellow, one at a time. It's June.
+
+"That's not right," you say.
+
+Senator puts both ears forward. He's a gray mule, twenty years old, with a scar on his nose and opinions about most things. He isn't looking at the town at all. He's looking north, at the hills, and he pulls that way hard enough to turn your wrist.
+
+"There's nothing up there," you tell him. You turn him around again. It takes a while.
+
+The nearer you get, the less you like it. Every place you've ever ridden into has had a noise; a pump, a dog, somebody hitting something. You go by the first houses in the quiet with the dust puffing up around Senator's feet. There's a washtub, bone dry, with a spider in it. There's a garden. It's all still standing there in its rows, and it's brown.
+
+And then you come around the corner by the livery, and there they all are.
+
+It must be the whole town. They're standing on both sides of the street in their hats. Nobody's talking. There are women with babies and old men with sticks. A great wide fellow in a leather apron has his arms folded. They've got a look you have seen on people at a railroad station, when the train is a day late and somebody has just heard a whistle.
+
+They're not looking at your face. They're looking at the coat.
+
+"It's him," a child says. "Mama, it's the marshal."
+
+The word goes down the street ahead of you, from mouth to mouth. You can hear it go. *Marshal. It's the marshal. He came. She came. Who is it? I can't see.* A man takes off his hat. An old woman has begun to cry without making any fuss over it.
+
+You haven't opened your mouth. You couldn't; it's full of dust.
+
+In front of a tall white house with a porch, there's a woman in gray silk with the sleeves rolled to the elbow, like somebody who's been washing dishes at a wedding. She is holding a glass of water. It's full to the top. She's watching you with a good, calm, tired face, and as you look at her she holds it out.
+
+And next to her there's a young man, twenty-one or -two, with freckles, and a deputy's badge pinned on crooked. He's the only one in that street who isn't glad. He has gone as white as the salt. He's looking at your left side, just under the arm, where there's a hole in the canvas about the size of a dime.
+
+Senator has stopped. You're in the middle of the street, with forty houses on either hand, and it's so still you can hear a leaf come down.
+
+They're waiting for you to say something.
+
+> Say nothing, get down, and take the glass of water. -> star
+> "I'm not him. He's dead. I buried him Thursday." -> truth
+> "The mule comes first," you say, and lead him to the well. -> well
+
+## star
+[art: hotel-supper | The Pruitt House.]
+You drink it. You mean to go slowly. It's gone in three swallows, and you stand there with the glass in your hand and the whole street watching your throat.
+
+Nobody has a word to say about it. But a boy about six lets out his breath, and you understand what you've just done. You've drunk a glass of water in front of two hundred people who haven't.
+
+"You'll have had a long ride, Marshal," says the woman in gray silk. She takes the glass from you as if it was nothing. "I'm Odessa Pruitt. This is my house. Cal, see to that mule." The young man with the freckles doesn't move. "Cal," she says, no louder; and he comes down off the porch and takes Senator's rope. He goes around the long way so as not to pass on your left.
+
+You could say it now. You've got your mouth open to. But they have started coming up to you, one after another, and shaking your hand. They have hard dry hands, and they don't say much. "Glad you've come," they say. "Glad you're here." There's a girl with a rag doll who only wants to touch the coat. And each time, it gets a little harder; and by the time you've got to the end of the line you're holding a marshal's hat somebody found for you, and it fits.
+
+She gives you a chair in the dining room, out of the sun. It's a fine room, with a long table and a clock. You notice that the flowers are paper.
+
+"I'll tell it quick," says Mrs Pruitt. "You'll want to start." She has a tin cup of beans for you, and she sits across the corner of the table with her hands folded. "It's seventeen days since the well went. It didn't sink. It just stopped, between supper and breakfast. It's never done that, not in a hundred and fifty years. I've been hauling from Ransom by the wagon, a barrel at a time. That's thirty miles. I don't charge for the children." She says it as a plain fact. "There's enough in the yard to last until noon tomorrow. And I can't keep on with it; there isn't a mule in town that will stand the trip again."
+
+"And then what?"
+
+"Then they'll go," she says. "They'll have to. I've been buying the houses, those that want to sell. It isn't much. But it's something to leave with. We've most of them signed. The rest are to sign tomorrow, noon, out in the square, where everybody can see that it's fair."
+
+"There was a surveyor," says a voice from the door. It's a thin man in sleeve garters, with ink on his nose. Half a dozen of them have followed you in, and are standing along the wall. "Miss Abney, from the railroad. She's been gone six days. She took a rope and a lantern, and never came in to supper."
+
+"It's Dace," says the man in the leather apron. He has a voice like a barn door. "Everybody knows it's Dace. He's got three steam pumps down there on the salt. He's drunk us dry, and he's done away with that woman because she found out, and I say..."
+
+"Tully," says Mrs Pruitt.
+
+He stops. He looks at his boots.
+
+"The marshal will want to look into it," she says.
+
+They all turn and look at you. It's a terrible thing, to be looked at like that. You put your hand in your pocket to have something to do with it, and the star's in there, with its five points.
+
+The one with the freckles has come back. He's standing in the doorway behind the others, and he's staring at your side.
+
+"That's a bad hole, Marshal," he says. His voice cracks.
+
+"Yes," you say. "It is."
+
+He waits. You wait. Nobody else in the room seems to think it's a strange sort of talk. *It isn't dry,* you think. *You tell them.* But that was only a sick man with the sun in his eyes; and here's a town with a dead tree.
+
+"Well," says Odessa Pruitt, and gets up. "You'll have your own way of going about it. Miss Abney's room is at the top of the stairs. I haven't let anyone touch it. Cal can show you around, he's deputy, for want of a better. And Linus here will be wanting to send off to Ransom that you've got in safe."
+
+"I've got the key open now," says the thin man eagerly. "I could do it this minute. It wouldn't take but a second to describe you."
+
+> Go up and look at the surveyor's room. -> room
+> Have the deputy walk you around, and find out what's the matter with him. -> deputy
+> Go along with the telegraph man, before he describes you to anybody. -> wire
+
+## truth
+[art: square-crowd | The whole town.]
+It's surprising how far a voice will carry when nobody else is using one.
+
+You tell them the rest of it, since you've begun. You tell them about Dry Tank, and the rock. You say he had a red beard, and that he was civil, and it didn't take long. You take the star out of your pocket and hold it up, and it flashes, and a woman puts her hand over her eyes.
+
+Nobody moves. They look like people who have been told the price of something.
+
+"How'd that hole get in it?" says the man in the leather apron. He has a big voice and it comes out slow. "That coat. He's dead, and you've got it on you. I'd like to know how that is."
+
+"I was cold," you say.
+
+There's a kind of a growl. It isn't against you, exactly. It's only that they've been scared for so long, and here at last is something to be scared at. The people at the back have begun to press up. Senator lays back his ears. And you notice the young deputy, the one with the freckles. You'd think he would step in. He's got hold of the porch rail with both hands. He looks like a man on a boat.
+
+"Tully Marsh," says the woman in gray silk, "how long would you have sat with him?"
+
+She hasn't raised her voice. She has come down the steps with the glass of water in her hand, and they get out of her way.
+
+"Here's somebody who found a stranger dying, and stayed," she says. "And buried him, in that ground; you know what that ground is. And then rode four days to bring us his star. I don't believe there's another person in this street who'd have done all three. I'm not certain I would." She holds the glass out to you. "I'm Odessa Pruitt," she says. "I'm sorry for your trouble. You had better drink that."
+
+You drink it. It's gone in three swallows. Every eye in the street goes up and down with it, and you understand, too late, what it was you were given.
+
+"That's all very well," says someone, an old man, shakily. "But we've got no marshal, then. They'd have to send to the capital. That's three weeks. We've got till *tomorrow*."
+
+"We've got the coat," says somebody else.
+
+It gets a kind of a laugh. But nobody quite stops looking at you. You've seen people look that way at a rope, when the bridge is out; wondering will it hold.
+
+"I pack mules," you tell them.
+
+"Do you know anything about wells?" asks Mrs Pruitt.
+
+"I know rock. Some."
+
+"Then that's more than he did, likely," she says. She takes the star out of your hand, and pins it on the canvas herself, and turns down the collar where it had caught. She has done it so quickly, and so kindly, that you haven't thought of what to say before it's done. "You needn't do anything about it," says Odessa Pruitt. "Just walk around where they can see you."
+
+And they call you Marshal. They've started before you've got to the end of the street. You give up putting them right along about the feed store.
+
+She tells you as you walk. It's seventeen days since the well went; not sank, just stopped, between supper and breakfast. She's been hauling water from Ransom, thirty miles, at her own cost, and she doesn't charge for the children. What's in the yard will last until noon tomorrow. After that they'll have to leave. She has been buying up the houses, so they'll have something to leave with, and those that haven't signed will do it then, at noon, out in the square, where all can see it's fair.
+
+There was a surveyor, too, from the railroad. A Miss Abney. She took a rope and a lantern, six days ago, and didn't come in to supper.
+
+"It's Dace!" Tully Marsh calls out, behind you. "It's him and his pumps! Ask anybody!"
+
+"Harlan Dace has the saltworks," says Mrs Pruitt. "He isn't liked." She stops in front of the big white house. "Miss Abney's room is at the top of the stairs, if you care to look. Nobody's touched it. My nephew Cal can show you around. He's deputy, for want of a better."
+
+The boy with the freckles has followed along the whole way, about ten yards back. When you turn around he stops. He's looking at the hole.
+
+> Go up and look at the surveyor's room. -> room
+> Let the deputy show you around. He looks as if he could use the company. -> deputy
+> Ride down to the saltworks, and meet the man everybody's sure of. -> dace
+
+## well
+[art: dry-well | The First Bell.]
+The crowd opens up. A person who sees to the mule first is a thing they can understand, and they stand back, and give you room to do it.
+
+It has a tile roof on four posts, and a stone curb worn into dips by a hundred and fifty years of elbows. It isn't deep. You could reach down and touch the bottom of the basin with a broom. There's a tin cup on a chain, and a trough along one side. You look over. It's all swept as clean as a plate. There's an arch at the back of it, about waist high, where the water must have come in, and through the arch it's black.
+
+Up under the roof, there's a bell. It's bronze, gone green, about as big as a bucket. A rod comes down from it into a slot in the stone. You reach up and put your hand on the rim, and it's warm from the day and perfectly still.
+
+"It was never any deeper than that," says somebody. "People think that a well has to be deep."
+
+She's sweeping the paving on the far side of the curb. She's seventy or more, small and straight, with a black shawl. There's nothing to sweep but leaves. She does it as if it mattered.
+
+"I've got a thirsty mule," you say.
+
+"Everyone has a thirsty something." She leans the broom on the curb, and takes a jug from under her shawl, and pours about a cupful into the trough. She doesn't look as though she could spare it. Senator doesn't touch it. You've never known that to happen. He's got his chin over the stone, and his ears are pointing straight down that black arch, north, like two fingers.
+
+The old woman looks at him with interest.
+
+"That's a clever animal," she says. "What does he do?"
+
+"Mostly he argues."
+
+"Yes," says the old woman. She pours the water back into the jug, not losing any. Then she looks at you, from the hat on down. She takes her time. She comes to the hole beneath your arm; and she puts out one finger, brown and bent, and lays it on the canvas just beside it.
+
+"The marshal is shorter than I thought," she says.
+
+You don't say a word. She doesn't seem to need one. "I am Inés Baca," she tells you. "I keep the church. There's no priest, but there's a floor. I'll tell you how it is here, because they will all tell you at once, and you will not hear it." And she counts on the broom handle. "Seventeen days ago the water stopped. It didn't sink. It stopped, in the night. Mrs Pruitt brings us water from Ransom, thirty miles, in barrels. She doesn't charge for the children. There's enough until tomorrow at noon. She buys the houses, also, so the people will have something to go away with. Tomorrow at noon the last of them will sign, here, at this well." She moves down a finger. "There was a woman who measures for the railroad. Miss Abney. A good rude woman. Six days ago she took a rope and a lantern, and nobody has seen her. They say it's Harlan Dace, who has the salt. They say his pumps drank the water. They're going to do something stupid about it. That's all."
+
+"What do you say?" you ask her.
+
+"Nobody has asked me," says Inés Baca. She starts to sweep again.
+
+Behind you they've been talking it over. You hear it go back through the crowd, warm and low. *Did you see? He went right to it. She did. Didn't even stop to drink. That's a marshal.* A big man in a leather apron says that he'd knowed it as soon as he saw the coat. The woman in gray silk is still standing there on her porch, with the glass of water in her hand; and now she comes across the square, through all of them, and gives it to you herself.
+
+"Marshal," says Odessa Pruitt. "We're glad you've come."
+
+So it's been settled. You drink the water. You don't see what else there is to do with it. When you give her the glass, you catch sight of the young deputy again, over her shoulder, by himself in the sun. He's got to where he's holding his own left side.
+
+"My nephew Cal," says Mrs Pruitt. "He'll show you anything you want to see." She has a kind smile. "If it's Mr Dace you want, it's a mile, down the white road. I'd go before dark."
+
+*Swish,* goes the broom. *Swish.* There's nobody asking her anything.
+
+> "Mrs Baca, what's the bell for?" -> bells
+> Take the deputy up on it. There's something he'd like to say. -> deputy
+> Ride down the white road, and see this Dace for yourself. -> dace
+

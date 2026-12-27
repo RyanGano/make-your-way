@@ -204,3 +204,260 @@ So it's been settled. You drink the water. You don't see what else there is to d
 > Take the deputy up on it. There's something he'd like to say. -> deputy
 > Ride down the white road, and see this Dace for yourself. -> dace
 
+## room
+[art: surveyor-room | Miss Abney's room.]
+Miss Constance Abney squares things. Her hairbrush is square to the edge of the washstand. Her books are in order of height. There's a pencil on the desk, sharpened to a needle, lying exactly alongside a ruler, and you find you've clasped your hands behind you so as not to disturb the air.
+
+She hadn't packed. There's a good wool traveling dress on a hook. Her nightgown's under the pillow, folded in thirds. The things that aren't there are the ones you would take for a hard day's work: no boots, no hat, no canteen. On the floor beneath the window there's a ring in the dust where a coil of rope used to sit.
+
+You sit down on the chair. You aren't a marshal. But you've gone after strayed mules most of your life, and it's not so different. You look at where they were, and think about what they wanted.
+
+There's a copybook. She drafted her letters in it before she wrote them fair, and she crossed out a good deal. Most are to the railroad. *Sirs: I cannot recommend a figure for the water at Saltpan as I am unable to find any at present.* You like that. You turn the page. And there he is.
+
+*To U.S. Marshal J. Coyle. Sir: I have a question about the well at Saltpan which is not a railroad question, and I would sooner put it to the law than to anyone here. I should be glad if you would come quietly. I should be gladder if you would come soon.*
+
+It's dated three weeks back. She must have mailed it in Ransom, or given it to somebody to mail.
+
+You read it a second time. He'd been coming, then, because she asked him to. He'd been coming quietly. And somebody met him.
+
+In the back of the copybook there's a list. It isn't words. It's just the numbers, one to seven, down the side of a page, in her upright hand; and next to each of them there's a tick, small and neat. One, tick. Two, tick. Three, four. At five the tick has been made and then rubbed out, and there's a question mark in place of it. She pressed so hard that it's gone through.
+
+*Seven of what?* you think. There are more than seven houses. There are more than seven wells that somebody could dig.
+
+You hold the book up to the window, to see if there's anything pressed into the page below, and that's how you find the edge. There was another leaf there. It's been taken out. It wasn't torn, she's not a person who would tear a thing, but she's not a person who would do this, either; for the cut isn't straight. It goes along in tiny even bites. *Snip, snip, snip.* You've got a pair of clippers in your pack that you use for Senator's mane, and they leave an edge like that. But these were very small, and very sharp.
+
+You look all over the room. There's no pair of scissors in it.
+
+The sun has moved around. You can see down into the yard from here. The barrels are standing in a row under a canvas, and there's Mrs Pruitt with a dipper, and a line of children, each one with a cup. She has something to say to every one of them. She bends down to do up a boy's button. When they've gone she stands by herself for a while with her hand flat on top of a barrel, the way you'd rest your hand on a horse.
+
+You put the copybook inside your coat. It makes a square shape there, on the right side. It balances the hole.
+
+Out in the hall there's a smell of frying onions. It's the first good thing you've smelled since Tuesday. "Marshal?" a girl calls up the stairs. "Mrs Pruitt says that supper's at six, and will you sit by her?"
+
+And down in the square, across from the hotel, you can hear a broom. It's been going the entire time. There's an old woman down there, sweeping leaves from around that dry well; and right above her head, under the tile roof, there's a bell. It's odd that you should notice it now. You'd have said it was only there for show.
+
+You've been told to count some.
+
+> Go down and ask the old woman how many bells there are. -> bells
+> Put on a clean collar, if you can find one, and go down to supper. -> parlor
+
+## deputy
+[art: freckled-deputy | Cal Pruitt, deputy.]
+Cal Pruitt walks fast, and he talks all the time. He shows you the livery, and the feed store. He shows you the jail, which is one room, with a bucket. He points out the best place to stand if you should want shade. He hasn't once asked you a question, and he hasn't once walked on your left.
+
+"You been deputy long?" you say.
+
+"Since April. Nobody else would have it. My aunt said it would steady me." He laughs. There are purple marks beneath his eyes, like thumbprints. "I don't sleep good," says Cal. "It's the quiet. You wouldn't think you'd miss a thing like that."
+
+"Like what?"
+
+He shuts his mouth.
+
+You've come to the end of the street. It just stops, there; there's a last fence, and then it's sand and greasewood all the way to the red hills. He leans on the fence. You lean on it too. In your trade you do a lot of standing next to nervous animals, and you've found it's best to look at the same thing that they're looking at, and not say much.
+
+What he's looking at is off to the north. You can just see it, half a mile out: a couple of posts, with a beam across the top.
+
+"What's that?" you say.
+
+"Nothing. It's old iron. There's a few of them along there. It's from before anybody's time." It comes out in a rush. "Nobody goes out there. There's snakes."
+
+"I don't mind snakes."
+
+"There's nothing *to* it," says Cal.
+
+The wind blows a bit of sand along the road. He takes his hat off, and looks in it, and puts it on again. "Where'd you get..." he says. He's looking straight ahead of him. "I mean to say, that's a good coat. I guess you've had it some time."
+
+You think about how to answer that. You could say most anything. In the end you don't say a word; you just turn your head and look at him. He's got a cut across the ball of his thumb, half healed, the sort you get from a new saw. There's clay in it. There's red clay dried in the welts of his boots as well, and you've been on this side of the hills for four days and haven't seen any ground that color.
+
+"I don't want to know," says the boy, very low. "I didn't ask. All right? I never asked you."
+
+"All right," you say.
+
+He walks off a few steps. When he comes back he's got a look on his face like somebody about to jump off a roof.
+
+"I've got a good horse," he says. "He's a bay, five years old. There's nothing wrong with him. And I've forty dollars. I'd let you have them. You could go on to Ransom tonight, and get, you know. Help. A real..." He stops. "*More* marshals," says Cal Pruitt. "You could be there by sunup. Nobody'd think any the less. You could just go." His eyes have filled right up. "I wish you would," he says. "I wish to God you'd just go, and take it with you."
+
+He means the coat.
+
+You think that you've never seen a person so badly in need of being caught. But you don't know at what. And if you were to put your hand on him now, he'd bolt; you'd bet Senator on it.
+
+"That's a kind offer," you tell him. "I'll think it over."
+
+There's some noise coming from the square. It's voices, a lot of them, and one that's bigger than the others. Cal hears it, and wipes his face on his sleeve, quickly, both sides. "That's the ration," he says. "They get worked up, around the ration. It's Tully, mostly. I ought to..." But he doesn't go. He looks at the square, and then he looks at those two posts in the sand; and he sees you looking, too.
+
+> Leave him to it. Ride down the white road to the saltworks, and see the man they're all shouting about. -> dace
+> Go back to the square with him. -> square
+> Go and get the mule. You've a mind to look at some old iron. -> shafts
+
+## wire
+[art: telegraph-key | Linus Teague, operator.]
+The telegraph office is a room with a stove, a calendar and a brass key on a table. Linus Teague dusts off a chair for you, and then dusts the key.
+
+"I'm not supposed to tell what comes over," he says. "It's a sacred trust. It's like a doctor." He sits. He straightens the garters on his sleeves. He holds out for about as long as it would take to say grace. "But if it was the *law* that was asking," says Mr Teague.
+
+"What comes over?" you say.
+
+It turns out that a great deal does. He knows who owes money. He knows who's got a brother in jail, and he knows about the preacher who's coming, and why he left the last place. It's all in his head, and he's nobody to tell it to, and he's swelled up with it like a tick. You let him run. You're not a marshal, but you've sat in enough depots to know a man will get to it by himself, if you don't hurry him.
+
+"And there's the railroad," he says. "They've been at it since spring. *Mrs O. Pruitt, Pruitt House.* One after another. They're long ones, too, they don't care what they spend." He's lowered his voice. "I thought it was for rooms. For the survey party, you know, for beds. But you wouldn't use the word *assured* about beds. Would you? 'Supply to be assured.' That's a funny way to put it."
+
+"Supply of what?"
+
+He opens his mouth; and he closes it. You see him hear it, for the first time, the way you'd hear a clock.
+
+"I just take them down," says Linus Teague.
+
+And then the sounder starts.
+
+It makes him jump, and it makes you jump. It goes off like a cricket in a can. He's got his pencil in his hand before you've turned your head, and he's writing, in a round clear hand, a word at a time; and he's so used to it that he reads it off aloud under his breath as it comes.
+
+"*Ransom. To Saltpan. Reply yours... no, that's to mine of Friday, I'd asked was he on his way... Marshal Coyle left here Sunday week alone. Should be with you. In case of doubt.*" He licks the pencil. "*Six foot two. Heavy built.*" The sounder clicks. The pencil moves. "*Red beard,*" says Linus Teague.
+
+It goes on for a bit, and stops.
+
+It's very warm in there. There's a fly walking on the calendar. He is looking at what he's written. He reads it all the way through, with his finger under it. He looks up at your hat; and then he looks at your chin.
+
+You think you'll probably remember this, the exact color of the wall.
+
+"I've been wrong before," says Mr Teague. He's gone quite pale. "I said that the Hendersons' boy was dead, and it was only his leg. There was a *funeral*. I've never got over that. I check everything now." He looks at the paper. "There's a lot of trouble on that wire. It's the heat. You'll get a word, and it's not the word at all. 'Red beard.' It could be anything. It could be..." You watch him hunt for it. "'Rode hard,'" says Linus Teague.
+
+"It could," you say.
+
+"I'd have to ask them to repeat it. It'd be only right. And they're slow, at Ransom. I don't suppose I would get it back before..." He looks at the clock. "Noon tomorrow?" he says.
+
+There's a spike on the desk, with papers on it. He lifts up the whole stack and puts that one on the bottom. And then he sits with his inky hands between his knees, breathing like someone who has run up a flight of stairs.
+
+"They all came out," he says. "Did you see? They'd been in their houses for days. They'd got their good hats on." He doesn't look at you. "I don't know who you are," says Mr Teague. "I'd as soon not be told until I have to. But if you *could* do something, I'd be obliged."
+
+You find you can't say anything to that. You put out your hand, and he shakes it. You'll have ink on your fingers for a week.
+
+"What do you know about bells?" you ask him.
+
+"There's the one," he says. "Over the well. I used to hear it when I was a boy. It'd go all night. You stopped noticing." He's frowning. "It's a funny thing. I couldn't have told you when it quit. You'd have to ask Mrs Baca, she looks after it. I don't believe that anybody has."
+
+From up the street someone starts beating a triangle. It's the hotel. That'll be supper; and she'll be sitting at the head of that long table, with her sleeves rolled up. *Supply to be assured.*
+
+> Go and find Mrs Baca, and ask about the bell. -> bells
+> Go to supper, and have another look at Odessa Pruitt. -> parlor
+
+## dace
+[art: saltworks | Dace's.]
+The white road is salt. It squeaks. By the time you've gone a mile on it your lips have split, and the light's coming up at you from below, so that Senator walks with his eyes shut. The sun is well down in the west before you see the sheds.
+
+There are hills of the stuff, white and sharp, as high as houses. There's a chimney with no smoke. There's an engine house, with its doors open, and three big pumps standing in it with their arms in the air, like something that has been told to surrender. Not one of them is moving. You get down and lay your hand on the nearest. It's stone cold. There's a spider at work in the governor.
+
+"WHAT DO YOU WANT?" says a voice behind you.
+
+He's sixty, and he's built like one of his own sheds. The salt has got into him. It's in the creases of his neck and in his eyebrows. He has on a pair of overalls, and he's holding a shovel.
+
+"I'm looking for Mr Dace," you say.
+
+"WHAT?"
+
+"I'm looking for..."
+
+"OTHER SIDE!" shouts the man, and he turns his head around, and points at his right ear. "THAT ONE'S NO GOOD! BOILER!"
+
+You go around to the other side.
+
+"THAT'S BETTER," says Harlan Dace. He isn't any quieter. "YOU'RE THE MARSHAL. YOU TOOK YOUR TIME. YOU'VE COME TO SEE IF I ATE THAT WOMAN."
+
+He shows you everything. He doesn't wait to be asked; he just walks off, and you follow, with his voice bouncing ahead of you off the salt. He pulls open doors. He kicks at things. He shows you the pumps. He shuts them down himself the day after the well went, he says, to see if it would make any difference, and it made none. He'd sent his hands home, with a month's pay. "THEY'VE GOT KIDS," he bellows, as if that was something they had done to annoy him. He shows you his bunkhouse, with eleven beds made up, and one plate in the sink.
+
+"Did you tell them that?" you say, in his good ear. "In town? That you'd shut down?"
+
+"I WENT IN," says Dace. "I SAID IT IN THE STORE. I SAID, IT'S NOT ME. THEY SAID, STOP SHOUTING AT US." He looks at his boots. For a moment his voice comes down until it's merely loud. "I'm not much hand at it," he says. "Talking to folks."
+
+His own well is behind the engine house. He gives you a stone. You drop it in and you both listen, he with his good ear turned; and there's a long, long wait, and then a click.
+
+"FORTY FOOT," he says. "THAT WAS WATER. IT WENT DOWN SLOW, AFTER THEIRS. *AFTER.* YOU SEE? MINE'S BELOW THEM. I GET WHAT'S LEFT OVER. IF I'D DRUNK IT I'D HAVE IT." He's going red. "ANY FOOL WOULD LOOK *UPHILL!* I TOLD THAT WOMAN SO. SHE SAID, 'MR DACE, I HAVE COME TO THE SAME CONCLUSION, YOU NEEDN'T SHOUT.' I LIKED HER." He takes a breath. "I hope that she's all right," says Harlan Dace.
+
+There's a bucket standing by the door. It's half full. He looks at that, and he looks at Senator, and he shoves it over with his foot, and stands with his back turned while the mule drinks, as if he'd been caught at something.
+
+It's nearly dark by now. The salt has gone blue. You've got your hand on the saddle, when Senator picks up his head, with the water running off his chin.
+
+There's a light on the road. There's another. They're coming out from town, a whole string of them, bobbing along; and very faint, over all that flat ground, you can hear men's voices. One is bigger than the rest.
+
+"THAT'S JUST TULLY," says Dace. He's seen the lanterns. "THEY COME EVERY NIGHT. THEY STAND AT THE GATE AND HOLLER. THEN THEY GO HOME." He spits. He's holding on to the shovel, though; and you notice he's moved around in front of his own door. "YOU GO ON, IF YOU'VE GOT PLACES TO BE. THERE'S A TRACK GOES OUT THE BACK, AND ROUND THE TOWN. IT'LL TAKE YOU UP NORTH." He looks at you from beneath those white eyebrows. "UPHILL," he says.
+
+You count them. There are about thirty lanterns. You wonder how many there were last night.
+
+> Stay. If there are thirty people coming to a man's gate, you'd like to be standing at it. -> mob
+> Take him at his word. Go by the back track, north, and look uphill. -> shafts
+
+## bells
+[art: dry-well | "Seven."]
+The broom stops.
+
+"Ah," says Inés Baca. She leans it against the curb, and sits down on the edge of the well, and arranges her shawl. She pats the stone next to her. She has the air of someone whose train has come in. "Say it again," she says.
+
+"What's the bell for?"
+
+"I have lived here for seventy-four years. My mother kept it, and her mother. There've been two mayors, and a professor." She's looking straight ahead of her, with great satisfaction. "You're the first one," she says. "It isn't *for* anything. It's what the water says."
+
+She tells you, and she takes her time. A hundred and fifty years ago there were seven families, with their goats, and no water. But there's a spring, up in the red hills. It comes out under a rock and it ran away into the sand. So they dug. They didn't dig a well. They dug a *road*, for the water to walk on. It's a tunnel, as high as a man bent over; it starts up there, at the spring, deep in the ground, and comes down to here, where we're sitting, four miles. It's just steep enough. If it was any steeper it would wash out, and if it was less it would go to sleep. It took nineteen years.
+
+"With *what?*" you say. You've driven a few tunnels. "What did they use for a level?"
+
+"A dish of water," says the old woman. "And a boy to look at it."
+
+You take your hat off. It seems like the only thing to do.
+
+"You can't dig four miles and only have the two ends," she goes on. "You would suffocate. So there are shafts, to breathe, and to take out the dirt. There are seven. Each of the families had one to look after. And down at the bottom of every one they put a wheel, a little one, like for a mill, and a rod to go up; and at the top, a bell. So when the water goes by, it turns the wheel, and it rings. Slowly. *Tan.* And then you could say your prayers, and then, *tan.* The seventh is at the spring. This is the first." She tips back her head and looks up at it. "All of my life," says Inés Baca, "I have gone to sleep, and I could hear seven bells. When it's windy you only hear four. If a wheel sticks, you know which. You send somebody's son."
+
+"And nobody else knew that?"
+
+"They heard it. They thought it was the wind, or that it was the church. New people come, and they say, what a pretty sound. Then they don't hear it. It's like your own heart; you'd only notice if..." She opens her hand.
+
+A leaf comes down off the cottonwood and lands in the dry trough. Senator puts his nose to it.
+
+"Seventeen days ago I woke up," she says. "It was a little after two. I didn't know why I was awake. I lay there. I thought, *Somebody has died.*" She's quiet for a while. "They all stopped together. That's not a wheel. I went to the deputy in the morning, and I told him, the bells have stopped, somebody should walk along and see. He was very polite. He wrote it down." She turns, and she looks you in the eye. "He has beautiful manners, that boy," says Inés Baca. "His hand was shaking so much that he broke the pencil."
+
+*It isn't dry,* he'd said. *You tell them. Count the bells.*
+
+You'd thought it was the sun.
+
+"How do I find them?" you ask.
+
+"You go north. You can't miss it. Each one, you can see the next." She gets up, with a hand on your shoulder. She weighs about as much as a coat. "The railroad woman, she asked me the same as you. But she asked it second. First she asked me, how many gallons." She takes up her broom. "I showed her the picture of it in the church. It's all painted there, with the names. You could look. Or you can go now. There's still some light."
+
+> See the picture in the church first. You like to know a road before you're on it. -> church
+> Go now, and ride the line. -> shafts
+
+## square
+[art: square-crowd | The ration.]
+They line up with their cups. It's a cup each, morning and evening, and the sun's just going. Nobody pushes. Mrs Pruitt does it with a dipper, from a barrel on the hotel steps, and she fills each one right up to the brim, so they all have to walk away slowly, with their eyes on it, like people in church.
+
+You stand there beside Cal. When it's your turn you shake your head. She doesn't argue. She only looks at you, and moves you up a place in her mind, and goes on to the next.
+
+There's a little girl of about five, with a rag doll. She takes her cup around behind the wagon. You can see her, from where you are, and nobody else can. She squats down. There's a yellow dog there, with its tongue hanging, and she holds the cup for him, in both hands, until it's empty; she wipes her mouth, afterward, on her arm, so that it'll look right.
+
+That's when you know you're not going to be riding on to Ransom.
+
+"I'm going to say it!" somebody shouts. "I'm going to say it, if nobody else will!"
+
+It's the man in the leather apron. Tully Marsh is the blacksmith, Cal tells you. He's got up on the edge of the trough. He's a big fellow, with a big slow face that isn't made for being angry, and it's taking him a lot of work. "He's sitting out there," says Tully. "Dace is. He's down there on that salt, this minute, with three pumps. And my kids are licking the *dew* off the *stovepipe!* And where's that surveyor? Huh? She went to look into it, and where's she at?" He's got a rope. It's over his shoulder, a new one. He keeps shifting it, as if he couldn't think how it came to be there. "I'm not saying that we do anything," he says. "I'm saying somebody ought to go down there and *talk* to him."
+
+A sort of a sigh goes through them. You've heard that sound before. It's the noise that a rockslide makes a good while before it moves.
+
+"Tully," says Mrs Pruitt.
+
+She comes down the steps. She still has the dipper in her hand. They let her through, and she reaches up, and takes the rope off his shoulder, as you'd take a wet hat from a child. She coils it, over her elbow and her thumb. She does it neatly; she's got quick clever hands. And then she gives it back to him.
+
+"You'll want that kept out of the dirt," she says.
+
+You think about that afterward. There's nothing you could point to. She'd spoken to him just as she ought. But there it was, back in his hand; and he's looking down at it, and it looks a lot more like a rope than it did before.
+
+"I'm only going to talk to him," Tully mutters. He gets down off the trough. He's lit a lantern. Someone else has too; and somebody else. They're going off by the white road in twos and threes, not in any hurry, not looking at one another. By the time they get to the last house there must be thirty of them.
+
+"They go every night," Mrs Pruitt says, next to you. She sounds weary to death. "They stand there and shout, poor souls, and it does them good. They're home in an hour." She pushes back her hair with her wrist. "I've kept you some supper, Marshal. It isn't much. I'd be glad of someone to eat it with, who didn't want anything."
+
+Cal has gone. You didn't see him go. The little girl with the doll is holding on to your coat. She isn't saying anything. She's just got hold of it.
+
+You look down the white road. It's nearly dark. You can see the lanterns getting smaller. *They go every night.*
+
+You wonder if they'd had the rope last night.
+
+> Get on the mule and catch them up. -> mob
+> She knows these people, and you don't. Go in to supper. -> parlor
+

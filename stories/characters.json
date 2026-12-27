@@ -121,5 +121,31 @@
       "voice": "Has no words of its own. Speaks only in short scraps it has overheard from generations of bakers: 'Mind your backs.' 'Shut that door.' 'Oh, there's a love.' 'Who's had my good knife?' Strings two or three of these together to get its meaning across, one to three short phrases at a time. Hears everything and can't see at all. Kind, eager to help, anxious, very old, easily pleased.",
       "at": ["understand", "ask-want"]
     }
+  },
+  "lostproperty": {
+    "index": {
+      "name": "The Index",
+      "role": "the catalogue of Lost Property, a cabinet of ten thousand drawers",
+      "voice": "Speaks only on printed slips of card, so every line is short, complete, exact and rather formal. Refers to itself as the Index or I. Pedantic and touchy. Answers precisely what it was asked, and then hints that there was a better question. Can't bear to be thanked. Fond of the clerk and would rather not say so, though a very small slip sometimes gives it away. Never lies.",
+      "at": ["counter", "hatbox", "ticket", "queue"]
+    },
+    "pim": {
+      "name": "Pim",
+      "role": "number eight hundred and twelve in the queue",
+      "voice": "Nine years old, tiny, very polite, in a huge fur coat. Always whispers. Scrupulous about turns, fairness and other people going first. Tells things in small plain pieces with gaps between. Used to the dark: notices sounds, feet and smells, and finds light too bright. Has come a long way by himself on eleven trains and is matter-of-fact about it. Doesn't complain.",
+      "at": ["pim", "thirteen", "chute"]
+    },
+    "ply": {
+      "name": "Miss Ply",
+      "role": "the Auditor, who is made of folded paper",
+      "voice": "Very precise, dry and courteous, in short exact sentences, with a voice like a page turning. Never bends a rule, and doesn't enjoy them either: she believes that being the same to everybody is the most one can do for anyone. Hates damp. Unused to being asked questions, and takes them seriously. Kindness comes out sideways, as a remark to the hat stand. Calls the reader Clerk or item 417.",
+      "at": ["counter", "auditor", "chute"]
+    },
+    "tin": {
+      "name": "Sergeant Tin",
+      "role": "a clockwork soldier, three hundred years at attention",
+      "voice": "Loud, cheerful, clipped military speech with the small words left out: 'Permission to speak!' 'All present and correct!' Can't whisper, though he thinks he can. Loyal, literal, sentimental underneath. Ticks. Doesn't know much about anything that's happened in the last three hundred years, and assumes everybody's been held up. Calls the reader sir or madam, or officer.",
+      "at": ["tin", "chute"]
+    }
   }
 }

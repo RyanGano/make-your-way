@@ -112,3 +112,174 @@ You pick up the fish head after all. You don't want it. But it's as well not to 
 
 > Take it to Bıyık, under the bridge. -> bridge
 > Go to the market, and get the gull a whole one. A big one. -> market
+
+## aloft
+[art: wheelhouse | The wheelhouse, where cats are not allowed.]
+Cats are forbidden in the wheelhouse. A notice says so, Cemal once told you, with a drawing on it. You have always taken this to mean other cats.
+
+You go up the outside stair, wait for the door to swing with the roll of the boat, and pour yourself round the edge of it. Inside there's glass on every side and a wheel as tall as a man. A shelf runs under the windows, and spread out on the shelf is the big sheet of paper with the sea on it. The sun's just reached it. You step up, turn round once, and sit down on Asia.
+
+Captain Leyla doesn't look round. "Not on the chart, sir," she says.
+
+She says this every time. You've never known what she expects to come of it.
+
+The boat shudders and leans and gets into her stride. Down below, the water begins its long talk with the side. The captain steers with one hand. In the other she's got the pencil, and she draws on it, and breathes out, and there's no smoke, and she looks at it as though it had let her down.
+
+"Eleven years on this boat," she says to the wheel. "He was on her for twenty-nine before that. Do you know what he said to me, my first morning? The rest of them wouldn't look at me. There was one who spat. And up comes Cemal, with half a sesame ring. 'She pulls to the left, Captain,' he says, 'and she doesn't like being shouted at.' That was all. I've never had to shout at her."
+
+She moves the wheel a finger's width, to the right.
+
+"I'd have thought," she says, "that he could manage a goodbye."
+
+You know anger. It has a hot smell, like a pan with nothing in it. You put up your nose, and there isn't any. She's ironed her shirt twice, that's all, and put too much lemon cologne on, and underneath she smells the way the benches do in January, when nobody's sat on them.
+
+So she doesn't know. She's the captain, she knows where every rock is, and she doesn't know that something's wrong. She thinks he's sitting at home. She thinks he *chose* to.
+
+You'll have to tell her.
+
+You stand up on the chart and say it as plainly as you can. *He came back for my fish last night, or he'd never have missed breakfast. He'd come on his knees. Something's happened to him.*
+
+"Yes, yes," says the captain.
+
+You say it again, louder. You walk up the chart and down it. You put a paw on her sleeve, which you've never done before, and leave it there. You look at the empty hook by the door, where he hangs his oilskin, and at her, and at the hook, and at her. A kitten could follow it.
+
+"If you're going to be sick," says Captain Leyla, "do it outside."
+
+They're kind, on the whole, people. You try to remember that. They're large and kind and they can open things. But you could set fire to your own tail in front of one, and it would ask if you wanted to go out.
+
+You knock her pencil off the shelf. It rolls away under the locker. She watches it go, and for a moment her mouth isn't quite straight.
+
+"He says you're a good listener," she says. "I told him he was cracked."
+
+Then the smell changes.
+
+It always does, halfway over. On the one side it's coal smoke and fish and roasting chestnuts, and on the other it's wet gardens and wood fires and somebody's washing; and there's a place in the middle, no wider than the boat, where it isn't either. Cemal stops whatever he's doing when you go through it. He lifts up his nose. He's the only person you've ever met who can smell it too, and he can only just do it.
+
+Today it goes by, and nobody says a word.
+
+You jump down. There's no more to be done up here. From the top of the stair the whole lower deck's laid out in front of you, full of hats, and nobody on it is looking up, for there's another thing they never do.
+
+One of them is. At the end of a bench, by the rail, there's a small girl with a thick black plait and a violin case across her knees. She's peeling an orange. She isn't looking at the orange. She's looking straight at you, with her head on one side, exactly as if you'd just said something and she was waiting for the rest.
+
+And there goes the boy, along by the lifebelts, with a mop. That cap's slipped down over his eyebrows. He pushes it back up with a wet thumb. A *wet thumb*, on Cemal's cap.
+
+> Go down to the girl with the violin case. -> violin
+> Get that cap back. -> cap
+
+## below
+[art: engine-room | The engine room. Mind the ladder.]
+You go down the iron ladder head first, which is the only way to do it with any dignity, and the heat comes up to meet you.
+
+This is where she keeps her heart. It's as big as a house, and made of three great shining arms that go up, and over, and down, and up, and the whole floor breathes when they do. It smells of hot oil and coal and wet iron. You were born down here, behind the tool chest, in a box of rags. You don't remember it. But whenever you've been frightened, and there have been two occasions, you've found that this is where your feet were going.
+
+Hasan the engineer's at his handles. He's a square man in a vest, and he's wiping his face with a rag, and then his eyes, and then his face again so nobody will notice about the eyes.
+
+The man with the shiny shoes comes down behind you, backwards, like everybody.
+
+"Beautiful," he says, looking up at the arms. "Beautiful! Eleven tonnes?"
+
+"Thirteen," says Hasan.
+
+"*Thirteen!* You hear that? Thirteen tonnes, and half of it brass." He's got a hammer no longer than a spoon, and he goes along giving things a tap with it, and listening. *Ting. Tong.* He's whistling again. Hasan flinches at every one, as if it were his own teeth.
+
+"She's never stopped," says Hasan. "Not in forty years. Not one day, bar the fire in the coal bunker. She was running when my father was down here."
+
+"And don't think I don't respect it," says the man, and the strange part is that he means it. He lays his palm flat on her side for a moment. Then he takes out a notebook, and licks a pencil, and writes something down. "I'll have her in pieces by the end of the week."
+
+You've got up on the tool chest, among the spanners. From here you can look at him properly. You've met bad people: there was one who threw things. They have a sour smell, under the arms. This one hasn't. He smells of rust and aniseed, and good dinners eaten on his own. It would be a great deal simpler if he were sour.
+
+One of the men with the yellow ribbon has come down after him. The man in the shoes takes him by the elbow, over by the coal, where it's noisy. He thinks that nobody can hear. People believe that about noise. All you have to do is turn an ear.
+
+"There was some talk of a letter," he says.
+
+"What letter?"
+
+"From the ministry. The old deckhand's been writing to them for a year, asking could she be spared. A museum, if you please! I've a friend in the post room, and my friend says he's had an answer." He moves the sweet from one side to the other. "With a ribbon on it."
+
+"Saying what?"
+
+"Well, now. Nobody writes to tell you *no* with a ribbon, do they?"
+
+The great arms go up, and over, and down.
+
+"So where is it?" says the man with the measure.
+
+"In with his lunch, I shouldn't wonder. That's where I'd have it. And he's not come in today, poor fellow, so I can't ask him." He pats his coat, over the pocket. "Now if I were to find a letter like that, I'd be bound to hand it over. I'm an honest man. But I haven't found it. And if nobody finds it by midnight, then there never was one, was there? It's all a question of the time."
+
+He sees you.
+
+"Hello," he says. "It's Lunch Box." He holds up his hand, with four red lines across the back. There's no malice in him at all. He feels about in his pocket, and unwraps something, and puts it down in front of you on the lid of the tool chest. It's a sweet. It's striped. It's got fluff on it.
+
+A *sweet*.
+
+You look at it until he's embarrassed.
+
+You're thinking about a small dry sound at the back of a locker. You've sat on that tin every morning and most afternoons, for as long as there's been a tin. Yesterday it was cheese. And this morning, all the time you were lying there with your eyes shut, waiting for a step on the gangway, there was something in it that this man would give up his breakfast for.
+
+Poor fellow, he'd said. *Not come in today, poor fellow.* He hadn't sounded as though he were wondering why.
+
+A bell clangs. Hasan spits on his hands, and hauls, and the arms slow down, and sigh, and turn the other way about. That's Asia: you feel it bump. You'll be there for as long as it takes to change one lot of legs for another, and then you'll be going back again.
+
+"I'll ride back over with her," says the man, putting away his hammer. "I've a call to make, and there's a telephone in the fish market. And then a bit of shopping, I think. *Oranges.*" It seems to amuse him. He goes up the ladder, puffing, with his shiny shoes going past your nose, one and then the other.
+
+You could go with him. He knows something, and he's going to go and tell it to a telephone.
+
+But overhead there's a rattle of glasses, and a voice that has never, so far as you know, come to the end of a sentence. That's Şükran, at the tea counter. Everybody on the boat tells her everything. The difficulty's always been to get it out again.
+
+> Go up to the tea counter, and Şükran. -> teacup
+> Stay with the shiny shoes, all the way to the fish market. -> market
+
+## bridge
+[art: biyik-bridge | Under the bridge, where it's always evening.]
+You stop at the edge of the dark, put down the fish head, and wait to be noticed.
+
+There are rules. You don't walk in under the bridge. You sit where the sun stops, you look at nothing in particular, and you let them count you. You hear them doing it. There's a drip, and the slap of the water, and the trams going over like thunder that has somewhere to be, and beneath all that there are soft feet on stone, on both sides.
+
+"It's the boat," says somebody.
+
+"It's the boat cat," says someone else. "It's got a *head*."
+
+"Let it come," says a voice at the back.
+
+Eleven cats move over, not very far. You walk down the middle. They've got ears like old tickets, most of them, and they smell of river and fights. At the end there's a heap of fishing net as high as a table, and on top, like something that's been washed up there by a flood, lies Bıyık.
+
+He's enormous, and he's the colour of a doormat. He's got one yellow eye, and the place where the other one used to be. His whiskers are so long that they've begun to turn down at the ends. They say that he once sank a rowing boat.
+
+"You never call," says Bıyık. "You go by, twenty times a day, on your steam yacht. Do I get a nod? I say to the boys, that's a proud animal. That's an animal with a *funnel*." He looks at the fish head. "And now you bring me this."
+
+"I had no breakfast," you say.
+
+There's a stir at that, all along the wall. They know about your breakfast. It turns out that everybody does.
+
+Bıyık puts out one paw, draws the head towards him, and doesn't eat it. "Sit," he says. "So. The man with the odd feet."
+
+"You know where he is?"
+
+"I know what I'm told. I'm told he comes by last night, late, running. In that rain! With a packet held inside his coat, like it was a kitten. I've got a boy on the late boats." The eye goes to a thin black cat by the wall, who stands up straighter. "Tell it."
+
+"He got the last one over," says the thin cat, very fast. "Not yours, the small one. I was under the bench. He was talking to the packet. He says, 'He'll never let on that he's pleased, you know.' Then we come in, the other side, and it's pouring, it's black as anything, and they've put the plank down, and he goes first. And there's those steps."
+
+"Which steps?" you say, though you know them. You know them as you know your own feet. There are nine, and they're green at the edges, and the fourth one tips.
+
+"He went down on the stones," says the thin cat. "It made a noise. I don't want to say what the noise was like. And they all stood round, and there was a white van came, one that screams, and a blue light going round on top. They put him in it, and it went off up the hill." He swallows. "He'd still got hold of the fish."
+
+Nobody says anything. Your tail has wrapped itself round your feet, tight, without asking you.
+
+"Up the hill," you say, after a time.
+
+"That's a place where they mend them," says Bıyık. "Sometimes it takes. I'm not a doctor." He eats the fish head then, in two bites, tidily, to give you a moment. When he's finished he speaks lower. "There's something else, and I'm not charging you for it. This boat of yours. The boys hear the tug men talking. She doesn't tie up tonight."
+
+"She's going to the breakers. I don't know what that is."
+
+"No," he says. "You wouldn't." He gets down off the net. It takes him a while; he's older than you'd thought. He comes and sits next to you, shoulder to shoulder, facing the light, with the water throwing its bright wriggles over his bad side. "You go up the Horn, there, past the second bridge, past the rope works. There's a yard. The old boats go in. I've been cat of this bridge for sixteen years, and I've seen a good few go up there. What comes out's on a cart."
+
+A tram goes over. You wait until it's gone.
+
+"There's room here," says Bıyık to the river. "I say it once. You'd have to learn some manners. But it's dry, and nobody takes a bridge away." He gives your torn ear one lick, very hard, like being hit with a brush, and pretends that he was looking for something behind it.
+
+You thank him. You find that you do it properly, with your head down.
+
+Then you go out to where the sun is. On your right there's the landing, and a ferry in, with its bell going: that's twenty minutes to the other side, and nine steps, and a hill. On your left, the brown water of the Horn goes winding off between the chimneys, with barges on it.
+
+> Cross over, and find those steps. -> stairs
+> Go up the Horn first, and see what a breaker is. -> yard

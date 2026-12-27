@@ -1736,7 +1736,7 @@ Somebody comes to the door, and looks, and goes away on his quiet expensive shoe
 
 "There was snow," says Cemal, "the day I first came aboard."
 
-He tells you. You've had it before, in bits, but he's never told it from the beginning. She was forty years old by then, and he was twenty-eight, and he'd slipped on the gangway and gone in up to his neck. He tells you about the captain they had, with the parrot. He tells you about the night when she took nine hundred people off the quay in the big fire; and a baby who was born by the tea counter, and they called him Pigeon, poor child. He tells you about his wife. She had a blue scarf. She'd got on at Karaköy every Tuesday for a year, and she'd never needed to go to Üsküdar at all.
+He tells you. You've had it before, in bits, but he's never told it from the beginning. She was thirty-five by then, and he was twenty-eight, and he'd slipped on the gangway and gone in up to his neck. He tells you about the captain they had, with the parrot. He tells you about the night when she took nine hundred people off the quay in the big fire; and a baby who was born by the tea counter, and they called him Pigeon, poor child. He tells you about his wife. She had a blue scarf. She'd got on at Karaköy every Tuesday for a year, and she'd never needed to go to Üsküdar at all.
 
 His hand's going slower. The strings have stopped creaking. Under you, his heart's quit skipping about. It's got into step with yours.
 
@@ -1759,7 +1759,7 @@ It's half past eight. A nurse comes round with the breakfast. There's bread, and
 [art: orange-bag | Forty oranges, one corridor.]
 You put one claw in the knot, and pull.
 
-There's a moment when nothing happens at all. Then the bag gives a sort of sigh, and lets go, and the first one comes down on the floor, *tock*, and sets off by itself towards the door. It's in no hurry. It's got thirty-nine behind it.
+There's a moment when nothing happens at all. Then the bag gives a sigh, and lets go, and the first one comes down on the floor, *tock*, and sets off by itself towards the door. It's in no hurry. It's got thirty-nine behind it.
 
 "What the..." says Sırrı.
 
@@ -1890,3 +1890,221 @@ There was something else in the tin, all by itself in the corner. It'd gone as h
 
 Honestly. You've got your reputation to think of.
 [end: Everyone's Boat]
+
+## ending-middle
+[art: last-crossing | The middle, some time around midnight.]
+You sit down in the bow, next to the old man with the clarinet, and you don't do anything at all.
+
+He plays something slow. You've no idea what it is. Somebody begins to hum it, and then they stop talking, a bench at a time, all the way down the boat. The smell goes by, or you go by it. You breathe it in.
+
+You ought to be off that one side of it by now, and into the coal smoke. You wait. It doesn't come.
+
+Your ears turn round. It's the engine. It's got slower, and it's sighing, and it isn't thumping any more; there's only the water, going past, and then there's not even that. Up in the lit window the captain's standing with both of her hands flat on the brass handle that says *stop*. She can't do it. She's put this boat against that quay every night for eleven years, and she can't.
+
+So the *Güvercin* stays where she is, right in the middle, with all of her lamps on and smoke going straight up.
+
+Nobody complains. It takes them a while to notice, and then they look at one another. Şükran brings round more tea. The cake's cut. A crowbar's stopped, along the side deck, and there's a man in a good coat with nothing in his hand, sitting on the end of a bench, since somebody moved up for him. You see the captain come down the stairs, slowly, one hand on the rail. She's wanting to be by herself. She goes in under them, to where it's dark, and there's a chair there. You hear her say, "*Oh*." You don't hear anything else for a long time.
+
+On one side a clock begins to strike. It's a tall one, in a tower. You count, and it's twelve. Everybody holds their breath. But over on the other side there's another clock, on a hill. It hasn't struck. It's got four minutes to go.
+
+"Which are we?" says Elif. Her father's woken up.
+
+They all think about it. They look at one shore and they look at the other. The harbour-master's a small thin shape beneath a lamp, over there, with a stamp in his hand; you can see him look at his watch, and up at the tower, and across the water. He can't stamp a boat that hasn't come in. The tug won't go out to one that hasn't landed. It's tomorrow in the one place, and in the other it's still today, and in between there's a strip as wide as a ferry, and nobody's ever thought to write down which it is.
+
+They're still arguing about it. There've been professors. There was a judge who came out in a rowing boat, and he stayed for supper.
+
+She does go in, now and again, for coal. But she goes back. If you're ever crossing over on a clear night, in the new one, with the plastic seats, put your nose up about halfway. There'll be a smell that isn't one side or the other. And there'll be a clarinet, and some lamps.
+
+You'll want to look down. There's a cat in the bow. It doesn't belong to anyone.
+[end: The Middle]
+
+## ending-captain
+[art: captain-stairs | Two in the dark, by the mops.]
+You go and sit where you can see both ways, and you keep people off.
+
+They're not saying anything much. She's still on the bottom step, with half a pencil. He's telling her about the hospital, and how they'd wiped the smell off everything. She's telling him that she'd called that boy "you" all day, and that she'd have to apologise. The engine thumps. Her cap's come off, and she's put it on the mop.
+
+*Eek*, goes the wall, along the deck. *Eek.*
+
+You see Cemal hear it. You see him remember. It comes up in his face, the whole thing: the ribbon, and the year that it took him, and the tin. He's got his mouth open. "Captain," he says, "there was..."
+
+She looks round at him. Her hair's coming down, and there's a smear of tar over her eyebrow. She's laughing at something he'd said about a nurse. In eleven years you've never once seen her with nothing on her face but what she was feeling.
+
+He looks at her for what seems to you a very long time.
+
+"There was a *what?*" says Captain Leyla.
+
+"It'll keep," says Cemal.
+
+He calls everyone by their names, you know. He knew the coal man's children. But in all that time he's never called her anything but Captain. You hear him try the other thing. He says it with great care, as if it'd been handed to him in a glass.
+
+"Leyla," says Cemal.
+
+The tug has her at midnight. They stand on the quay, or she does, with one hand on the back of his chair; and you sit on his knee, and all three of you watch the lights go away up the Horn until there's a bend. She whistles, just the once. It's a bad moment. You won't pretend it isn't. It was on the Tuesday that somebody went to see him from the ministry, about a letter. He had to say that he'd mislaid it. He never told her what it was. He told you.
+
+There's another boat, these days. She's small, and she's got a blue stripe and an engine that coughs. She goes out from Üsküdar every morning, with people who want to catch bluefish, and mostly don't. Leyla steers. She shouts at her a good deal. He does the ropes; he's got a stick, but he hangs it on the rail. There's a brass whistle that turned up one day on the step in a clean cloth, with no name, and it smelled of aniseed. It's got a crack in it.
+
+There's a tin, too. It goes on the engine cover, where it's warm. There's a sesame ring in there, and it goes into three.
+
+"Would you kindly get off the chart, sir," says Leyla.
+
+"It's Arkadaş," Cemal tells her.
+
+You've thought it over. You've let her know that she may.
+[end: It'll Keep]
+
+## ending-rust
+[art: behind-locker | The ventilator, from the wrong end.]
+You open your mouth. *Whoop*, says the ventilator.
+
+It's gone, wax and ribbon and all. You hear it go flapping round the first bend.
+
+"*No!*" says Sırrı.
+
+You'll say this for him: he doesn't hesitate. He drops the crowbar. He gets both his arms down that brass throat, and his head, and his good coat; and he kicks, and he wriggles; and he goes in very well indeed, right down to his third button. And there he stops.
+
+He tries going on. He tries coming back. There's a kind of a booming noise. All that's left up on deck is a pair of trousers with a stripe, and two very shiny shoes, waving.
+
+You sit down beside them. Somebody ought to.
+
+"I say," booms the ventilator. "*I say!* Is there anyone there?"
+
+There is, as it happens. The other end of that pipe comes out over the furnace, at just about the height of a man's face; and Hasan the engineer's been sitting beneath it, wiping his eyes, and something's dropped into his lap. You know, because you've gone down the ladder to see. He's got it unfolded. He's holding it up to the fire. And there's a wide pink face, upside down, looking out of the pipe about a foot above it, with its hair hanging.
+
+"Hello," says Hasan.
+
+"Give me that," says the face.
+
+Hasan's a slow reader. He never had much schooling. He does it with one black finger, and he goes back whenever he's lost his place. "'With... reference... to your letter,'" he reads. It takes him eleven minutes to get to *kept*. When he gets there he puts the paper down on his knees and he cries for a bit. Then he starts it again from the beginning, for the pleasure of it.
+
+"All right," says the face. It's gone dark red. "All *right!* I heard! She's a museum! Get me out!"
+
+"It's got to be signed," says Hasan. He's thinking. It's a thing he does well, if you give him time. He goes to the foot of the ladder, and he shouts; and there's feet, and a good deal of talk. They carry Cemal down on their hands like a sultan. He signs it on the tool chest. It's three minutes to twelve, and they've sent up the steps for the harbour-master; and he comes down the ladder backwards, holding on to his stamp.
+
+"There should be a witness," says Nurettin Bey. "An independent person. Someone with an interest in the vessel." He looks round. He looks up.
+
+They'd got a pen. They held the letter for him. It isn't at all easy to sign your name upside down, but he made a good job of it. It was the only way they'd agree to pull.
+
+He came out like a cork at a quarter past midnight. He was a bit longer than he had been. The coat was never the same; she's got it in a glass case now, on the lower deck, beside the shoes. He comes to look at it. He gets in free.
+[end: Down the Ventilator]
+
+## ending-museum
+[art: midnight-quay | Signed.]
+You step up on the hatch. It's just the right size. You turn round once, and sit.
+
+"*Off!*" shout three hundred people.
+
+You look at them.
+
+"Get it off!" cries Nurettin Bey. "It's the only copy!" There are hands coming from all directions. Somebody gets hold of you round the middle, and you're lifted up into the air, with your legs hanging down; it's most undignified. And it's gone quiet again.
+
+They're all of them bending over the paper.
+
+There's a line, you see, at the bottom. There's some small print under it. And right on top of that line, black and wet, as neat as if you'd been practising, is a foot. There are four toes, and a pad.
+
+"It says 'Senior Hand'," says Elif. She's looking at it from very close. "It's signed."
+
+"That isn't," says the harbour-master. "That can't... It's a *cat*."
+
+"What day did you come aboard, Ferit?" says Cemal.
+
+He's said it in quite an ordinary voice. They all turn round. "This morning," Ferit says.
+
+"And I'm off sick. I'm in the hospital; you've got the paper to prove it. I'm not aboard at all." He's holding his side. There's something the matter with his mouth. "So who does that leave, Captain? For *hands?* Who's never missed a day? Who's been on every crossing that she's made for eleven years, wind and weather, and never once been late?"
+
+Captain Leyla looks at you. She stands up as straight as a mast. "That would be this gentleman," she says. "Or lady. I have never liked to ask."
+
+And Nurettin Bey's got a little book out. You'd never have believed that a man's fingers could go so fast. He's whispering. "'Hand,'" he says. "'A hand. Any person *or persons*, or...' It doesn't say how *many*. It doesn't say how many hands. Or if it's got to be..." Up on the sill something goes *clunk*. It's the last clock, clearing its throat. "There's nothing *against* it!" shouts the harbour-master, and he throws the other paper up in the air, and he brings down his stamp like a man killing a snake.
+
+It strikes twelve. You can't hear it. You can't hear anything.
+
+The tug went home by itself.
+
+She's there now. Go and see her, if you're over on that side. There are geraniums, and children, and on Sundays they light the boiler, and Cemal lets somebody pull the cord. There's a brass plate. There's a glass frame in the wheelhouse with a letter in it, and people always ask about the signature.
+
+And there's a pay book. It's quite official. It's got to be filled in each month, and stamped. *One Senior Hand,* it says, *Güvercin. Half a sesame ring; white cheese; one olive. Daily.*
+
+You've spoken to them about the olive. It's gone to a committee.
+[end: Signed]
+
+## ending-late
+[art: three-clocks | The slow one, on the end.]
+You go up him like a tree.
+
+He's a very upright man, and it's no trouble. You go by the knee, and the pocket, and a buttoned chest. "I *beg* your..." says Nurettin Bey. You're on his shoulder. Nobody's ever been there before. You can feel it, it's quite unused. You get your back feet settled, and stretch up; and there's the sill, right in front of your nose, and on it there's the slow clock, with its little glass door hanging open.
+
+There's a whirr. It's got its hammer lifted.
+
+You've been wanting to do this ever since you first saw it. It goes to, and it goes fro. It's round, and it's bright, and it's got the whole of the quay in it, very small, with all their mouths open. It's the only thing in the entire day that's *asked* to be hit.
+
+You put out one paw, and you hold it.
+
+*Tack*, says the clock. And then it doesn't say anything.
+
+The hammer stays up. The long thin finger on the front is pointing nearly at the top; there's a sliver of white between, as wide as a whisker. Everyone's looking. There isn't a sound from one end of Karaköy to the other. You can feel something in there pushing at your foot, politely.
+
+The harbour-master turns his head. You're cheek to cheek. He's got tears standing in his eyes, and he smells of ink, and chalk, and peppermint, and of someone who's done as he was told since he was seven.
+
+"By that clock," he says, "it's eleven fifty-nine."
+
+"The other two have gone!" shouts the man from the tug.
+
+"Those two," says Nurettin Bey, "are *fast*."
+
+He clears his throat. He puts his shoulders back; you've got to adjust your grip. "There appears," he says, so that the whole quay can hear, "to be time."
+
+There's time to get the pen. It turns out it's a poet's, and there isn't any ink in it; there's time for somebody to run up for the bottle. There's time to find Cemal's glasses. They're in Üsküdar, but the baker's boy has a boat. Şükran does tea. The captain reads the letter aloud, all through, and then she's got to go and stand by herself for a minute, and there's time for that. When he's ready, and he's had a biscuit, and he's quite comfortable, Cemal signs his name. He takes his tongue out of the corner of his mouth, and looks at it. "There," he says.
+
+You've got pins and needles. You don't let go until you've heard the stamp.
+
+He's never had it mended. He's got the three of them back up on the wall, and two of them tell the time. It's still a minute to midnight by the other. If you go up those stairs with your hat in your hand, because you're late, or it's the wrong form, or it was due last Tuesday, and you tell him, he'll look at you very severely. Then he'll look at the wall.
+
+"You're just in time," says Nurettin Bey.
+[end: Three Clocks]
+
+## ending-friend
+[art: ferrycat-breakfast | Breakfast.]
+You walk across the ring, and get up on his knee, and turn round, and lie down.
+
+It's cold on the quay. He's shaking. He's got nobody's hand but his own to hold, for they're all too busy shouting; so you put your chin on that. It stops, more or less.
+
+"Hello, Arkadaş," Cemal says.
+
+They get the pen. It comes over the last few heads, and there's a cheer; and there's nothing to lean on, so he puts the letter down flat on your back. You feel him write. It tickles. It's a long name, when you have it all, and he does it with a loop at the end. You keep as still as a table. Up there on the sill the slow clock's started, you can hear it, *one*, and *two*; and there's a thump, and somebody's sobbing, and you think that it's the harbour-master. Then three hundred people all go off at once like a bag of fireworks. They're throwing up their hats. They've got the captain on their shoulders. It was in time, or it was so very nearly that no one's ever going to say.
+
+He isn't looking at them. He's looking down.
+
+"You came all that way," he says. "On those little feet."
+
+You close your eyes. It's been a long day. You'd say that you'd be glad to get back to normal.
+
+They let him stay on her that night, chair and all, by the locker, with a policeman's coat over him. You had the end of the coat. In the morning somebody'd left half a sesame ring on the rail, and he shared it with you. But it was off the wrong stall, and there wasn't an olive, and then the hospital came for him with a van.
+
+It got cold after that. There was snow on the funnel. She didn't go anywhere now, she lay against the quay with her boiler out, being painted, and people came with buckets. They were all very civil. Şükran did your milk. The captain came on Thursdays, and you sat on the chart. You had what you wanted. You slept on the tin, though it was empty; and early every day, just before it got light, you opened one eye, and shut it again.
+
+You wake up on the tin.
+
+It's spring. You can smell it, there's something out on both sides of the water at once. The sky's the colour of milk. There are gulls. You keep your eyes closed.
+
+There's somebody on the gangway.
+
+There's a step. Then there's a stick, and a step; and that's not right, that's a stranger. There's a heavy one, and a light one. Your ears go forward by themselves.
+
+"Good morning, Arkadaş," says Cemal.
+
+He sits down on the bench. It creaks, just where it always did. You get off the tin, and he opens it, and puts in what he's brought, for the look of the thing, and takes it out again. Half a sesame ring, still warm. White cheese. He eats, and you eat. He tells you the price of coal. It's a scandal. He tells you about his knee.
+
+And at the end there's one olive, in the middle of his big cracked hand. He's holding it out, and looking at the water, and he's got his mouth already open, to say *ah, well*.
+
+You look at it. It's black, and wrinkled, and smells of salt and tin.
+
+You don't like olives. You've always been perfectly clear about it.
+
+You eat it.
+
+He doesn't say anything. He doesn't move at all. You wash your whiskers, for a good long time, with your back to him, so that he can get his face straight.
+
+"Well," says Cemal, by and by. "Tomorrow, then."
+
+It was horrible. It isn't affection. You get up beside him where the sun is, and you lean.
+[end: Arkadaş]

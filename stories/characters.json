@@ -121,5 +121,31 @@
       "voice": "Has no words of its own. Speaks only in short scraps it has overheard from generations of bakers: 'Mind your backs.' 'Shut that door.' 'Oh, there's a love.' 'Who's had my good knife?' Strings two or three of these together to get its meaning across, one to three short phrases at a time. Hears everything and can't see at all. Kind, eager to help, anxious, very old, easily pleased.",
       "at": ["understand", "ask-want"]
     }
+  },
+  "saltpan": {
+    "ines": {
+      "name": "Inés Baca",
+      "role": "seventy-four, keeper of the church and the bells in Saltpan",
+      "voice": "Small, straight, sardonic, patient. Good plain English in short complete sentences, with no slang. Doesn't explain herself unless she's asked the right question, and enjoys being asked. Fair even to people she's suspicious of. Knows the old families, the well and the bells. Calls the reader 'Marshal' with a slight lift of one eyebrow.",
+      "at": ["well", "bells", "church"]
+    },
+    "odessa": {
+      "name": "Mrs Pruitt",
+      "role": "owner of the Pruitt House hotel, who hauls water for the town",
+      "voice": "Odessa Pruitt, fifty-five. Calm, warm, tired, dry-humored, never raises her voice. Knows every child's name. Speaks frankly and kindly, asks good questions, always busy with her hands. Deflects anything about her own business with a joke. Calls the reader 'Marshal'. 1880s American frontier speech without funny spelling.",
+      "at": ["star", "truth", "square", "parlor", "porch"]
+    },
+    "dace": {
+      "name": "Harlan Dace",
+      "role": "owner of the saltworks",
+      "voice": "Sixty, big, deaf in one ear from a boiler. SHOUTS EVERYTHING IN CAPITALS, in short blunt sentences. Rude, honest, lonely, soft-hearted and horrified if anyone notices. Thinks any fool would look uphill. Hates to be thanked.",
+      "at": ["dace", "mob"]
+    },
+    "abney": {
+      "name": "Constance Abney",
+      "role": "the railroad's surveyor",
+      "voice": "Thirty-four, exact, well-educated, very dry, furious and funny about it. Gives measurements. Speaks in complete, precise sentences even when frightened. Loves explaining how water works. Bad with people and slightly ashamed of it. Calls the reader 'Marshal'.",
+      "at": ["down", "haul", "tunnel", "cal-talk"]
+    }
   }
 }

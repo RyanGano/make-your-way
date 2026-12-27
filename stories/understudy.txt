@@ -457,10 +457,279 @@ It isn't pipes. It's not a cue. It was *there*, on the other side of that green 
 
 "Beginners, please," says the relay, a long way off, in Rochdale. "Act One beginners to the stage. That's Mr Pryce, and..." There's that tiny gap. She says your name. You've never heard it over a tannoy. It sounds like someone else's, someone rather good.
 
-You could shift this. It wouldn't take long; five minutes, with half a dozen people pulling. But it's 7.25. There are four hundred people sitting out there. There's a critic from every paper. If you go out there now and stop this show, for a noise in a wall, and it turns out to be a loose shutter banging in the wind on Paradise Row, then you're the understudy who lost her nerve, or his, or whoever's it was; and you'll be hoovering until you die.
+You could shift this. It wouldn't take long; five minutes, with half a dozen people pulling. But it's 7.25. There are four hundred people sitting out there. There's a critic from every paper. If you go out there now and stop this show, for a noise in a wall, and it turns out to be a loose shutter banging in the wind on Paradise Row, then you're the understudy who lost their nerve on the one night it was wanted; and you'll be hoovering until you die.
 
 You put your palm flat against the green. It's quite cold. You wait, and count sixty; but it doesn't come again.
 
 > "LOMAX!" Get the crew. Get everybody. Shift it now, and hang the curtain. -> free-judith
 > Go and tell Lomax, and let her send somebody. You're called. -> beginners
+
+## free-judith
+[art: green-door | 7.29.]
+You wouldn't have thought that Lomax could shout. It turns out that she's been saving it.
+
+They come from everywhere. There are stagehands, and the box-office manager in a bow tie, and Bev with an iron. Gideon takes the weight of a whole Venetian palace on his back, and swears at it in verse. "*Heave!*" says Lomax. The stack groans. It shifts an inch, and it shifts a foot; and there's a gap between the last of the flats and the wall, that's as wide as a person, if it's a thin one. The painted lump comes round in your hand with a crack, like a knuckle.
+
+The green door opens.
+
+Inside there's a cupboard. It has a stone floor and another door on the far side, a grey steel one. And there's Judith Farrar, in a long grey cardigan, sitting on an upturned fire bucket. There are cobwebs in her hair. She's holding a dead torch by the wrong end. She'd evidently been about to hit the door with it again.
+
+"Seventy-four minutes," says Judith. "I've been counting. I had a nice little rhythm going."
+
+She stands up, and her knees don't quite do it. You get your arm round her. She's as cold as a fish. She looks at you, at your face, and then down at what you're wearing, and she starts to laugh.
+
+"Oh, *good*," she says. "They found the other one."
+
+She tells it to you there, fast and low, with her teeth chattering, while Bev rubs her hands. She'd had one of those notes. She'd known the writing. So at five past six she went and shut herself in that cubbyhole with Winslow, and she wouldn't go till he'd told her. He said the third act was a fake; it was never Marguerite's; he couldn't say how he knew. And he'd let something slip about a door. A real one. It was Marguerite's own, he said, she had it made; it's in the back wall. "He told me it was nailed fast. I expect that was to keep me off it. Well, you know what I'm like. I thought I'd just have a look. I'd got the thing open a foot, and got myself inside, and half of Venice came down behind me." She's holding on to your sleeve. "It's a *fake*, darling," says Judith. "I've been sitting there in the dark, and thinking, thank God. Oh, thank God, I never could make it lie down."
+
+Behind you nobody's moved. You look round. Leonie's there. She has come down from the office in her odd shoes, and she's heard every word; and she isn't saying it's not so.
+
+"It's 7.29," says Lomax. She doesn't say it to hurry you. She just thinks that you ought to know. "I can hold it for ten minutes. I can't hold it for a chat."
+
+You can hear them, through the curtain, four hundred people. It's a sort of a warm roar.
+
+You take your hands away, and Judith straightens up, and pulls her cardigan round her. She pushes back her hair. You see her begin to do it: you've watched it every night for weeks, how she goes in through some door at the back of her own eyes, and it's Harrow who comes out. And it doesn't happen. She holds up her hands in front of her. They're shaking. They aren't trembling a bit, as they do every night. They're going like leaves.
+
+"Ah," says Judith Farrar. She puts them under her arms. "That's inconvenient."
+
+Everybody's looking at her, and then they're all looking at you. There are two of you, in the same grey wool. It's like something in a dream.
+
+"I can't make them stop," she says, very quietly, so that it's only you who hears. "It was so dark. I kept on thinking, *nobody'll come. It's a play about someone who doesn't open the door.*"
+
+> "It's your part. You're only cold. I'll be right there, in the corner, the entire time." -> judith-plays
+> "Then let's neither of us do it by ourselves." -> two-harrows
+> "Come on," you say. "Pub." Gideon knows all the lines. He's told you so often enough. -> ending-night-off
+
+## confront-early
+[art: satsuma-director | A finished sentence.]
+She doesn't answer. She goes over to the printer, and takes out the page, and folds it in half; and in half again.
+
+"There's a hole," says Leonie. "You know that? There's a hole in the middle of the best play that anybody in this country wrote for fifty years. Everyone's just walked round it, since 1931. They put a *rope* round it. They do *conferences*." She's folding it smaller and smaller. "I've been trying to do this play since I was fifteen. I used to lie there and think, *who is it? Who's at the door?*"
+
+"Leonie."
+
+"Do you know how much money we've got?" she says. "I'll tell you. We've got six weeks. There's a letter in that cabinet. If the roof goes, or the boiler goes; if the *panto* had gone, that would have been it. There'd be flats here. *Luxury* flats, they'd keep the front. And Bev, and Lomax, and him, down there, with his budgie. He's been here since he was fifteen. Where's he going to go?" The paper won't fold any more. She's holding it in her fist. "We're sold out until June," says Leonie. "There were people sleeping on the pavement."
+
+"You didn't answer me," you say.
+
+She looks at you for a time. She's got purple shadows under her eyes. You think that she might be going to cry, and you hope that she won't, because you'd have to do something about it.
+
+"Ask me when it's over," Leonie says.
+
+So there you are. It isn't yes. It isn't anything you could put in front of a trustee. But she's never been able to lie to an actor; it's why she's good.
+
+She slides down until she's sitting on the floor again, among the peel. She starts on another satsuma. She doesn't eat it. "You could go down and tell them," she says. "Lomax would stop it. She'd stop it like *that*. I wouldn't— I'd not say you were wrong." There's a bit of a silence. "Or you can go down there and *do* it. Because I'll tell you something else, and you can have this for nothing. You're good. I've sat at the back of the stalls in the dark, and listened to you with that bloody Hoover. I've never told you. I should have. I thought there'd be time."
+
+You wish that she hadn't said that. You wish it with your whole heart.
+
+Up through the floor comes the sound of the house. It's nearly full. They're not a mob, or critics, or the news, from up here; they're only a lot of people, who've come out in the rain to be told a story, and have paid for it. You wonder what they'd say. You wonder what *she* would, the one it's supposed to belong to, who walked off that stage one night in the middle of a line.
+
+"Quarter of an hour, ladies and gentlemen," says the relay, in the end. "Fifteen minutes."
+
+Nobody's going to decide this for you. You'd rather thought that somebody would.
+
+> Go down and tell Lomax. All of it. Stop the show. -> ending-cancelled
+> Put out your hand, and take the segment she's holding up. Then go and get into the cardigan. -> beginners
+
+## beginners
+[art: wings-dark | "Stand by, Harrow."]
+You're in the cardigan. You don't altogether remember getting into it.
+
+It's dark in the wings, and it's crowded, and nobody's making a sound. There are stagehands lined up along the wall like people waiting for a bus. Someone squeezes your elbow. Someone's put a glass of water in your hand, and you find that you're holding a banana. They've looked everywhere for Judith. They have been through the boiler room and out along the gutters; one of the lads has been behind the flats with a torch, and he says that it's all quiet there. Nobody's found her. If anyone has, they've not told you.
+
+It's 7.34. They've held it for four minutes. You can hear the house through the curtain, that big soft noise.
+
+A voice comes over the front-of-house speakers. It's the box-office manager. He's put on his announcing voice. "Ladies and gentlemen. At this performance, owing to the indisposition of Miss Judith Farrar, the part of Harrow..."
+
+He says your name.
+
+It's a groan. You'd always wondered what it'd be like. It isn't a nasty one. It's four hundred people all being let down gently at once; it's how you'd sound if you'd opened a present and it was a scarf. There's a rustle, as they all look you up in the programme, and you're there, on page nineteen, under *Second Neighbour*. There's some seats go up.
+
+"Ignore it," says a voice, by your ear. It smells of cheese and pickle. "They did that for me at Hull. All forty. It's rather bracing." It's Gideon, in Cobb's waistcoat. He gets hold of your hand and he shakes it up and down, once, very hard, like a pump. "Look at the other fellow," he says. "That's all it is," and he's gone, round to his own side, on his toes, as light as a cat.
+
+You can see Lomax from here. The desk light's coming up under her chin. She has got a pencil behind each ear, and one finger down on a line in the book. She's looking at you. She's got one hand on a switch.
+
+"Stand by, tabs," she says into the headset, quite conversationally. "Stand by, LX one to four. Stand by, sound. Stand by..." She takes her finger off the page. "Stand by, Harrow," says Lomax.
+
+You've waited all your life for someone to say it.
+
+Noor's kneeling at the sound desk, a yard away. She has plugged everything in. She turns up her face to you, all blue from the screen. "I've got the knock on a button," she whispers. "It comes after 'I shan't.' It's three, and I've put a bit of echo on. Is that all right? Do you want it louder? Judith liked it loud." She's got her finger over it. It's a small black square, and it's been labelled, on a bit of white tape, *WHO'S THERE?*
+
+You think about it. You've been hearing that knock all night, one way and another, through every wall in the building. You could do it in your sleep. There's a lot to be said for knowing just what you're going to get.
+
+And then again, it's a play about someone sitting in a room and listening. You've got four hundred people out there who know precisely what's coming. Suppose it didn't.
+
+"House lights," says Lomax. "Go."
+
+It goes quiet on the other side of the curtain. It's like a wave drawing back.
+
+> "It's perfect. Do it just like you rehearsed." -> act-one
+> "Leave it out," you whisper. "Don't play it. I'd sooner listen to nothing." -> act-one-live
+
+## act-one
+[art: first-entrance | Harrow's kitchen.]
+The curtain goes up, and it's bright, and you're in your own kitchen with your back to the sea.
+
+That's what it's like. There's a warm wall of light, and then there's an edge, and after that there's a very large dark, and it's breathing. You've got a kettle in your hand. You're supposed to cross to the stove with it. You think, quite calmly, *I can't walk.* And then somebody does, in a long grey cardigan; they go over there with a shuffle that you never planned, and put the kettle down, and look at it.
+
+"I don't know why I bother," says Harrow. "You only want filling again."
+
+They laugh.
+
+It isn't a big one. It's a sort of a chuckle, that starts at the left-hand side and rolls across. But it hits you in the chest like a hot dinner. You hadn't known. Nobody had told you it was *warm*. You turn round and give the kettle a dirty look, and there's another.
+
+After that you're not thinking about it. It comes up out of the floor. Gideon knocks at the window and puts his head in, and he's Cobb, he's come about some sugar; he looks at you out of those pale, scared eyes, and you look at him. The rest's carpentry. You do the bit with the chair. You do the man from the gas. They're leaning in; you can feel them do it, all together, like a field. *She's good,* somebody whispers in the second row, or perhaps it's *he*, you can't hear, and you couldn't care less.
+
+And you come to page eighteen.
+
+"There's somebody at your door, Harrow," says Cobb.
+
+"There is not."
+
+"There will be. It's gone nine."
+
+"Then they can stand there. I shan't," says Harrow. And you stop, with the bread knife up in the air. You wait for it.
+
+It's lovely. It comes out of the big speaker, up on the left. *Knock. Knock. Knock.* It's round and dark, with a bit of an echo on it. A delighted shiver goes through the house. They've been looking forward to that since they were at school. You count your two beats. You bring down the knife on the loaf.
+
+*Knock.*
+
+That isn't in the book.
+
+It's from behind you. It's a different sort of a sound. It's dry, and it's flat; it's got no echo at all. It isn't in the theatre. It's in the *room*.
+
+*Knock.*
+
+The house has stopped breathing. You see Gideon. He's got his back to them, and he isn't Cobb, it's Gideon looking at you, and he's gone the colour of putty.
+
+*Knock.*
+
+There's a silence that you could lean on. There's a line. There's a line now, and it's yours. You reach out your hand for it, just where it always is; and it's not there. There's the bread and there's the knife, and the light. There isn't a word in your head. There's only a door, upstage, that's made of canvas. It hasn't got anything behind it. And you're standing with your back to it.
+
+> Turn round. Look at the door, for as long as Harrow would. -> act-two
+> Don't look. Open your mouth, and trust that the line will be there. -> dry
+
+## act-one-live
+[art: first-entrance | Listening to nothing.]
+The curtain goes up, and there's so much light that for a moment you think something's gone wrong.
+
+Beyond it there's the dark. It's bigger than it ever was from the hoover's side. It has a sort of a tide in it. You're in Harrow's kitchen, with a kettle, and you've got to cross to the stove; and you do, somebody does, in an old grey cardigan. They look into the kettle as though it had let them down.
+
+"I don't know why I bother," says Harrow. "You only want filling again."
+
+There's a laugh. It comes over the footlights and it's *warm*. It nearly knocks you over. You hadn't expected it to have a temperature. Nobody ever tells you.
+
+So that's all right. That's more than all right; it's the best thing that's ever happened to you, and it goes on happening. Gideon sticks his head in at the window, wanting sugar. He looks at you, and you look at him. The gas man comes. You find out that there's a laugh on the chair, that Judith never got. They're with you, all four hundred, you can feel the weight of them, like having a big dog on the end of a lead. It's page eighteen before you know it.
+
+"There's somebody at your door, Harrow," says Cobb.
+
+"There is not."
+
+"There will be. It's gone nine."
+
+"Then they can stand there. I shan't," says Harrow. The bread knife stops in the air.
+
+And there's nothing.
+
+Noor's got her hands in her lap; you can see her. You listen. The whole house is listening. They know what comes here. They've known it since they were thirteen. They're waiting for those three great knocks, and they don't come; and it goes on, and it gets longer; and nobody's coughing. You turn your head by about an inch. Harrow's face does something that you'd never have thought of. It isn't relief. It's what you'd look like if you'd sat at home, every night for twenty years, dreading the telephone, and it didn't ring.
+
+*They're not coming,* thinks Harrow. *Not tonight. They've given up on me.*
+
+You hear a woman say, "Oh," quite softly, in the dark.
+
+You did that. You did it with *nothing*. You're so pleased that you nearly miss it.
+
+*Knock.*
+
+It's behind you. It's dry, and flat, and rather tired. It isn't a cue. Noor's shot up on to her knees; she's got both of her hands in the air, to show you.
+
+*Knock.*
+
+Gideon has got his back to the house, and he's not Cobb any longer. He's an old man that's gone the colour of putty. *That's not—* says his mouth.
+
+*Knock.*
+
+You never heard a silence like it. You could stand a spoon up in it. There's a line that goes here. It's your line. You know it as well as you know your own name; and you put out your hand for it, in the place where it always is, and it's gone.
+
+> Turn round. Look at the door, for as long as Harrow would. -> act-two
+> Don't look. Open your mouth, and trust that the line will be there. -> dry
+
+## dry
+[art: first-entrance | Eleven seconds.]
+It isn't there.
+
+You've heard about this. They've all got a story; they tell them in the pub, and everybody howls. They say that it goes white. It doesn't, it's quite clear. You can see everything. You can see the crumbs. You can see a man in the third row, with his chin on his hands, and there's a red light over the exit. You can hear your own blood. Your mouth's open. You just haven't got the least idea what people say.
+
+*One,* you count. *Two.*
+
+It's a good loaf of bread. Bev makes it. It's a real one, she says you can tell from the gods if it's foam.
+
+*Four. Five.*
+
+Gideon's moving. Bless him, he's moving; he's strolling round the back of the table as if he'd got all night, and he's picked up the biscuit. It's been on that plate since the dress rehearsal. It's a prop, and it's varnished. He looks at it. He looks at the audience, and he puts it in his mouth, and he starts to chew.
+
+There's a titter. *Crunch,* goes the biscuit. His eyes are watering. He'd do that for you. He's going to break a tooth.
+
+*Seven. Eight.*
+
+In the corner there's a small, steady glow. Lomax hasn't moved. She hasn't got up, or waved. She's leaning forward by about an inch, with her finger on the page. She says it so low that it hardly gets as far as you; it doesn't sound like a prompt. It's flat, and it's calm. It's how you would speak to somebody on a ledge.
+
+"*It'll be the wind,*" says Lomax.
+
+It's the line. It's four words. You hear them and you understand them. They're lying there in front of you, like a coat that someone's holding out, and all you need to do is put your arms in.
+
+*Ten.*
+
+It's funny what goes through your head. There are two of you up here. There's one that would give anything to say it, and get on. And there's another one, who's just noticed that there's a way off, on the left. It's only four steps. It's dark there, and it's cool. You wouldn't be running away. You'd only go for a second, to breathe. There's the stage door, and there's the street, and the rain. You could stand in the rain for just a minute. Nobody's ever died of a pause.
+
+Somebody else did that. It was here, too. You wonder if that's all it was: that she'd only gone to get some air.
+
+*Eleven.*
+
+*Crunch,* goes Gideon. He's looking at you over the biscuit, with tears running down his cheeks. It's the kindest face you've ever seen.
+
+> Grin at Lomax, in front of everyone. "It'll be the *wind*," says Harrow, "thank you." And on. -> act-two
+> It's only four steps. You'll be right back. -> ending-iron
+
+## act-two
+[art: act-two-table | Harrow's hand.]
+It holds. It more than holds. You couldn't say when it was that you stopped acting.
+
+Act One comes down on a laugh, and there's a blackout, and some hot tea in the dark; and it's up again. It's winter in Harrow's kitchen now. There's less on the table. Cobb's got a cough. It's the same jokes, nearly word for word. She was clever, Marguerite; they're the same jokes, and there's nobody laughing.
+
+And the knocking goes on.
+
+There's no button any more. You see Noor, in the corner of your eye, with her hands held up in front of her chest like somebody being robbed. It comes when it wants. It's always three, and it's always slow, and it's always there behind you; and it ought to ruin everything, and it doesn't, it's the most terrible thing. It *answers*. "Is it that you're lonely?" says Cobb, and you don't reply. *Knock.* "You could just ask them who they are." *Knock.* You've stopped waiting for it. You listen the way you listen to a person. You have begun to know things about whoever that is. They're tired. They're cold. They've been at it a good long while, and they don't really think that you'll come; but they've made up their mind to go on asking.
+
+You think that you might be going to cry, and Harrow doesn't. Harrow never has.
+
+Gideon's the best he's ever been. He's got his hat on. It's the end of the act. "Well," says Cobb, at the window, "I shan't come tomorrow. I can't be doing with it. It isn't the knocking, Harrow. It's watching you hear it." And he goes. He pulls the window down, and there you are.
+
+There's just the one lamp. There are four hundred people, and there isn't a cough. You get up. You take a long time over it. You cross the floor, in your slippers. It's eleven steps; you've counted it with a hoover. The set door's painted brown. It's got a real latch on it, a cheap one, from the ironmonger's. You put out your hand, and you see it, in the light. It's an old hand. You don't know how it got to be so old.
+
+*Knock,* it goes. It isn't coming from behind this door. It's farther away than that. It's from right up at the back. *Knock.*
+
+You lay your fingers on the latch.
+
+*Knock.*
+
+Blackout.
+
+There's no sound. You stand there, with your hand on the thing, and your heart going. You think, *they hated it*. And then it comes down on you like a roof. They're *shouting*. Down comes the curtain, and somebody's got you round the waist, somebody's crying on your neck, it's Bev. "Twenty minutes," Lomax is saying. "Interval, ladies and gentlemen. Twenty minutes, please. *That's* how you do it."
+
+Noor's in front of you. She's got her headset round her neck. She isn't smiling.
+
+"That wasn't me," she says.
+
+"I know."
+
+"No, but *none* of it was me. I pulled the plug out in Act One. I took the *fuse* out." She's got hold of your wrists. Her fingers are freezing. "I worked it out," says Noor. "It stops when you stop talking. It's not pipes. Pipes don't *listen*." And she pushes something at you. It's a plastic wallet, with some raffle tickets in it, all in blue capitals. "And I've worked this out too. Lomax gave me the signing-in book for the fire roll. Look at the *R*s. It's the same. It's *Winslow*." She's nearly in tears. "Why would *Winslow* not want us to do it? He's *lovely*."
+
+There's a crowd at the pass door already. You can see Leonie, behind them, trying to get through. She isn't looking at you. She's looking up the stage, past the kitchen, into the dark at the back.
+
+You've got twenty minutes. It's nineteen, now.
+
+> "Get a torch," you say to Noor. "Come on. It's behind those flats." -> interval-search
+> Go to the stage door. Ask Winslow, and don't leave till he's told you. -> interval-winslow
+> You're halfway through a performance. Go and sit down. Drink some water. Get ready for Act Three. -> interval-stay
 

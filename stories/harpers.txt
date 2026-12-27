@@ -244,3 +244,267 @@ On the far roof Amennakht has started to pack away his pens. He's doing it slowl
 > Be at the gate at dawn, with Khnum. -> walkout
 > "Thank you," you tell Hay. "I'd like some stew." -> hay
 > Help the scribe to carry his pens home. -> scribe
+
+## plaster
+[art: plaster-night | He works by touch.]
+When the last voices have gone away up the passage, Nebre takes off his good kilt, folds it, and mixes the lime.
+
+You fill the hole first with chips, packed tight. Over that go split reeds, pressed in crosswise, and over the reeds the first coat, brown and coarse, with chopped straw in it. It's plasterer's work, and beneath a master draughtsman, and he does it better than the plasterers. He lays it on with the flat of his hand. He feels for the edge and draws it out, thinner and thinner, until you couldn't say where the old wall ends and the new begins. You hold the lamp. He's never once asked you to bring it nearer.
+
+He leaves a gap down by the floor, about as wide as a pair of shoulders. "Until we're sure there's nothing we want from in there," he says.
+
+Then he does the white. It has to be as fine as cream, and it has to be smoothed before it dries, and the light should be held low, so that any ridge will throw a shadow. You see one straight away. It's as long as your arm. He passes his palm across it, and frowns, and passes it back. He goes over the place a third time.
+
+"A bit higher," you say.
+
+His hand moves up. It stops. It stays there, spread out on the wet wall.
+
+"How bad is it?" says Nebre.
+
+You think he means the ridge. You're about to tell him so. And then you find you can't speak.
+
+"The line," he says. He's still got his back to you. "On the shoulders. On the long curves. I can generally tell where I am with those. It's the small things, isn't it? Hands."
+
+"Elbows," you say.
+
+"Elbows." He nods slowly. "By how much?"
+
+You hold up two fingers, and then you see what you've done, and your face goes hot. "Two fingers," you tell him.
+
+He takes that in. Somewhere in the hill a bit of rock ticks as it cools. "It was the flood before last," says Nebre. "I'd look at a star and it would have a ring round it. Then there was a morning when I went to dip my brush, and I missed the pot." He's smoothing the plaster again, quite steadily, just where you told him. "I've been waiting for someone to say. I used to lie there and practise what I'd answer. And every morning I'd put my hand on the wall, on yesterday's work, and I'd feel for the black, where it had dried. It stands up, you know, just by a hair. So I knew where I'd put it, and I could feel where you had."
+
+"I didn't want—"
+
+"You draw like me," he says. "It's a remarkable thing. It's as like me as my own; only it's better, because you're looking." He wipes his palms down his bare thighs, and turns his face towards you, and the lamp shows you his eyes. They're brown, and there's a milkiness in them, like water that a brush has been rinsed in. You can't think how you hadn't seen. Everyone in the village must have been not seeing it, very carefully, in their own way. "Two days," says Nebre. "I only want him to walk down this hall and see it finished. After that they can put me out with the goats."
+
+You can't find anything to say, so you wash the brushes. He lets you. He's crouched down beside the gap; he's holding his hand in front of it, feeling the cool air come through.
+
+"The ducks," he says. "When you were in there. You told me there were ducks getting up out of the reeds. Did one of them have its feet the wrong way round?"
+
+You have to think. You laugh out loud. "Yes!"
+
+"Ha!" says Nebre. He looks about twelve years old. "He never could do feet. That's my grandfather. He painted a king's house when he was a young man, and he'd never say whose. We'd ask him. He'd say that he'd forgotten." He puts his arm into the hole up to the shoulder, and spreads out his fingers in the dark. "I'd like to put my hand on it," he says. "Once. It won't take long. And I shall want somebody to tell me where the pillars are."
+
+It's late. It must be dark outside by now. You've got a gap to close; and somewhere on the other side of this hill there's a way down into that room, and by daylight anything that the men have left behind there might be gone.
+
+> Take his hand, and guide him through. -> grandfather
+> Close the wall, see him home, and go round over the hill, to the way that they came in. -> nighttomb
+
+## scribe
+[art: scribe-lamp | Not received.]
+The scribe of the tomb lives in the last house but two. He opens the door the width of an eye.
+
+"I've got something that has to be written down," you say. It's the only thing that you can think of that would get you in.
+
+It gets you in. Amennakht's front room is no bigger than anyone else's, but you've never seen so much of the wall. There isn't a cushion, or a hanging. There are jars. They go all the way round, in rows, with a tag at the neck of each one; and you see that each tag has a year on it, and that there are twenty-nine.
+
+"It's every day," says Amennakht. He coughs into his sleeve. "Who was at work. Who was ill, and with what. How many wicks. If somebody's donkey died, I put that in as well." He seems to expect you to laugh. "I know that nobody reads it," he says.
+
+There's one lamp, with one wick. The sheet for this month's lying open on his knee-board. It's a tidy column. There's the day, and what was owed, and at the end of each line he's written the same two words, in red.
+
+*Not received. Not received. Not received.*
+
+You get out the seal, and put it on the board, in the light.
+
+He doesn't touch it. He bends down, until his nose is nearly on the clay. You can see his lips move as he reads. He goes so still that you begin to wonder if he's stopped breathing; and then he reaches for the lamp, with great care, and moves it a little farther off, as you would with something that might catch.
+
+"That's this year's," says Amennakht. "They change the edge every year. They've added a bee. Where..."
+
+So you tell him. You keep your voice down. When you get to *sixty* he puts his hand over his eyes.
+
+"But then it left," he says. "Do you understand? I've been writing *not received*, and it's true, and I thought, it hasn't come, for they haven't got it. The king's at war, or it was a bad flood. One makes up reasons. But if it left the granary, and it was sealed, then there's a man over there, with a reed like mine, and a board like this, and he has written *delivered*. And that's true, too." He's got up. He walks up and down; it's three steps each way. "There are two books," says Amennakht. "They both tell the truth. And no one has ever put the one beside the other. Why would they? They're on different sides of a field."
+
+"Can't you go and ask?" you say.
+
+"I?" He gives a sort of gasp. "I've a post to lose. I've a mother-in-law. I'm not a brave man, Reed. When I have to go in to the temple to collect the ink I don't sleep the night before." He sits down again. He's looking at the seal. He puts out one finger, at last, and turns it a little, to line it up with the edge of the board. "One seal's a story," he says slowly. "You found it. You might have found it anywhere. But two books are a proof. And there'd be a name. Someone must have put his sign to it each month, as having received it. They'd never have let it go without."
+
+It's very quiet. Along the street, up on the roofs, you can hear them talking, all of them together, like a river going over stones.
+
+"They mean to walk out," says Amennakht. "Khnum's lot, and all the rest of them. At dawn. They're going to go through the five walls and down to the temple, and say that they're hungry. It's never been done. I ought to tell them it's forbidden." He takes up his reed, and looks at the point. "If they do, somebody will have to go in and speak for them," he says. "Somebody who can write. They'd have to let him in. He'd be in there with the overseer, and that book would be on the shelf."
+
+He's gone quite grey. You see him write down the date. He writes it very neatly.
+
+"I'd want an ink-carrier," says the scribe of the tomb. "To hold me up. But if I had something in *his* hand to lay next to it. A tally, or a note. They must have kept count somehow. If anybody had left so much as a potsherd in that hole..." He doesn't finish. It's a dark night, and it's a steep hill, and he'd never ask you.
+
+> Go up over the hill tonight, and see what they've left with writing on it. -> nighttomb
+> "I'll carry your ink," you say. -> temple
+
+## donkeys
+[art: donkey-lines | A chip out of the near fore.]
+You hear the whistling before you see anyone. It goes up and down the scale and never settles on a tune.
+
+The water comes to the village on donkeys, for there's no well. It's two hours there and back, from the river up to the big jar at the gate, all day long, every day of the year. The lines are down below the first of the guard walls, where there's a strip of shade. There are fourteen donkeys, standing with their heads down and one hip slack. You go along behind them, bent double, looking at feet.
+
+"She kicks," says a voice.
+
+You straighten up. There's a girl sitting on the wall, with her heels drumming on it. She's about fourteen, as thin as a rope, and burnt nearly black. She's got a switch behind her ear like a scribe's pen. You've seen her every day of your life, going by, and it strikes you that you don't know what she's called.
+
+"I'm Tabes," she says, as if you had asked. "You're the one that they call Reed. You do the black. That one's Vizier."
+
+It's a small grey jenny, very neat, with a white nose. She's looking at you along her shoulder, with an expression of weary good sense.
+
+"Why's she called that?"
+
+"Because she's worn out, and she's always right," says Tabes. "What do you want with her foot?"
+
+You don't know how to go about it, so you simply ask to see. She gets down. She runs her hand along the grey foreleg, and it comes up in her palm like something on a hinge. There's a chip out of the front of it, on the near side, the shape of a new moon.
+
+"She did that at the end of the harvest," Tabes says. "On the rocks." And then she looks up. She has very sharp black eyes. "What rocks would those be, d'you think?" says Tabes. "Seeing that you're from up there?"
+
+"The back of the hill," you say.
+
+She lets the hoof down gently. She doesn't say anything. She takes the switch from behind her ear, and pulls a splinter off it. A little way off, one of the donkeys sneezes.
+
+"He said that it was stone chips," says Tabes. "He said there was a place to tip them. It's at night, when there's no moon. It's six or seven of us at a time, up the wadi and round the back, and he's got it fixed with the watch. He gives me two loaves. I've four brothers." It's coming out in lumps. "I *did* think. I thought, *who takes stone chips up a hill?* They come out of a hill. You take them down. I lay there and thought about it. And the sacks weren't heavy like stone. They *gave*." She kicks at the dust. "I could have asked him. I thought that if I asked there wouldn't be the two loaves. So I didn't."
+
+"I don't think I would have, either," you tell her.
+
+She gives you a glance, to see if you mean it.
+
+"What's in them?" says Tabes.
+
+You tell her. You watch it go home. Her face doesn't change; she only gets thinner, somehow, as you look at her. She's carried their water up to them every day. She knows how many there are in each house.
+
+"I'll *kill* him," says Tabes.
+
+"Who is he?"
+
+But she doesn't know. He's never told her a name. He meets her at the bottom of the wadi with a cloth round his head. He whispers. He's always been nice; that's what makes her so wild. He'd ask how her brothers were. He'd never go past Vizier without giving her something. "He's got figs," Tabes says. "Dried ones. He's got a bag on his belt. She'll go to him before she'll come to me." She's scrubbing at her eyes with the back of her wrist. "There's a load tomorrow. He told me yesterday. All of the donkeys, all night. Only it's *down*, this time; it's down from the hill to the landing, in the reeds. There'll be a boat."
+
+You've gone cold, for all the heat that's coming up out of the ground. You know a man with a bag of figs. Everybody does. He's had it on his belt for as long as you can remember, and there's always one in it for you. He's the kindest person on the street. He's lending bread to half the village. You see him in your mind's eye, sitting on his heels, holding one out, and it doesn't fit. You try it again, and it goes on not fitting, like an elbow that's two fingers out.
+
+*You must come and have supper with us,* Hay had said, only this morning. He'd meant it. He always does.
+
+The sun's gone. There's a long red light along the river, and the reeds by the landing are turning black.
+
+> Go back up to the village, and have supper with Hay. -> hay
+> Go down to the landing, and see if there's a boat. -> river
+
+## walkout
+[art: five-walls | Day ten. Dawn.]
+There are five walls across the road between the village and the world, and at each there's a gate, and a guard with a spear.
+
+You get to the first as the sun's coming up. You'd thought that it might be you and Khnum. But when you look behind you there are sixty of them. They've come out of their doors one by one, in their working kilts, not looking at each other much. The foreman's there, holding a lamp that he's forgotten to put out. There are old men who haven't walked down this road in ten years. Nobody has brought a mallet. They've all got their hands hanging at their sides, as if they'd put them down somewhere and couldn't think what for.
+
+The guard at the gate is called Pashed. He's married to somebody's cousin. He looks at the sixty of you, and then at his spear.
+
+"You can't come through," he says.
+
+"No," says Khnum. "I know."
+
+And he goes on standing there. You're all standing there. A cock crows, back in the village. Pashed's looking at Khnum's youngest, who's sitting up on his shoulders with a fist in his hair. She's looking at the gate with interest.
+
+"I'd have to stop you," says Pashed unhappily.
+
+"We're hungry," says Khnum.
+
+He doesn't shout it. He says it to him quite quietly, as if he'd been asked. Pashed opens his mouth, and nothing comes out; and his spear goes slowly over to one side until it's leaning on the wall. He steps back. He doesn't seem to know that he has.
+
+By the third gate they've begun to say it all together. It isn't a song. It's only the one thing, over and over, in time with their feet. *We are hungry. We are hungry.* You feel it in your breastbone. There's a woman hoeing beans in the first of the green fields, and she straightens her back to see you go by, all these thin men, white with plaster dust, squinting in the sun, for some of them have hardly ever been out in it. She takes up her basket. She runs along beside you, putting an onion into every hand.
+
+They'd never planned what they'd do when they got there. There's the big temple, with its white granary domes, and a very high wall round it. There's a smaller one beside that, that belonged to an old king whom nobody bothers much about; it's got a good thick strip of shade along the back. So you sit down in that. Sixty people sit down in the shade, with their backs to the wall, and fold their arms.
+
+It's very quiet, after the walking. You can hear a pigeon.
+
+"What do we do now?" says someone.
+
+"This," says Khnum.
+
+And after about as long as it takes a wick to burn a finger's breadth, things begin to happen. Clerks' heads come up over the top of the big wall, one, and then three, and then a whole row, like birds. The two foremen go along the line, pleading. They swear great oaths. The king will be told! They'll all have bread tomorrow! Nobody gets up. A priest comes out and says that this is a holy place, and somebody's grandfather says that so's a stomach. You can hear them running about, inside there. Doors bang. There are sixty men sitting down in the shade, doing nothing whatever, and it's as if you'd put a stick into an ants' nest.
+
+"It's *working*," Khnum says in your ear, very loud, amazed. "What is it that's working?"
+
+You don't know. You've got the clay seal in your brush-bag, and it seems to weigh as much as a sack. You ought to put it into somebody's hand. There's Captain Mentmose, up at the guard-house on the valley road; they'll be sending to him by now, to have you moved. There's the granary itself. They've said that they'll let one man in, to talk; it's Amennakht, the scribe, and he's standing by the gate with his pen-case held against his chest, looking as though he's going to be sick. He's got nobody to carry his ink.
+
+And there's the wall. It's right in front of your nose. It belongs to a temple, it's as high as three men, and it's the whitest, smoothest, emptiest wall you've ever seen in your life. You've got a pot of black.
+
+> Go and find the captain, before the captain's sent to find you. -> medjay
+> Pick up the scribe's ink. -> temple
+> Take out your biggest brush. -> ending-hungry
+
+## hay
+[art: hay-supper | There's a lamp in every room.]
+"Reed!" says Hay. "Good. Come in, come in, you're letting the smell out."
+
+He's got a lamp in every room. You hadn't ever thought about that. There's a cloth on the table with a border. There's a stew, with an entire goose in it. His little boy, Pai, moves up to make room for you, and puts his own bread on your plate, because he's been told that you're a guest.
+
+You mean not to eat. You've eaten half of it before you remember.
+
+"That's right," Hay says. He watches you as you'd watch a plant that you had just watered. "You're too thin. I say it to Iyneferti. I was a thin child; you'd never think it." He slaps his stomach. "There was a year when the river didn't come. You won't remember. I was six years old. My father went and stood in the fields every morning, looking south. We ate the seed corn, and after that we ate the donkey, and there was a kind of cake that my mother made out of palm bark." He's breaking his bread up into small, equal pieces, and setting them in a row. "I had a sister," says Hay. "She was four. She used to ask me when it would be supper. She wasn't complaining. She'd really like to have known." He lines up the last of the pieces. "I made up my mind then. I thought, *I'll always have something put by.* There's never a year goes past, Reed, that I don't think, *this'll be the one.*"
+
+He isn't lying. You know what it looks like when a line's false, and this one's true from end to end. You put down your spoon.
+
+"And how's the old man?" says Hay gently. "How long has it been, now? About a year?"
+
+There's a silence.
+
+"I don't know what you mean," you say.
+
+"I look at that wall every morning. It's my job. I see a red elbow, and I see a black one." He's lowered his voice, so that Pai shan't hear. "I've never said a word. I never would. It's a fine thing that you've done, and it's a fine piece of work. I'd only be sorry if anybody were to point it out. The Vizier, for instance. They're not sentimental, those people. He'd be out of his house in a week." He pushes the dish across to you. "Have the leg," says Hay.
+
+It's kindly said. You feel it go round your neck, as soft as a scarf.
+
+"What I need," he says, "is somebody with a good clear hand, and sense. I've a lot of small accounts. It's just the lending; half the street's in my book, poor souls, and I'm a wretched hand at figures. You'd come by of an evening. You'd eat here. And you'd never have to worry again, about him or about yourself." He gets up, with his hand on your shoulder, and it's a warm hand. "Think about it. I'll just go and see to the wine. I've a man waiting for me tonight, down at the river, and I must send to put him off till tomorrow."
+
+You hear him go through to the back, humming.
+
+You sit there with the goose. You look about you, since you're somebody who looks. There's a chest by the door, standing open, and it's empty; there are marks in the dust where things have lately been. In the corner there's a jar, long and narrow, the sort that you'd keep a plan in. There isn't a plan. But there's a tag round its neck, with writing on it, thin and upright, in a hand that you'd know anywhere. It's Nebre's. It says *The King's House, in its halls.* That jar's been missing from the tomb since the flood; they'd turned the whole village out to look for it. Hay had helped.
+
+Beside the door, side by side, there are his sandals. The left one's mended with a twist of red cord.
+
+"Do you want my fig?" says Pai.
+
+He's holding it out to you. He has his father's smile.
+
+> Go out quietly by the front, and down to the river, where there's a man waiting. -> river
+> Go up over the hill to the old tomb, while he thinks you're at home in bed. -> nighttomb
+> Sit where you are till he comes back, and tell him yes. -> ending-figs
+
+## grandfather
+[art: cat-and-mouse | He never could do feet.]
+He goes in first, on his stomach, like a boy going under a fence. You hand him the lamp, and he laughs, and hands it back.
+
+"You hold that," says Nebre. "Which way's the wall?"
+
+You take him by the wrist, and lay his palm against the paint.
+
+He doesn't say anything at all. He stands with his forehead nearly touching it. Then the other hand comes up. And he begins to walk, sideways, very slowly, with both his hands spread out flat, and they go over the wall in front of him like two animals that have been let out in a field. He's reading it. You keep beside him with the light, though he hasn't any need for it, and you tell him when there's a pillar; and as he goes he talks, half under his breath, and it isn't to you.
+
+"There's the ground line. All in one. Look at that. You old show-off... That's a reed. That's another; you did those with your left hand, you were talking to somebody. What's this? Oh, it's a duck. Oh, *Grandfather*." He's got a finger on its feet. His shoulders are shaking. "Seventy years a draughtsman," says Nebre. "He told me that the secret was to put them behind a bush."
+
+You've never heard him laugh for so long.
+
+He's come as far as the king. He goes up on his toes to find the shoulder, and he follows it down, along the arm, to the hand that's holding the goddess's hand. He feels across, to where the name would be; and his fingers go into the hole.
+
+He's quiet. He goes on to the next, and that's the same. You walk the whole length of the hall with him like that, from one to another. They've been very thorough.
+
+"They tried to make him not have been," says Nebre.
+
+"Who was he?"
+
+"I don't know. That's what it's *for*. He'd have done something; or he hadn't, but he lost. And the next one sends for a man with a chisel." He's rubbing the dust between his fingertips. "You'll have been told that a name's a sort of label. It isn't. It's the thing that they call you to supper by. When there's nobody left who can say it, then you don't come." He turns his face about in the dark. "He'd have hated doing that," Nebre says. "Grandfather. If he was still here, when they sent the man with the chisel. He'd been years at this. He'd have had to stand and hold the lamp."
+
+You've gone down on one knee. You were only looking for somewhere to put down the light. But there's something there, on the back of the last pillar, low down, close to the floor, where nobody would ever see it who wasn't sitting in the dust with his back against the stone. It's a cat. It's standing up on its hind legs, in a servant's kilt, fanning a fat mouse in a chair. It's about as long as your hand. It's the rudest, quickest, happiest drawing that you've ever seen.
+
+You put Nebre's finger on it. He goes round the outline twice.
+
+"Is that a *mouse*?" he says.
+
+"There's something under it."
+
+You wouldn't have found it if you hadn't been so close. It's no bigger than your thumbnail. It's a ring, drawn with a single hair; and inside that, as clear and as small as a line of ants, there's a name. It's all there. It's been there all the time, under the cat.
+
+Nebre can't feel it. It's too fine. So you read it to him.
+
+He says it over, once, aloud. It's quite an ordinary name. It goes off among the pillars, into the dark, and you could almost swear that the dark leaned in a little.
+
+"He never told us," says Nebre. He's got tears running down beside his nose, and he's grinning like a boy. "We asked him and asked him, and he said that he'd forgotten. The old *liar*."
+
+And from a long way over your heads, in the shaft at the far end, there comes a scrape, and a man's voice, saying something short; and a little dust comes sifting down through the light. You pinch out the wick. You wait, and hold his hand. The voice goes away. But they'll be back. This is the only place they've got.
+
+There's a mark on that floor where sixty sacks are. There might be something written, that you'd have the time to look for if you were by yourself. And Nebre hasn't moved from the pillar. He's got his palm laid flat across that tiny ring, as though it might blow away.
+
+"You've your fine brush with you," he says, "haven't you?"
+
+> Get him out, close the wall up behind you both, and come back by yourself, over the hill. -> nighttomb
+> Stay with him, and light the lamp again. You've got a fine brush, and there are forty holes. -> ending-name

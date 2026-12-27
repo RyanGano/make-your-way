@@ -1,0 +1,361 @@
+{
+  "title": "The Ferry Cat",
+  "genre": "Animal tale · Istanbul",
+  "blurb": "You're the cat on an old steam ferry, and this morning the deckhand who shares his breakfast with you hasn't come. At midnight they're taking the boat away. You know something's wrong, you know what's in his breakfast tin, and nobody on two continents understands a word you say.",
+  "cover": "ferrycat-cover",
+  "start": "basket",
+  "passages": [
+    {
+      "id": "basket",
+      "summary": "Dawn, the Karaköy landing, the Güvercin with steam up. You wake on the breakfast tin on top of Cemal's locker, as always, and wait for breakfast, and Cemal doesn't come. Who you are, what a ferry is, what breakfast is: half a simit, white cheese, the olive. A boy in Cemal's cap who sneezes. Men with a tape measuring your engine. The captain says, not to anyone, that the last crossing's at eleven tonight, and at midnight she goes. A man who smells of rust and aniseed tries the locker, and reaches for the tin; you don't care for him; you sit harder; you scratch; the tin goes down behind the locker, into the gap that only a cat can get at, and something in it crackles. The whistle, with its crack. She's casting off. Choices: jump for the landing: he may be ashore on this side, at the fish; stay aboard, and go up to the wheelhouse, where they know things; follow the man who smells of rust.",
+      "words": 1150,
+      "art": "ferrycat-locker",
+      "to": [
+        "ashore",
+        "aloft",
+        "below"
+      ]
+    },
+    {
+      "id": "ashore",
+      "summary": "Karaköy, underfoot, morning. The size of it: legs, wheels, fish. You know Cemal's ways: he buys your fish off one particular box. The man at the box hasn't seen him; there's yesterday's packet, wrapped, unpaid for. The gull Martı on a post, shrieking headlines: 'MAN FALLS! MAN FALLS! WHO'S GOT CHIPS?' and won't say where unless she's fed. Choices: take it to Bıyık, on the bridge, who knows everything on this side and charges for it; steal a fish for the gull.",
+      "words": 850,
+      "art": "bridge-cats",
+      "to": [
+        "bridge",
+        "market"
+      ]
+    },
+    {
+      "id": "aloft",
+      "summary": "The wheelhouse, which is forbidden, so you go in and sit on the chart. Captain Leyla Hanım pretends not to see you. She talks to the wheel: forty years, and he hasn't even come to say goodbye. She thinks he couldn't face it. She's angry, by which you can tell that she isn't. Nobody's told her anything. You try to tell her: you do everything short of speech. She says, 'Not on the chart, Sir.' The smell changes: halfway. Choices: a child on the lower deck is staring straight at you, with a violin case; Şükran at the tea counter, who's never been known not to talk.",
+      "words": 850,
+      "art": "wheelhouse",
+      "to": [
+        "violin",
+        "teacup"
+      ]
+    },
+    {
+      "id": "below",
+      "summary": "You follow Sırrı, the scrap man, below: the engine room, the hot breathing heart of her, and the engineer, wiping his eyes on a rag. Sırrı's whistling and tapping things. So many tonnes of brass. He says to the man with the tape that there was some talk of a letter: 'The old fellow had it in his lunch. If it doesn't turn up by midnight then it doesn't exist.' He gives you a sweet, which is an insult. Choices: go up to where the tea is, and people; he's getting off at the next landing for the market; go after him.",
+      "words": 850,
+      "art": "engine-room",
+      "to": [
+        "teacup",
+        "market"
+      ]
+    },
+    {
+      "id": "bridge",
+      "summary": "Under the bridge with Bıyık, one eye, eleven cats, a throne made of net. Information's a fish. He's heard: last night, over the other side, by the Üsküdar steps, a man went down on the wet stones with a fish packet in his hand. They took him up the hill in the white van that screams. As for your boat, he says, he knows where old boats go: up the Horn, to the dogs. He's fond of you, in his way. He offers you a place. Choices: cross back, and find those steps; go up the Horn, first, and see what's going to happen to her.",
+      "words": 850,
+      "art": "biyik-bridge",
+      "to": [
+        "stairs",
+        "yard"
+      ]
+    },
+    {
+      "id": "market",
+      "summary": "The fish market: noise, ice, scales, a hundred cats and rules between them. You steal a bluefish as long as yourself from under Sırrı's shiny shoes, which is a pleasure. The gull takes payment: 'OTHER SIDE! WET STEPS! BONE WENT CRACK! UP THE HILL!' The scrap dealer's on the telephone at the corner stall: he's asking someone at the hospital if an old man's been talking about a letter. He's laughing. He's bought a bag of oranges, as you'd take to somebody ill. Choices: Bıyık will know what it means, and you've half a bluefish left to pay him with; you know enough: back over the water, to the wet steps.",
+      "words": 850,
+      "art": "fish-market",
+      "to": [
+        "bridge",
+        "stairs"
+      ]
+    },
+    {
+      "id": "violin",
+      "summary": "Elif, nine, with a violin case and an orange. She's the only one who's ever asked you a question and waited. She's noticed that Cemal isn't here, and that the boy's cap is too big. She lets you put your nose in her case. She tells you that last night she saw a white van from her window, over the landing, on the Üsküdar side. She thinks. She says, 'Are you looking for him?' You do the one thing that you've never done for anybody: you say yes, with your whole tail. She has to go to school. Choices: get off with her at the steps on the other side; the tea counter: more people, more ears.",
+      "words": 850,
+      "art": "elif-violin",
+      "to": [
+        "stairs",
+        "teacup"
+      ]
+    },
+    {
+      "id": "teacup",
+      "summary": "Şükran's counter, mid-morning. She tells you, as she does every day, that you're her uncle Rıza. She tells you everything else, too, in no order: they've found his cap on the deck; there was an ambulance on the Üsküdar side, some poor soul, she'd not seen who; and he'd had a letter, had Cemal, yesterday, with a ribbon on it, he'd kissed it; he was going to show the captain. She's all the pieces, and she's never once put them next to each other. You could scream. You do. She gives you milk. Choices: the steps, on the other side; the tin, behind the locker: that crackle.",
+      "words": 850,
+      "art": "tea-counter",
+      "to": [
+        "stairs",
+        "locker"
+      ]
+    },
+    {
+      "id": "stairs",
+      "summary": "The Üsküdar landing, early afternoon. The steps. You go over them with your nose: a thousand shoes, rain, diesel, and there, on the fourth, him: bread and rope, and fear, which you've never smelled on him before. And fish. It's your fish: he'd gone back for it. A paper packet, trodden flat. You sit on the place for a moment. A tea garden, a waiter who's seen you with Cemal, who says to somebody that they took the old man up to the hospital, up that hill, eleven streets, dogs in every one. Choices: up the hill; there's a barge going up the Horn, and that man of rust is on it: see to the boat first, by daylight; the waiter's put down a saucer, and a cushion, and says that you can stay.",
+      "words": 850,
+      "art": "wet-steps",
+      "to": [
+        "hill",
+        "yard",
+        "ending-tea"
+      ]
+    },
+    {
+      "id": "locker",
+      "summary": "You get down behind the locker, as only you can. The tin's sprung its lid. Cheese; the olive; and the thing that crackles, folded in three, with a red ribbon and a lump of wax. It smells of Cemal's thumb. You can't read. You know what a thing smells like when somebody's kissed it. It's no use to anyone down here. Nobody else can reach it. Sırrı's shoes go by. Choices: pull it out by the ribbon, and take it to somebody; leave it where nobody can get it, and find the man it belongs to.",
+      "words": 800,
+      "art": "cat-ribbon",
+      "to": [
+        "ribbon",
+        "hill"
+      ]
+    },
+    {
+      "id": "yard",
+      "summary": "Up the Golden Horn on the back of a barge: the breaker's yard. Boats lying on their sides with their ribs showing. You know one of them: she used to pass you every morning, and whistle. Rust, and torches, and dogs, or a dog: Zeytin, as big as a calf, on a chain, who hasn't had anybody to talk to since the spring. He's terribly sorry about it all. A row of brass whistles on a shelf. Sırrı's hut. Choices: ask the dog, civilly, for help; you've seen enough; go and find Cemal, on his hill; you find that you can't leave them: the boats.",
+      "words": 850,
+      "art": "breakers-dog",
+      "to": [
+        "zeytin",
+        "hill",
+        "ending-yardcat"
+      ]
+    },
+    {
+      "id": "zeytin",
+      "summary": "Zeytin tells you what he knows: the master took a telephone call and laughed; the man on the hill must be kept quiet till midnight, he'd said, he'll be taking him oranges. There's a tug that's ordered for twelve. The dog's chain is held by a peg, and any cat could draw it; he's never thought of asking. He'd carry you. He's never been out of the gate. Choices: ride him to the hill; go together to the harbour-master's, where the tug's sent from; pull out the peg, and let him decide.",
+      "words": 800,
+      "art": "dog-chain",
+      "to": [
+        "hill",
+        "harbour",
+        "ending-dog"
+      ]
+    },
+    {
+      "id": "hill",
+      "summary": "The hill behind Üsküdar, late afternoon: eleven streets, each of them somebody's. You go by the walls, by the washing, by a bakery that you'll remember. (If the dog's with you, he waits at the gate.) At the top, the hospital: it smells of nothing at all, which is horrible. Hemşire, the hospital's cat, white, starched: no visitors; no ferry cats; wipe your feet. You name him, by smell: rope, bread, tea. She's silent. 'Third floor,' she says. 'He's asked for someone called Arkadaş all night. We thought it was a person.' Choices: up the stairs behind her; the window-ledge, outside, three floors up: you can see him.",
+      "words": 850,
+      "art": "eleven-streets",
+      "to": [
+        "ward",
+        "ending-window"
+      ]
+    },
+    {
+      "id": "ribbon",
+      "summary": "You, with a document as long as yourself in your teeth, on a crowded ferry, in the afternoon. Nobody ever looks down. You try the boy, Ferit: he sneezes. You try the captain: she's bringing her in to land. Sırrı looks down. He's very quick for a man with such shoes. Elif gets there first: she's on her way home from school. She unrolls it. She reads out the easy words: 'If signed. By the senior hand. To the harbour-master. Before midnight.' She looks at you. 'He's in the hospital,' says Elif. 'It was him, in the van.' Choices: up to the hospital, the two of you; straight to the harbour-master, with the clock going; a gull.",
+      "words": 850,
+      "art": "red-ribbon",
+      "to": [
+        "ward",
+        "harbour",
+        "ending-fishwrap"
+      ]
+    },
+    {
+      "id": "ward",
+      "summary": "The ward, dusk. Cemal, small in a big bed, with his leg in the air, asking everyone what time it is. He sees you. 'Arkadaş,' he says. It's a while before either of you can say anything else, and you couldn't anyway. He tells you. Then he tells you the rest: the letter, the tin; it has to be signed, and it's at the bottom of his locker, and nobody'll listen; they've taken his trousers. He knows that it's tonight. He'd so like to hear her whistle. (On ribbon routes Elif's with you, and has the letter: she puts it on the bed.) Choices: get him out of here: there's a chair with wheels; somebody's coming along the passage, whistling, with a smell of oranges; get on the bed, and purr, and let the rest of it go.",
+      "words": 850,
+      "art": "cemal-bed",
+      "to": [
+        "escape",
+        "oranges",
+        "ending-ward"
+      ]
+    },
+    {
+      "id": "oranges",
+      "summary": "Sırrı, visiting, with a bag of oranges, all sympathy. What a pity about tonight. Did he happen to mean to write to somebody? He'd be happy to post it. He sits down on the bed. He's looking at Cemal's locker, at Cemal's coat. Cemal, who's nobody's fool, says that he's very tired, and that he put it somewhere safe. 'With my colleague,' he says. You're under the bed, next to a pair of very shiny shoes, with laces. Choices: tie him up in it, and get Cemal to the door; oranges roll.",
+      "words": 800,
+      "art": "orange-bag",
+      "to": [
+        "escape",
+        "ending-oranges"
+      ]
+    },
+    {
+      "id": "harbour",
+      "summary": "The harbour-master's office on the quay, evening: three clocks, all different, and Nurettin Bey, who's been watching them. The tug's order's on his desk, waiting to be stamped at midnight. He doesn't want to. He tells you so, there being no one else there. If there were a paper! There isn't a paper. He'd need the old hand to sign it, in ink, here, in front of him. You look at the ink. You look at the stamp. He's left the window open. (With Elif, or with the dog outside, or alone.) Choices: Cemal's got to be fetched; go back aboard for the last crossing, and make them all come to you; the stamp.",
+      "words": 850,
+      "art": "three-clocks",
+      "to": [
+        "escape",
+        "crossing",
+        "ending-stamp"
+      ]
+    },
+    {
+      "id": "escape",
+      "summary": "The great escape: Cemal in a wheeled chair, in a blanket and a hospital gown, with you on his knee; down the corridor, past the desk (Hemşire knocks over a tray of thermometers, without expression), and out. Eleven streets, and all of them downhill. Whoever's helping's let go. It's ten o'clock at night. The strait's all lights. There she is, at the landing, with her lamps lit, and she whistles. Choices: aboard by the gangway, before she goes; stop by the light at the tea garden, and get that letter read out by somebody; hold on.",
+      "words": 850,
+      "art": "wheelchair-hill",
+      "to": [
+        "crossing",
+        "lamps",
+        "ending-downhill"
+      ]
+    },
+    {
+      "id": "lamps",
+      "summary": "The tea garden at Üsküdar, by lantern. Everyone who's come to see her go: half the neighbourhood. Şükran's sister, the waiter, Elif's in her nightdress and coat. Cemal tells them about the letter. Nobody'd known. He'd thought he would keep it as a surprise. They're quiet. Then someone says, 'Well, where is it?' 'Behind my locker,' he says, 'on the boat. Nobody can reach it.' They all look at you. Choices: aboard, everybody; they'll go down to the landing, with lamps, and not let her leave.",
+      "words": 800,
+      "art": "tea-garden-lamps",
+      "to": [
+        "crossing",
+        "ending-lamps"
+      ]
+    },
+    {
+      "id": "crossing",
+      "summary": "The last crossing, eleven at night, every bench full. (For all: whether Cemal's aboard already in his chair, or whether word's been sent and he's being brought: he's aboard by the time she casts off, among the passengers, under a blanket, for he's ashamed of the gown; Elif's found him.) An old man with a clarinet. Şükran's giving the tea away. Sırrı's aboard, in his good coat, by the locker, with a crowbar. The captain, up there by herself, doesn't know that Cemal's below. The smell changes: it's the middle. Choices: the locker, and the tin: you're the only one who fits; the wheelhouse: fetch her down; stop here a minute. Just here, in the middle.",
+      "words": 950,
+      "art": "last-crossing",
+      "to": [
+        "whistle",
+        "captain",
+        "ending-middle"
+      ]
+    },
+    {
+      "id": "captain",
+      "summary": "You fetch the captain. You do it by being unforgivable: you take her pencil. She comes after you, down two decks, in a rage, through three hundred people, and round a corner, and there he is, in a blanket. Neither of them says anything for a moment. 'You're late,' says Leyla Hanım. 'I broke my leg,' says Cemal. 'Nobody told me,' she says; she says it three times. Who's got the wheel? Ferit's got the wheel. Choices: the whistle: somebody has to sound for the landing, and there's a letter to get; leave them to it.",
+      "words": 850,
+      "art": "captain-stairs",
+      "to": [
+        "whistle",
+        "ending-captain"
+      ]
+    },
+    {
+      "id": "whistle",
+      "summary": "Behind the locker. Sırrı's got the crowbar in the gap, and he's bending the wall. You go in underneath his arm. The tin; the thing that crackles (if it's already been read, it's been put back for safety with his colleague's things, in its tin; keep it simple: it's here, where it belongs). He has you by the tail. Nobody's ever had you by the tail. You've the ribbon in your teeth. The whistle goes, right overhead, with that crack in it. Choices: go up: between his feet, along the bench, over three hundred laps, to Cemal; let go of it, down the ventilator, where he'll have to go in after it himself.",
+      "words": 850,
+      "art": "behind-locker",
+      "to": [
+        "quay",
+        "ending-rust"
+      ]
+    },
+    {
+      "id": "quay",
+      "summary": "Karaköy, ten minutes to midnight. The tug's there, with its engine running. Nurettin Bey with his stamp and his three clocks. The letter's read out loud, by Elif, on a box. It has to be signed. Cemal's hand is shaking. There's no ink: it's in the office. There's the tar bucket. The clocks begin to strike, one after another, for they've never agreed. Everyone's looking at the paper. It's on the deck, in the lamplight, flat, and clean, and warm from someone's hand. Choices: it's the most natural thing in the world: sit on it, with a wet foot; get up on the harbour-master's shoulder, and look at the clocks; go and sit with Cemal.",
+      "words": 950,
+      "art": "midnight-quay",
+      "to": [
+        "ending-museum",
+        "ending-late",
+        "ending-friend"
+      ]
+    },
+    {
+      "id": "ending-tea",
+      "summary": "You have the saucer. You have the cushion. It's only until you've got your breath back. In the evening you see her go by, all lit up, and she whistles, and you don't get up. You're the tea garden's cat: you've a name on a dish. He comes in the winter, on two sticks, to look at the water. He sits down at your table without seeing you. He's bought half a simit. He puts down the olive, on the ground, out of habit.",
+      "words": 430,
+      "art": "tea-garden-lamps",
+      "end": "The Tea Garden Cat"
+    },
+    {
+      "id": "ending-yardcat",
+      "summary": "You stay. Somebody ought to. You go round them, each evening, one after the other, and sit for a little on each. The Güvercin comes at half past twelve. You get up on her funnel; it's still warm. Sırrı can't get his men to start on her with you up there; they're superstitious; it's put off a day. It's put off a week. It's been eleven years. He's got a boatyard full of boats that nobody dares to break, and people pay to come and see it.",
+      "words": 430,
+      "art": "breakers-dog",
+      "end": "The Cat of the Broken Boats"
+    },
+    {
+      "id": "ending-dog",
+      "summary": "You pull the peg. He looks at the end of the chain. He looks at the gate. Then he goes, and you with him, on his neck, through all of the city, over the bridge, at a gallop, the happiest noise in Istanbul. By the time he's stopped, all the dogs in eleven streets are running behind him, and there's a procession, and it goes aboard the last ferry, and sits down on the slatted benches. The tug-master won't go near her. You've never lived it down among the cats.",
+      "words": 430,
+      "art": "dog-chain",
+      "end": "Off the Chain"
+    },
+    {
+      "id": "ending-window",
+      "summary": "You go by the ledge. You're on the wrong side of the glass. He's asleep. You sit there. It gets dark, and all the lights come on, and you can see her, right down there, going across for the last time. She whistles. In the bed he opens his eyes. He sees you against the lights. He thinks that he's dreaming it. He puts his hand flat on his side of the glass, and you put your nose on yours. In the morning they find the window open, and the bed's got a cat on it.",
+      "words": 420,
+      "art": "cemal-bed",
+      "end": "Third Floor, Outside"
+    },
+    {
+      "id": "ending-fishwrap",
+      "summary": "The gull takes it. It's got a ribbon on. 'MINE! MINE! NEWS!' She takes it the length of the Bosphorus, with you running underneath along the walls, and drops it, when it turns out not to be food, on the head of a lady at a window, who turns out to be the one who'd signed it. She reads it. She looks at her clock. She's at the quay by ten to twelve, in her slippers. The gull takes all of the credit.",
+      "words": 420,
+      "art": "red-ribbon",
+      "end": "Headline"
+    },
+    {
+      "id": "ending-ward",
+      "summary": "You get on the bed. You let the rest go. You put your whole weight on his chest, where it hurts, and you start the engine. He tells you about her: 1911, and the day that he first came aboard. At eleven you both hear the whistle. Neither of you moves. She's gone in the morning. They let you stay; Hemşire has it entered in the book, under equipment. It's sad, and it's all right. He comes out on a stick, and there's a rowing boat.",
+      "words": 430,
+      "art": "cemal-bed",
+      "end": "Purring"
+    },
+    {
+      "id": "ending-oranges",
+      "summary": "You go for the bag. Forty oranges down a hospital corridor. Sırrı runs, and there are the laces, and he goes the whole length of it on his good coat, down two flights, into a laundry cart; and comes to with his leg in the air, in the next bed to Cemal. He'll be there for six weeks. They've nothing to do but talk. He's never had anybody to talk to about boats. He tells the yard to hold off. By spring he's paid for the paint.",
+      "words": 430,
+      "art": "orange-bag",
+      "end": "Oranges"
+    },
+    {
+      "id": "ending-stamp",
+      "summary": "The stamp. You've always wanted to. You step on the pad, and you walk across the order for the tug, and the next paper, and the next. When Nurettin Bey turns round it's all been stamped, with a foot. He looks at it for a long time. He's a man who's respected forms for all his life. 'It appears to have been dealt with,' he says. He files it. There's no regulation that says whose foot. She's been Awaiting Clarification ever since, and running every day.",
+      "words": 430,
+      "art": "three-clocks",
+      "end": "By Order"
+    },
+    {
+      "id": "ending-downhill",
+      "summary": "You hold on. The chair doesn't stop at the landing. It goes along the jetty, past the captain, who's got her mouth open, over the end, and there's a ferry in the way; you land on the tea counter. The last boat's held up for an hour. Cemal's never laughed so much in his life. It's in the newspaper: a photograph: an old man in a nightgown, in the air, and you, on his knee, looking straight ahead, with your whiskers perfectly in order. Letters come in from everywhere. They can't very well scrap her now.",
+      "words": 430,
+      "art": "wheelchair-hill",
+      "end": "Eleven Streets"
+    },
+    {
+      "id": "ending-lamps",
+      "summary": "They go down to the landing with their lamps, and they get on, all of them, and don't get off. They've brought cushions. The captain says that she can't take her across with four hundred people sitting on the gangway. 'No,' they say. The tug comes, and blows its horn, and goes home for its breakfast. They take it in turns, for nine days. There are weddings booked. Someone gets the tin out at last with a fishing-rod, and it's in there, all the time, under the olive.",
+      "words": 440,
+      "art": "tea-garden-lamps",
+      "end": "Everyone's Boat"
+    },
+    {
+      "id": "ending-middle",
+      "summary": "You stop just where the smell changes. You've always wondered whose it is, that place: it isn't one side or the other. You sit down in the bow. Nobody sees to the letter. Nobody sounds for the landing. The captain's shut off the engine. It's the last time, and she can't bring herself to. So the Güvercin just stays there, in the middle, with all her lights on, and the clarinet; and the clock strikes twelve in one half of the city, and it hasn't yet in the other. Nobody can agree on what day it is. They're still arguing it. It's a lovely night.",
+      "words": 430,
+      "art": "last-crossing",
+      "end": "The Middle"
+    },
+    {
+      "id": "ending-captain",
+      "summary": "You leave them to it. They sit down on the stairs. Forty years they've worked on this boat, and he's always called her Captain. You hear him say her name. The tug takes the Güvercin at midnight; nobody remembered the letter till the Tuesday. But there's a small boat, now, with a blue stripe, that takes people out to fish. She steers. He does the ropes. There's a breakfast tin. You've given her to understand that she may call you what she likes.",
+      "words": 430,
+      "art": "captain-stairs",
+      "end": "Two on the Stairs"
+    },
+    {
+      "id": "ending-rust",
+      "summary": "You let go of it. It goes down the ventilator, ribbon and all; and he goes in after it, good coat and all, and he stops halfway. He's stuck there till morning, upside down, with his shoes waving, over the engine room, while the engineer reads him the whole letter, slowly, twice, by the light of the fire. It's a legal document, and it's been served on the interested party. He signs as a witness. It's the only way that they'll agree to pull.",
+      "words": 420,
+      "art": "behind-locker",
+      "end": "Down the Ventilator"
+    },
+    {
+      "id": "ending-museum",
+      "summary": "You sit on it. You've got tar on your foot. When they've lifted you off, there's a print, right on the line where it says Senior Hand. Cemal looks at it. He says that you came aboard before Ferit; you've never missed a day; you've been senior to everybody but him, and he's off sick. The harbour-master looks up the regulation. It says hand. It says nothing about how many. The last clock's striking. He stamps it. She's still there. There's a brass plate. You're on the payroll: half a simit, white cheese, and one olive, daily.",
+      "words": 470,
+      "art": "midnight-quay",
+      "end": "Signed"
+    },
+    {
+      "id": "ending-late",
+      "summary": "You get up on Nurettin Bey's shoulder. Nobody ever has. You put out a paw. The third clock's always been slow, and you've often wanted to stop that thing that swings. It stops. It's eleven fifty-nine. He looks at you, and at it. 'By that clock,' says the harbour-master, 'there's time.' There's time to fetch the ink, and to find Cemal's glasses, and for a glass of tea. It's still a minute to midnight in that office. He's never had it mended. He's been a good deal happier.",
+      "words": 440,
+      "art": "three-clocks",
+      "end": "Three Clocks"
+    },
+    {
+      "id": "ending-friend",
+      "summary": "You go and sit with Cemal. They'll manage, or they won't; there's a lot of shouting. He signs, with a pen that somebody's found, leaning on your back. It's in time, or it's very nearly, and people cheer. He isn't looking at them. In the morning you wake up on the tin. There's a step on the gangway, and then a stick, and a step. Half a simit, white cheese. He holds out the olive. You look at it. It's been a long day. You eat it. The fullest ending.",
+      "words": 480,
+      "art": "ferrycat-breakfast",
+      "end": "Arkadaş"
+    }
+  ]
+}

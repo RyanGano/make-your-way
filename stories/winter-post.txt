@@ -713,11 +713,11 @@ It gets light, or it gets to be blue. You must have slept, for you're lying down
 
 "You ought to go," she says without turning round. "You've the rest of it to do. I know how it works. Aud never takes her coat off." She pushes the back of her wrist across her eyes. "It'll be tonight. It'll be all of them, at about the same time. I'll know by the morning." She doesn't say, *I've only got two hands.* She looks at them.
 
-The dogs have been fed. Somebody's children did it, the well ones; they'd had an argument about who got Magistrate. The bag's here beside you. You put your hand on it. It's five letters lighter in your mind than it was, and it isn't really; you've handed over just the one that you were sure of. There's all the others. They've come along with you, over all that ice, and they've not said a word.
+The dogs have been fed. Somebody's children did it, the well ones; they'd had an argument about who got Magistrate. The bag's here beside you. You put your hand on it. You've handed over the one thing in it that you were sure of. There's still the rest. They've come along with you, over all that ice, and they've not said a word.
 
 *One letter. Written in error. He is.*
 
-She's got a good head, Ilse Vann. It's in her face. She looks like somebody who could take a thing to pieces, and lay the parts in a row. You've not told a soul since Halfway about that wire, and it's sitting in you like a stone.
+She's got a good head, Ilse Vann. It's in her face. She looks like somebody who could take a thing to pieces, and lay the parts in a row. You haven't said a word to anybody here about that wire, and it's sitting in you like a stone.
 
 And the Cape's up there to the north. It's a day, by the coast. They say that it'll blow again by Friday.
 
@@ -851,4 +851,191 @@ The light comes round. It shows you all three of your faces, and takes them away
 > Undo the bag, and put it in his hand. -> dark-light
 > Put your mouth to his ear. "HALVARD! ONE OF MY LETTERS IS A MISTAKE!" -> brekke-knows
 > "The round's not done, Mr Hask. It'll be delivered when I come back this way." And go down. -> south-shore
+
+## dark-light
+[art: dark-light | On receipt.]
+He signs for it. He's got a pen on a chain. He writes *H. Brekke* in the book, with a flourish, and the time.
+
+He reads it with his lips moving. It isn't long. The light goes over the paper, and leaves it, and goes over it again. When he has got to the end he turns it round to see if there's any more on the back.
+
+You wait for him to shout. You would give a great deal to hear him shout.
+
+"Well," says Halvard Brekke. It's quite an ordinary voice. You hadn't known he had one. "That's clear enough."
+
+He folds it in three. He puts it in his top pocket, and does up the button. He hangs his rag on its hook. Then he goes over to the clockwork, and lays his hand on a brass lever that's been worn as thin as a spoon; and he looks up, once, at the lens. He pushes it across.
+
+The mill slows down. It goes round one more time. You see it go out over the rocks, and the white water, very slowly, as if it was looking for something it had dropped. It comes back over the three of you. It stops.
+
+He reaches in, and turns down the wick.
+
+You'd thought that you knew about the dark. You've been in it for two weeks. You hadn't known the first thing. That was only night, and there'd been a spark in it, down in the corner of your eye, ever since you came to this coast. You'd never once looked at it. It's *black*. It comes in at the glass and leans on you. You can hear Mr Hask breathing. You can hear the sea, a long way below; you hadn't been able to, over the machinery.
+
+"Received at 7.52," Hask says. His watch has a little luminous dial. His voice isn't quite right. "Extinguished at 7.55. I'm obliged to you, Mr Brekke. I'll just..."
+
+He doesn't finish.
+
+It's a horn. It's a ship's horn, three short ones, cheerful and flat. It isn't far off. It isn't nearly far enough off. You know what it's saying. You'd know it if you had never heard a ship in your life. It says, *There you are! There you are! We're home!* It must have sounded just as she cleared the ice, with the light dead ahead of her, turning; and somebody would have put down the glasses, and gone below to see about the kettle.
+
+"That's the *Anna*," says Halvard. He couldn't have heard it. He's got his hand flat on the window. He's felt it, in the pane.
+
+Nobody moves. You can't see either of them. There's just a small green watch, hanging in the air, and it has begun to shake.
+
+"I've had an instruction," the old man says. You've never heard anything so lonely. "I've never gone against one. I wouldn't know how."
+
+There were matches, on the sill. You saw them when you came in; they were to the left of the can. You're not a keeper. You don't work for the Harbour Office. You've had no instructions of any kind, but for the one, and that was to bring it here.
+
+Or there's the ledge. There's a shelf of rock at the bottom of these cliffs, that runs along above the water. You've got seven dogs down there, and a lantern on the sled, and they've got nine; Halvard's store is full of lamps. You could be out on the end of it in ten minutes, and make such a blaze and a racket that they'd see it from the moon.
+
+The horn goes again. It's nearer. It has got a question in it.
+
+> Feel along the sill for the matches. -> ending-relight
+> "Every lamp you've got! Down on the ledge! *Run!*" -> ending-dark
+
+## brekke-knows
+[art: cape-light | Two hundred and eleven steps up.]
+"A WHAT?" shouts Halvard.
+
+You tell it to him again. You've got it off by heart. *One letter in your bag, written in error. Do not deliver. Repeat not. He is.* You bawl it into a very old ear with hairs in it. The light goes round four times, while he thinks it over.
+
+"And there's one for me?"
+
+You take it out. You hold it up, with the crest towards him. You don't give it to him. He doesn't put out his hand for it, either. He puts on his spectacles, and he looks at it as he would look at a gull that had got in.
+
+"That's the Office," says Halvard. "They only ever write if it's coal." He looks at you, over the top of his glasses, and then he looks past you at the man in the fur coat. You see that he's not slow. He's seventy years old, and deaf; it isn't the same thing. "What's *he* here for?" he says.
+
+"I'm here to witness it," says Hask.
+
+"HE'S HERE TO WITNESS IT!" you shout.
+
+"Is he?" says the old man. He takes that in. He takes off the glasses again, and rubs them on the end of his rag. He's got very bright brown eyes. They go to the lens, and to the weight on its chain; they go round every bit of brass in that room. "I see," says Halvard Brekke. "It's *that*, is it?"
+
+You wouldn't have thought that such a small man could take up so much of a tower. He seems to have got quieter. It may be only that he's stopped shouting.
+
+"It might be the mistake," he says.
+
+"It is not the mistake," says Hask. "I give you my word. I wrote it out myself. I checked the figures." He has gone right up to the lamp; it's behind him, and all you can see is the edge of him, burning. "I'd be very glad if it was," he says, in a rush. "I've been hoping so, ever since the gully. I had a lot of time in the gully. But you'd be deceiving yourself, Mr Brekke, and I can't let you. That letter's quite correct."
+
+"What does he say?" says Halvard to you.
+
+"He says it isn't."
+
+"Ah," says the keeper. "He would know."
+
+He goes over to the glass. You go too. The beam swings out above your heads, and you follow it, all that way, over the rocks and the white. It touches something. It's just for an instant. It's a long way out, at the edge of the ice; it's two masts, like a pair of pins. You feel the pane buzz under your fingers. *Three short.* She's seen you. She's saying good evening.
+
+"There she is!" Halvard bellows, right in your ear. "There's my girl! That's nineteen aboard, that is! I'll have them in by ten!" He waves his rag. They can't see him. You don't suppose that's ever stopped him.
+
+He stands there for a bit with his back to the both of you. He's smiling at it.
+
+It's in your hand. It's got his name on it. He knows what's in there; he's known for a full five minutes. You all know. It's only that nobody has *given* it to him. It's the strangest thing. As long as you're standing there, holding it, the light goes round.
+
+"Post," says Halvard Brekke without turning. "What's the rule? If there's a letter come, and you can't deliver it. If a man's gone away. What d'you do?"
+
+"You write it on the front," you say slowly. "And send it back."
+
+"I thought it was that," he says. "Have you got a pencil?"
+
+Mr Hask has shut his watch. He's looking down at the stairs, two hundred and eleven of them. He looks at that small brass lever. He's never put out a light in his life, you think; he's only ever put it in writing. You wonder if he has thought about that.
+
+> Give Halvard your pencil. -> ending-keeper
+> Hold out the envelope to Hask. "It's your letter. You put it out." -> ending-hask
+
+## south-shore
+[art: shore-night | The shore road.]
+It's thirty miles, near enough, and the last of it's the worst.
+
+The fog's come in off the sea. It's a frozen sort of fog, that hangs in the air like ground glass, and it's got a taste. Your lantern makes a white room just big enough for a sled. You can see the back pair, Pepper and Old Tam; you can see Tam's hips going, stiffly, like a gate. You can't see Magistrate. There's a rope that goes out into the whiteness, and you have to believe that there's somebody on the end of it.
+
+You're tired beyond being tired. You have been awake, on and off, since Skarra. Your thoughts come up very slowly, and turn over, and you can see the undersides.
+
+There's open water on the right-hand side. It keeps pace with you. It's a lead, no wider than a street; it's as black as oil, and it smokes. There's a foot of good ice between it and your runner, and in some places not so much. You don't look down. You've been listening to it for an hour. It makes a small, steady, licking noise.
+
+The strap's gone on the bag. You've got it on your knees, open, with one hand on the top to hold it all in. You know them by touch, by now. That's the bill. That's the soft one, that's been round the world. And that's the little stiff one, with an edge to it. It has worked its way up. You don't know how. You had put it at the bottom.
+
+You've got your thumb on it.
+
+You think about tomorrow. You'll knock. She'll come to the door and she'll be wiping her hands. You've thought about it such a lot of times that it's got worn. You think, *It's cold. My hands are numb. I've been driving for two days.* You think of how a sled will give a kick, sometimes, for no reason. It'd only be paper. It wouldn't make a splash. You could look her right in the face and say, *There was another one, but I lost it, on the ice.* And that would even be true. She'd say, *Oh, well.* She'd put the soup on.
+
+If it's right, what it says, then she'd have until the spring. She'd have five more months with a lamp in the window.
+
+And if it's wrong, then it's just what it ought to be. It's gone. You'd have done what the wire told you.
+
+There isn't anyone here. You couldn't be more by yourself if you were at the bottom of the sea. Whatever you did, there's nobody who would ever know it but you and a dog.
+
+*Lick,* goes the water. *Lick.*
+
+And then the fog tears. It's just for a moment; it opens like a pair of curtains, and there are stars. And you see it. It's right down low, over the ice, on the far side of a bay. It isn't the light at the Cape; it doesn't turn. It's yellow. It's no more than a crumb. Somebody has put a lamp in a window, and trimmed it, and turned it up as high as it would go.
+
+The curtain shuts.
+
+But you know where it is now. So does he. You feel the line go tight; and the whole team leans over, all together, to the left.
+
+> Do up the bag. Steer for the lamp. -> nettle
+> Your hand's very cold. Let one letter slip. -> ending-dropped
+
+## nettle
+[art: nettle-kitchen | Marit Osk's kitchen.]
+You knock. You hear a chair go back.
+
+She comes to the door, wiping her hands on her apron.
+
+You'd got her wrong. You had imagined somebody thin. Marit Osk's as broad as a boat, with a plait as thick as your wrist, and arms like a man's from hauling twine; and she's got a great red cheerful face that breaks open when she sees you. "It's the Post!" she shouts over her shoulder. "Tove! It's the Post, it's somebody new, they're frozen solid! Get a bowl! Come in, come *in*, you poor soul, what have they been feeding you? Where's Aud?"
+
+It's the warmest room you were ever in. It's hung with nets, from wall to wall, brown and green, like being inside a wood. There's soup. There's a table, and there are four chairs at it. Two have got nets on. One of them hasn't got anything on it. It's just been pulled out a little from the table, as you'd leave a chair for somebody who'd be back in a minute.
+
+And there's the lamp. It's in the window. It's a big brass one, off a ship. She moves it an inch, as she goes by, to a place that's exactly the same.
+
+You eat. You couldn't not. You tell her about the leg; she says what she thinks about sleds. There's a girl sitting on the wood box, with a knife and a hank of twine. She's sixteen or so, and as thin as a rail. She hasn't said anything at all. She has her mother's eyes, only they're sharper; they went to the bag when you came in, and they haven't left it.
+
+"Now then," says Marit. "What have they sent me?"
+
+You give her the Company's bill. She holds it up to the lamp, with the red *3* in the corner, and she laughs until the pans ring. "Third and *final!*" she says. "They said that last year! They can come and get it, they can swim!" She sticks it on a nail, with a dozen others. She's wiping her eyes. She turns round again, still smiling, with her hand held out.
+
+You haven't moved.
+
+It's only for a second. But she's known a good many winters, and she's been handed a good many letters. She looks at your face. You see the smile stay exactly where it is, while everything goes out from behind it.
+
+"There's something else," says Marit Osk.
+
+Your hand's in the bag. They're both there; there's the soft one, with somebody's ship on it, that's been to every port in the north after a man who'd just left. And there's the other. You've got the edge of it under your finger. *One letter. Written in error. Do not deliver. Repeat not. He is.* You've carried that for a hundred miles and more. You've turned it over until there's nothing left of it. You've had it from every side. And it's come down to this, a kitchen, and a big woman with her hand out.
+
+Nobody's going to help you. The girl's put down the knife.
+
+"I always know," says Marit. She's saying it quite kindly; she's sorry for you. "You all stand the same way. It's the feet." She wipes her hand down her apron once more, though it's clean. "It's all right," she tells you. "It's not your fault. You just give it here."
+
+> Give it to her. It's got her name on it. -> ending-delivered
+> "There was a wire," you say. Tell her what it said, exactly, and not one word more. -> ending-told
+> "That's all there is." Look her in the eye. -> ending-kept
+> "I've got to see to the dogs," you say. The girl's already got her coat on. -> tove
+
+## tove
+[art: net-shed | The net shed.]
+"It's Joren," says the girl. "Isn't it?"
+
+She's walked you straight past the dogs, and into a long black shed. It's full of cork and tar. She has a lantern. She hangs it on a hook, and turns about, and stands there between you and the door, with her arms folded.
+
+"I'm Tove. I'm not stupid. Don't *say* anything, you've got a face like a window." She's talking very fast and low. "It's got a black edge. I saw it, when you put your hand in. I saw the one that came to Lofts', when it was Erik. I was there. I was borrowing a pan. She opened it standing up; and then she finished peeling the potatoes. She did the entire sack." Her chin's stuck out. It has started to wobble, and you can see her being furious with it. "The *Fulmar* went down in October. Everybody knows that. Mum knows it, she isn't mad. She just says, *He'll be on his way.* She says it every night when she lights that thing. She's been burning a quart a week. We've got none. I've been putting mine in. I go to bed in the dark, and I tell her I like it."
+
+You don't know what to say. You sit down on a heap of nets.
+
+"Give it to me," says Tove.
+
+"It isn't for you."
+
+"I *know* who it's for. I'll give it to her. I'd do it better than you. I'd wait for when she's had her sleep, and she's got something in her hands. Or I won't. I might not. I'd carry it about with me for a while, and see." She has crouched down in front of you, with her thin red hands on her knees. "You're going to go away again," she says. "You'll be ten miles off by dinner time. It's me who's got to be here. I'd be good at it. I've been carrying it since *October*, I've just not had the envelope."
+
+There's no answer to that. She's sixteen. She's got a net needle stuck through her hair. You look at her, and think of Aud, who was pleased with herself, and of the crossed-out line.
+
+It's put in the hand that it's written to. It isn't this one. But you've come a long way since you were sure of things. She's right that you're going. She's right that it's been hers, all along.
+
+And you haven't told her. You realise that, all at once. She thinks there's only the one thing in that bag, and it's as plain as an axe. She doesn't know there was a wire. She doesn't know there's a *second* letter, with a date on the back of it. You could show them to her. You could put the two of them side by side, on that upturned barrel, under the lantern, and just talk it through out loud; and she's quick, you can see that. She's a great deal quicker than you are.
+
+It'd be giving her hope, though. You've had a hundred miles of it. You know how much that weighs, too.
+
+Out in the yard the dogs have started up. It's only a word or two. They've heard something, or they haven't.
+
+"*Well?*" says Tove.
+
+> Put it in her hand. "You'll know when. Or if." -> ending-tove
+> "Sit down," you tell her. "There are two. I want you to look at something." -> ending-told-two
 

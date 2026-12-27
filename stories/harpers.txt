@@ -182,7 +182,7 @@ Donkeys. There must be hundreds. They'd be going up heavy, for they've dug in de
 
 You sit back on your heels, and look at where you live.
 
-You can see the whole of it. There's the river, a long way down, flat and shining, and the green on either side as if somebody had drawn a line with a brush and filled it in. There are the temples along the edge of the fields. You can see the white domes of the granary from here. And down on your left, in its dry valley, there's the village. It's so small. It looks like a box that somebody has put seventy lumps of sugar in, and lost the lid. There isn't one thread of smoke coming from it. It's the middle of the day, and there's nobody baking.
+You can see the whole of it. There's the river, a long way down, flat and shining, and the green on either side as if somebody had drawn a line with a brush and filled it in. There are the temples along the edge of the fields. You can see the white domes of the granary from here. And down on your left, in its dry valley, there's the village. It's so small. It looks like a tray that somebody has set seventy loaves out on, and forgotten. There isn't one thread of smoke coming from it. It's the middle of the day, and there's nobody baking.
 
 It would've been in the dark, then, on moonless nights. They'd have come past all five of the watch-posts. You think of sixty sacks, in twos and threes, over that rock, month after month, going up; and behind you, on the other side of the hill, all of you were lying awake with your stomachs growling, thinking that the grain was late.
 
@@ -194,3 +194,51 @@ You tell him about the hoofprints. He frowns.
 
 > Go down to the donkey lines, and look at some feet. -> donkeys
 > Stay for the meeting. Somebody ought to be sitting next to Khnum. -> council
+
+## council
+[art: village-roof | Sundown, day nine.]
+Nobody meets in the street, for the street's only wide enough for two and a goat. They meet on the roofs. By sundown the whole village is up there, house after house of them, all along both sides, with their feet hanging over, and the sky behind them the colour of a cut melon.
+
+There ought to be a smell of supper. You hadn't known how much of the evening was made of that.
+
+Iyneferti stands up first. She's a broad, quick woman with flour in the creases of her hands that's been there for forty years. She doesn't make a speech. She's brought her flour bin up the ladder on her hip. She turns it over, and knocks it on the bottom, and holds up what falls out. It's a feather.
+
+"I've swept it," she says. "That's what I swept it *with*. Boil that." And she sits down.
+
+Then the scribe gets up. Amennakht is a dry, tidy man with a cough, and he holds his papyrus up close to the lamp and reads it out as he'd read out anything. Emmer, so many sacks, for the month; not received. Barley, so many; not received. Fish, not received. There's oil, there's a half measure, received, bad. It takes a good while. It's the flat way he says it that begins to get to people. He's kept a line for every day. "Twenty days," he finishes. He rolls it up, and coughs, and looks as if he'd like to say something else, and doesn't.
+
+"So what do we *do*?" calls out somebody's wife.
+
+You can feel Khnum get up beside you. It's like sitting next to a hill when it decides to move. The youngest of his three is asleep on his shoulder, with her mouth open, and he's forgotten that she's there.
+
+"We stop," says Khnum.
+
+You'd hear him in Thebes.
+
+"We put it all down, and we *stop*. We walk out. In the morning. All of us, down the road, past the walls, every one of the walls, and we go to the temple, and we stand in front of it and we tell them." He's run out. He looks round at all the faces. "We're *hungry*," says Khnum.
+
+There's not a sound. You've never heard such a silence. It's a thing that nobody has ever said, because there wasn't any way of saying it. There are five guard walls between this valley and the fields, and you don't go through them unless you're sent for. The crew doesn't walk out. It'd be like the river deciding that it wouldn't.
+
+"The king's house isn't finished," says an old man, in a frightened voice.
+
+"No," Khnum says. "It won't be, will it?"
+
+And then everyone's talking at once; and it's into the middle of that, easily, with a hand on this one's shoulder and a word for that one, that Hay comes stepping over from the next roof, with his little boy holding on to his belt.
+
+It gets quieter at once. It generally does. He's the deputy foreman, a handsome man, a bit heavy, with a warm slow voice; he's stood godfather to half the children on the street, and he has never forgotten a birthday. He's got a bag of dried figs with him. It's going from hand to hand before he's said a word, and there's a little sigh all along the wall as each of them gets one.
+
+"Khnum's right," says Hay. "He's right to be angry. I am. I'm only thinking of the children, if there were to be any trouble with the guards." He crouches down, and gives the smallest one a fig. "Give it two days. That's all. The Vizier will be here, and I'll speak to him myself. And meantime nobody on this street's going to go to bed empty while I've anything put by. I've a sack in the house. It isn't much. Come and see me after. We'll write it down, and you can pay me when it comes."
+
+You see them soften. You see a woman wipe her eyes. He's done it before; he did it last month. He's got one foot up on the parapet, near your hand, a well-shaped foot, in a good sandal; it's been broken at the strap, some time, and mended with red cord.
+
+"And how's Reed?" says Hay. He's smiling down at you. He truly wants to know; he always does. "How's the old man's wall? You look as though you'd seen a ghost. You come and have supper with us. I mean it. There's a stew."
+
+Somebody's begun to play a harp, down at the end house, where the two old brothers live, very quietly, to give people something to listen to. Khnum's still on his feet. He's looking at you across the top of his daughter's head. He's got it all in there, behind his teeth, the hole, and the sacks, and it's coming up like water in a well. You shake your head at him. *Not yet.* He shuts his mouth. It takes both of his hands.
+
+"Dawn," he says instead, hoarsely, to everyone. "I'm going at dawn. You can come or not."
+
+On the far roof Amennakht has started to pack away his pens. He's doing it slowly. He's looked over here twice.
+
+> Be at the gate at dawn, with Khnum. -> walkout
+> "Thank you," you tell Hay. "I'd like some stew." -> hay
+> Help the scribe to carry his pens home. -> scribe

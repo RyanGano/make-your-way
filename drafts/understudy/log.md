@@ -4,4 +4,4 @@
 ideas are removed here too. All three branches add to the ends of stories/characters.json and art/prompts.json: when publishing the second
 and third, keep every block in the merge conflict.
 
-2026-12-26: Both text reviews done and applied. Only the pictures are left. If there's time, reread the text once: about 130 small edits went in.
+2026-12-26: Both text reviews done and applied. Only the pictures are left.

@@ -869,3 +869,264 @@ You tell him who it was. You hadn't wanted to. He's known Hay since the day he w
 
 > Go to them, just as you are. -> sitin
 > Go to Captain Mentmose, and be sitting at the top of that shaft when Hay comes. -> ambush
+
+## sitin
+[art: night-torches | The evening of day ten.]
+By evening you couldn't have moved them with an army.
+
+It's everyone. They've locked their houses, and come down through the five gates in the cool of the day with their bedding on their heads. All along the back wall of the old king's temple there are grandmothers sitting on rolled mats. There are goats. Iyneferti's walking up and down in her good pleated dress, telling people where to put things. Somebody's lit the torches; and all round the outside, in a ring, stand Captain Mentmose's guards, who've been ordered to clear the ground, and have thought it over, and are facing the other way.
+
+You've told the captain, quietly, about the hole in the hill, and what's down there. He's put two men to sit on it. Nobody's to touch a sack until the Vizier has seen it. And you haven't told anyone else, not you, nor Nebre, nor Khnum; because the first thing the Vizier's going to ask about that wall is who was holding the chisel.
+
+But the rest has got to be said. And the one who climbs up on the block to say it is Amennakht.
+
+He's the scribe, a dry, anxious man with a cough. He went in to the granary this morning to speak for the men, and nobody thought that he'd come out with anything but a headache. He's got a sheet of papyrus in his hand. It isn't quite steady; but his voice is.
+
+"I keep a book," says Amennakht. "I've written in it every day this month, *not received*." There's a growl. He lifts his hand. "They keep one, too. In there. I've read it. It's the same as mine, day for day. It's the same number of sacks. Only it says *delivered*."
+
+You can hear the torches.
+
+"It left," he says. "It's been leaving on the first of every month, and it was sealed, and somebody took it in, for us. Somebody made his mark for it."
+
+That's when you go up. You hadn't known that you were going to. You stand there in the torchlight beside him, with the whole of your life looking up at you, and you hold out the clay seal upon the palm of your hand. He tells them what it is. It goes along the front row, from one to the next. Everyone wants to touch it.
+
+"And there were donkeys," says somebody, hoarse and furious, at the back. There's a girl shoving her way through. It's Tabes, who leads the water donkeys, as thin as a rope and burnt nearly black. "He had me take it up the hill at night. He said that it was stone chips. I never saw his face; he'd got a cloth on. But he always gave my grey one a *fig*."
+
+It goes very quiet. It's as though someone had shut a door.
+
+"What was the mark?" says Iyneferti.
+
+Amennakht has got his eyes on the papyrus. He doesn't lift them. "It's a sheaf," he says. "A little sheaf of corn."
+
+There isn't a house on the street that hasn't got one. It's on the baby's spoon. It's on the handle of a knife, that he gave you when you married. No one speaks, and no one turns round. They all look at the ground in front of them, and it's the worst thing you've ever seen, two hundred people taking such care not to look at one man.
+
+He's sitting in among them, on the left, with his boy asleep across his knees. He's brought cushions. Hay, the deputy foreman, everybody's friend; there's his bag of figs, open beside him, that's been going round since sundown. He's looking at you. He has an odd expression. You'd say that he was worried for you.
+
+"There's been some mistake," Hay says, in his warm slow voice. "I can see how it must look. I'll go and see to it."
+
+He slides a cushion under the boy's head. He gets up. He brushes himself down; and he walks away through the middle of them, not fast, putting his hand on a shoulder here and there, to steady himself. And they draw in their feet to let him pass. They've done it all their lives. One of his sandals has been mended with red cord. He goes out through the ring of guards, past the last of the torches; he's going to fetch a lamp, he tells them.
+
+It's Iyneferti who begins to cry. She does it standing up, with her arms at her sides. "I *thanked* him," she says.
+
+Nobody seems to know what happens next. A long tall shadow has come up beside you. "He'll be making for the hill," says Captain Mentmose. "I know a shorter way." And over by the great white gate there's a stir, and somebody shouting to make room; there's a litter, with lamps on it, and a plump man climbing out. You can smell the lotus. There are carts behind him.
+
+Khnum has sat down next to the old brothers from the end house, the blind ones. He's lifted up their harp, as if it weighed nothing, and he's setting it between their knees.
+
+> Go with the captain, up the back of the hill. -> ambush
+> Stay, and hear what the overseer's come to offer. -> offer
+> Sit down. Whatever happens, be here when it does. -> ending-torches
+
+## ambush
+[art: red-cord | The top of the shaft.]
+You've waited, and it's night, and you're on the back of the hill with a captain who knows how to sit still.
+
+There are two of his men behind the rocks. You can't hear them breathe. As for Mentmose, he's settled himself on a stone with his hands on his knees, and he's turned into another one. A fox comes trotting along the ridge. It walks straight across his foot. In front of you there's the mat, with its planks, or its stone; it's just a darker patch on the ground.
+
+You can see such a long way. There's the whole river, full of stars. Down at the edge of the fields, behind the smallest of the temples, there's a ring of torches, and it's got the entire village inside it. They walked out this morning, and sat down there, to ask for their bread, and they won't go home. You can hear them. Somebody's playing a harp. It's that old one, about how nobody's ever come back from there to tell us how they are.
+
+"I like that song," breathes the captain. It's the first thing that he's said for an hour.
+
+Then he puts one finger on your arm.
+
+There's a lamp. It's down by the bend in the path. It comes up slowly, at the pace of a man who isn't as young as he was. There aren't any donkeys with him. Every now and again he stops, and turns, and looks behind him for them, down the hill, and waits, and comes on. You can see his feet, in the light, first one and then the other. You can see a twist of red cord. You can see that he's got a rope over his shoulder, and a water-skin; and under his arm, wrapped in a cloth, there's something round.
+
+You'd know him by how he walks. You'd know him by how he clears his throat. You've been hoping all this while that it would turn out to be somebody else.
+
+He puts his lamp down on a rock. He bends to take hold of the mat. And he sees you, sitting there. He doesn't jump. He lets out his breath.
+
+"Reed," says Hay. "Oh, thank goodness."
+
+You can't think what he means by it. He doesn't seem to know that there's anybody else there. He straightens up, with his hand in the small of his back. "I was worried about the wind," he says. "It's got up. If there was rain on it, it'd all be lost, it would rot; people don't think of that. I'd just come to see that it was covered." He follows your eyes down to the loaf under his arm. He looks at it as if he were rather surprised himself. "Well, one gets hungry," says Hay.
+
+And he feels at his belt, and gets out the bag, and he holds it open to you, in the lamplight. There are three or four of them left. It's what he's always done. You think that he'd do it if the hill was falling down.
+
+You don't take one.
+
+He goes on holding it. You see it come to him, little by little, like cold.
+
+"Good evening, Hay," says one of the rocks; and it gets up, and it's a good deal taller than he is. Captain Mentmose picks up the lamp. He doesn't lay a hand on him. He goes down on one knee, stiffly, and holds the light close to the ground, and he looks at a print in the soft earth, and at the sandal, and at the print. "That's a nice piece of mending," says the captain. "My wife showed you how to do that."
+
+"Yes," says Hay. "She did."
+
+There's nothing more to it than that. He holds out his wrists. One of the men has got a bit of cord; it's too tight, and the captain has him do it again. Away down on the river there's something coming round the bend. It looks like a scatter of sparks. It has a great many oars.
+
+"That'll be the Vizier," says Mentmose. "He'll be here by first light. I'd better have you down there and washed." But he doesn't give the word yet. He's looking at you. "There's a bit of time," he says, "if there was anything that you wanted to say to one another. I've known you both for a good long while."
+
+> Ask the captain if you could have a moment alone with him. -> pleads
+> No. Take him down. You've nothing to say. -> vizier
+
+## offer
+[art: night-torches | Half.]
+Penanuket, the overseer of the granary, holds up the hem of his robe in both hands and picks his way between the goats.
+
+"My poor friends!" he says. "I've looked into it!"
+
+He climbs up on the block. He's sweating, and it's making the paint run round his eyes. There's been a muddle. There's been some wickedness, even; a man they'd all trusted! He's as shocked as anyone. But he isn't a man to stand by. He throws out his arm. There are four carts at the gate, and they've got the covers off. There's bread. He's had it baked. You can smell it from here, and it goes along the rows of them like a wind across a field. All the heads turn.
+
+"Half," says Penanuket. "It's half of what's owed to you. It's here, now, tonight! And the rest will be looked into. You have my word. And all I ask is that you go home to your beds, and in the morning go back up the hill, to the king's work, and we'll say no more about it. The Vizier needn't be troubled."
+
+Nobody answers. They're looking at the carts.
+
+He gets down. He's coming along the front row, nodding, and patting the heads of the children; and when he's got to you he stops, and stoops, as if you'd dropped something. The lotus is enough to make your eyes water.
+
+"You're the little draughtsman," he says, under his breath. He's still smiling. "I had a word with poor Hay, just now, before he went off. He tells me that there's a hole." You feel your heart stop. "I'd *hate* to have to mention that. It's the king's own wall. The Vizier would be so upset. He'd be sure to ask who it was that had been holding the chisel." He pats your cheek. His hand's damp. "It's a big family, isn't it?" says Penanuket. "Three, I think? Do see if you can't talk some sense into them."
+
+He straightens up, and beams round at everyone, and waits.
+
+You turn your head. Khnum's just behind you. He hasn't heard. He's got all three of them, in a heap, on his cloak, fast asleep, with their mouths open. The little one's making small sucking movements in her sleep. He's looking at the bread; and he's looking down at them; and you've never seen a face so torn in half.
+
+It isn't a small thing, half. It's a month. You could eat tonight. It'd all be plastered over by the morning, and nobody's name would be on it.
+
+Then there's a stir, over in the dark, and the guards are making way. Two of Mentmose's men have come in off the hill, and they've got Hay between them. His hands are tied. He isn't giving any trouble. He looks like a man who has been called away from the table. They've brought him round by the outside, so as not to wake his boy; and nobody says anything to him, and nobody spits. Iyneferti turns her back. You think that it hurts him more than the cord.
+
+After them there's a runner, grey with dust, holding his side. "It's the boat!" he says. "The *Vizier's* boat! It's been seen at the bend! He's had them rowing all night. He'll be here by first light!"
+
+Penanuket's smile has stayed where it was, but there's nobody behind it. "*Now*," he says to you, between his teeth. "It has to be now. Say yes."
+
+They're all of them looking at you. You don't know when that began to happen. It's to do with having stood up on that block. There's Amennakht, with his papers held against his chest. There's Nebre, with his face turned towards the sound of your breathing. It's so quiet that you can hear the bread crackle as it cools.
+
+"What do you say, Reed?" says Khnum hoarsely. "I don't know. I can't think. You say."
+
+> "We'll wait for the Vizier." -> vizier
+> "Half," you say. "Let them eat." -> ending-half
+
+## pleads
+[art: hay-figs | He's never been asked that.]
+They've sat him down on a flat rock with his hands tied in front of him. He thanks them. Mentmose walks off to the edge of the hill, and turns his back, and begins to look at the stars.
+
+You sit down next to Hay, for there's nowhere else to sit.
+
+"I'm not sorry about the wheat," he says, after a time. "I'd like to be. I know I'm meant to be. I'm sorry that it was you." He's looking down at the torches, far below. "I'd have shared it out, Reed. I'd got it all worked out, who should have what. It would have been in the bad year. There's always a bad year; they forget. They'd be down there now with nothing, and I'd come along the street, and I'd have *everything*." It's a dream that he's telling you. It's been going round in his head, you think, for forty years. "I'd have said, 'It's all right. I kept it for you.'"
+
+"And the king's wall?" you say. "Was that for the bad year?"
+
+He doesn't ask you how you know. He goes a dull red. "I'd only have had to wait," says Hay. "I wouldn't have done it. I don't suppose I would. I just liked to know it was there. It was like having something put by."
+
+A shooting star goes down over the desert. Mentmose turns his head to follow it.
+
+"She was called Meret," says Hay. "My sister. I don't think that I've ever told anybody her name. She was four. She'd got a way of putting her hand in your pocket when she was talking to you, in case there was something in it. I'd put a stone in, or a date stone, just so there'd be a thing to find." He rubs his face against his shoulder. He can't use his hands. "I had a bracelet made for her. I'd got a bit of money by then. It was thirty years after. I went into the shop and the man asked me what size, and I held up my fingers, like that. I've still got it. I don't know what I thought I was doing."
+
+You can't say anything. You could lay your head down on your knees and howl for her. And at the same time there's something else in you, that's small, and hard, and cold; and you've got it in your brush-bag, in a way. You've had it there since yesterday.
+
+"They were hungry this month," you say.
+
+"I know they were. I lent them—"
+
+"Khnum's little one's stopped crying in the night. She used to, and she's stopped. He came and told us. He was *pleased*." You've got to go on, now that you've begun. "They asked when it'd be supper, Hay. It was twenty days. They were only four years old. What did you think of when you heard them?"
+
+He opens his mouth to answer.
+
+He's got a kind face, and it's always known what to do. You watch it look for something to do now. You see him start upon a reason, and you see it come apart. It's as if he'd put his foot out, in the dark, for a stair that he'd gone down every day of his life. Nobody has asked him that. They'd none of them have thought to. He'd never thought to ask it either.
+
+"I didn't," says Hay. He stops. "I thought of *her*," he says. "I always just thought about her."
+
+He doesn't make a sound, but after a while you see that the front of his good linen's wet.
+
+The harp's still going. Down on the river the sparks have got a good deal nearer. The captain of the Medjay clears his throat, and says, to nobody in particular, that there's a very fine one over there, low down, in the south, that he hasn't seen for years; and he moves off a little to have a better look. He takes his men along. He's left his knife. It's on the rock next to you. He must have put it there when he sat down.
+
+There's the path that leads to the village, and there's the other. It goes west. It goes straight out into the desert, past the last of the watch-posts, white in the starlight, as far as you can see.
+
+> Walk down with him, to the Vizier. -> vizier
+> Pick up the knife, and cut the cord. -> ending-desert
+> "What do you think that you owe them?" you ask him. -> ending-owed
+
+## road
+[art: vizier-boat | Two boats, both alike.]
+A reed skiff's no more than a bundle that's been tied at both ends. This one belongs to an uncle of Tabes's, and he doesn't know that you've got it.
+
+Tabes leads the water donkeys. She's fourteen, as thin as a rope, and burnt nearly black. She has been carting your bread up that hill at night, for two loaves a time, thinking that it was stone chips; and when she'd found out what it was, she'd said she was coming with you, and you could try to stop her. She can't swim. She tells you that when you're in the middle. Her donkey can. The donkey's called Vizier. She'd refused to be left; and she's paddling along behind you, with her white nose in the air, and an expression of having expected this.
+
+You go down with the stream all through the tenth day. There are herons. You pass villages, with people waving. It's a strange thing, to look back and see the hills that you've lived in all your life get smaller, until you could cover them with your thumb.
+
+It's long after dark when you find him. There are two boats, moored one beyond the other under the bank, and they're both as long as a street. They've got gilded prows. They've each got forty oars, all shipped, and a cabin on the deck like a small temple, with lamps in it. You couldn't tell the one from the other. You take the nearest. A soldier hauls you in over the rail by the back of your kilt.
+
+"We've got to see the Vizier," says Tabes. "No. Not her."
+
+He's by himself. He's sitting on a folding stool, at the end of a long table covered with papers, with his kilt pulled up over his knees, and both of his feet in a basin. He's a man of about fifty-five, with a shaved head and a tired, exact face. His ankles are swollen up like loaves. There's ink on his thumb.
+
+"I'm To," he says. "I'm the Vizier of the south. I've been sitting in this boat for nineteen days. What do you want?"
+
+You'd had a speech ready. You find that you've simply taken everything out of your bag, and put it down in front of him, on top of the king's letters: a lump of clay, and a papyrus that's got rather wet at one end.
+
+He dries his hands before he touches it. He reads all of it. He goes back to the beginning, and he reads it a second time. You tell him what it is, when he looks up; and he doesn't stop you, or help you, or say that he sees. It's alarming, to be listened to like that. You hadn't known how seldom people do it. You tell him about the twenty days. You tell him that there's a hole, and you say you won't tell him who made it. You tell him about the feather in the flour bin.
+
+Then he doesn't say anything at all for some time. The water laps at the side. A moth's going round the lamp.
+
+"I've got eleven letters here," says To, "from the overseer of the granary at the temple. They're to tell me how well everything's going." He squares the papers up, and puts them on one side. He calls out a name, not loudly, and there's a young man there, tightening his belt. "Go on ahead," says the Vizier. "Go by the bank. You'll find a Captain Mentmose. He's to take hold of the deputy foreman, a man called Hay, and he's to keep him safe, and be civil about it. Tell him I said that." And, when the boy's feet have gone away along the shore, "We'll row," says To. "We'll go through the night. They won't thank me for it." He looks down at his own feet with dislike. "You may sleep on the deck, if you can," he says. "I should like to have you there when I see it."
+
+It's all moving about you, all at once. There are men running along the planks, and ropes splashing. They give you some bread. It's white, and you look at it for a long time before you can put it in your mouth. Tabes has gone off to see that somebody's hauled up the donkey.
+
+You've left your brushes in the skiff. You'd better get them, before it's cut loose. It's as black as pitch on that side. You go along with your hand upon the rail, stepping over people's legs. There's a plank, and there's a rail beyond that; there's water in between. You'd thought it was this side that you came up. It might have been the other.
+
+> Never mind the brushes. Lie down on the deck, and be there in the morning. -> vizier
+> It's only a step. Go over the rail, and feel about for them. -> ending-wrongboat
+
+## vizier
+[art: vizier-lamp | Day eleven. The far end of the hall.]
+Every lamp that the village owns has been lit, and set down along the foot of the wall, and for the first time in your life you can see the king's hall from one end to the other.
+
+They've opened up the hole again. It looks very small. Beside it, on a stool, with his swollen feet on a folded cloth, sits To, the Vizier of the south, who's come eight days' journey up the river to look at a painting. He's got a tired, exact face, and ink on his thumb. He's been through the hole and back on his hands and knees. He's got a cobweb on his ear. No one likes to say so.
+
+The first thing he did, before he sat down, was to have the sacks brought out: every one that was left. They've gone down to the village, on the donkeys. You could hear the cheering from in here. You'll give him that, whatever comes next. He did that first.
+
+He's got it all laid out in front of him, on an upturned basket. There's a clay seal. There's Amennakht's sheet, in two columns, side by side: what the temple's book has to say, and what yours has. There's a curved piece of a broken jar, that was found in the old tomb, with the whole street's names on it, and what each of them had been lent out of his own wages. The overseer of the granary's standing by the pillar, very pale under the oil. To has asked him, quite mildly, if he'd be so good as to go and fetch his book. It hasn't finished being copied.
+
+And between two of Captain Mentmose's men there's Hay. He has asked if someone would see that his boy gets some breakfast.
+
+"So," says the Vizier. "That's the grain." He rubs his eyes. "I'm sorry for it. It was well found. You were a good deal more patient than I'd have been. I'll see that it's paid, and I shall see to *him*." He doesn't say which one. "Now there's this."
+
+He looks at the hole.
+
+"I should like this not to have happened," says To. "It's a breach in the king's wall. It's the first that there has ever been. If I write that down, it'll be read out to him; and there are people who stand behind that chair whose whole trade it is to be shocked. They'd want heads. They'd want to start with whoever it was that had hold of the chisel." His eyes go along the row of you, and they don't stop anywhere, and you hear Khnum swallow. "I'd rather not know," the Vizier says. "I'm a tired man. I'd like that wall closed up. I'd like it white; and by this evening I'd like it to be painted, with a god, or something large, so that nobody'll ever have a reason to look at it twice. And we will all have been mistaken." He turns his head. "It'll want to be good. They tell me there's nobody like you. You're Nebre?"
+
+"I am," says Nebre.
+
+He's standing up very straight, with ochre on his ear. The Vizier has picked up a brush from the edge of the paint pots. He holds it out.
+
+It's a small thing to do. It's only a reed with a frayed end. Nebre puts his hand out for it, just a little to the left; and he smiles, as if that had been a sort of courtesy, and he closes his fingers on it. He walks up to the wall. He sets his thumb against the plaster.
+
+You know how long he can stand like that. You've seen him do it every day for a year. He'll be feeling for it, for yesterday's edge, for the place where the black stands up by the width of a hair. There isn't any black. It's all new. There's nothing on it.
+
+Nobody in charge has seen it. They think that he's thinking. The lamps hiss. Khnum's staring at his feet, and Iyneferti, by the door, has got both hands wound up in her good dress. And you look round, for you can't bear to look at that thumb; and you meet Hay's eyes. He's looking at the brush. He's looking at you. He knows. It'd be worth a good deal to him to say so. You see him think of it.
+
+He looks at the floor, and he doesn't say a word.
+
+"In your own time," says the Vizier.
+
+> Tell him the truth. All of it. -> testimony
+> "It can't be made good," you say. "But I think I know what you could do instead." -> ending-bend
+> Step up, and take the brush out of Nebre's hand, and say nothing. -> ending-silence
+
+## testimony
+[art: brush-and-wall | Which of you did this?]
+"He can't see it," you say.
+
+It's extraordinary how loud it is.
+
+You go on, since there's no going back. You tell him that it's been a year, and more. You say that Nebre draws in red, and that you come along behind him in black, and that where the red's gone astray you put it back. You show him a shoulder. You tell him that there isn't a line in this hall that Nebre didn't make, and there's hardly one that he could have finished. You say that you ought to have told someone. You say you'd do it again.
+
+Nebre doesn't move. He's got his back to you, and his thumb on the wall.
+
+And you can't stop there, it seems. It all comes, now that you've pulled out the peg. You tell him about the feather. You tell him about sixty men, walking out through five gates with their hands hanging down; and about a whole street of people who each of them thought that they were the only one in debt. You tell him that they sat on the ground all night, with their children, and somebody played the harp. "You said that you'd like it not to have happened," you tell the Vizier of the south. "But it did."
+
+Somebody ought to have stopped you. You look round, and you see that nobody was going to.
+
+To has listened to all that without so much as blinking. He puts his feet down on the ground. He takes up a lamp himself, and goes along the wall with it, limping, with his nose a hand's breadth from the plaster. He goes past the gods, and the long green reeds. He looks at a year of it. He stops, and goes back. He tries it from the side. You can see that he's hunting for the join: for the place where one hand leaves off and the other begins.
+
+He's a thorough man. He goes the whole length of the hall. When he comes back there's a different look upon his face.
+
+"Which of you did this?" says the Vizier.
+
+"Yes," says Nebre.
+
+There's a silence. And then a dry, creaking, unaccustomed noise, like a door in an empty house, and you realise that the Vizier of the south has laughed.
+
+He sits down. He puts his feet up on the last empty sack. He seems to have made up his mind to something, and it's taken ten years off him, or perhaps it's just that he's got the cobweb off his ear. "I've come a very long way," To says. "I've been lied to at every landing. I'll tell you something, and you won't like it. There isn't as much grain in Egypt as people think. I can pay you for this month. I'll try to pay you for the next. I can't promise it. I *won't* promise it: I've seen what comes of that." He looks at Khnum, and at Iyneferti, and at the scribe with his arms full of paper. "But I should like to give you one thing, today," he says, "that I shan't have to take back. It can't be wheat. I don't know what it would be. You'd better tell me. What is it you want?"
+
+They've got no idea. No one's ever asked them. You see them look at one another; Khnum's mouth is open. And then, one after another, they turn round to you.
+
+You think about it. You've got lampblack all over your hands. You look at Amennakht, who writes down every day, and believes that somebody's going to read it. You look at Khnum, who asked you what it was that was working, and you couldn't tell him. And you look at an old man with his palm against a wall, who has just been told, in front of everyone, that he won't be painting any more; and who's got his head up, listening for what you're going to say.
+
+> "Let it be written down," you say. "As it happened." -> ending-written
+> "A wall," you say. "Just a small one. For him." -> ending-harpers
+> "The right to do it again," you say. -> ending-again

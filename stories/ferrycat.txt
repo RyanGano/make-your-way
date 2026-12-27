@@ -257,7 +257,7 @@ Bıyık puts out one paw, draws the head towards him, and doesn't eat it. "Sit,"
 
 "I know what I'm told. I'm told he comes by last night, late, running. In that rain! With a packet held inside his coat, like it was a kitten. I've got a boy on the late boats." The eye goes to a thin black cat by the wall, who stands up straighter. "Tell it."
 
-"He got the last one over," says the thin cat, very fast. "Not yours, the small one. I was under the bench. He was talking to the packet. He says, 'He'll never let on that he's pleased, you know.' Then we come in, the other side, and it's pouring, it's black as anything, and they've put the plank down, and he goes first. And there's those steps."
+"He got the last one over," says the thin cat, very fast. "Not yours, the small one. I was under the bench. He was talking to the packet. He says, 'I won't get any thanks for it, you know. I never do.' Then we come in, the other side, and it's pouring, it's black as anything, and they've put the plank down, and he goes first. And there's those steps."
 
 "Which steps?" you say, though you know them. You know them as you know your own feet. There are nine, and they're green at the edges, and the fourth one tips.
 
@@ -283,3 +283,156 @@ Then you go out to where the sun is. On your right there's the landing, and a fe
 
 > Cross over, and find those steps. -> stairs
 > Go up the Horn first, and see what a breaker is. -> yard
+
+## market
+[art: fish-market | The fish market, where there are rules.]
+A hundred cats work the fish market, and there has never been a fight before ten in the morning. It's a matter of rules. Heads are for anyone. Tails go to the old. Guts are first come, first served. Whatever's on a slab belongs to the man until he turns his back, and then it belongs to whoever was there before you.
+
+You're from the boats. You haven't got a place in the line. A ginger with a broken tooth tells you so, from the top of a barrel.
+
+"Just passing through," you say.
+
+The noise is wonderful. Everyone's shouting the names of fish. There's ice underfoot, and scales stuck to everything, and water running down the middle of the lane with the sky in it; and between one stall and the next, in among the rubber boots, go a pair of very shiny shoes.
+
+It's him, the man who smells of rust. He's standing at the corner stall with his back to a great heap of bluefish, and he's got the telephone. It's a black one, on a hook, belonging to the fishmonger, and he's put a finger in his other ear.
+
+"The ward sister, please, my dear," he's saying. "It's about the old ferryman. The leg." He listens. "No, no. A friend."
+
+You go under the stall. You can hear better from there; and it's right beneath the fish.
+
+"And is he talking? I mean, does he make sense? Has he been asking for anything? A letter, say?" There's a small quacking from the telephone. He begins to laugh. "What time it *is*? Every ten minutes! Bless him. Well, he mustn't be upset. You tell him that he's to lie still, and not to think of getting up until, oh, let's say tomorrow. I'll look in this evening. I'm bringing him some fruit."
+
+He hangs it up. He stands there and smiles at a sea bass.
+
+An old ferryman. A leg. You sit quite still under the dripping boards, with that going round in your head, and then a large yellow foot comes down in the puddle next to you, and a large mad eye comes down after it.
+
+"MAN FALLS!" screams Martı.
+
+She's a gull. She lives on the posts by the landing, she's never lowered her voice in her life, and she'll tell anybody anything, providing she's eaten. Not long after she's eaten, she forgets it. "BIG NEWS! WHO'S GOT CHIPS?"
+
+"Where did he fall?" you say. "Which side?"
+
+"BIG ONE," says the gull, looking upward through the crack. "THAT ONE. *THAT* ONE."
+
+You look up too. Over the edge of the slab, all silver, hangs the tail of a bluefish as long as you are.
+
+It's on the slab, so it's the man's. He's facing you. He has a knife. It will take him exactly as long to turn his back as somebody gives him a reason to; and there, by your left ear, planted wide apart, stand the shoes. They're lovely shoes. You can see your own whiskers in them. They're standing on a wet cobble, in a lane full of ice.
+
+You lean your whole side against one of his ankles, as if you loved him, and push.
+
+"Whoa!" says the man in the good coat; and his foot goes one way, and he goes the other, and he sits down in the sprats.
+
+You've stolen things before. A sardine's nothing, you can do that asleep. But this is like running off with a wet dog. You've got it by the middle, and it drags at both ends. You go under two stalls and over a third, with the fishmonger roaring, and the ginger cat on the barrel standing straight up with its mouth open; round a corner; between the wheels of a cart; behind the ice-house. You drop it. You're shaking all over, and you feel better than you have all day.
+
+"Quickly," you say. "Before you swallow."
+
+"OTHER SIDE!" shrieks Martı, with her head thrown back and half the fish going down. "WET STEPS! LAST NIGHT! LAST BOAT! *CRACK* WENT THE BONE! WHITE VAN! UP THE HILL! HOSPITAL! HE'S IN..." It goes down. She shuts her beak. The eye clouds over, like a window when somebody breathes on it. "HELLO," she says. "WHO ARE YOU? GOT ANY FISH?"
+
+You don't answer. You wash a paw, which has nothing wrong with it.
+
+Nobody on the boat knows. If they'd known, they would have said. They think he's stayed away.
+
+From behind the ice-house you can see the end of the lane, where a van's drawn up, a small brown open one, rust all over. The man in the good coat's coming along to it, brushing himself. He's got scales up to the elbow. He's still whistling, you have to give him that; and he has a string bag with him, stuffed full of oranges. He puts them on the seat with care.
+
+"The yard," he says to the driver. "I want to see about her berth. And then I'll have to change my trousers."
+
+*Her berth.* There's an old tarpaulin in the back of the van, with a hollow in it about the size of a cat. He'd never know. Then you'd see what it is he does with boats.
+
+Or there's the landing, and the ferry, and the other side: those steps. A gull's word is only a gull's word. You'd believe your own nose.
+
+> Into the back of the van. -> yard
+> Over the water, to the wet steps. -> stairs
+
+## violin
+[art: elif-violin | The girl with the violin case.]
+You sit down opposite, at the distance that's correct between strangers.
+
+The girl moves her feet over, so as to leave you some sun. She smells of pencil shavings and orange. She's nine, perhaps, with a school collar that's been let out, and she crosses every morning by herself, and back again every afternoon; and you've never paid her much attention, since she's never had any fish.
+
+"Good morning," she says. "I'm Elif. Would you like to see in my case?"
+
+Now that's manners. People generally ask you what you're doing, or whose you are, or who's a pretty puss. You come forward. She undoes the two catches, and lifts the lid a little way, and lets you put your nose in. It's dark in there, and smells of trees. There's a blue velvet hollow with a wooden creature asleep in it. You touch the wood. It hums, very low, because the boat's humming.
+
+"It's only three-quarter size," says Elif. "So am I."
+
+She shuts it again. She breaks the orange in two and doesn't offer you any, which shows sense.
+
+"He isn't here," she says. "The man with the walk. He always says, 'Mind the step, Maestro,' and I say, 'I always do.' And today there's him." She nods at the boy, who's trying to coil a rope and has got himself inside it. "He's got the right cap on. But it's too big. So it isn't his. So why's he got it?"
+
+You look at her. It's a peculiar feeling, as if you'd been shouting down a well for years and something had shouted back.
+
+"I've been thinking about it since the landing," says Elif. "I'll tell you what I know, and then you tell me."
+
+And she stops, and *waits*. She actually looks at your face, to see if you've anything to say first. You're so surprised that you haven't.
+
+"We live right up at the top, over there," she says, pointing behind her, at the side that you've come from, where the houses climb up on one another's shoulders. "My grandfather's got a telescope. I count the boats when I'm supposed to be in bed. I write them down. You were tied up by half past eight. That's in the book. And then last night there was all that rain, and I couldn't see any stars, so I was looking at the other landing. And after the last boat got in, there was a blue light on the steps, going round and round. It stayed for eleven minutes. And then it went away up the hill."
+
+She eats a piece of orange, slowly.
+
+"I put it in the book," says Elif. "I put, *blue light*. I didn't put why. You shouldn't write down what you don't know."
+
+The water hisses along the side. The other landing's coming up now, with its trees, and its tea gardens, and its hill behind. You know every sound that it makes, and you've never once gone farther into it than the ropes.
+
+"He lives on that side," she says. "Doesn't he? He goes home on the last boat."
+
+You've put your ears back. You didn't tell them to.
+
+Elif shifts the violin case off her knees. She gets down on the deck, right down, with her plait in the wet, until her eyes are just level with yours. They're brown. She smells very strongly of being in earnest.
+
+"Are you looking for him?" she says.
+
+You've never said yes to a person in your life. A person may have the end of your tail, going away; or a blink, if there's fish. You don't come when you're called. You don't sit up. There are standards, and you've kept them.
+
+You look at her. And your tail goes up, straight up, all the way to the tip, and it stays there, shaking, like the pole on the front of a tram.
+
+"I thought so," says Elif.
+
+She gets up. She wipes her knees. Something's happening in her face, as quick and orderly as someone laying a table. "I've got to go to school," she says. "I'd get the whole class kept in, otherwise. But the music teacher's sister is a nurse up on the hill. She knows about *everybody*. You could come." She thinks. She undoes the catches again; she takes out the violin, in its cloth, and looks at the blue velvet hollow, and looks at you. "I can carry that," she says. "You'd have to be quiet, though. And not have kittens or anything."
+
+It's an extraordinary thing to be asked. The boat bumps against the tyres. Everybody's standing up.
+
+Behind you, though, there's the clink of glasses being set out in rows; the tea counter's opening. Every soul on this boat goes by there in the course of a morning, and leaves something behind, and it isn't always money.
+
+> Get into the violin case. -> school
+> Say goodbye to her, nicely, and go to where the talk is. -> teacup
+
+## teacup
+[art: tea-counter | Şükran's counter: tea, sugar, news.]
+"There he is!" says Şükran. "Uncle Rıza! I was just saying. Wasn't I saying? Sit down, Uncle, you look dreadful."
+
+You aren't her uncle Rıza. He was a tax inspector, and has been dead for some years. But he had a torn ear, it seems, and a way of looking at people, and she made up her mind about it long ago. You get up on the counter, between the sugar and the spoons.
+
+She's a large woman, warm all the way round, and she's never yet stopped talking to breathe. You've often wondered how it's done. She pours eleven glasses of tea in a row without lifting the pot. Her eyes are pink.
+
+"I've been crying since four," she tells you. "I cried in the sugar. They've had it like that, all morning, not one of them's complained, they think that it's for the occasion. Forty lira, my love, mind, it's hot. Nineteen years I've had this counter! And tomorrow I'm to go on the new one, with the plastic seats, and there's a *machine*. You put your money in, and it gives you a paper cup. I said to them, does it ask after your mother? Yes, sir, two sugars. And him not here! I can't get over it. I said to Hasan, he'll be ill. And Hasan said, he'll be upset, leave him alone. The captain won't have him mentioned. And there's that poor boy found his cap, just lying on the deck there, soaking, by the gangway. Now, a man doesn't go home without his cap, Uncle, does he? In the rain?"
+
+*No*, you say. *He doesn't. Go on.*
+
+"I know, I know, you want your milk." She slops some into a saucer, and goes straight on. "And what a night! My sister couldn't sleep. She's over by the landing there, on the Üsküdar side, over the tea garden, and what with the thunder, and then there was an ambulance, right underneath, with the light going round on the ceiling. Some poor soul had come down on the steps. She didn't see who. An old man, she said. With a fish! He wouldn't give up the fish. Well, they get confused. They took him up to the hospital, and I said, that's no age to be out in the wet. One tea, one lemon. Are you all right, Uncle?"
+
+You've stood up. All your fur's stood up as well.
+
+*Say it again*, you tell her. *Say those two things again, one after the other. The cap. The old man.*
+
+"And I'll tell you what *I* think," says Şükran, leaning over, so that the whole counter tilts. "I think that he's ashamed. On account of the letter."
+
+You wait.
+
+"Because he'd *had* one! Yesterday! He showed me, only the outside. Oh, it was lovely. It had a red ribbon, and a bit of wax on it, like a wedding. He kissed it. He said, 'Şükran, not a word, I'm going to surprise the captain in the morning.' And I've not said a word! Not to anyone! I've told *you*. And he put it in his breakfast tin, so it wouldn't crease; and off he goes, and now where is he? So it must have been bad news, mustn't it, after all? And he can't face her. That's what I think. Four teas, my darling, and one for the driver."
+
+She's got everything. It's all in there. She's got the cap, and the steps, and the old man who wouldn't let go of his fish, and the letter with the ribbon; she's got them set out along the counter in front of her like eleven glasses, all full to the brim. And in nineteen years she's never been known to pick up two at once.
+
+You could scream.
+
+So you do. You put back your head, between the sugar and the spoons, and you let out a thing that begins down in the engine room and goes up through all the decks. A man drops his newspaper. Somewhere a baby stops crying, out of respect.
+
+There's a silence. It may be the first that there's ever been at Şükran's counter. She's looking at you, with her hand on her chest and her mouth just open, and behind her pink eyes one thing leans, very slowly, towards another thing.
+
+"He wants it *warmed*," says Şükran.
+
+She takes away the milk.
+
+You sit there. It's no good. You can't tell them; you've known it all along, really. They'll have to be shown. And there are only two things you could show anyone. One's across the water, on nine wet steps. The other's a good deal nearer than that. It's down the back of a locker, in the dark, where you knocked it yourself, and it crackles.
+
+> Go and see those steps. -> stairs
+> Go down behind the locker. -> locker

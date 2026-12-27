@@ -715,3 +715,226 @@ It's nearly dark, out there. There's a light in the kitchen yard, bobbing along 
 > "I'll find the book for you, Dame." -> library
 > That's Dame Thomasin, with the lantern. She counts those napkins; ask her. -> pigs
 > "It's only the one ladder, Dame. I could hold it." -> ending-ladder
+
+## field
+[art: pilgrim-fires | The pilgrims' field, by night.]
+You take the big yoke, with two pails, and go from fire to fire.
+
+There must be a hundred of them. From up on the wall it's only a field with lights in it. Down here it's onions, and wet wool, and somebody's baby; a fiddle that's a string short; a man asleep with his boots on his chest, so that nobody'll take them. They all say *bless you*, and hold out their cups. You've been told to look and listen. So you ask them, while they drink, what it is that they've come for.
+
+"It was my turn," says a miller.
+
+"I've come every year since I was married," says a woman with a goose in a basket. "It gets me out of the house."
+
+A blind man comes for the noise. He likes to stand right in the middle of it, he says, when they all start to sing, and he can feel it in his teeth. There's a young couple who won't tell you, and then can't stop. There's an old body called Marjory, as wide as she's high, who has walked from the other side of the Humber. It's taken her eleven days. She'd made a vow to do it with a dried pea in each of her shoes.
+
+"Did it hurt?"
+
+"I took them out the second morning," says Marjory. "I had them in a soup. I don't think he'd mind, do you? Or she." She's got her feet in one of your pails. "I was that lonely when my Tom went. I didn't get up. My neighbour says to me, 'You want to go to Audley.' So I thought, I'll walk there, and I'll walk home, and that's three weeks gone. And you fall in with people! I've never talked so much in my life. We'd a lad with us who could whistle through his nose." She wipes her eyes, and pats your hand. "I was well by Lincoln," says Marjory. "I only came on the rest of the way to say thank you."
+
+You've been round half of the field by then. You've had thirty stories. And something's begun to strike you as odd. They've all told you about the feast; and the road; and who they'd met there, and what they'd said. Nobody's said very much about a finger. When you ask they look at you kindly. *Oh, yes*, they say. *It's gold, isn't it?*
+
+"And is it a man or a woman?" says the miller. "We've got a bet on."
+
+"Who *was* he?" says somebody else. "What did she do?"
+
+You ought to know. It's the second time today that you've felt like a cook who's been asked what's in the soup. "They kept bees," you say. "I think that people used to come and tell them things."
+
+They like that. It goes off round the fires, from one to another. You hear it get to the far side.
+
+Something's got hold of your sleeve.
+
+It's a boy. He's seven or eight, with straight black brows. His father's on the grass behind him, mending a strap; and he looks up, and smiles at you, a bit tiredly, like someone who's used to explaining. "That's Wat," he says. "He'll not say anything. He can. He doesn't often see the need. It frets his mother."
+
+Wat's looking at your hat. It's hanging down your back, on its string. It's a bee hat, with a veil of net to it. He puts up one finger, and touches a dead one, that's caught in the mesh; and he looks you in the face, with his eyebrows right up.
+
+"Would you like to see a live one?" you say.
+
+He would. You've never seen anybody want a thing so quietly.
+
+The moon's up. It's nearly as light as day; you can see the lime tree from here, over the wall, silver on one side. It's gone midnight. *Dong*, goes the bell for Matins, and *dong*, and that means that everyone who's awake will be in the church, singing over the wall to one another, for the best part of an hour. There won't be anybody in the garden. It's now, if it's going to be at all.
+
+*In Charity*, he'd said. He'd had a bean on his chin.
+
+You've still got a boy on the end of your arm.
+
+> "In the morning, Wat. I promise." You've got to go by yourself. -> matins
+> "Come on, then. You'll have to be very slow." -> ending-fires
+
+## pigs
+[art: night-sty | Saying good night to the pigs.]
+"Good night, Matilda," says Dame Thomasin. "Good night, Gundred. Move over, Sybil, that's not your end."
+
+She's sitting on an upturned bucket in the middle of the sty, with a lantern, and they're lying all round her in the straw, like a lot of enormous pink babies. She's scratching one behind the ear. She's quite different at night. It's as if she'd put her voice away in a drawer.
+
+"Good dish, that was," she says. "It was my best silver one. It's got a dent in it like a dead man's hat."
+
+"He didn't mean to."
+
+"Bless you, I know he didn't." She moves up, and you get a corner of the bucket. The sow grunts, and puts her chin on your foot. "I'm not cross. I'm worried to death about him. He doesn't eat! I sent him a bit of bacon on Tuesday, crisp, just how he likes it; and he sent it back, and the girl said that he went green. He's never been like that. He was a butcher's son, did you know? From Louth. He used to come in here with me, when he was a novice, and he was homesick. He'd be about fifteen. It was the only place he felt easy. He'd sit there where you are, and tell me all about how you joint one."
+
+You look at the lantern.
+
+"Is he frightened of them?"
+
+"What, pigs? He *loves* pigs. He knew more about it than I do." She shakes her head. "I thought that he'd got over all that, the thinking. He thinks too much, that one. He'll have found something to be sorry for. He'd be sorry for the hole in a bucket."
+
+It nearly comes. It's right there. You've got a sacristan who goes green when he sees a trotter, and he's a butcher's son, and it's only been since Tuesday. You turn it round, and it's like one of those rings that tinkers sell: you can feel that it comes apart, and you can't find where.
+
+"And that napkin?" you say.
+
+"Never came back. I'd have thought that he'd *dropped* it, poor old Simeon, only I've been along there on my hands and knees." She holds up the lantern to see your face. "I put it out myself, last thing, after Compline. It'd got a good big lot of ends in it, for the shrine had just been done. I tied it in a knot. I always tie it in a knot."
+
+"And there wasn't another one there? Another parcel?"
+
+"Not when *I* went."
+
+So there was a napkin with a knot in it. And later on, in the middle of the night, there might have been two. There'd be two white bundles, side by side in the dark, in the slice out of that barrel. And there'd come an old man, in his bare feet, who's never looked at anything properly in his life if he could feel it instead; and he puts his hand in.
+
+Sybil sighs in her sleep.
+
+"What is it, my honey?" says Dame Thomasin. "You've gone a funny colour yourself."
+
+"I've got to go and listen to something," you say.
+
+She looks at you. She isn't as simple as she likes to make out. Up in the church they've started to ring for Matins: *dong*, and *dong*. She puts a great warm hand on the top of your head, and it stays there a minute.
+
+"You'll do what's right," she says. "You always did. I found you on that step, you know. You never cried. You'd got hold of the bell rope."
+
+There's a chopping block just outside the door, with the moon on it. She keeps the big knives there, and a bucket of tomorrow's leavings, with a cloth on top. There's a trotter sticking out. You've seen hundreds. You've never looked at one, that is, not what it's *made* of. She could tell you. She'd do it in the time that it takes to say a paternoster.
+
+> Go to the garden. They'll all be at Matins; there won't be anyone there. -> matins
+> "Dame? Before I go. Would you show me what's inside a trotter?" -> ending-gertrude
+
+## library
+[art: book-room | The canons' book room.]
+They keep the books over the warming house, where it's dry. You aren't supposed to bring a flame. You've brought a very small one.
+
+It's only one press, with a grille on it, and a smell of leather and mice. The key's where it always is, on the nail. You know your way about; Brother Simeon used to bring you up here in the winters, for he'd got leave to look at the herbals. He taught you to read by the pictures. But you've never been to the top shelf. You go up the ladder with the rush in your teeth.
+
+It's on its side, right at the back. It's a squat little fat thing, chained to the wall, and it can't have been touched for years. The dust comes off in one piece. You lay it open across the top rung.
+
+*The Book of the House of Audley*, it says, in Latin, inside the board, in brown ink, *begun in the year that they laid the first stone.* You can manage that much. It's fifty-four years old. There's a list of what they'd got: *six blankets, one pot.* There's a list of who they were. Down at the bottom are two names in a much smaller hand. *Wilfridus, puer. Simeon, puer.* Someone has drawn a bee next to them, and it's been scratched out by somebody else.
+
+You turn over the leaves. They've no money. They've no roof. There's a winter when the ink must have frozen, for all the letters are in lumps: *the year of the great snow. No one has come. We have eaten the candles.* And after it, there's a page in a new hand, large, and black, and rather too pleased with itself. That's the second prior. *In this year was found*, it says, *by the grace of God, the FINGER of our blessed Audle, and was set in gold.*
+
+It doesn't say who'd found it, or where. It doesn't say what they had set in gold *with*, after eating the candles. You go over it twice.
+
+And then, stitched in at the very back, you come on something else.
+
+It's one leaf. It isn't parchment like the rest, it's brown and stiff, like the skin of a drum. It's far older than the house. The letters are a queer pointed shape. You frown at it for a while before you see that it's not Latin at all. It's English. It's just very *old* English. You've got to say it out loud, under your breath, and listen to it, as you would to someone's grandmother.
+
+*Audle... kept the bees in this place. And whoever came up the valley with a trouble, he...*
+
+You bring the light closer.
+
+There's a wormhole. It goes clean through, as neat as a nail, just after the *e*. It might only be the end of the word; that'd be *he*. But if there was another letter there, that the worm's had, an *o*, then it's *heo*; and in that sort of English, *heo* is *she*.
+
+You start to laugh. You've got to hold on to the shelf. Fifty-four years they've been shouting about it, over that wall, and it was a *worm*.
+
+*...gave them honey, and told it to the bees.* And there's a drawing. It isn't good. It's got a skep in it. By the side of that there's a hand, held up, with the palm out. You know that hand. It's the one on the altar, they must have copied it from here. Except that it's open, like someone who's saying *come in*; and you count, for no particular reason. It's got four fingers and a thumb. They're all there. No one's cut anything off.
+
+*And when Audle was old, and died*, it says, right at the foot, *they were laid*
+
+That's all. The corner's been torn off. You turn the leaf over, and there isn't any more.
+
+*Laid* where?
+
+*Dong*, goes the bell. You nearly fall off the ladder. That's Matins, already. They'll all be in church for an hour, every soul who's awake; and the garden'll be as empty as it ever gets. You know what you've got to do there. You've known since supper. You've been putting it off.
+
+You're still looking at the wormhole, though. It's so small. There's a pen on the desk down there, and an inkhorn, with a drop left in it. It would only take one letter.
+
+> The garden. -> matins
+> The pen. -> ending-heorshe
+
+## matins
+[art: night-garden | The bee garden, deep in the night.]
+You take off your shoes at the gate.
+
+There's a moon like a silver penny. The grass is wet, and every blade of it's got a shadow. Over in the church they've started; you can hear them, first the low voices, on the one side, and then the high ones, answering, a long way off, like something that you're remembering. The lime tree doesn't stir. A foot's hanging down from the middle of it. Hob's asleep.
+
+And there they are, all seven, along the bench, with their straw hats on.
+
+You've got your own hat, with the net. You've got a pot of rags, smouldering, and a goose wing. You've come here because an old man with a bean on his chin said something at supper that everybody thought was beautiful. If you're wrong then you'll have broken up a good hive in the middle of the honey flow, on account of a figure of speech. If you're right, you don't know what you'll have done.
+
+He'd say to listen first. So you kneel down, at the near end, and you put your ear to the straw.
+
+Faith's asleep. She sounds like the sea, in a shell. Hope mutters; she's always got something on her mind. You go by the next. You'll come back to that one. Prudence is counting. Justice is all on one note. You can hear Fortitude from a yard away, fanning, like a man who snores and won't admit it. And Temperance hears *you*. She says one short word, and you back off with your hands up.
+
+Then you go back to Charity.
+
+You'd noticed it this morning. You'd heard that one of them was sharp, and hadn't stopped to find out who. There's a crowd out on her doorstep, in the moonlight, with their heads down, and their tails up, all fanning; and they've been doing that since noon, and it isn't hot now. You lay your cheek against the side. It's warm, like a loaf. And she's humming on a note that you've never heard in there before, not in three years. It's high, and it's a bit surprised. It's what you'd get if you put a stranger in the best bed.
+
+"What have you got in there?" you say to her.
+
+You don't open a skep at night. Nobody does. They don't fly, in the dark. They crawl. And it's no use telling yourself that they know you. You knock, twice, with one knuckle, because that's manners. "It's the prentice," you whisper. "I'm sorry about this. I've got to look."
+
+You've got your hands round her. You're just going to lift.
+
+*Crack.*
+
+It's a stick. It's over by the far wall. You keep perfectly still, bent double, with your nose full of smoke.
+
+Someone's come in by the mill gate. You can see him against the white of the path. He's got no lantern, and he's got his hood up. He's standing there, listening, with one foot in front of the other; and over his shoulder he's got something big, and limp, and empty. It's a sack. You could get a skep into a sack like that. You could get two.
+
+So you weren't the only person who didn't smile.
+
+He takes a step. He's coming along by the end of the bench. He's putting his feet down as though the grass might bite him. He hasn't seen you, you're in the shadow of the tree. And a good way behind him, by the corner of the cloister, there's something else. It's a light, small and yellow, about as high as a man's knee. It's swinging. It's coming this way too.
+
+You've got about as long as it takes to say it. You've got Charity between your hands, and she's awake. And at the other end of the bench, just where he's got to pass, there's a round straw shape, a little bit crooked; and she's humming to herself, like a saw.
+
+> Never mind him. Lift Charity. Find out. -> charity
+> Let go. Creep along to the end, and give Temperance a push. -> ending-swarm
+
+## charity
+[art: charity-skep | What was in Charity.]
+You lift.
+
+She comes up off the stone with a small sticky sound, like a kiss. She's heavy. You tilt her back, with one hand under the rim, and puff the smoke in, and wait; and the hum goes up, and wavers, and it drops.
+
+There's a clatter behind you. The man with the sack has seen the lantern. He's stopped; he's turned round, and you hear him go, over the thyme, and the wall, with a rip of cloth. He's left the sack behind. You don't look. You couldn't if you wanted to. You've got the moon over your shoulder, and it's shining straight up into the hive.
+
+The combs hang down like the leaves of a book. They're white; it's this year's wax. And between the third one and the fourth, where there's always a gap, there isn't one. They've been building. They've had something in there that they didn't know what to do with; so they've done what they do. They've been all round it, and over it, and tucked it up. You can see the shape through the new wax, as you can see your hand through a candle. It's as long as a finger. It's got a scrap of red silk round it, tied in a bow.
+
+The bees have moved back on either side. They're all of them facing it.
+
+"Oh," you say.
+
+You put in your hand. They walk over your wrist, and let you. It breaks away quite cleanly, with a bit of comb on it, and the honey runs down to your elbow. You hold it up to the moon. It's Saint Audle. You ought to be on your knees. You are, as it happens. You lift it up, to...
+
+"Don't," says somebody. "Don't kiss it."
+
+It's Brother Anselm. The lantern's shaking so much that all of the shadows are jumping. He's got a blanket on his back, with a loaf in it. He'd got as far as the south gate, he tells you afterwards, and he'd seen a light, and he couldn't go; he never could go by a thing that wanted seeing to.
+
+"It's a pig's," says Brother Anselm.
+
+You don't understand him.
+
+"It's out of the foot. The third one along. I've seen ten thousand of them. My father was a butcher." It's all coming, now that it's started, he can't stop it. "I only meant to dust it. It was Monday night. The little door was stiff. And I had it out on the cloth, and I *knew* it. I thought that I was going mad. I put it back. I didn't sleep. I said the Office in front of it, four days, and I could hear it being a pig. And I couldn't say that it wasn't, and I couldn't say that it was. So I thought, Dame Emeline. She'd know what I ought to do. I wrapped it up in a napkin, and I wrote it on a bit of parchment, and I put it in the hatch. And in the morning it had gone. And she never said a *word*."
+
+"She never got it," you say. "It's only that he got there first."
+
+You tell him. It goes together while you're saying it, like a gate shutting. There are candle ends left there every night, for Simeon; and they're in a napkin. There'd been two. He'd put in his hand, in the dark, and he'd have thought, that's a light one. He'd got it back here, and undone it, and there was a bow of red silk. He's kissed that hand on every feast day for fifty years. He'd thought that the saint had come out to see him.
+
+"So he took her home," you say.
+
+"I did," says a voice. "Where else would I take her?"
+
+He's come through the wet grass, in his habit, with nothing on his feet. The old man's got his hat on. He looks from the one of you to the other. And his eyes are as clear as water; you haven't seen them like that since the spring. The sun's right out. You can see all the way down.
+
+He sits on the end of the bench, and pats Brother Anselm on the knee.
+
+"It isn't the *bone*, lad," says Brother Simeon. "Bless you, I know what that is. I fetched it. I was a boy. It was in the great snow; there'd been nobody up that hill since Martinmas. We were boiling our belts. And the prior says to me and Wilfrid, 'Run to the kitchen, and see if there's a bone in the pot.' I knew what it was when they put it in." He smiles. He's got four teeth. "It's what we called her by, that's all. You've got to have something to call a person by. And they *came!* They've come every year. They come up here, and they've got their troubles, and they tell her." He's looking at the thing in your hand, with the honey running off it. "I wouldn't have liked to think of her out in a barrel," he says.
+
+Nobody speaks. There's just the bees; and they've dropped their note. They're back where they always were.
+
+You set Charity down again on her stone. Your knees have gone. In the church they're singing the last one. It'll be Lauds, before long, and then Prime, and at Terce there'll be a thousand people in there, and a golden hand with nothing in it. And here you are, the three of you, in the moonlight, with a pig's knuckle.
+
+"What *ought* we to do?" says Brother Anselm. He's stopped shaking. He really does look as if he might sleep.
+
+You've got four hours. There are two windows lit, over in the guest house. The one's Lady Maud's. The other one's over the gate. That'll be the bishop; and he'd looked at you so hard, at supper. Simeon's humming. He's stroking the stone that he's sitting on, as you'd stroke a horse.
+
+> "Brother? What *is* that bench?" -> lime
+> Lady Maud's awake. Find out what she means to do. -> maud
+> Wake the Prior, and wake Dame Emeline. Both at once. -> chapter
+> The bishop's awake. Go up, and show him. -> bishopdawn

@@ -1005,7 +1005,7 @@ Never finish one. If you do, you've got it for good.
 
 You sit there, the pair of you, with the lamp burning between you. The bakery's very quiet. Then you become aware of a smell, and you both turn round.
 
-There's a light in the bottom of the right-hand oven. Neither of you lit it. On the ledge, where you're positive there was nothing an hour ago, there's one small loaf, round and high, just turning gold.
+There's a light in the bottom of the right-hand oven. Neither of you lit it. On the ledge, where you're positive there was nothing when he came in, there's one small loaf, round and high, just turning gold.
 
 You look at the crock. "You did that?" you say. "By *yourself?*"
 
@@ -1061,7 +1061,7 @@ She tells you, then. She tells it in instalments, the way you'd carry in coal. I
 
 "I'm saying."
 
-"I meant to..." You look at the lit window. You can't see the shelf from here; it's just past the edge of the door. "You've stopped talking to it. It doesn't know why. It thinks it's done something."
+"I meant to..." You look at the lit window. You can't see the shelf from here; it's just past the edge of the door. "*Do not talk to the Lodger.* You underlined it. Who was that for, me or you?"
 
 Her chin comes up. For a moment you think you're going to be sent back to your trowel.
 
@@ -1132,4 +1132,255 @@ And there's the other thing. It's sitting there in her lap, after all, and it's 
 
 > "I've got two," you say, and hold them out. "They're not good yet. You'd have to tell me what to do." -> ending-midnight-baker
 > "One small loaf. We'll go in and make it now, the three of us. And then *you* have a wish, Dorrit." -> ending-as-they-were
+
+## queue
+[art: square-queue | Wishes, and what came of them.]
+You get up on the edge of the horse trough, since nobody's going to notice you otherwise, and bang on it with somebody's saucepan.
+
+"ONE AT A TIME!" you shout.
+
+"QUITE RIGHT," whispers Mr Tench, and a deckchair falls over.
+
+He's first, because it's the only way to get him to stop. Mr Tench is a slight man with a beautiful scarf, and he has led the choir at Great Snedding for twenty years without anyone being able to hear him. He'd wished for a bigger voice. It's certainly that. He's sleeping in the vestry, he tells you, behind his hand, so as not to bring the ceiling down at home, and your hat comes off. He'd like it about half the size. He's written out a new wish to say so. You read it, and it says *I wish my voice was cut in half*, and you give it back to him and beg him not to.
+
+Then there's Miss Ruck, from the Post Office. She'd wished for more hours in the day. She's got three. They come at four in the morning, between one tick of the clock and the next, and nobody else can see them; everybody else is stood there like a waxwork, and Miss Ruck's by herself in the dark with the sorting done. "I've read everything in the library," she says. She's grey with it. "I've read the *bus regulations*. I did a jigsaw of Lake Geneva on Tuesday, and then I took it to bits, and it was still Tuesday."
+
+The Brisket twins have stopped fighting, more or less, and are sitting on the kerb with a wet handkerchief each. They'd each wished to be the better-looking one. The Lodger did its level best to be fair. They're the best-looking young people you've ever seen in your life, and they're precisely the same, down to the last eyelash, and since Wednesday week they haven't been able to work out which of them is which. "I *think* I'm Ronald," says one of them. "You said that yesterday," says the other, "and then you answered to Maureen."
+
+And so it goes on, all down the line. You had an idea that they'd come for treats. There are some who have. But mostly it's mending. They've every one of them got a new wish ready to put the old one right, on the back of an envelope, and you go along with the saucepan under your arm and read them by the light of the standard lamp. There's not one that you'd let out of the house. By this time next week they'd all be back again, with another envelope.
+
+Why don't they just let their loaves go stale? You ask them that. There's a certain amount of shuffling.
+
+"Well, it's *mine*," says Miss Ruck at last. "I know it's dreadful. But it's the only one that I've ever had." It turns out that hers is in a tin, in the cold larder, wrapped up in a damp cloth. It turns out that everybody's is.
+
+"I say! You there! With the pan!"
+
+You look up. It's the Mayor. He's tied to the ring on the end of the trough you're standing on, and he has come down as low as he can get, so that you're nearly face to face, except that his is the other way up.
+
+"I've been thinking," says Bartle Gudgeon. He has lowered his voice. "I've had nine days to do it in. They argue about me, you know. In the Council. Which wall I'm to go on. When I was on the ground, I only ever wanted to be up here, and it's a curious thing, but I find that I've not seen enough of it. I've only ever been let out as far as the string goes." He looks up, past his own boots, at the sky. It's a very big one, tonight, and there's a little wind in it from the west. "You've got a bread knife over there, I expect," he says. "I'd take it as a kindness."
+
+Before you've thought of an answer to that, something bumps your ankle. You're standing on the only lit bit of trough, and there's somebody underneath it.
+
+It's an old lady, tall and very upright, or she would be if she weren't on her hands and knees on the frozen cobbles with a torch. She's got amber beads on, and her best coat. She has evidently been under there for some time. She looks along the underside of the trough, from one end to the other. Then she switches off the torch, and stays where she is for a moment with her forehead on the stone.
+
+"Mrs Farthing?" you say.
+
+"Don't mind me," says Ines Farthing. "It isn't here either."
+
+You're still holding the saucepan. They're all looking at you, up and down the line, with their envelopes ready.
+
+> "Never mind new wishes. Go home, get your loaves out of the larder, and bring them here. I've got two ovens." -> clinic
+> Get down off the trough, and help Mrs Farthing up. -> farthing
+> Fetch the bread knife for the Mayor. -> ending-mayor
+
+## clinic
+[art: stale-clinic | Bring your own loaf.]
+It's an easy enough idea. A wish lasts as long as the loaf's fresh. Put the loaf in a slow oven with the door ajar, and in ten minutes it's as dry as a slate, and that's that. You've done it with breadcrumbs.
+
+You unlock the bakehouse, stoke up the left-hand oven, and prop the back door wide. By half past one there's a line across the yard, and everyone in it has got something under their arm, in a tin, or a towel, or a hatbox. No one's talking much. It's got rather the feeling of a dentist's.
+
+The Briskets go first, hand in hand. You slide the two loaves in side by side. It takes eight minutes. At the end of it there's a sort of blink, as when you've been staring at a word for too long and it turns back into a word, and there are two quite ordinary young people standing on the bakehouse floor, one with a squint, and one with ears. They look at each other.
+
+"*Maureen,*" says Ronald, and bursts into tears.
+
+You tap the loaves on the table. They sound like roof tiles. You write *2* on the back of Dorrit's list.
+
+After that it's quicker. There's a man who'd wished that he could sleep standing up, and a woman who'd asked never to lose her keys again and has had them stuck to her palm since Sunday. Some of them are so relieved that they kiss you. But it's a funny thing: nobody just hands it over. They'll come right up to the oven, and hold out the tin, and when you take hold of it they don't let go. You have to wait a second or two. You find that the best thing is to say, "What was it like?"
+
+Miss Ruck thinks about that for some time.
+
+"It was so quiet," she says. "I used to go out and walk about. There was a fox, once, stopped in the middle of the road with one foot up. I went and looked at its whiskers." She lets go of the tin. "I should like to go to bed now," she says.
+
+You put her loaf in, and she sits down on a flour sack to wait. When it's done she's asleep before you've got the door shut, and somebody puts a rug on her.
+
+You've dried out thirty-one when Constable Lumb gets to the front.
+
+She's holding a biscuit tin with a picture of a castle on it. She puts it on the table, and stands to attention next to it, and takes out her notebook. It seems she's written this one beforehand.
+
+*Realise I ought to set an example,* it says.
+
+"Do you want to?" you ask.
+
+The pencil hangs over the page. There's a lot of noise in the bakehouse, now that you notice it. People are laughing and stamping their feet and blowing their noses. Mr Tench is behind her in the line, holding his breath so as not to break anything. And in the middle of it all there's this one large, calm patch of silence, with a helmet on.
+
+*No,* she writes. She crosses it out. *Don't know. Mother of 5 boys next door. Station has a bell. I whistle in the bath, or did.* She turns the page over. *Whichever you think. You're the doctor.*
+
+You certainly aren't. You look round for somebody who is.
+
+There's just one person who isn't in the line. She's by the back door, against the wall, very upright, with amber beads on, and a torch in one hand; in the other, there's the heel of an old loaf in a clean handkerchief. You've seen her let six people go in front of her. She isn't ever going to put that in the oven. You can tell from the way she's got her thumb over it. But she hasn't gone home, either. She's waiting until you've finished, so that she can ask you something, and she'd sooner die than push in.
+
+> "Hang on to it till you're sure, Constable. Next, please!" -> ending-clinic
+> "Best get it over with," you say, and slide the Constable's loaf into the oven. -> ending-noise
+> Say that the clinic's shut for tonight, send them all back to their deckchairs, and find out what Mrs Farthing wants. -> farthing
+
+## farthing
+[art: farthing-torch | Mrs Farthing, looking.]
+You find her somewhere to sit, on the back step of the bakery, where the warmth comes out under the door. The yard's empty. You give her a cup of tea, and she thanks you, and holds it without drinking any.
+
+"I am not a foolish woman," says Mrs Farthing.
+
+You say that you never thought so.
+
+"I taught arithmetic for thirty-six years. I didn't come here for a miracle. I came in for a small brown. But they were all doing it, you know, all round me, wishing for hats. And I'd broken off a corner, I'm afraid, because it smelled so good. And I heard myself say it." She puts the cup down on the step, exactly in the middle. "'I wish I could have one more word with Arthur.'"
+
+Everyone in Great Snedding knows that much. They know she got it, too. One.
+
+"It was quite clear. It was just by my ear, as if he'd come up behind me with his coat on. He always did speak quietly. I've not told anybody what it was. People ask. They tilt their heads." She looks at you, to see whether you're tilting yours. You hold it dead level. "One would hope, after forty-four years, for something one could have put on a card," says Mrs Farthing. "It was 'Underneath.'"
+
+"Underneath?"
+
+"Just that."
+
+"Underneath what?"
+
+"Well, *quite*," says Mrs Farthing.
+
+So she has been looking. She tells you about it in order, with the dates. She began with the bed, then the wardrobe. She had the carpets up. She's been under the house with a candle, and under the shed, and the pew at St Osyth's that they always sat in. She has turned over every plate that they were given for their wedding. She lies awake and thinks of new things that have an underneath to them, and you would be astonished, she says, at how many there are. It's been two weeks and five days. She went under the horse trough tonight only because he'd once tied his shoe on it.
+
+"He was a very *exact* man," she says. "That's what I can't get over. He did people's books. If he had one word he would have used it properly. He wouldn't have left me with it like this, unless he thought that I'd understand." Her voice is just as steady as it was. You can see the beads moving, though. "And I don't. I'm afraid that I've rather let him down."
+
+You don't tell her that she hasn't. You've a feeling that she'd mark it wrong. You sit there next to her on the step, and look at the yard: the wash-house, and the pump, and the bicycle rack.
+
+"What did he do for Pask's?" you ask.
+
+"The accounts. Every Friday, for thirty years. Miss Pask can't add up, she's quite proud of it. He'd be here from two until four. And then he always came home with cobwebs on his hat."
+
+"Cobwebs?"
+
+"From the cellar, I suppose," says Mrs Farthing. "I never asked. One thinks there'll be time." She unfolds the clean handkerchief and looks at what's in it. It's the end of her small brown. It's as hard as a brick by now; whatever it had to say, it's said. "I thought that perhaps," she begins, and then she can't get any further, not with her back as straight as that. It takes you a moment to see what it is she's too proud to ask you for.
+
+She'd like another one. One roll would do. One more roll would be one more word, and then she'd have two, and you can get a good deal further with two.
+
+You could do that. The Lodger's in there with its lid on, listening, for all you know. It's quick when it wants to be.
+
+Or there's the cellar. He'd come home on a Friday with cobwebs on his hat. There's a step in those stairs that rocks, and you've gone up and down it for a month, and you've never thought to wonder what a step like that has got underneath it.
+
+> Bake her a roll. She ought to have her second word. -> ending-second-word
+> "Mrs Farthing, would you bring that torch?" -> underneath
+
+## underneath
+[art: rent-book | Paid in full.]
+She goes first. She insists on it. She goes down the cellar stairs sideways, with one hand on the wall and the torch in the other, and when she gets to the third step it tips, and goes *clop*, and she stops.
+
+"Oh," says Mrs Farthing. "Oh, Arthur. For goodness' sake."
+
+It takes the both of you to lift it. It's a slab of slate, and there's a hole beneath it with a flat tin inside. You offer to hold the torch, but she's got the lid off already.
+
+On the top there's a red account book, with a pencil on a string. She doesn't open it straight away. She puts her palm on the cover. Then she turns to the middle, and it's all there, in columns, in small neat figures that sit up straight. *Week ending. Rent due: 7 loaves. Rent received: 7 loaves. Paid in full. A. Farthing.* It's the same on every line, page after page, for thirty years, and before that it's in other people's writing, going back and back into brown ink.
+
+"That's his seven," she says. "He always gave them a little hat."
+
+Below the book there's a sheet of parchment, and you unfold that while she's turning the pages. You read it out to her. It's a lease. It's between Jessamy Pask, Baker, and *the Party in the Crock*. The Lodger's to have its shelf for as long as it lives, for one good loaf a day. It shan't be moved against its will, and no one's to bake with it unless it's willing, no matter who comes to own the house. And the landlord's to bid it good evening, every evening, and tell it the news; *for it cannot see out.*
+
+"So that's why," says Mrs Farthing. "He used to ask me on Thursday nights if anything had happened. I thought that he was making conversation."
+
+There's something else tucked into the book, right at the end. It's new: a letter, on thick grey paper, from Mr Conrad Lisle, of Lisle's Loaves. He confirms his offer to Miss Pask *for the premises, goodwill and culture*. The papers are to be signed at nine o'clock on Saturday. You read it twice. It's Saturday now. So that's who the gentleman at nine is, and that's what he wants; and Dorrit has been down here, not long since, and put his letter in on top of the lease and shut the lid.
+
+But Mrs Farthing isn't listening. She has got to the last page that has anything on it. It's from April. *Paid in full, A. Farthing*. The writing wobbles. And under it, on the next line, where there ought to be another week, he's written something very small, in pencil.
+
+*Whoever comes next: please keep this up. It does like to be asked.*
+
+She reads that for a long time. The torch shakes a bit, and you take it from her, and she lets you.
+
+"Twenty-six weeks," she says at last. "It's not been filled in for twenty-six weeks. He'd be *beside* himself." She holds out her hand for the pencil. She doesn't sit down; she does it standing, there on the cellar stairs, against the wall, a line at a time, *7 loaves, 7 loaves*. Each of her sevens has a hat. When she gets down to today she signs it. *Paid in full. I. Farthing.* She blows off the dust and gives you back the book.
+
+"There," she says. "Now I shall go home, and put the carpets back."
+
+She won't let you walk with her. She goes off across the yard with her back like a ruler, and at the gate she turns off the torch. She doesn't seem to need it.
+
+You carry the tin through to the shop, to see her safely round the corner. And that's how you come to be looking out of the window when something moves in the bus shelter, over on the south side. It's the lid of a flask. Behind the flask there's a hat, and a man's overcoat that comes down almost to the ground, and it's Dorrit Pask, sitting bolt upright on a bench in the freezing dark, looking straight at the bakery.
+
+You haven't even shut your mouth when there are three soft knocks at the shop door. There's a thin man outside, with grey gloves and a flat leather case. He has his hat in his hand. It can only be Mr Lisle. It's hours yet till nine.
+
+You've got the lease under your arm. There's a front door, and there's a back one.
+
+> Let Mr Lisle in. You'd like a word with him, and so would Jessamy Pask. -> confront
+> Slip out by the yard, and round, and take the tin across to Dorrit. -> dorrit-lease
+
+## ovens
+[art: bread-ovens | The left one runs hot.]
+Wilf Oddie turns out to be the best thing that's happened all night. He's got an apron on that goes round him twice. He can't shape a loaf to save his life, but he can count, and fetch, and he reads you Dorrit's list aloud whenever you've got dough to the wrists; and when the list runs out he reads you yesterday's paper, out of the kindling box.
+
+"'Marrow Thieves Strike Again,'" says Wilf. "'Vicar Baffled.'"
+
+You weigh. You shape. The first ten loaves look like something that's been sat on. The next ten look like something that has been sat on by a lighter person. Somewhere around thirty your hands stop asking you what to do and get on with it, and it's so peaceful that you're almost sorry when you reach sixty. They stand along the boards in their rows under the lamp, very white and quiet, getting bigger when you aren't looking. In its crock on the shelf, the Lodger blips to itself.
+
+By three you've got both the ovens lit. There's a knack to them. Dorrit's list has got a whole paragraph on it. The right-hand one's as good as gold. The left-hand one runs hot, and the door sticks, and you've to lift and pull at the same time and say something to it. You rake out the embers, and swab the bricks, and stand there with the long wooden peel in your hands like a knight who has been given the wrong weapon.
+
+"Is that how you do it?" says Wilf.
+
+"No idea," you say, and slide in the first.
+
+And then you're too busy to be frightened. In they go, thirty and thirty. The doors clang. You wipe your face, and leave more on it than you take off, and the two of you sit down side by side on the flour sacks and share a cold sausage.
+
+It begins about ten minutes later.
+
+It starts as just a warm sort of thickness in the air. Then it's a smell, and then it's *the* smell; and it isn't one roll's worth now, it's sixty loaves. It fills up the bakehouse to the rafters. It goes through into the shop, and out under the door. You can actually hear it cross the square. The mouth organ stops in the middle of a bar. There's a silence, and then a long, low, happy groan, like a cow being let out into a field.
+
+Windows go up. You can hear doors, all down the High Street. By four the queue's gone round the square one and a half times, and they're bringing out mattresses. By a quarter past, they've started singing. It's hymns to begin with, and Mr Tench joins in, and a slate comes off the Town Hall. And then they aren't so much in a queue as in a heap. They've left off going round, and begun to press forward. They only want to be near it. You can see them through the doorway, right up against the glass, all those noses in a row; and there are more of them behind, leaning.
+
+The big front window gives a creak.
+
+"How long have they got?" asks Wilf. He means the loaves.
+
+You look at the clock. "Ten minutes for the right-hand one. The left..." The left one's hot. It might be eight; it might be five. You ought to be standing in front of it. It isn't a thing that you can do from another room.
+
+*Creak*, goes the window. Somebody out there says, "Stop shoving!" and somebody else says that they aren't shoving, they're being shoved.
+
+"They'll have it in," says Wilf with interest.
+
+They will. It's fifty years old, that glass, and it's got *PASK* on it in gold. Someone's got to go and talk to them, this minute, and somebody has got to stay here with the bread. There are two of you. One's ten, and has a loud voice and no shame, and has never taken a loaf out of an oven in his life. The other one's you.
+
+"I can do it," Wilf says. He doesn't say which.
+
+> Send Wilf out to deal with the queue. You stay with the ovens. -> dawn
+> "Watch those doors. If it smells brown, shout." You'll only be a minute. -> ending-burnt
+
+## dawn
+[art: dawn-doorway | Six o'clock.]
+You never do find out exactly what Wilf said to them. You hear a good deal of it, through the wall, and the words "my gran" and "the Constable's *right there*" and "it's no skin off my nose, I don't even like crusts," and when you can next look round there's a line again, a long straight one, with its hands in its pockets. He comes back in, and hangs up his cap.
+
+"I said you'd got one in there with their name on it if they were good," he says. "Is that all right?"
+
+And you got them out. You lifted, and pulled, and spoke to the left-hand door in terms that Dorrit didn't put on the list, and out they came, all thirty, and the other thirty after. They're on the shelves now. You keep going through to look. They're not all the same size, and a few have a lean to them, and one's got a dent the shape of your elbow; and they're *gold*. They're every one of them gold, right down to the bottom crust. They're crackling as they cool, like a small polite audience.
+
+You did that. Whatever anybody does with them now, you did that.
+
+It's five to six. The sky's gone pale over the bank, and there's frost on everything, on the roofs and the lamp post and the hats. There must be two hundred people out there. Dorrit isn't back. You've been looking for the overcoat, on and off, since three o'clock.
+
+Someone taps on the glass with one grey fingertip.
+
+He isn't in the queue. He's come up to the front, from beside the lamp post: a thin, neat man with a flat leather case. You open the door as far as the chain.
+
+"Conrad Lisle," he says. "I'm expected at nine. I wonder if I might save you some trouble. How many have you got?"
+
+"Sixty."
+
+"I'll take them," says Mr Lisle.
+
+"What, all of them?"
+
+"At any price you like to name. I'm buying the business in any case; Miss Pask and I sign the papers this morning. I suppose she'll have told you." He looks at your face. "Ah," he says. "She hasn't. I'm sorry. It isn't how I'd have chosen for you to hear."
+
+You hold on to the door. The cold's coming in round your ankles. *There's a gentleman coming at nine*, she'd said, to a glove. So that was it. She'd stood there with her back to you while you did up her buttons, and she'd known it was the last time she'd ever...
+
+It's the last batch. You've baked Pask's last batch, and she wasn't here to see it.
+
+"You can queue, Mr Lisle," you say. "Same as everybody."
+
+It's not until you've shut the door that you think what an odd look it was that he gave the shelves. You'd have said it was business, but for his eyes.
+
+"It's one minute to," says Wilf. He has got both hands on the bolt.
+
+You look at the sixty loaves. You look out at the two hundred faces, blue with cold, each one of them moving its lips a little. They're practising. They've been out there all night, going over and over it; and there's a man near the front who's got his written on his cuff, and you can read it from here, and there's a hole in it that you could drive a bus through. Sixty wishes. You've seen what three weeks of them did to this town. This'd be three weeks' worth before breakfast.
+
+But they've waited all night. They've sat out there in the frost, for something you made. And Dorrit's list only says what it's always said. *Doors open at six.*
+
+There's a pencil behind the till, and a pad of paper. There's a bread knife on the board. Behind the wash-house are the trestle tables that they use for the summer fair.
+
+The bakehouse clock begins to strike.
+
+> Clear the counter, sharpen the pencil, and put up a sign: ONE AT A TIME. No loaf leaves until you've checked the wording. -> ending-desk
+> Take up the bread knife. Cut every loaf there is, get those trestles out, and give the whole square its breakfast. -> ending-breakfast
+> "Go on, Wilf. Let them in." -> ending-first-come
 

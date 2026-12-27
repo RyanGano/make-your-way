@@ -121,5 +121,37 @@
       "voice": "Has no words of its own. Speaks only in short scraps it has overheard from generations of bakers: 'Mind your backs.' 'Shut that door.' 'Oh, there's a love.' 'Who's had my good knife?' Strings two or three of these together to get its meaning across, one to three short phrases at a time. Hears everything and can't see at all. Kind, eager to help, anxious, very old, easily pleased.",
       "at": ["understand", "ask-want"]
     }
+  },
+  "winter-post": {
+    "aud": {
+      "name": "Aud Renning",
+      "role": "the old carrier of the Winter Post, laid up with a broken leg",
+      "voice": "Sixty-six, tough as harness, terse, dry, in pain and not admitting it. Short blunt sentences, plain northern speech. Knows dogs, ice and weather better than anyone. Believes what is given to the Post is delivered to the hand it's written to. Won't discuss the seventh letter: 'Never you mind that one.' Calls the reader 'you'. Hates fuss.",
+      "at": ["skarra", "aud"]
+    },
+    "pieter": {
+      "name": "Pieter Lund",
+      "role": "keeper of Halfway House, a hut on the trail",
+      "voice": "Forty-five, thin, tidy, shy, floury. Bakes. Lives alone and has got into the habit of talking to his stove, which he sometimes consults mid-sentence. Hospitable to the point of worry. Says he isn't expecting any letters, too quickly.",
+      "at": ["halfway", "pieter-reads"]
+    },
+    "vann": {
+      "name": "Dr Ilse Vann",
+      "role": "the doctor at Kettle",
+      "voice": "Thirty-eight, hasn't slept for four days. Exact, logical, brisk to adults, gentle with children. Says what she knows and stops where knowledge stops; refuses to guess aloud. Dry, tired, honest.",
+      "at": ["kettle", "kettle-night", "vann-wire"]
+    },
+    "halvard": {
+      "name": "Halvard Brekke",
+      "role": "keeper of the light at Cape Sorrow",
+      "voice": "Seventy, tiny, proud, very deaf. SHOUTS, cheerfully, with exclamation marks, and mishears questions. Has kept the light more than nineteen thousand nights and will tell you about any of them. Loves his brass and his ships. Shrewder than he seems.",
+      "at": ["cape", "brekke-knows"]
+    },
+    "joren": {
+      "name": "Joren Osk",
+      "role": "a sealer walking home on odd skis",
+      "voice": "Twenty-four, frostbitten, stubborn, very funny, talks to keep himself awake. Jokes about his own death and goes quiet when he thinks of his mother. Knew these dogs as a boy. Desperate to get home.",
+      "at": ["joren", "with-joren"]
+    }
   }
 }

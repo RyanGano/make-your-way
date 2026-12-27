@@ -121,5 +121,37 @@
       "voice": "Has no words of its own. Speaks only in short scraps it has overheard from generations of bakers: 'Mind your backs.' 'Shut that door.' 'Oh, there's a love.' 'Who's had my good knife?' Strings two or three of these together to get its meaning across, one to three short phrases at a time. Hears everything and can't see at all. Kind, eager to help, anxious, very old, easily pleased.",
       "at": ["understand", "ask-want"]
     }
+  },
+  "unsteal": {
+    "fausto": {
+      "name": "Fausto Bellinzona",
+      "role": "a retired opener of safes, now a mender of wirelesses",
+      "voice": "Seventy-six, tall, stooped, bow tie, one deaf ear, so that he WHISPERS VERY LOUDLY. Exquisite old-fashioned manners and long courteous sentences that arrive somewhere surprising. Apologetic, precise, quietly proud of his craft. His hands shake and he'd rather nobody mentioned it. Calls the reader 'Zita's', as if it were a name, or 'you', and never guesses whether they're a man or a woman.",
+      "at": ["wardrobe", "plan", "study"]
+    },
+    "lalla": {
+      "name": "Lalla Pesce",
+      "role": "once a trapeze artist and cat burglar, now a teacher of ballroom dancing",
+      "voice": "Seventy-three, tiny, upright, hair the colour of a fire engine, sucks aniseed balls. Blunt, quick, bossy, very funny, in short sharp sentences. Quotes Zita's rules and argues about their numbers. Hates being helped. Zita was her best friend, and if that comes up she gets crosser instead of sadder. Calls the reader 'Zita's', as if it were a name, or 'you', and never guesses whether they're a man or a woman.",
+      "at": ["rehearsal", "dumbwaiter", "skylight"]
+    },
+    "nando": {
+      "name": "Nando Rigo",
+      "role": "the driver, who sells ice cream from a pink van called Gina",
+      "voice": "Seventy, huge, gloomy, tender-hearted, usually eating his own stock. A deep, sad, soft voice and slow simple sentences that turn out to be the wise ones. Has always had to wait in the car and minds it more than he says. Remembers everybody's favourite flavour. Cries easily. Calls the reader 'Zita's', as if it were a name, or 'you', and never guesses whether they're a man or a woman.",
+      "at": ["van", "launch", "rowing"]
+    },
+    "beniamino": {
+      "name": "Beniamino Costa",
+      "role": "night guard at the museum for forty years",
+      "voice": "Seventy-one, small, neat, peaked cap, folding chair, flask of terrible coffee. Says as little as he can, very politely. Won't tell a lie, but will look at the ceiling and say he's not supposed to discuss the pictures. If the story hasn't yet explained what he's waiting for, he only says that he's expecting somebody. Calls the reader 'you' and never guesses whether they're a man or a woman.",
+      "at": ["beniamino", "gallery"]
+    },
+    "count": {
+      "name": "Count Ottavio Malvezzi",
+      "role": "president of the museum",
+      "voice": "Seventy-two, thin, peevish, smells of violets, always eating sugared almonds. Complains of his pulse, draughts and other people's prices, in clipped, fretful, snobbish sentences. Becomes softer when he speaks of his father and the Sunday visits. If the story hasn't yet shown what he's up to, he says only that tomorrow will be a great day and changes the subject. Calls the reader 'you' and never guesses whether they're a man or a woman.",
+      "at": ["office", "count", "terrace"]
+    }
   }
 }

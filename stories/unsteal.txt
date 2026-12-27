@@ -1454,7 +1454,7 @@ He'd hung her up himself, had Beniamino. There wasn't anybody looking. He'd take
 "She'd have liked that," he said. "She always wanted to know what it looked like from the front."
 
 ## ending-overdue
-[art: long-gallery]
+[art: library-card]
 [end: Overdue]
 You carry her home under the dome. It's nearly light. You slide her in behind the winter coats, and you nail up the back; it's what Zita would have done.
 
@@ -1754,7 +1754,7 @@ She doesn't seem to be surprised. You'd say she had been wondering what kept you
 "Wait," you say to Lalla. "I just want to see if she'll laugh."
 
 ## ending-attribution
-[art: xray-olaf]
+[art: two-girls]
 [end: Attribution]
 You've never made a speech. You get up on your legs, and there are four hundred people looking at you. *The laundry list*, you think. But that's for when you don't want to be seen.
 
@@ -1818,7 +1818,7 @@ The others have come out on the steps behind you, into the sun. You hold it up.
 "Is it a Wednesday?" says Lalla.
 
 ## ending-loan
-[art: long-gallery]
+[art: library-card]
 [end: On Loan]
 He's got it already in his hand.
 

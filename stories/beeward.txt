@@ -211,7 +211,7 @@ Hob wants paying. And Hob never asks for money unless he's got something to sell
 [art: turning-hatch | The turning hatch.]
 The wall leaves the church by a buttress, and goes on between the two cloisters; and halfway along, at the height of your chest, is the hatch.
 
-It looks like a barrel, stood on end, and set into the stone so that half of it's on their side and half on ours. A piece has been cut out of it, like a slice from a cheese. You put a thing in the gap, and push, and the whole drum goes round, groaning, and whoever's on the other side takes it out. You never see them. You're not meant to. That's how the pies come over, and the mending goes back. All the talk between the one half of Audley and the other goes through a hole the size of a pig.
+It looks like a barrel, stood on end, and set into the stone so that half of it's on the canons' side and half on the nuns'. A piece has been cut out of it, like a slice from a cheese. You put a thing in the gap, and push, and the whole drum goes round, groaning, and whoever's on the other side takes it out. You never see them. You're not meant to. That's how the pies come over, and the mending goes back. All the talk between the one half of Audley and the other goes through a hole the size of a pig.
 
 You sit down underneath it to think.
 
@@ -422,3 +422,296 @@ A long way off there are horses. You can hear the harness. It's hours yet, but t
 
 > You've got to go. The bishop's coming, and you're wanted. -> vespers
 > "I do remember. You tell it, though. You tell it best." Stay, and be Wilfrid. -> ending-memory
+
+## fulkbox
+[art: relic-box | Nine saints, some of them twice.]
+You meet him on the step of the guest house. He's just come out, with the box under his arm, and he isn't whistling.
+
+"You'll be the bee child," says Fulk Merriman. He looks up and down the yard. "Come round behind the cart. I don't want to be seen with an honest person."
+
+It's a nice box, with brass corners. He sits down on the shaft, with it on his knee, and you sit by him. He's got red hair, and sandy lashes, and a broken nose, and on any other day you'd have thought that he was the jolliest man in the county. He turns the key, and lifts the lid.
+
+"Nine saints," says Fulk. "Some of them twice."
+
+They're packed in wool, in rows, like eggs. They've each got a ticket. There are toes, and teeth, and a thing like a button. He doesn't hurry you. You've made up your mind to be shocked; and what you feel instead is mostly interest. They're so well *done*.
+
+"That's a hare," says Fulk. He's taken up a long brown one, and laid it across his palm. "It's a hare's shin. You boil it, and you scrape it, and you do it over with walnut juice, and then you hang it up in the smoke for a month. You want to give it a knock or two. People don't trust a clean one." He turns it to the light. It's a finger. You'd swear it. It's got a sort of patience about it. "I made that this morning. No, I tell a lie. I made it at Easter; I only brought it on, this morning. It's for your Prior. He's going to give me eleven marks for it, that he hasn't got."
+
+"Did he *say* so?"
+
+"He was crying," says Fulk. "I'd sooner that he'd haggled."
+
+He puts the thing back in its wool. He looks at the guest house, over his shoulder.
+
+"I'll tell you what I've been doing in there," he says. "I'm not proud of it. She sent for me twice. The first time was yesterday: she'd like to know how you tell a false one. So I told her. Well, I told her *something*. I said, you drop it in vinegar, and a true one'll sink. They all sink. It's a bone." He rubs his nose. "She gave me a mark for it. I thought, that's a rum thing for a lady to want. And then today she's had me back, and she doesn't ask me anything at all. She says, 'I hear that the Prior's been to see you.' She just wanted to look at my face while she said it."
+
+"What did your face do?"
+
+"It's a good face," Fulk says. "It's been at it for twenty years. But I think she got her mark's worth."
+
+You put it together. It isn't very hard. Lady Maud knows there's nothing in that hand. If there should turn out to be something in it tomorrow, after all, then she'll know exactly where it's been bought. Poor Prior Odo could walk straight into that, with his eyes shut, holding a hare.
+
+"She can't say how she *knows*, though," you say slowly. "Can she? Not without saying who she sent."
+
+Fulk looks at you with a good deal of respect.
+
+"You're wasted on bees," he says.
+
+"I don't think that I am."
+
+"No. No, very likely you're not." He's quiet for a bit. Someone's got a fiddle out in the pilgrims' field. "I had a fever here, once," says Fulk Merriman. "I'd have died. I was in a ditch. It was the old one who found me, with the hat; he put honey on my chest, and told me all about his hives, and he called me Wilfrid. I was there for a month. I'd got my box with me, too. They all knew what I was. Nobody said a word about it. The little prioress came and read to me through a hole." He shuts the lid. "I've sold to abbots. I sold a rib to an earl. I'd as soon not have to do it *here*. But if I don't, then she'll shut you up by Friday week, and they'll sell off the roof; and there's another poor devil in a ditch."
+
+He's got the hare's finger in his hand again. You don't know when he took it out. He's holding it towards you, on his palm.
+
+"Take it, my duck," he says. "I'll not charge him. You put it in tonight, when they're at their beans. No one'd ever know but you and me. It's a good one. It's the best I ever did."
+
+You look at it. It would go into your sleeve. You think of the Prior, with his back up against the bars; and all those people out there, with their whistles, and their sore feet. They'd kiss it. It'd make them so happy. You wouldn't have to look any more.
+
+*Dong*, goes the bell, across the yard. *Dong.* And someone's running to open both the gates. You can hear hooves.
+
+> "Pack it up, Fulk. I haven't finished looking." Go in: that's the bishop. -> vespers
+> Hold out your hand. -> ending-ninesaints
+
+## steward
+[art: steward-hand | Guy, and a finger that's come up like dough.]
+"Don't pull it," you say. "You'll only make it angry."
+
+He looks up. His eyes are quite pink. He's a neat, narrow, anxious sort of man, with a mouth that apologises before he's opened it; and he's got a gold ring sunk so deep into one finger that you can only see the edge.
+
+"It was my father's," says Guy. "I can't get it to..."
+
+"Give it here."
+
+You're good at this. You've got half an onion in your pocket, and there's always vinegar at the back of the guest house. You cut the onion, and lay it on, and hold it there. You wind a bit of thread round the finger from the tip, very close, and tuck the end up under the ring. He shuts his eyes. He's got his whole hand lying in yours, as heavy as a fish. It's been your experience that nobody can keep a secret very well from a person who's doing that.
+
+"She was knocked round on the bench," you tell him. "She doesn't like the dark. I don't blame her."
+
+"It was an accident."
+
+"I know. You were looking behind you." You unwind a turn. The ring moves. "What was behind you?"
+
+He doesn't answer. There's a big slow tear going down by the side of his nose. "I've served her for nineteen years," Guy says. "She's not a bad mistress. She's never raised her voice. When my wife was ill she sent her own doctor. And she comes to me, and she says, 'Guy, I should like you to fetch me something out of the church.'"
+
+"Oh," you say.
+
+"I've never taken a *pin!* I went all round the cloister. I couldn't think how I'd get it open. I'd got a file. And I went up to the grille, and I put my hand on it; and it swung. It was on the latch. I thought, that's a judgment." He's whispering. He's got hold of your sleeve, with the good hand. "I lit my bit of candle. The little door was open. I looked in. There was *nothing there*. It was empty! I swear to you. I swear on my father's ring. Somebody had been in front of me. It was just that hand, all by itself in the dark, holding itself up at me; and I ran. And I leant on that basket."
+
+The ring comes off into your palm.
+
+He looks at it. He starts to laugh, and then he's got to put his head down on his knees.
+
+You do believe him. It isn't only the onion. You think of a man going into a church, in his soft shoes, with a file, sick with fright; and he finds somebody's saved him the trouble. So it had gone already. When? And there was somebody else abroad in the night, and he'd never seen them.
+
+"Did you tell her?"
+
+"I had to say something. I said, 'My lady, it's not there.' And she sat quite still. And then she said, 'But how very much better.'" He wipes his face. "She doesn't need to have it. Don't you see? She only wants them to *not* have it. She's going to stand up tomorrow, before the whole church, and ask the bishop to open it. Unless she gets the water-meadow."
+
+"What does she want with a meadow?"
+
+"It's the sluice," says Guy.
+
+You wait; but he's looking at the guest-house window, and he's remembered who he is. "It's down at your mill," he says, very fast and low. "It's stuck. It's been stuck for years. When you shut it to keep your own side dry, it all comes down on ours. There are eleven families. They were up to the bed-boards again in March. She wrote. She wrote to him four times." He's putting on his glove, over the onion. "She'd not want me to say that. She'd think that it was *asking*."
+
+There's a stir at the gate. *Dong*, goes the bell. Someone's shouting to clear the road, and here's a banner coming, and a great many horses. It's the bishop.
+
+Guy's on his feet. He's got his hands behind him again. But he doesn't go in. He's looking at you like a man on a bank, who's thinking about the water.
+
+"What would happen to a person," he says, "who just stood up, and *said?*"
+
+You could tell him. You could go in there yourself, now, before supper, and ask her straight out what it'd take. Or you could do neither. Nobody's asked you to be clever; they told you to look for it. And you still haven't got a finger.
+
+> Leave him to think. Run: you'll be wanted for the bishop. -> vespers
+> Go in to Lady Maud, and ask her price. -> ending-meadow
+> "They'd say thank you, I should think. I would." -> ending-guy
+
+## vespers
+[art: bishops-supper | Supper in the guest hall.]
+"*Trotters*," says Bishop Gervase, with a sigh. "They always give me trotters. I must have said once that I liked them."
+
+He's as stout as a barrel, and as cross as a cat, and he's got one foot up on a stool, in a bandage as big as a pillow. He's sung Vespers sitting down. Now he's in the high chair, in the guest hall; and because it's the eve of a feast, and a fast, everybody else at the long tables has a bowl of beans in front of them, and is trying not to watch him eat.
+
+You're carrying the honey. You've been scrubbed. From behind his chair, with the dish in your arms, you can see the lot of them, like a painting on a wall.
+
+On his right hand there's Lady Maud, in grey, very straight, cutting up one bean. A thin man in soft shoes stands at her back. That's Guy, her steward, with a glove on one hand. On the bishop's left is Prior Odo. He's smiling. He's been smiling for an hour, and his face has begun to shake. As you watch, Lady Maud slides a folded paper along beside the salt. He opens it on his knee, and reads it, and he goes on smiling, and turns the colour of the beans.
+
+Across the end of the hall they've put up a wooden screen, for the nuns. You can't see through it, but it's got a look of listening. Brother Simeon's down at the bottom table, with a bib on; and next to him they've put a big red-headed fellow, who sells relics at the gate. That's Fulk Merriman. The bishop's man had thought that he was a guest. He's teaching Simeon a song.
+
+"And tomorrow, my lord," says Lady Maud, "we're to see the hand."
+
+"I'm to bless it. I hold it up; they all cheer; I get back on my horse." He takes a spoonful of honey, straight from the comb. He stops. He looks at the spoon. "That's *good*," the bishop says, in a different voice.
+
+"You don't open it?"
+
+"I don't care to go poking about in other people's saints, madam. If somebody of standing asks me to, then I'm obliged to." He gives her a look, from under his eyebrows. It's a good deal sharper than you'd expected. "Somebody generally does. I've opened forty this year."
+
+"And what did you find?"
+
+"Mostly," says Bishop Gervase, "I found that I was sorry I'd been asked."
+
+Nobody's eating. The Prior's spoon is rattling on the edge of his bowl. In all that quiet the kitchen door swings back, and it's Brother Anselm. It's his turn to serve. He's got the second dish. It's a great wide silver one, and it's piled up; he comes along behind the benches, quite steadily, with his eyes in front of him. He gets to the high table. He looks down, to see where to set it.
+
+He looks at what he's carrying.
+
+It goes over with a crash you could have heard in Lincoln. There are trotters everywhere. One of them goes the whole length of the hall, on its own, turning round and round, and comes to rest against the screen. Brother Anselm's standing there with his two hands still held out. His lips are moving. Then he's got his sleeve across his mouth, and he's gone, out by the cloister door; it bangs; and there isn't a soul in the place who can think of a thing to say.
+
+"They needn't fret, you know," says somebody.
+
+It's an old, clear, friendly voice. It's come from the bottom of the room. Brother Simeon has got a bean on his chin. He's looking round at them all, a bit puzzled, for they've got such long faces.
+
+"The saint's all right," he tells them. "She's in Charity."
+
+There's a pause. Then it's as though somebody had opened a window. The bishop's chaplain smiles. The Prior nods, with his eyes shut, and says "Amen." It goes along the tables, like a sigh. *In charity. How true. God bless him.* They all pick up their spoons.
+
+You don't smile.
+
+You've gone cold, from the feet up. The honey dish has tipped, and it's running down your wrist, and you don't do anything about it. They think that it's a sermon. Of course they do. They've never had to scrape her out in the autumn. There are seven of them, in a row, on a bench.
+
+*In* Charity.
+
+"Prentice," says the bishop.
+
+He hadn't smiled either. He's turned right round, foot and all, and he's looking at you. He's got small, tired, clever eyes. They go to your face, and to your wrist, and down to the end of the hall, where there's an old man in a bib, and back. "I'll want some more of this," says Bishop Gervase. "In my room. You can bring it yourself."
+
+*Tap.* It's quite soft. It's from behind the screen. *Tap, tap.* That's how Dame Emeline knocks on the wall, when she wants a pen mended.
+
+And there's that door, to the cloister. It's still moving. You can hear someone, out there in the dusk, being ill.
+
+It's no use running out to the garden now. It's light still, and there are two hundred people about, and you can't go lifting up a skep in front of the bishop's grooms. It'll have to be when they're asleep. You've got until dark.
+
+> Take the bishop his honey. -> bishop
+> Go after Brother Anselm. -> anselm
+> Go round the end of the screen. -> emeline
+
+## bishop
+[art: bishop-honey | The bishop's bedchamber.]
+"Shut the door," says Bishop Gervase. "Sit. Not there, that's my foot."
+
+They've given him the room over the gate. He's in a big chair, in a furred gown, with a candle. He takes the dish out of your hands, and has a spoonful, and shuts his eyes; and for as long as it takes him to swallow he isn't cross.
+
+"What's in it?"
+
+"Lime, my lord. And clover. There's some thyme, that's from round the bench. We don't press it, we let it run."
+
+"I keep bees," says the bishop. He sounds almost shy. "I've got four. Had. They leave. I put them in a very good position; I gave them a man to look after them. They just go up over the wall one morning, and I'm left there, in my hat."
+
+"Do you tell them things?"
+
+"Do I *what?*"
+
+You explain it to him. He listens with the spoon in his mouth. You tell him how you've got to knock, and that they mind being lied to. You think for a moment that he's going to laugh. But he looks into the dish. "Nobody mentioned that," Bishop Gervase says. "I should think that they never had a word of truth out of me from one year's end to the next. I'd thought that they were *insects*."
+
+It's nice, in there. The moths are knocking on the shutter. You very nearly forget to be afraid of him.
+
+"You heard what I told her ladyship," he says. "Forty, I've opened. Do you know what was in them? I'll tell you. Thirty-one were chickens. There was a goose. There was a bit of a cartwheel. I had one in the spring that was a very small carrot." He isn't being funny. "And every time there's a crowd. They've walked there. They're all looking at me. I've got the thing in my hand, and I know what it is; and so does the abbot, generally, by the look of him. So does the fellow holding the candle. And not one of them has ever *told* me. They let me get right up there. They let me open it. And they stand round, and watch me find out."
+
+He puts down the spoon.
+
+"I'm not a hard man," says the bishop. "People think that I go about hoping to catch them. I get up in the morning, and put on my boots, and I think, let this one be true. I'd give my other foot. I'd only like, once, before I die, to have somebody come up to me beforehand, and tell me a thing because it was so."
+
+He isn't looking at you. He's looking at the candle. You know what he's doing, he's fishing. He's very good at it. He's let down the line as quietly as you please, and he's gone on talking about something else.
+
+What makes it hard is that he means it.
+
+"Who was he, this Audle of yours?" he asks you, after a bit. "Or she. I've been here four hours, and I've had it both ways. What did they *do?*"
+
+You open your mouth, and shut it. You've lived here all your life. You know what colour the ribbon is that they put on the hand. "Bees, I think," you say. "I don't know, my lord. Nobody's ever said."
+
+"No," says Bishop Gervase. "That's another thing that I notice." He leans back. Down through the floor, a long way off, you can hear them singing in the pilgrims' field. "They'll know, I dare say. *They* walked here. Or you've a book, somewhere. There's always a book." He's holding out the empty dish. He gives you one more look, over the top of it, and his eyes are very bright and small. "Was there anything else," the bishop says, "that you wanted to say to me?"
+
+> "No, my lord." But he's right about the pilgrims. Go down to the field, and ask them. -> field
+> "No, my lord." But he's right. There is a book. -> library
+> "Yes, my lord. It's empty." -> ending-honest
+
+## anselm
+[art: anselm-cloister | Behind the woodstore.]
+He's behind the woodstore, on his knees, with his forehead against the logs.
+
+You fetch some water from the trough, in your hands. The most of it's gone by the time that you've got there. He drinks what's left. You sit down next to him with your back to the wood, and look at the sky, and don't say anything. It's what Simeon does with a hive that's been upset. You don't talk to them. You only sit by them, until they remember who you are.
+
+There's a bat about. One star's come out.
+
+"I'm sorry about the dish," Brother Anselm says.
+
+"The dogs have got it. They think that it's Christmas."
+
+He makes a sound. It might have been a laugh, if it had had longer. He's so thin. When he pushes up his sleeves you can see both of the bones in his arm, side by side.
+
+"I can't talk about it," he says. "You mustn't ask me. If you ask me then I'll have to tell you; and it isn't mine to tell. I've thought about it. I've done nothing else. There's five hundred people out there." He's got hold of a bit of bark, and he's peeling it. "Can I ask *you* something?"
+
+"Yes."
+
+"If there was a thing that you'd loved. All your life. You'd said good night to it. You'd told it things, when you were small, that you'd never told anyone. And then you looked at it closely, one day; you only meant to dust it. And it wasn't what you'd thought. It had never been." He's picking his words again, one at a time, like somebody crossing a stream. "Would it have been better not to look?"
+
+You think about it properly. He'd know, if you didn't.
+
+"Were the things that you told it true?" you say.
+
+"Yes."
+
+"Did they stop being?"
+
+He doesn't answer for so long that you turn round. He's crying, but it's not like it was before. It's only running down.
+
+"I asked somebody what I ought to do," Brother Anselm tells the logs. "I couldn't say it out loud. So I wrote it down, and I put it... I sent it to the wisest person I know. I thought, whatever they say, I'll do it. I lay awake to hear. And nobody said *anything*. Not that day. Not a word. And when I went to look, it was all just gone, as though I'd never asked. And then there was the bell, and everybody running. And they all looked at me; and I said, it's empty. It was true. It *was* empty." He shuts his eyes. "I think that it's a judgment," he says.
+
+"Perhaps it never got there," you say.
+
+But he isn't listening. He's turned towards the south gate, where the road goes down to the ford, and there's a look on his face you've seen on a hive. It's the last day, when they've gone very quiet, and they're hanging all together at the door.
+
+"They ought to have some water, those people," says Brother Anselm. "In the field. It's been so hot. I always see to it, on the eve. I don't think that I can go down there. I don't think I could look at them." He gets up, holding on to the woodstore. He's got a bundle there, tied up in a blanket. You hadn't noticed that. It's very small. "Would you do it for me? Would you see that they've got water?"
+
+"Where are you going?"
+
+"Only for a walk," he says; and he goes scarlet, and puts his hand over his mouth. It's the nearest that he can get.
+
+It's all so nearly in your hand. It's a finger that nobody stole. It's a man who can't bear to tell you why he's sorry. And it's *trotters*: he's carried in hams, and geese, and a whole pig, once, with an apple in; and you've never known him so much as turn a hair. What was it about a trotter? You know someone who'd be able to tell you. She'll be down with her pigs about now, saying good night.
+
+> "I'll do it. I'll see to the water." -> field
+> Go and ask Dame Thomasin why a trotter should upset him. -> pigs
+> "I'll walk with you, then. As far as the ford." -> ending-bacon
+
+## emeline
+[art: emeline-screen | Behind the screen, and round the end of it.]
+"Did you hear him?" says Dame Emeline.
+
+She's waiting in the passage, behind the screen, with a rush light. It's the first time you've ever seen all of her at once. She comes up to about your shoulder. She's in her stockings; she's sixty; her nose is long and pink from being held close to books, and she's looking at a point somewhere to the left of you.
+
+"He said that the saint's in Charity," you say.
+
+"I meant Brother Anselm. But go on."
+
+You find that you can't. You'd sound so foolish. And it would be Simeon who they came for, with lanterns, all shouting at him. "It's just what he said," you tell her.
+
+"Hm," says Dame Emeline. She doesn't press you. She has a way of not pressing that you can feel in your ribs. "Then let's see what we've got. I do this with chess. One says it aloud, and listens for the bit that sounds wrong. Walk with me. I can't stand still, and I can't see where I'm going."
+
+You take her elbow. The two of you go up and down the passage, up and down.
+
+"The lock wasn't forced. So it was a key, or it was left on the latch, by somebody that had a key. There's one key. The sacristan has it. Very well: it was the sacristan. And yet he found it so, and he says he doesn't know where it is; and that poor boy couldn't tell a lie to a hen. So it's both true. He opened it. And he's lost it." She stops, and bumps gently into the wall. "Now, why would one open it?"
+
+"To clean it," you say. "He does it before the feast."
+
+"And why stop talking?"
+
+You don't know that. Nor does she. You turn round, and go back the other way.
+
+"I had something come to me today," Dame Emeline says. "I ought to say that it *didn't* come. It was a bit of a note, that had been put in the hatch, from their side to ours. It asked what somebody ought to do. And there'd be a parcel with it, I think; and Thomasin's a napkin short. If I wanted to send a thing in secret to the other half of this house, that's how I would do it. I'd wrap it up, and put it in the hatch, at night. And it's there for anyone. The next person who came by would only see a napkin."
+
+"With candle ends in it," you say.
+
+It just comes out. You both stop dead. She's holding your arm quite hard.
+
+"Say that again," says Dame Emeline.
+
+You don't want to. "Dame Thomasin puts them out every night," you say. "In a napkin. It's for Brother Simeon."
+
+"*Is* it, now?" says the prioress. She lets out a long breath. "Thirty years. It goes by a yard from my bed, and nobody thought to mention it." She doesn't say anything about lanterns. She pats your arm, once or twice. "That's your half, I think, and not mine," she says. "You'll go about it kindly. I'll send for Brother Anselm." And she does. She sends a girl, with a message for the porter; and in no time the girl's back, out of breath. He isn't in his cell. He isn't in the church. There's a blanket gone.
+
+Dame Emeline sits down on the bottom stair.
+
+"I've been thinking about the wrong thing," she says. "I've had my mind upon a finger." She takes off one of her stockings, and looks at the hole in it, and puts it on again. "Do you know what troubles me? I've read everything in this house. I've read the Fathers, and the farm accounts. And if that bishop asked me tomorrow who Audle *was*, then I couldn't tell him. A he, or a she. There's a book. It's the first that they ever had. It's on the canons' side, naturally, on the top shelf, and they've been telling me for thirty years that they'd look it out."
+
+It's nearly dark, out there. There's a light in the kitchen yard, bobbing along towards the sty. The sky's green over the canons' roof. She's looking at that. At any rate, she's looking in that direction. She's got the oddest expression. It's how Hob looks at a wall.
+
+> "I'll find the book for you, Dame." -> library
+> That's Dame Thomasin, with the lantern. She counts those napkins; ask her. -> pigs
+> "It's only the one ladder, Dame. I could hold it." -> ending-ladder

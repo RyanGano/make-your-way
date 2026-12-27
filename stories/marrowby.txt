@@ -269,7 +269,7 @@ You're about to tell him the name. You have the feeling that he's waiting for it
 
 "Candle Halt, Sir Hector. We always stop at Candle Halt."
 
-"Then don't dawdle at it," says Sir Hector Vane. He sweeps a smile over you, as though he were passing a photographer, and goes back the way he came. You've seen that face before, engraved, in a black frame. He was chairman of this line, and he went down with it.
+"Then don't dawdle at it," says Sir Hector Vane. He sweeps a smile over you, as though he were passing a photographer, and goes back the way he came. You know who he is. There was an engraving of him, in a black frame, in the booking hall at Arle. He was chairman of this line, and he went down with it.
 
 Neither you nor the guard says anything until the door has shut.
 
@@ -295,7 +295,7 @@ The slow footsteps come nearer. You see a lantern first, and then a big man in a
 
 "Eleven minutes, Thring."
 
-The other man has come up from the front of the train. He's large and handsome. He has a fur collar and a gold watch open in his hand. You have seen that face, in an engraving, in a black frame; it used to hang in the booking hall at Arle. Sir Hector Vane, chairman of the Thornley and Marrowby Railway. He was on the train that night. They found his hat.
+The other man has come up from the front of the train. He's large and handsome. He has a fur collar and a gold watch open in his hand. You know who he is. There was an engraving of him, in a black frame, that used to hang in the booking hall at Arle: Sir Hector Vane, chairman of the Thornley and Marrowby Railway. He went down with the train.
 
 The sheets are very white, in the dark. You hold on to the edge of a shelf.
 
@@ -348,4 +348,276 @@ He goes away from you down the swaying corridor. He is a big man, and he walks a
 > Get to a door. After that cupboard, you want some air. -> candle
 > Go after Sir Hector, and ask him about the light. -> speech
 > Follow the guard. He'd been about to tell somebody. -> brakevan
+
+## candle
+[art: candle-clock | Candle Halt.]
+Somebody is at the door already. She's standing with her gloved hand on the strap and a small case at her feet, looking out, and she doesn't turn when you come up.
+
+"I beg your pardon," she says. "I'm getting down here."
+
+But she doesn't.
+
+You look past her shoulder. Candle Halt is one wooden platform and a hedge. There's a lamp on a post. Under the lamp is a clock, a big plain one with a white face, and it says two minutes to twelve. The fog has thinned out here to a sort of shining dampness, and beyond the hedge you can make out a field, and some cows lying down.
+
+"Is there anyone there?" says the woman. She has shut her eyes. "I wonder if you would look for me. I find that I can't."
+
+She's about thirty. Her travelling dress is brown, with a great many small buttons, and a shape to it that you have seen only on a dressmaker's dummy in your grandfather's attic. It must have been the best that she could afford. She's wearing one glove. The other hand is bare and holds the strap so tightly that the knuckles are white.
+
+"There's a man," you tell her. "He's under the clock."
+
+"What is he doing?"
+
+"Nothing. He's waiting. He has got a paper bag."
+
+She breathes in. "Chestnuts," she says. "He said that he'd bring some. He said, in case I should be hungry."
+
+You wait. The engine sighs to itself at the head of the train. The man beneath the clock has his collar up. He's not handsome, or not from here, and his hat's too big for him. He takes a chestnut out of the bag, looks at it, and puts it back.
+
+"His name is Edwin Marsh," says the woman. "He is a seedsman's clerk. My brothers think nothing of him. We were to meet here, off this train, and be married in the morning at Lowmoor, where his aunt is. It's all arranged. I had only to get down." She opens her eyes, but she looks at the strap and not at the window. "I had my hand on the door, just like this. And I thought, *I've left my other glove at home.* It's a ridiculous thing. I thought, *I can't be married in one glove; it's a sign.* I thought that I'd go on to the next station, and send him a wire. I'd only be a day late. And I sat down."
+
+"And then?"
+
+"And then I expect the train went on," she says. "I'm really not certain. I seem to have been getting down for a long time."
+
+She has a ticket tucked in the front of her dress. You can read it from where you stand; she has a schoolmistress's hand. *Get off at Candle Halt.*
+
+You wonder when it was. Eighteen-eighty, by the sleeves. This halt has been shut for years. You have been past it often, in daylight, and there's nothing left but some posts and a heap of bricks.
+
+"I'm sure he's gone," says Miss Holloway. That's the name on the case. "Anybody would have. I'm sure that you've made a mistake."
+
+"He's looking at the train," you tell her. "He's looking at all the windows, one after another."
+
+She sits down. It's quite sudden. She sits down on the little folding seat by the door with her back to the platform, and puts her bare hand in the pocket of her skirt, where it won't be seen. "I should have to explain about the glove," she says.
+
+Along at the tail of the train the guard is standing on the platform with his lantern. He has seen this before. You can tell by how he waits. He looks at his watch, though it can't be of any use to him, and gives her a minute longer than he should, and then a minute longer than that.
+
+He puts the whistle to his lips, and looks towards you.
+
+You are nearest the door. The step's wet, and there's a gap, and beyond that it's twenty yards to the clock.
+
+> Get down, and speak to Edwin Marsh yourself. -> waiting-man
+> It's her door, and not yours. Tell her that he's there, and he has kept them hot, and leave the rest to her. -> lowmoor
+
+## waiting-man
+[art: candle-clock | "About ten minutes, I should think."]
+He takes off the big hat when he sees you coming. Then he sees that you aren't her, and he keeps hold of it, turning it round by the brim.
+
+"Good evening," he says. "You haven't come from Miss Holloway?"
+
+"In a way," you say.
+
+"She's not ill?"
+
+"No. She's there. She's just inside that door." You point, and he takes a step and stops himself, as if there were a line on the platform. "She can't get down."
+
+"Is it stuck?" says Edwin Marsh.
+
+He has a round, fair, worried face. He's younger than you thought. Close to, the hat isn't his own; there's newspaper folded in the band to make it fit. Everything else about him has been brushed until it shines.
+
+"I don't think it's the door," you say. "How long have you been waiting?"
+
+"Oh, no time at all. The train was a bit behind. Ten minutes, I should think." He holds out the paper bag. "Will you have one? I got them from the man outside the Corn Hall. I had them inside my coat, all the way, and they've kept beautifully."
+
+You take one, to be polite. It burns your fingers. You stand there under the clock, passing it from one hand to the other, and you look at the hedge behind him. It's a good thick hedge. But for a moment, when the light shakes, you can see through it to something else, a heap of bricks, with thistles, and a rusted post; and then it's a hedge again.
+
+"She's lost a glove," you tell him.
+
+"Has she?" He looks concerned; and then you see him understand, not all at once, but steadily, as you would see a man reading a letter. "Is *that* what it is?" he says. "She'll be thinking that it's a sign. She's a great one for signs. She nearly didn't speak to me at all, in the first place, because of a magpie." He's smiling, but his eyes have gone very bright. "I don't mind about gloves," says Edwin Marsh. "I'd have her in a sack. I would go and tell her so. Only I said that I'd be under the clock, you see. I wrote it down for her. *Whatever happens, I'll be under the clock.* If I went off looking, and she got down at some other door, and I wasn't here..."
+
+He can't finish it. He looks up at the big white dial over his head, and down again.
+
+"I shouldn't like her to think I hadn't waited," he says.
+
+You try to work it out. It's more than fifty years, by her sleeves. It's fifty years of ten minutes, with the same bag of chestnuts. You think of telling him. *I would ask the passenger not to mention it*, somebody said to you; and you see now that it wasn't a matter of manners.
+
+The whistle goes.
+
+It isn't loud. Up at the front the engine lets out its breath, and the couplings take the strain, one after another, all down the train, like someone cracking their fingers. The door that you came out of is still open. You can see the end of a brown skirt.
+
+"That's it off, then," says Edwin. His voice is perfectly steady. "She'll have gone on to send a wire, I dare say. She'll be on the next." He settles his shoulders against the post beneath the clock, and turns up his collar. "You had better run," he tells you. "You'll be left behind."
+
+The step is beginning to move. If you go now, you could reach the door, and get your back against it, and hold it. It's a heavy door. You might hold it as long as it takes to say a name.
+
+Or you could let it go. He has another night to get through, and he's been getting through them by himself.
+
+> Run for the door, hold it open, and call her. -> ending-clock
+> Let the train go. Stay, and keep him company until it's light. -> ending-halt
+
+## cards
+[art: card-table | Mr Quint, at home.]
+There are eight tables in the dining car, laid for dinner. The glasses are out, and the napkins are folded into fans. All of the chairs are empty but one.
+
+"Now, that's a hungry face," says the man sitting in it. "There's a ham. I should leave the soup, it's been standing."
+
+He's thin, and fifty or thereabouts, with a spotted bow tie and beautiful white hands. He's got a pack of cards. He isn't playing with them; he's only letting them run from one palm to the other and back again, in a long soft arch, as another man might stroke a dog.
+
+You cut yourself some ham. It's good. You stand there and eat three slices, with your fingers, out of plain need, and he watches the window until you've finished.
+
+"Silas Quint," he says then. "Sit down, do. I don't get much conversation. The chairman only wants to be listened to, and Amos won't touch a card." The arch goes over and back. "And you're new. I like that. What's more, you're *warm*. I felt it as you came in, like somebody opening an oven."
+
+You sit. There's no reason not to. The lamp on the table has a red silk shade.
+
+"You'll have had your ticket off him?" says Mr Quint.
+
+You put it on the cloth, and he leans over, but he doesn't touch it. The cards have stopped moving.
+
+"Blank," he says very softly. "Look at that. He told me that there were such things." He looks at it as you have seen people look at the sea. "Do you know what one can do with that? Whatever you like. You'd just write on it. *Go home*, or *Start again*. I've got one, naturally. But mine's been filled in." He straightens his cuffs. "I'll play you for it," he says.
+
+"For the ticket?"
+
+"One hand of anything. I'll put up whatever you want. There's the watch, that's gold; there's a pin. I have got the deeds to a very nice farm." He smiles. It's a good smile, easy and a bit crooked, and you can't help liking it. "What's it to you? You were going to get down before the river in any case. You don't need a ticket to get off a train."
+
+That's true, as far as you know. You turn the card over with your finger. He has begun to shuffle again. The cards whisper. They're handsome things, dark blue, with a pattern on the backs of leaves and small birds, a hundred little birds to a card, all the same.
+
+You were brought up by a signalman. He taught you to look along a line of things that are all the same for the one that isn't. *Count the lamps,* he used to say. *Then count what's missing.*
+
+There's a bird with its beak open.
+
+It's in the top corner. On the next card it's shut; and the next. Then it's open again. The cards go by you slowly, over and back, and you begin to see the others. There's a leaf with an extra notch. There's a bird that has no eye. You watch for the length of time that it takes for the train to go over a bridge, some small bridge, with a hollow sound beneath it. And you could name him the queens.
+
+You look up. He's still smiling. You can't tell from his face if he knows what you've seen; but then, you wouldn't be able to. It's what he does.
+
+"Just the one hand," says Mr Quint. "It passes the time."
+
+You've felt the train slowing again as you sat there. There are lights ahead, a whole row of them, low down, and you think that you can hear singing.
+
+> "One hand, then." You're not as green as you look. You know which are the queens. -> ending-cards
+> "There's a bird on that one with its beak open, Mr Quint." -> cards-honest
+> Put the ticket back in your pocket, thank him for the ham, and go and see what the lights are. -> lowmoor
+
+## cards-honest
+[art: card-table | A new pack.]
+The cards stop. He holds them quite still in the air between his hands, bent, like something about to spring. Then he lets them down on to the cloth.
+
+"Which one gave me away?" he says.
+
+"The beak. And there's one with no eye."
+
+"The knave. I was tired when I did the knave." He's silent for some time. And then all the breath goes out of him, and he leans back in his chair; and you see to your surprise that he isn't angry, he's not even ashamed. He looks like a man who's been let take off a tight pair of boots. "Do you know," says Mr Quint, "I don't believe that anybody's ever said so? They look, and then they look at my face, and then they play. You'd be astonished at what people will play against, sooner than be rude."
+
+He pushes the pack to one side. Without it he doesn't seem to know where to put his hands.
+
+"I painted those myself," he says. "It took all of one winter. I'd a friend, Harry Bell. We were boys together. He had a farm out by Lowmoor, forty acres, and a white house. He wasn't a gambler. He would play a hand with me on a Saturday, for matches, because I was fond of it. And I had this new pack, and I wanted to see if it would do." He takes hold of the salt cellar and moves it an inch. "I only meant to try it. I was going to tell him, after. But it went so *well*, you see. We'd got to shillings, and then it was the cow. He kept on saying, 'Your luck must turn, Silas.' He thought that it was my luck he was up against. He was worried about me."
+
+You don't say anything.
+
+"He signed it over at that table in his own kitchen. His wife had gone up to bed. He shook me by the hand." He's looking down at the cloth. "I never lived there. I couldn't. I put a tenant in. I got as far as buying a ticket to go and tell him, one night, and I had the deeds in my pocket. There's a river in the way. I expect that you've heard."
+
+He feels in his waistcoat, and lays his own ticket next to yours. His writing is small, sloping and elegant. *One honest hand.*
+
+"Harry isn't on this train," says Mr Quint. "I've looked. I suppose that he hadn't left anything undone. He wouldn't have." He tries to smile, and it doesn't quite come. "There's a new pack in that drawer behind you. It belongs to the company. The seal's never been broken; I haven't been able to trust myself with it. I wouldn't know what I was holding, you understand. I'd have to just look, and see, and put up with it. I've not done that since I was twelve."
+
+You pull open the drawer. They're there, under the spare corkscrews, in their paper: plain red backs, with no birds at all.
+
+You've got it in your hand when you notice the glasses. They have started to ring, very faintly, on every table, one against another. The lamp with the red shade leans over a little, and stays there. The wheels have a different sound. It's slower and deeper, and under it there's something else, a long way off, that you take at first for the wind.
+
+"Ah," says Mr Quint. "That'll be the bend." He doesn't look out of the window. He has gone rather pale. "It's always sooner than you'd like. It's not far to the river, after the bend."
+
+He looks at the pack in your hand, and he looks up at you. He doesn't ask. You suppose that he's never had to.
+
+A hand of cards takes five minutes. You don't know if there are five. You have a lamp in your bag that was meant for this river; and Harry Bell might be somewhere up ahead, on the other side of it.
+
+> Break the seal, and deal. Someone ought to. -> ending-quint
+> Leave the new pack on the table in front of him. "Save it for Harry," you say, and go to look for the river. -> approach
+
+## lowmoor
+[art: lowmoor-soldiers | Lowmoor Camp.]
+You hear the singing before the train has stopped. It's coming from hundreds of men, not very loudly, and not very well.
+
+Lowmoor is all lanterns. There's a long platform with new raw planks, and behind it are rows and rows of huts, with a light in every window. You know what is there by day. It's a turnip field, with a stone at the corner. But there are soldiers from one end of the platform to the other tonight, sitting on their kitbags, and walking up and down with their caps pushed back, and two of them waltzing. There are trestles, and women in white overalls pouring tea out of enamel jugs. The steam goes up gold.
+
+You let down the window and lean on it. The cold has got sharper. There's a smell of wet wool and cigarettes.
+
+"Is this the Marrowby train?" somebody says.
+
+He's below you on the platform, looking up. He's nineteen at the most, with ears that stick out under his cap, and he's got a mouth-organ in his top pocket. "Private Pell," he says, and salutes, and spoils it by grinning. "D'you mind if I come up by you? I don't care who I sit with, only I don't want to sit with the sergeant."
+
+You open the door for him. He comes up the step, limping, and drops his kitbag, and himself on top of it.
+
+"Have you hurt your foot?" you ask.
+
+"No, it's only cold. Look at this." He unlaces his left boot, there in the corridor, and pulls it off. His foot's bare. It's blue with cold, and there's a blister on the heel. On the other one, when he sticks it out next to it, there's a sock, thick and grey, and very well made. He wiggles the toes with deep satisfaction. "My mum does them," says Private Pell. "They're the best in the platoon. I've been offered ten Woodbines for this one. She sent me a parcel, and there was just the one in it, and a cake, and a note that says, 'Other to follow.' So I wear it on the bad foot one day, and next day I swap over."
+
+"And has it followed? The other?"
+
+"Well, you know what the post is," he says.
+
+He rubs his foot, and puts the boot back on it, and you see that he's got his ticket stuck in the band of his cap, like a fisherman with a fly. The writing goes uphill. *Write to Mum and say thank you.*
+
+He sees you looking, and turns red up to the ears.
+
+"I kept on meaning to," he says. "You think, I'll do it tonight, and then somebody gets the cards out. And we were off the next morning. She'll think that I never got them." He turns the mouth-organ over in his fingers. "I'm not much of a hand at writing. I'm all right if I can just *say* it."
+
+Down on the platform they've started another song. There's one of the women in overalls holding a tin mug up to your window, and two or three of the men have come over behind her. "Come on down!" they're calling. "There's plenty! You've time for a cup of tea!" They've got such friendly faces. It's a long while since you have been so cold; and longer since anyone looked so pleased to see you. Somebody has saved you a place, on a bench by the brazier. He's dusting it off with his sleeve.
+
+"Go on," says Danny Pell. "It's good tea. I'd save your seat."
+
+At the end of the train the guard's got down, with his lantern. He isn't hurrying them. He's looking along that whole bright, crowded platform with his cap in his hand.
+
+It comes to you that there's somebody on this train who knits. You have either seen her or heard her; there's a small steady clicking that has been going on somewhere, in one of the third-class coaches, beneath the noise of the wheels, ever since you got in.
+
+> "Come along the train with me. I think there's somebody you ought to sit with." -> sock-match
+> Get down, and have a cup of tea with them. Only the one. -> ending-lowmoor
+> Leave him your corner, and go along to the guard's van. He looks as if he could do with someone to talk to. -> brakevan
+
+## sock-match
+[art: sock-knitter | The very same wool.]
+There's a woman alone in the second of the third-class coaches, under the lamp. She's small and neat, with cherries on her straw hat. She has got four steel needles in her hands, and a sock on them, a man's, grey, finished down as far as the heel; and the needles are clicking, and not doing anything. The wool has run out. There are three inches of it hanging down.
+
+You slide the door back. You had been thinking on the way about what you'd say.
+
+You don't have to say it. Danny has come up behind you, with his bag on his shoulder, looking for somewhere to put it.
+
+"Is there a seat in..." he says.
+
+The needles stop.
+
+"Wipe your feet," says Mrs Pell.
+
+He wipes them. He does it with great care, first the one and then the other, on the bare boards of the corridor. He takes off his cap. He seems to have forgotten how to use a door, and you have to stand aside and give him a small push.
+
+"You've got thin," says his mother.
+
+"It's the grub."
+
+"I sent you a cake."
+
+"It was a good cake," says Danny. "We had it in one go. I had to fight them for it." He sits down across from her, with his big red hands on his knees. They look at each other. They're both of them sitting very upright. It's like watching two people carry something between them, a full bowl of something, across a room. "I was going to write," he says.
+
+"I dare say you were busy."
+
+"I wasn't, that much."
+
+"Well," says Mrs Pell. She looks down at the needles and moves the sock round. "I'm just on the heel. It's silly, I have run right out. I was a foot short. I've been meaning to go into town and match it."
+
+"I can wear the one, Mum. I swap them over."
+
+"You can*not*," she says, "wear the *one*," and her voice goes, in the middle of it, and she shuts her mouth hard.
+
+Nobody speaks for a little. The lights of Lowmoor have gone. There's a dark country going by, with a hard white moon on it, and the wind has started to find its way in round the window.
+
+And Mrs Pell is looking at you. She's looking at your neck.
+
+"That's double-knitting," she says. "That's Hobday's grey."
+
+You put your hand up to it. It's only his old scarf. He'd worn it every winter that you can remember, and you took it down off the hook this morning, because it was there.
+
+"It's good stuff, that," she says. "You can't get it now. I'd know it anywhere. There's a gentleman in the last coach who has gloves of the very same." She has the end of the scarf between her finger and thumb by this time; she can't help herself. "He's in with the blinds down. He never comes out. I only saw his hands, when the guard passed him his tea. I thought to myself, somebody made those that was fond of him."
+
+You had made them. They were the first things that you ever finished. You were eleven, and there's one thumb longer than the other. You hadn't known where they were. They'd looked for them, on Tuesday, when they were getting him ready; and somebody said they must have been in his pockets.
+
+You unwind the scarf. It's still warm. You put it in Mrs Pell's lap.
+
+"Oh, no," she says. "No, I couldn't. It's a whole scarf."
+
+"There's a heel in it," you tell her, "and a foot. It would be a help to me if you would."
+
+She holds it for a moment. Then she finds the end, the place where it was cast off, and she picks at that with the point of a needle; and it gives. The first row runs out, crinkled, into the light. "Hold your hands up, Danny," says Mrs Pell. "No. Apart. You've done this before."
+
+It'll take her a while. There's a seat by the window. She'd like it, you think, if somebody stayed to see it done, and admired it.
+
+But you are thinking about a pair of gloves. It's the last coach. It's not very far to the last coach.
+
+> Sit down, and hold the wool when Danny's arms get tired. -> ending-sock
+> Leave them to it. Go and knock at the door with the blinds down. -> blinds
 

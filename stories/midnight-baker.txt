@@ -373,7 +373,7 @@ You look round. There's nobody there. There are eleven sacks of flour against th
 
 It takes him a while to get out from behind it. He's a small boy in a large cap, with a canvas bag across him that comes down past his knees, and he's white from head to foot apart from two eyes.
 
-"I came in by the coal hole," he says rapidly. "I didn't touch anything. I'm Wilf Oddie, I do your papers. I'm ten. I'm not in the queue, because there's fifty-three in the queue, I counted, and you do sixty loaves, only Mrs Pask always holds four back for the hospital, so that's fifty-six, and there's a lot of people get in with their aunties. So I thought I'd be early. I've got the money."
+"I came in by the coal hole," he says rapidly. "I didn't touch anything. I'm Wilf Oddie, I do your papers. I'm ten. I'm not in the queue, because there's fifty-three in the queue, I counted, and you do sixty loaves, only Miss Pask always holds four back for the hospital, so that's fifty-six, and there's a lot of people get in with their aunties. So I thought I'd be early. I've got the money."
 
 He has. He's got it in his fist, and he opens the fist to show you. It's mostly halfpennies.
 
@@ -431,4 +431,260 @@ You stand there with the lid in your hand. The bread's ready to go in. It's goin
 
 > Bake it. It's the kindest thing for everyone, and somebody has to be sensible. -> ending-plain
 > "I'm sorry," you tell the crock. "That was badly done." Give it a proper supper: the whole tame batch, if it likes. -> coax
+
+## coax
+[art: lodger-crock | One for yes.]
+It's surprisingly hard to know how to begin.
+
+"I expect you've had a difficult evening," you say.
+
+Nothing. You're sitting on the floor with your legs stuck out in front of you and flour to the elbows. You feel a fool, and you keep going, because it's that or go back to standing up and being a fool from there.
+
+"I haven't done this before. I don't mean bread. I mean, I haven't done bread before either, not by myself. But I was told not to talk to you, and I thought there'd be a reason, so I didn't, and I don't think that can have been very nice. Here. Try this."
+
+You put its supper in front of it a handful at a time. You don't measure. The Lodger doesn't move, and then one edge of it creeps up, and touches the first handful, and folds it in.
+
+So you go on. You tell it about your day. You tell it what's going on in the square, as far as you know it, and who's brought a deckchair. You find that if you leave a gap at the end of a sentence it does a small *blip* there, like somebody saying *go on*. It eats everything you put down. The colour comes back into it. By and by it isn't a sulk any more or a flood either, it's just the Lodger, white and domed and smelling of apples, and it gathers up its skirts, so to speak, and goes home: up on the shelf, down into the crock, with the chipped lid on at a slant so that it can hear. A good deal of supper has gone in there. You can't think where it puts it.
+
+There won't be a crumb to sell in the morning, you suppose. The trough's empty. You find you'll worry about that when it's light.
+
+"Can I ask you something?" you say. "Do one pop for yes and two for no."
+
+*Pop.*
+
+It isn't a complicated code, but then you're not a complicated baker.
+
+"Did I do something wrong? Tonight?"
+
+It's kind enough to think about it. *Pop,* it says. And then it leans over the edge of the shelf and rests against your shoulder for a second, warm and rather damp, and you gather that it's been dealt with.
+
+"But that's not all of it, is it? You were unhappy before tonight."
+
+*Pop.*
+
+"Is it Dorrit you want?"
+
+The lid shoots up and hits the shelf above. You take that as a yes.
+
+"I don't know where she is," you say. "I'm sorry. She said she was going to her sister's, and her sister's never seen her. She could be anywhere." You rub your eyes, and leave flour in them. "I don't suppose you'd have any idea."
+
+*Pop.*
+
+You stop rubbing.
+
+"You know where Dorrit is?"
+
+*Pop.*
+
+"How? You can't even see. You've not been further than the shop."
+
+It doesn't have a pop for that. What it does is come up over the rim, very slowly, and lean. It leans past you. It goes on leaning, thinner and thinner, like a finger, until it's pointing over the table and the scales and through the open door to the shop, and it stays there, quivering slightly with the effort.
+
+You get up and follow the line of it. It takes you through the shop to the big front window. You wipe a hole in the frost with your sleeve.
+
+There's the lamp post, and the horse trough. There's the queue, all rugs and hats, with its little blue primus flame. You don't see anyone in an overcoat. You look along the south side of the square, past the bank and the ironmonger's, and there's nothing there but the bus shelter, green and shut-up looking, and dark, because the last bus went two hours ago and more.
+
+There's a bit of steam coming out of it.
+
+It's only a wisp. It comes round the edge of the shelter, white in the lamplight, and curls, and goes. A little while later there's another one. It's just the sort of steam you'd get if somebody were sitting in there on the bench, in the dark, with a large flask.
+
+"Oh, for heaven's sake," you say.
+
+Behind you, in the bakehouse, the lid is going up and down like the lid of a kettle. It has a great deal to tell you, by the sound of it, and it's only got the one word and the other word. It occurs to you that there's a way round that. Everybody knows how to get one small thing in this shop. All you'd need is one roll. The Lodger can be quick when it wants to be.
+
+> Get your coat, and go straight across to that bus shelter. -> shelter
+> Bake one roll, as fast as it'll go, and wish to understand what the Lodger's saying. -> understand
+
+## search
+[art: square-queue | Fifty people and a standard lamp.]
+You bank the fire, lock the back door, and put the key under the brick where everybody in Great Snedding knows it is. Then you go out by the front, and the bell jangles, and fifty people stand up.
+
+"We're not open!" you call out. "I'm only looking for Miss Pask!"
+
+Fifty people sit down again. There's some grumbling, and somebody pours somebody some tea.
+
+The cold's got teeth in it. Frost has come down on the cobbles like a dusting of sugar, and you can see the prints of everyone who's crossed them. You go along the line with your collar up. They're all very friendly. They're rather *too* friendly, in fact; you've never had so many people ask after your health. No, they haven't seen Dorrit Pask. Not since she went off for the bus. Wasn't she going to her sister's? You're in charge, then, are you? All on your own? A lady you've never spoken to in your life presses a sausage roll into your hand and says that she's always thought you had an honest face.
+
+The Mayor is out here too. He's tethered to the horse trough tonight, twenty feet up, wearing three scarves. "I've a splendid view!" he calls down. "I can see the whole of the High Street! Not that anybody's asked me!"
+
+Something touches your arm, and you jump, because there wasn't a footstep. There wouldn't be. It's Constable Lumb, with her notebook ready.
+
+*00.41 hrs,* says the notebook. *Can I assist.*
+
+You explain. The Constable listens carefully, nodding, and when you get to the part about the last bus she holds up one large glove. She turns back two pages, runs her finger down, and tilts it to the light for you.
+
+*22.20 hrs. Last bus to Lt Snedding departs from square. Driver Mr Pole. Passengers nil.*
+
+"Nil? You're sure?"
+
+She gives you a look. She turns forward again, licks the pencil, and writes: *I waved it off.*
+
+So Dorrit crossed the square to catch a bus, and there was a bus, and it stopped, and she didn't get on it. You stand there on the cobbles and try to see it. The little overcoat. The doors folding open, and Mr Pole looking out, with all the lights on behind him. And then what? You look at the frost, which has only been down an hour. There are plenty of feet in it. None of them goes anywhere useful.
+
+"She'll be all right, will she?" you say. "On a night like this?"
+
+The Constable thinks about it. *Known her all my life,* she writes. *Never known her not be somewhere on purpose.*
+
+That's what you're chewing over when you see the steam.
+
+It's on the far side, the south side, past the end of the queue where there isn't any light to speak of. The bus shelter's over there, a green wooden thing like a shed with the front off, and it has a bench in it facing the bakery. It ought to be empty. And round the corner of it, every so often, comes a small white puff, like breath, only there's more of it, and it smells faintly, when the air moves, of tea.
+
+You've taken a step that way when the noise breaks out behind you.
+
+"I was *before* her! I was before her in the queue, and I'm better-looking!"
+
+"You're *not*, you know. You can't be."
+
+"MIGHT I JUST SAY," says Mr Tench, the choirmaster, in a confidential whisper, and every cup on the card table jumps an inch in the air.
+
+You look back. The queue's not a queue any longer. It's a ring, and there's somebody in the middle of it. They've all begun to talk at once, and what they're talking about is wishes, the ones they've got and the ones they're going to get tomorrow to put the first lot right. Somebody spots you, and points.
+
+"There's Pask's new help! Ask *them!* They'll know what to do about it!"
+
+You really, really don't know what to do about it. But there are fifty of them now, and there'll be two hundred by the time it's light.
+
+> Leave them to it, and go and see who's in the bus shelter. -> shelter
+> Go back and sort out the queue, before somebody gets hit with a deckchair. -> queue
+
+## gentleman
+[art: lisle-case | Mr Lisle, who won't take a bun.]
+He wipes his feet. He wipes them for so long, and so thoroughly, that you begin to feel the floor isn't up to it.
+
+"Conrad Lisle," he says. "I'm expected at nine. I'm afraid I am rather early."
+
+"You're nearly nine hours early."
+
+"I don't sleep well," says Mr Lisle. He has a soft voice, so soft that you find you're leaning towards it. He's in his fifties and there's nothing on him out of place: grey gloves, grey scarf, the parting in his hair like a ruled line. He keeps the flat leather case against his chest. And he stands in the doorway of the bakehouse and looks at the table, and the ovens and the trough, and last of all at the shelf with the crock on it. He looks at that the way people look at a dog when they've been told that it doesn't bite.
+
+"May I get you something?" you say. Civil, Dorrit said. "There's yesterday's buns. They'll be safe enough; nobody's touched them, only you'd want to mind what you said."
+
+"No." It's very quick. "Thank you. I don't."
+
+He doesn't say what it is he doesn't. He takes the chair you offer, and dusts it, and sits.
+
+"I'd supposed that Miss Pask would have told you," he says. "I see that she hasn't. I am buying the bakery. The papers are to be signed at nine o'clock. The premises, the goodwill, and..." The case creaks slightly in his arms. "And the culture."
+
+You look at the crock. The crock has gone awfully quiet.
+
+"She'd never," you say.
+
+"I assure you it's a fair price. I'm not a monster, whatever she may have said to you over the dough. She wrote to *me*." He draws off one glove, finger by finger, thinks better of it, and puts it on again. "I understand that it's her hands. She can't close them, you know, in the mornings. A baker who can't knead has perhaps a month, if she's stubborn, and Miss Pask has had the whole summer. I think that you have probably noticed. I think you've probably been too polite to say."
+
+You think of five buttons, top to bottom. You don't say anything now, either.
+
+"So there it is," says Mr Lisle gently. "And that brings me to why I'm early."
+
+He opens the case on his knees. There's a lot of paper in it, very neat, and on the top there's a cheque already written. He turns it round on the table with one grey fingertip so that you can read it. It's for two hundred pounds. You've never seen that much money in one place, even in ink. The space where your name should go is blank.
+
+"I should prefer to take the crock tonight," he says. "Before the... before tomorrow. There are two hundred people coming here to put their wishes to that thing, and I'd rather that it didn't tire itself out. By nine it will be mine in any case. You'd only be letting it go a little early. You might be looking out of the window at the time."
+
+The Lodger's lid gives one tiny rattle, like a teacup when a lorry goes by.
+
+It's a funny thing. You'd have expected to dislike him more. He says it all so reasonably. But he's sitting six feet from a pan of soup and a rack of currant buns, at one in the morning, thin as a rake, with his nostrils pinched shut; and once, just once, when he thinks you're looking at the cheque, you see him turn his head towards the buns, with an expression you can't make out at all.
+
+He clears his throat.
+
+"One other matter. A formality. I don't suppose you've ever come across any old papers here? In the cellar, it might be. I was a boy in this town, for a time, and there used to be a tale that the first Miss Pask had drawn up some sort of..." He laughs, or at any rate he breathes out. "Some sort of lease. With *that*. I'm sure there's nothing in it. One likes to be tidy."
+
+He says it to the lamp. It's just a shade too light, the way he says it, like somebody stepping over a stair that they know is loose.
+
+> Two hundred pounds is two hundred pounds. Take a good long look out of the window. -> ending-cheque
+> "Mr Lisle, why won't you eat anything?" -> taste
+> Show him the door, politely, and then go and have a look in that cellar. -> cellar-step
+
+## chase
+[art: dough-crossing | One flagstone at a time.]
+The bolt goes back, and the bell jangles, and the Lodger pours out over the step into the frost.
+
+It stops. You suppose it's never been outside. It lifts its front edge and feels the air, and a shiver runs all the way back through it to the counter. It's a clear night, black as a hat, with every star showing, and none of that means anything to it. But it can feel the cold, and the cobbles. It puts a soft blunt corner down on the first stone and pats it. Then the next one.
+
+"Don't tread on it," you tell the queue. "And don't anybody wish for anything."
+
+It turns out that the people of Great Snedding will put up with a lot at half past twelve at night if they think it might lose them their place. Nobody runs. As the Lodger comes along the line they lift their feet, one after another, like people on a sofa when somebody's sweeping. They lift their flasks. A man lifts his grandmother, chair and all. "Evening," he says to it, because it seems to call for something, and it stops dead, and turns to him, and goes *pop*.
+
+"Is that the bread?" says a little girl.
+
+"It's what's in the bread," you say.
+
+"Is it lost?"
+
+"I don't think so," you say slowly. "I think it's looking for someone."
+
+You walk along beside it with your hands in your apron. You've stopped feeling silly about it. It takes the square a flagstone at a time, touching and thinking and touching again, and it puts you in mind of something, and you can't get hold of what, until you remember your own grandfather after his eyes went, coming down the stairs in the morning with one hand on the wall. He never needed any help. He just liked you to be there.
+
+The Mayor passes over, at the end of his string. "I say!" he calls down. "Is that on the agenda?"
+
+It goes round the horse trough on the left. It has a think about the lamp post. It's leaving a clean wet trail behind it on the cobbles where the frost's melted, and it's picked up a glove, two bus tickets and a draughts piece. And in the very middle of the square, where the ground's flat and there isn't anything near enough to touch, it stops.
+
+It lifts itself up. It goes up as high as your waist, and then your chin, white under the lamp, swaying.
+
+On the south side, away in front, is the bus shelter, all in shadow. You can't see anyone. It's a mean little place, with a bench, and nobody'd sit there on a night like this who had a bed to go to. There's nothing about it to interest a person, unless it's that wisp of something white by the corner post, that you take to be mist.
+
+And to the left the square runs out, where Tanner's Hill begins, and Tanner's Hill goes down between its houses as steep as a slide, and there's ice on it, and at the bottom of it there's the river.
+
+The Lodger sways one way. It sways the other.
+
+"This way," you say. "Or home. Home's nice. Come on, now." You're not sure it's listening. It has begun to lean, a bit at a time, and from where you're standing it looks a good deal like left. There's a great deal of it. If it once got going down that hill, you don't believe that there's anything in Great Snedding that'd stop it.
+
+The street sweeper has left his broom against the trough. It's a wide one, with stiff bristles.
+
+You wish you knew what it wanted. You don't say so, not out loud. You've learned that much.
+
+> Leave it be. It's come this far without you telling it the way. -> reunion
+> Grab the broom, get in front of it, and turn it back from the hill. -> ending-river
+
+## wilf
+[art: flour-boy | Looking for the holes in it.]
+"A bicycle," says Wilf.
+
+You wait. He's sat on an upturned bucket with one of the rolls in both hands. He's holding it like something that might fly off.
+
+"For the round," he says. "I'd be done in half the time."
+
+"All right," you say. "How would you put it?"
+
+"I wish I had a bicycle."
+
+"Then you'd have one. It doesn't say it works. It doesn't say it's your size. There's one down in the cellar now, with no chain on it and a saddle up to here, and as soon as you've said that, there's nothing to stop that one being yours."
+
+Wilf looks at you with real respect. It's plain that no one has ever explained it to him like this; that it's a kind of sum. "I wish I had a new bicycle, my size, that goes."
+
+"Goes where?"
+
+"Oh, that's *good*," says Wilf. He thinks. "It might just go. I'd come out in the morning and it'd have gone."
+
+You're lighting the lamps along the oven wall, as much to have something to do as anything. Behind you he tries out another one, and finds the hole in it for himself, and then another one. He's quick. He tells you about a boy at school who wished to be top of the class, and they found him on the roof. You're both laughing. It takes you a moment to notice that he has stopped.
+
+"What about if it was a person?" says Wilf.
+
+You don't turn round. You trim a wick that doesn't need it. "What sort of person?"
+
+"Just if it was. Say there was someone who drove a lorry. For Lisle's, say, up on the northern run. And he's got to stop up there, in digs, because it's too far. So he only gets home the one Sunday." The roll's going round and round in his hands. "He's not *poorly* or anything. Nobody's died. There's boys at school who haven't got one at all. It's only that it's a month, and you save things up to tell him, and then when he's there it's just Sunday, and he's asleep."
+
+The tap drips in the big stone sink. You come and sit down on the edge of the trough.
+
+"What's he like?" you ask.
+
+"He does the washing-up with his cap on," says Wilf. He appears to feel that this covers it.
+
+So you do the sum together. You've never done one so carefully. *I wish my dad was home* is no good, because it doesn't say how, and you've both thought of ways of being sent home that no one would thank you for. *I wish my dad didn't have to go* would lose him the job. *I wish my dad was always here* is worse than all of them. Wilf sees that before you do, and goes quite pale under the flour, and puts the roll down on the table for a minute, and wipes his hands on his knees.
+
+"It does mean well," you tell him. "It wouldn't hurt him on purpose. You've just got to think what you'd really want. If you could only have the one bit of it. What time of day would it be?"
+
+He doesn't even have to think.
+
+"Breakfast," says Wilf. "He does fried bread."
+
+You look at each other.
+
+*I wish my dad was home for breakfast.* You turn it over and hold it up to the light. You go round the back of it and tap. It doesn't say for ever. It doesn't say he's lost his place, or hurt his leg. Home, for breakfast. If there's a hole in that one, neither of you can find it, and Wilf's been looking for holes for half an hour and has got very good.
+
+He picks the roll up again. It's still warm. He gets as far as putting his thumbs to the crust.
+
+"Only he doesn't know," he says. "He doesn't know I'm doing it. He might be in the middle of something." He looks up at you from under that enormous cap. "Would you mind it? If somebody wished you?"
+
+It's a fair question. You've no idea what the answer is, and you've a feeling that he'll do whatever you say.
+
+> "I think that if I were your dad, I'd want to be wished." -> ending-dad
+> "I think I'd want to be asked. You could write to him. And I could do with a hand here, if you're looking for a job." -> ovens
 

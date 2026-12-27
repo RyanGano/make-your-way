@@ -689,3 +689,166 @@ Magistrate's sitting in the snow, at the front, with his back to the pair of you
 > "Feet first. She'd say the same. Nettle Bay can have you tomorrow, on ten toes." -> ending-serum
 > Hand it in at the door, and don't stop. Go on, tonight. -> ending-together
 
+## kettle
+[art: kettle-hut | Kettle.]
+They hear the dogs before you've cleared the last ridge. There are people out in the snow, in shawls, with lanterns. Nobody waves. They only turn round, all together, and look towards the long hut at the end of the street; and somebody runs.
+
+You don't unlash anything. You go straight up the step, on legs like two posts, with your fingers already at your collar. There's a woman holding the door. She's in a stained apron, with her hair scraped back. She's not old. She has the kind of face you get if you've been looking at one thing for four days.
+
+"Have you got it?" says Dr Vann.
+
+You unwind the scarf. It has stuck to you. You put it in her hands, and she doesn't look at the seals or the label; she lays it against her cheek, and shuts her eyes.
+
+"It's warm," she says.
+
+She's gone. You hear a cork, and glass, and her voice, quite steady, telling someone to hold a lamp. You're left there on the mat. The room goes back a long way. It's all beds. There are eleven, close together, and there's a big iron stove, and a pan with something steaming in it, and mothers. There's a sound. It takes you some time to make out what it is. It's breathing. It's eleven people breathing as though each one of them was dragging a chair.
+
+Nobody has thanked you. They will. It'll be years before you can get up this street without somebody putting a fish in your hand. But they've no attention to spare for it now, and you're glad. You slide down the wall until you're sitting. You'd quite like to be sick.
+
+An old man brings you some soup. He puts it on the floor, next to you. His hands are knotted up like roots. He looks at the bag, and he looks at you; then he reaches down and does up your top button, that you'd left undone.
+
+"Thank you, Post," he says.
+
+It gets light, or it gets to be blue. You must have slept, for you're lying down, with a coat over you that isn't yours. The breathing is still going on. You can't tell if there's any change. Dr Vann is sitting on an upturned crate with a syringe in her lap. She isn't doing anything. She's just stopped, like a clock.
+
+"You ought to go," she says without turning round. "You've the rest of it to do. I know how it works. Aud never takes her coat off." She pushes the back of her wrist across her eyes. "It'll be tonight. It'll be all of them, at about the same time. I'll know by the morning." She doesn't say, *I've only got two hands.* She looks at them.
+
+The dogs have been fed. Somebody's children did it, the well ones; they'd had an argument about who got Magistrate. The bag's here beside you. You put your hand on it. It's five letters lighter in your mind than it was, and it isn't really; you've handed over just the one that you were sure of. There's all the others. They've come along with you, over all that ice, and they've not said a word.
+
+*One letter. Written in error. He is.*
+
+She's got a good head, Ilse Vann. It's in her face. She looks like somebody who could take a thing to pieces, and lay the parts in a row. You've not told a soul since Halfway about that wire, and it's sitting in you like a stone.
+
+And the Cape's up there to the north. It's a day, by the coast. They say that it'll blow again by Friday.
+
+> "I can hold a lamp," you say. Stay with her until the morning. -> kettle-night
+> "Dr Vann, could I ask you something? It's about the post." -> vann-wire
+> Thank them for the soup, get the dogs up, and go. -> north-trail
+
+## kettle-night
+[art: kettle-hut | The night.]
+You hold the lamp. You hold a basin. You hold a boy called Anders, who's six, and hot as a stone out of the fire; you've got him propped up against your chest, since he can't breathe lying down.
+
+"What are they called?" says Anders.
+
+It's a whisper like tearing paper. You tell him. You say all their names, from the front to the back, and you tell him about each one. You do Bosun sitting down in the snow. He doesn't laugh, he hasn't got the wind for it. But his eyes are on you. "Again," he says, when you've got to Nuisance.
+
+Dr Vann goes up and down. She never hurries. She has a word for each of them, and it's never the same one. You hadn't known that you could be so tired and still be walking. She was short with the mothers, to begin with, and you had thought, *she's hard*; and then around midnight you saw her stop at the end of the room, where it's dark, and press her forehead into the cold wall, for just as long as it takes to count to five. Then she came back.
+
+It comes at four. It's as she said; it's all of them. You couldn't tell anybody about it, afterwards. It's only pieces. There's somebody praying, and somebody dropped a jug. There's a small girl who has gone quite blue; Dr Vann's got her upside down over her knee, and she's *swearing*, in a low, level voice, like a carter. Anders has got your thumb. He's holding on to it so hard. You say it over and over, right in his ear. "Magistrate. Soot, and Cinder. Bosun, he's the fat one. Pepper..."
+
+And you stop, for you've noticed that you can hear yourself.
+
+It's quiet. It isn't a bad sort of quiet. You look down, and your heart has stopped; and there's Anders, with his mouth open, and he's snoring. He's *snoring*. His hair is stuck down flat with sweat. He's as cool as a fish.
+
+"That's him," says Dr Vann. She's standing over you. She's put her fingers on his neck. "That's him through it. That's nine." She goes along the beds again. "Ten," you hear her say. It's a very long time until she says the next one. The entire room is waiting for it. "Eleven."
+
+Nobody cheers. One of the mothers sits down on the floor.
+
+You find Ilse Vann out on the step, in the snow, in her apron. The green's all over the sky. She's shaking. You put your coat round the both of you, and stand there.
+
+"I need somebody," she says presently, to the street. "I'm not asking. I'm only saying it. They're through the worst; but there are nineteen more children in this village, and it'll be in half of them by Sunday. I shall have to shut that door, and keep it shut until it's burnt out. It might be three weeks. I could do with one more pair of hands on the inside of it." She blows out a breath. "You wouldn't be able to go in and out. You'd have been *in* there. You couldn't go round to people's doors, with a bag."
+
+There's the bag; you'd left it on a nail. You can see it, from out here, through the window. It's hanging between a ladle and somebody's hat.
+
+> "Which side of the door do you want me?" -> ending-quarantine
+> "I'm sorry," you say. You are, too. "The post goes." -> north-trail
+
+## vann-wire
+[art: two-envelopes | Two envelopes.]
+"Say it again," says Dr Vann. "Exactly."
+
+You say it again. She's got you sitting across from her at a corner of the dispensary table, among the bottles. She'd told you that she could give you ten minutes. She has the look of a person who's been handed a glass of cold water; it's something to think about that isn't breathing.
+
+"So it isn't the parcel; that's not a letter. Put that away," she says. "What have you got left?"
+
+You lay them down. You don't let go of them, and she doesn't ask you to. She puts her hands behind her back, and bends over.
+
+"*Urgent,*" says Dr Vann. "Nobody's urgent about a bill. *Written in error.* It isn't *sent* in error, or misdirected. It's what's in it that is wrong. And it's someone who is allowed to use the wire for nothing, or they'd have saved on the words. *Repeat not.* That's an office." She moves along by an inch. "What's that? On the back?"
+
+It's the one that has been round the world. You turn it over. There's that purple bruise.
+
+She reaches behind her for a lens. She keeps it for looking down throats. She holds it over the stamp, and tilts the lamp; she says nothing, for a time. Then she moves aside, so that you can see.
+
+It leaps up at you. It's blurred, and it has been struck crooked. *DECEASED.* And there's a date, underneath, very small.
+
+"Now show me the other," says Ilse Vann. "Show me the front."
+
+You turn it up. You both look at it, the stiff little envelope with the quarter-inch of black. It's got a postmark, like any other. She holds the lens there.
+
+It's the same day. It's the same office. You look at the writing, on the one and then the other, *Osk, Nettle Bay*, and *Mrs M. Osk, Nettle Bay*; it's a small, neat, clerkly hand. He has a way of making a *y*.
+
+"One man," she says slowly. "He sat down, and did the both of them in one afternoon. He'd have had a ledger open in front of him. He found a name in it, with a line ruled through. So there's a letter that has come back for him, and he stamps that. And there's a mother. He'd have had to write to her." She has taken off her spectacles. "They both hang off the one line in a book. Do you see? If that line's right then there's nothing wrong with either of them. And if it's *wrong*..."
+
+She stops there. You wait for it. You lean right over the table. You want her to say it so badly; you've got it in your own mouth.
+
+She puts the lens down.
+
+"No," says Dr Vann. "I don't know. You don't, either. It's a good guess. It's a very pretty one, and I should like it to be so." She looks towards the wall. You can hear them, through it, all those small saws. "I've had to tell people," she says. "I've told four, since I came here. I've gone in, and wiped my feet. I'd never do that on a guess. But I'll tell you something else. I wouldn't *not* do it, on a guess. I wouldn't stand there with my hat in my hand and say, *I may be mistaken.* I couldn't do that to a dog." She puts her glasses on again. "I don't envy you," says Ilse Vann. "That's the most that I can do. I'm sorry."
+
+But it isn't. She's cut the thing down from six to one. It's no lighter. It just has a name on it now.
+
+It's thirty miles to Nettle Bay by the shore, if you go direct. That isn't how the round goes. It goes by the Cape. There's a man up there with a lamp to see to, and a long buff envelope that nobody has said is wrong.
+
+> The post goes round by the Cape. It always has. North, first. -> north-trail
+> Somebody may be sitting in the dark for no reason. Go straight to Nettle Bay. -> south-shore
+
+## north-trail
+[art: overturned-sled | Noon, more or less.]
+There's an hour in the middle of the day when the sky goes blue along one edge, like a cloth that has been dipped. You can see your own hands. You can see the cliffs, going up on your left all hung with ice, and the sea, on the right, as grey as a knife. Nobody has been along here since the last snow but one. There's a sled track. It's narrow, and straight, and it doesn't waste an inch.
+
+You've been following it for three hours when the track goes over the edge.
+
+It's only a gully. The wind's cut it across the trail, and roofed it over with crust. You stop well short. You can hear bells, down there. They aren't ringing. They're just being trodden on.
+
+You go down on your backside. There's the long sled, lying over on its side, with one runner snapped clean off. There are nine dogs in a knot the size of a cottage. And there's Mr Hask, of the Harbour Office, in his fur coat, up to the thighs in snow, with his watch in his hand. He's lost a glove.
+
+"Good afternoon," says Hask. His lips aren't working very well. "I've had a slight delay."
+
+He's been there since last night, you think. He won't tell you. It takes an hour to get him out. You've got to dig round him, like a post; he keeps on apologising. You put his bare hand up under your own shirt, against your ribs, where the serum was. He's horrified. He stands there, looking away over your shoulder, with his whole face stiff. By and by you feel the fingers move.
+
+"I've never cared for dogs," he remarks. "But they lay on me. I hadn't asked them to." He's watching them. You've got the knot undone, and they're shaking themselves. "I found I was telling them about my wife," says Hask.
+
+You give him some fish. He eats it. You're both sitting on the side of his fine sled, with your boots dangling. It'll never go again without a new runner. You have a spare; it's Aud's, it's birch, and it's a foot too long.
+
+"You'd be within your rights," he says after a time, "to leave me the letter. The Keeper's. I could go on, with that on. I'd be slow, but I should get there. It's between him and me, when all's said and done. It's nothing to anybody at Nettle Bay." He turns up his collar. He's looking up the coast, to the north. It's getting darker by the minute; and just as you look, too, it comes. It's a spark. It's low down, and white. It grows, and grows, until you can see your shadow; and it goes. You count nine. It comes again.
+
+You've never been so close to it. You can feel it go across your face.
+
+"It's nineteen thousand nights," says Hask. "I looked it up. He has never missed one." He's got the watch open, but he isn't reading it. "I thought that it'd be smaller," he says.
+
+You think about it. It's half a day on to the Cape, if you take him on your own sled, and let his nine run loose behind; and it's what you're for, isn't it, you give it to the hand it's written to. But he's right. It would be quicker by a day if you were to turn off here. There's a cut that goes over the shoulder of the hill, and comes down by the shore. There's a woman at the end of that who's got two letters coming.
+
+> "Get on," you tell him. "Hold tight. We'll go and see him together." -> cape
+> Give Hask the buff envelope and your spare runner, shake hands, and turn off for Nettle Bay. -> south-shore
+
+## cape
+[art: cape-light | Cape Sorrow.]
+It's two hundred and eleven steps. There's a rope for a banister. All the way up, you can hear it turning, over your head, like a big slow mill.
+
+"You're late!" roars a voice. "Wipe your feet!"
+
+Halvard Brekke is seventy, and he's as deaf as his own horn. He's standing in the middle of the light. It goes round him. He's a little bandy man in a brass-buttoned coat, with a rag in his hand, and he's polishing as he talks; he goes on polishing a rail that you could shave in. Every nine seconds he's the brightest thing on the coast, and then he's a shape. "Where's Aud?" he shouts. "Who's that behind you? He looks like an undertaker!"
+
+Hask has come up the last of the stairs with his hand against the wall. He takes off his hat.
+
+You shout it all into Halvard's ear: the leg, and the sled, and Kettle. He nods. He gives you both something out of a can that takes the skin off your tongue. And he shows you. Nobody could have stopped him. It's a clockwork, with a weight that goes down the inside of the tower, and it's got to be wound up every four hours, day and night. It's four hundred candles behind glass. The lens was made in a town that isn't on the map any more. "Nineteen thousand, two hundred and six!" he bawls. "That's nights! I had the measles for one of them! I had my sister up here in a chair!" He slaps the brass as you'd slap a horse. "There's one due!" says Halvard. "The *Anna Lofts!* She'd be tonight, or she'd be tomorrow! She's coming in round the ice with half of Nettle Bay on board! She'll be looking for us!"
+
+He puts his arm round your shoulders. He walks you up to the glass. There's nothing out there at all, there's only black. Then the beam comes round, and it goes out, and out, over rocks like broken teeth, and white water; it goes for miles.
+
+You look round for Hask. He's got the watch in his hand. He looks ill.
+
+You've got the bag on your hip. It's in there; you can feel the crest on it, through the hide.
+
+*It's put in the hand that it's written to. That's all there is.* You could do that. It'd take a second. He would wipe his fingers on his rag, and slit it open. You think you know what he'd do then. He's seventy. He's a man who had the measles for one night. If a paper came up those stairs, with a crest on it, and told him to jump, he'd fold up his coat first.
+
+Or you could shout. You could tell him what the wire had said. *One of these is wrong.* He's got a right to it, hasn't he? He's got a head on him. He might have something to say.
+
+And then, the round's not finished. You've still got a house to go to. You're the one who's carrying the bag. If you were to tell Mr Hask, quite politely, that you'd be passing this way again on Thursday, he's not a man who'd fight you for it. He might even thank you.
+
+The light comes round. It shows you all three of your faces, and takes them away.
+
+> Undo the bag, and put it in his hand. -> dark-light
+> Put your mouth to his ear. "HALVARD! ONE OF MY LETTERS IS A MISTAKE!" -> brekke-knows
+> "The round's not done, Mr Hask. It'll be delivered when I come back this way." And go down. -> south-shore
+

@@ -2,8 +2,6 @@
 
 The weekend story agent takes the top one. Reorder, edit, add or delete freely.
 
-- **The Midnight Baker.** Cosy comedy. You're minding a bakery overnight in a town where the
-  bread has started granting small, badly worded wishes, and the queue forms at dawn.
 - **The Last Train to Marrowby.** Gentle ghost story, 1930s. You board a night train that isn't in
   the timetable. Every passenger is on their way to finish something, and the guard wants your ticket.
 - **Seven Bells at Saltpan.** Western. The town's well has gone dry, the surveyor has vanished, and

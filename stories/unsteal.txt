@@ -424,3 +424,135 @@ She's going in with the cake, at half past seven, by the kitchen door. They don'
 
 > Go out with the ice, and see what looks at you. -> yacht
 > Wash, dress, and go up the front steps with your card. -> gala
+
+## van
+[art: icecream-van | Gina.]
+Her name is Gina. She has three wheels, a tin cone on the roof as tall as a child, and a horn that plays the first five notes of something and then thinks better of it. Nando drives her with two fingers, sighing. You sit with the cones on your lap. Behind you, in the chest, under the quilt, under the tablecloth, lies the Girl.
+
+You have gone about two hundred metres when you meet the lemon.
+
+It is four metres long, made of paper and chicken wire, and it's being carried down the Via Garibaldi by eleven men in yellow sashes. In front of it is the bishop. Behind it is the band. Behind the band, filling the street from wall to wall as far as you can see, comes everybody else in Calavento.
+
+"The procession," says Nando. "I'd forgotten about the procession."
+
+He looks in the mirror. They've closed in behind as well. There are children in yellow paper hats climbing on the bumper. The bishop has stopped to bless a fishmonger. It is seven o'clock in the evening, and still as hot as a mouth, and there in the very middle of all those people, not moving, and pink, is an ice-cream van.
+
+A small fist knocks on the hatch.
+
+"No," says Nando. "Oh, no."
+
+"We'll have to," you say. "It'd look odd if we didn't."
+
+So you sell ice cream. The good chest, the one that works, is up at the front, with six tubs in it; Nando scoops, and you take the money, and in five minutes there's a line of forty people going all the way back round the lemon. You're too busy to be frightened. Two strawberry. One pistachio. A lady wants to know if the hazelnut is fresh. "Signora," says Nando, wounded to the heart, and gives her some to try. He's quite different when he does this. He has a word for everyone; he remembers what they had last time. A very little girl can't make up her mind, and he waits for her, with his head on one side, as if there were nothing in the world he had to do that evening but find out.
+
+Then somebody says, "What've you got in the other one?"
+
+It's a boy of about eight. He's round at the back, with his elbows on the edge of the hatch, and he has got the lid of the broken chest up in both hands.
+
+You get there, but not in time. The quilt's slipped. There's a corner of tablecloth, turned back; and there's one brown eye, and the edge of a scarf, and about half of a lemon, looking up at him from between two empty tubs.
+
+He looks at her for a long moment. Slowly, he begins to grin.
+
+"She's nice," the boy says. "What flavour's that?"
+
+"Lemon," you tell him.
+
+"Is it for tonight?"
+
+"It's a surprise." You lower the lid. Your hand is slippery. "Can you keep one?"
+
+He gives it some thought. You're a scoop of pistachio the poorer by the time that he's agreed.
+
+"Thirty-one years," Nando says, when there's a lull. He's leaning on the counter, filling up the whole of the hatch, with a cone in his fist that looks like a thimble. "I'd sit there, with the engine running. I used to count. If they said eleven minutes, I'd count eleven minutes. I'd think, *now they're on the stairs. Now they've seen it.* Zita always brought me something back. It wasn't to keep; it'd be a menu, or a button. She'd say, 'There you are, that's what the curtains were like.'" He eats the cone in one. "That last time she didn't bring me anything. She just sat in the back, dripping. She said, 'Drive, Nando.' She held on to my collar the whole way home."
+
+There's a whistle, up by the fountain. The lemon gives a lurch, and the crowd opens. You can see the road now, going up, and at the end of it the yellow museum with all its lanterns lit.
+
+"That's the kitchen yard," says Nando. "On the left. It's all arranged; I give in the cake, and Fausto gives me the wink." He has let in the clutch, but he isn't moving. He's frowning at the harbour. "It's only that my cousin told me a funny thing. He takes the ice out to that American yacht. He says that they've got a picture on it that *looks* at you. He crossed himself. And I thought, there's only the one picture that does that. And I've got her in the back." He rubs his nose. "He's going out there now, if you wanted to see. I can manage a cake."
+
+The road's quite clear. It goes up to the museum. It goes the other way as well, out by the cemetery, and along the coast, with the sun going down on it, as far as anyone's ever been.
+
+"What if we just kept driving?" says Nando.
+
+He says it very softly. You don't think he meant to do it aloud.
+
+> "Left, Nando. The kitchen yard." -> kitchen
+> Jump down, and go out with the ice. -> yacht
+> "Just as far as the corner," you say. -> ending-pistachio
+
+## gala
+[art: gala-dance | The band knows three tunes.]
+Everything that you have on belonged to somebody who's dead, and it all smells of camphor. But the shoulders fit; and when you give your gilt-edged card to the man at the top of the steps, he bows.
+
+Lalla's right. It's only a matter of the laundry list. *Two sheets,* you think, going through the great doors, *four pillowcases*, and you're in.
+
+They've done it beautifully. There are paper lemons all the way up the marble staircase, with candles in, and two hundred people underneath them, being hot in silk. The band has got its jackets on. It's playing the second tune as a waltz. You take a glass of something from a tray, and get your back against a pillar, and look for the birthday cake.
+
+It's coming in with the cake; that's the plan, all of it. There's a real one, of lemon, with four tiers. There's a silver dome for it, as big as a bell; and there's another just the same, and the Girl's to go in under that. You can see them now, going by at the far end of the hall, side by side on one trolley, and behind the trolley, in a waiter's jacket that stops well short of his wrists, there's a tall stooping figure with a bow tie.
+
+"EXCUSE ME," whispers Fausto, to the whole of the east wing. "EXCUSE ME. ONLY A CAKE."
+
+Nobody turns a hair. He goes off through the service door, with one wheel squeaking.
+
+A spoon is being banged on a glass. It's Count Malvezzi, on the fourth stair, all in white linen, mopping his neck. "My dear friends," he says. "Three hundred and fifty years ago..." He makes a wretched speech. He loses his place in it, twice; and it's an odd thing, but both times it's because he's caught sight of something in the crowd, over by the punch bowl, and stepped smartly behind the banister. You turn round to look. All that you can see is a hat. It's about as wide as a cartwheel, and it's the colour of a ripe peach, and there's a large American lady under it, waving to him.
+
+"...and so tomorrow, at nine o'clock," says the Count hurriedly, from behind the banister, "Science will have the last word. Until then, she's asleep. We shall *not* disturb her. Do eat something."
+
+And they all look up, to the top of the stairs. The doors of the Long Gallery are standing open. You can see down the whole length of it. There's a velvet curtain drawn across the far wall, with a gold rope in front.
+
+"It's a poor light," says a voice, about a foot above your head.
+
+The person who owns it is very tall, and very pale, except for her nose, which has been out in the sun. She's got a plate of olives in one hand and, in the other, some sort of a dial on a string. She's holding it up to a candle. "They have put a lamp of fifteen watts on a masterpiece," says Dr Signe Halvorsen of Oslo. "Why would you do that?"
+
+"To save electricity?" you say.
+
+She turns this over. You don't believe anyone's ever made a joke to her before, and she's wondering if that was one. "Tomorrow we'll see," she says. "I have brought Olaf. He's in four boxes. He has never been wrong." She eats an olive, and her pale eyes go back up to that curtain; and all at once she's pink to the ears. "I have wanted to meet her since I was eleven years old," says Dr Halvorsen, and walks away.
+
+You find that you've finished your drink.
+
+It comes home to you then. It isn't a game with sugar lumps. There's a woman here who's never been wrong. There's an old man in a peaked cap, by himself, at the top of those stairs, straightening a rope. It's half past eight; it's twelve hours and a half. You put your glass down on somebody's harp.
+
+"Framer!" The Count's got as far as the potted palms. He's snapping his fingers in your direction, and keeping a palm between himself and the punch. "You're the person from Quaglia's, are you? Good. There's a corner coming off my great-uncle. Come up, come *up*. This way. Not past the *bowl*."
+
+At the same time there's a tap on your arm. The peach-coloured hat has come up on your other side, like the sun. "Honey," says the American lady, "you're the only soul in here who isn't sweating. Do you dance?"
+
+And a long way off, behind the service door, there's a crash; and a dreadful hush; and somebody whispering, "IT IS QUITE ALL RIGHT."
+
+> See to the Count's great-uncle. -> count
+> Dance. -> pruitt
+> Find out what Fausto's dropped. -> kitchen
+
+## yacht
+[art: yacht-peach | M.Y. Cling Peach.]
+Nando's cousin rows standing up, like a man stirring a pot. He's got forty kilos of ice in the bottom of the boat, in sacking, and you're sitting on it.
+
+"There's nobody much on board," he says. "They've all gone in for the party. The lady's getting dressed. I just put it in the galley, and I come away. I don't go through the saloon." He takes a hand off the oar, and crosses himself, and gets it back in time for the next stroke. "Not now. Not with *her* in there."
+
+The *Cling Peach* stands up over the pair of you in the dusk like a lit hotel. There's a ladder. You carry one end of a sack along a white passage, and set it down, and he jerks his head towards a pair of glass doors; and then he goes and gets very interested in a hatch.
+
+It's a long low room, all white. The carpet comes up over your shoes. There's a white piano. There's a bowl of peaches on it, and over that a small brass lamp, of just the proper strength, hung at just the proper angle, by somebody who's taken trouble.
+
+And underneath the lamp, glancing back at you over her shoulder, is the Girl with the Lemon.
+
+You sit down on the piano stool.
+
+You left her on shore. She's in the back of Nando's van; you'd swear to it. For a moment you honestly wonder if she's followed you. She has the scarf, and the brown neck. She's got that look, just the one half-second before the laugh. It isn't like the thing they've got up in the museum, behind the rope, that's all anybody's been saying of *that* is how sad she looks tonight. This one's alive. If you had never seen the other, you'd have put your hand in the fire for her.
+
+You get up, and go close, and look at her as Quaglia taught you to.
+
+It's good canvas, old, but not as old as all that. The blue's a shade too clean. And in the lemon, in the bite, just where it's wettest, there's a pip. It's tiny. It's one pale stroke, not so long as a grain of rice. You think of the one in the wardrobe, and you shut your eyes, to be certain. There isn't a pip. There never was. You'd go through that whole painting for a hundred years, and you'd never see it, if you weren't a person who looked at the bite.
+
+You know that stroke.
+
+When you were six you'd do your sums at your great-aunt's kitchen table, and she used to give you scrap paper; and there was always something drawn on the back. Hands, mostly. A scarf. There'd be lemons, rows and rows of them, all with a bite out. You had thought all aunts did that. And she'd come and look over your shoulder, with her brush in her teeth, and if you'd got one right she'd put in the pip.
+
+So it's Zita's. It isn't what they hung up in a hurry, in 1931, to last until breakfast. She must have worked on this for years. It is a love letter; and it's hanging on a yacht, over a bowl of peaches, with its own lamp.
+
+"I ask you," you say to her. "How did *you* get here?"
+
+She seems to think that's the best one yet.
+
+There's a step on the deck outside, and it isn't Nando's cousin. It's heavy, and it's cheerful; there's a rustle of silk with it. "Now, where in the world did I put that *hat*?" says somebody. The boat's down there on your left, on the end of its rope; you can hear it bumping. There's a porthole. There's the piano, and it has a long white fringed shawl on it, that comes right down to the floor.
+
+> Stand up straight, and wait to be introduced. -> pruitt
+> Out by the porthole, and have him row you round to the museum's water stairs. -> launch
+> Get under the piano. -> ending-sail

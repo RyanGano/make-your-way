@@ -621,3 +621,281 @@ But you are thinking about a pair of gloves. It's the last coach. It's not very 
 > Sit down, and hold the wool when Danny's arms get tired. -> ending-sock
 > Leave them to it. Go and knock at the door with the blinds down. -> blinds
 
+## speech
+[art: chairman-watch | "In the building of it, no expense..."]
+He has left the door of his compartment open. It's all blue plush in there, with lace on the headrests and a pink glass shade on the gas. He is standing at the window with his back to you and some sheets of paper in his hand.
+
+"'It is the finest bridge in the north of England,'" he's saying to the dark. "'It is a monument to confidence.'"
+
+You knock on the panel.
+
+"Ah," says Sir Hector Vane. He looks you over, and decides on something. "The press. Capital. You'll have been wanting a word before the dinner. Sit down; don't mind the flowers. I can give you as long as you like, so long as you don't make us any later."
+
+"I wanted to ask you about the light," you say.
+
+It doesn't touch him. He simply goes on smiling, and turns to a new page, as if you'd asked him about the soup. "I deal with safety further on," he says. "It's a strong passage. I'll read it to you. 'In the building of it, no expense...'" He tips the paper to the gas. "'No expense...'"
+
+The carriage sways. Somewhere forward, outside, the whistle sounds for Candle Halt, and you feel the train stand for a minute, and move off again. He doesn't seem to notice it. He has read the same two words to himself four times. His lips move at the third, as if he'd got hold of it, and then it's gone.
+
+"It'll be *spared*, I should think," you say.
+
+"I beg your pardon?"
+
+"'No expense was spared.' That's how it generally goes."
+
+"Yes," says Sir Hector slowly. "That's how it goes." But he doesn't say it. He has got his thumb against his collar, under the fur, easing it. "It was an admirable bridge. I won't hear it said that it was not. They wanted an inspector out there every month, with a boat, and three men. Every *month*. I said to the board, gentlemen, either it is a good bridge or it isn't." He laughs. He waits for you to laugh as well. "One has to have confidence. If the public once sees a man in a boat, looking up at the thing, and tapping it..."
+
+There's a letter in his breast pocket. You can see the top inch, where the speech has been pulled out from on top of it. It's in a long blue envelope, the sort that engineers use for drawings. It has been folded and unfolded so many times that the corner has gone soft, like cloth.
+
+He sees you looking, and puts his hand flat over it.
+
+"Did they tap it?" you say.
+
+"There was a gale of wind. It was an act of God." It comes out quick and level. He's said it before a great many people. "It was the signalman. There ought to have been a light, and there was none. It was all gone into. I wasn't..." And he stops again; and a very odd thing happens in his face. It empties. For as long as it takes the lamp to swing over and back, there's nobody looking out of it but a heavy, frightened old man, with a flower in his coat. "I wasn't there to be asked," says Sir Hector Vane.
+
+The gas pops, and burns up again. He feels for the watch.
+
+"Eleven minutes," he says. "You must excuse me. I've still my peroration to get by heart."
+
+You ought to be angry. You have been, you think, for years; you had a split lip for it once. He's got your grandfather's whole life there underneath his hand, in a blue envelope. But he looks so very tired. You wonder how many times he has got as far as that word.
+
+There's a chain running along above the window, in a brass tube, with a red handle to it. You've passed them all your life. *To stop the train, pull down the chain. Penalty for improper use, £5.* You've always wanted to know what would happen.
+
+It's still a long way to the river. You could stop the whole thing here and now, before it came to that, in the middle of a field.
+
+"If you're staying," says Sir Hector, turning over his pages, "you might give me the first word when I dry up."
+
+> "Don't read me that one. Read me the letter." -> ending-speech
+> Reach up, take hold of the red handle, and pull. -> ending-cord
+> Leave him to it. There's somebody else who was there that night, and he was leaning out. Find the guard. -> brakevan
+
+## brakevan
+[art: guards-van | The guard's own van.]
+There is a shelf of books in the guard's van, thirty-four of them, bound alike in black.
+
+You see them before you see anything else, because he has a lamp there. The rest is shadow. There's a small iron stove with a kettle on it, and a stool. There's a brass wheel on a pillar, as high as your waist, that must be the brake. Beyond that the van's all luggage, trunks and boxes and what looks like a rocking-horse, going back into the dark.
+
+"You'll take tea," says Amos Thring. It isn't a question. He pours it from the kettle, ready made, black, with the sugar in, and gives you the mug and keeps the lid for himself.
+
+You nod towards the shelf. "Are they the log?"
+
+"The train book. A guard has to keep it up. Time out, time in, and anything out of the way." He takes down the last of them and opens it on his knee, and after a moment turns it round so that you can read.
+
+It's ruled in columns. The writing is upright and very plain. *14 Novr. 1934. Dep. Thornley 11.58.* The rest of that line's empty. You look at the one above. *13 Novr. 1934. Dep. Thornley 11.58. Arr. Marrowby:* and then, where there should be a time, he has put three words. *Did not arrive.*
+
+It's on the line above that; and above that. You turn back a page. You put down your tea, and you get up, and take one of the others from the shelf, from the middle, and open it anywhere. *Did not arrive. Did not arrive. Did not arrive.* You open the first. The ink has gone brown. The hand's the same, only a little quicker, as you'd expect of a younger man. But he isn't any younger.
+
+"It's every night?" you say.
+
+"Every night. We take people up, and we put them down. There's been hundreds have got what they came for. I've been glad of that." He's watching the stove. "Then there's the bend, and after that there's the bridge. The gas goes down, and it gets cold, and it's two minutes to twelve again at Thornley. I get my lamp, and shut the doors. They don't remember it. I shouldn't like you to think they were suffering. It's only me that does." He drinks from the lid of the kettle. "And Sir Hector," he says, "but he'd not tell you so."
+
+The wind has got up. You can hear it finding the gaps in the boards.
+
+"It might be stopped," you say. "If there was a light."
+
+He doesn't answer.
+
+"My grandfather said that there was. He was the signalman. He said he had a lamp, a red one, and he stood on the steps and swung it."
+
+"No light was shown," says Amos Thring. "That was the finding."
+
+He is looking at his boots. They're good boots, and very well blacked. He looks at them as if there were something written there, and you wait, and the kettle ticks; and he's on the very edge of it, you'd swear that he is, you can see his chest fill. Then he shuts the book.
+
+"I get tired," he says. "That's all it is. It's a long time to be on your feet."
+
+Behind you, somebody giggles.
+
+You look round. There's nothing there but the trunks. "Take no notice," says the guard, and you see that he has almost smiled. "She thinks I don't know. She's been behind there since nineteen-hundred and nine. She'd be very put out if I found her. It's no good its being me, you see. I'm not playing."
+
+You finish the tea. He tells you, when you ask, how the train's made up. There's the engine, and Bert Hallam driving, who's never been known to turn round; and there's a boy called Kit. And next to this van is the oldest coach. Nobody goes in it much. "There's a compartment there with the blinds down," he says. "They've been down these four nights. It's locked on the inside. I pass him his tea by the ventilator. An old gentleman, by his hands." He frowns. "I haven't been able to clip his ticket. I don't care for that. I ought to have seen who it was."
+
+It was four days ago that your grandfather died.
+
+He has put the black book back into its place. He stands there with one hand on the brass wheel; it's worn bright just there, in the shape of a palm. His cap's hanging on a nail beside him. You think that you have never in your life seen a man who needed so badly to sit down.
+
+> Go and look behind the trunks. *You* might be playing. -> flora
+> Work your way forward, all along the train, and ask the driver what he saw. -> footplate
+> Knock at the compartment with the blinds down. -> blinds
+> Take the cap down off its nail. "You sit by the stove, Mr Thring. I'll do the doors for a bit." -> ending-guard
+
+## flora
+[art: hiding-girl | Behind the biggest trunk.]
+"You're not supposed to *look* at me," says the little girl. "You're supposed to look for me. It's quite different."
+
+She is squeezed into the gap between the trunk and the wall, with her knees up to her chin. She's eight or so. She has a pinafore on, with a torn pocket, and one plait's come undone. The straw's all pressed down round her, like the place where a hare has been.
+
+"I beg your pardon," you say. You turn your back, and sit down on the floor on the other side of the trunk. "Is this better?"
+
+"A bit." There's some rustling. "Are you playing?"
+
+"I don't know. Who's It?"
+
+"George is. George and Walter; they're both of them It, because they're bigger. They had to count to a hundred. It was going to be out in the yard, only everyone hides in the yard. And there was a train in." She's so proud of it that she has forgotten to whisper. "They'd never think of *this*. I got right in the back. I heard them go by, shouting. They looked for ages. I nearly laughed."
+
+Through the side of the van you hear the wind, and the wheels, going over the joints in the rail: *ninety-eight, ninety-nine.*
+
+"And did they stop?" you ask her.
+
+"I think that they went to get their tea," says Flora. "I expect they'll come back after."
+
+You look at your hands. You know this one, too. Everybody does, on this line; there's a notice still, on the wall at Thornley, under all of the others, so old that you can't make out the face. *Missing since the 3rd of June.* She'd got into the van of a goods train, they thought. It was a hot day, and the doors were heavy. Your grandfather would never let you play near the sidings. He never told you why, he only took you by the hand and walked you home.
+
+There's a green ticket lying on the floor, with a boot-mark on it. She has done the letters in capitals, and pressed very hard. *WIN.* And that's been crossed out; and beneath it, in smaller ones, she's put, *get found.*
+
+"It was fun to start with," says Flora, on the other side of the trunk.
+
+"Is it still?"
+
+She thinks about it. She's an honest child. "It's a bit long," she says.
+
+There's a small cold draught along the floor. You pull your coat round you, and you hear her shuffle along until she's sitting back to back with you, with only the trunk in between.
+
+"That guard knows I'm here," she says. "He puts biscuits. But he can't find me, he isn't in it. It has to be done properly, or it doesn't count. Somebody has to shut their eyes, and do the whole hundred, and not skip. And say *coming, ready or not*. And they've got to look in some wrong places first." There's a silence. "You could be It," says Flora, "if you liked. Or I could. I could be It, and you could have my place. It's a very good one. No one would ever find you."
+
+Her voice is quite ordinary. You don't think that she means anything by it.
+
+You're about to reply when the floor tilts. It's not much. All the luggage in the van leans over by an inch, and the straps creak, and somewhere in the dark a violin string gives a little by itself, and sounds. The wheels have dropped to a walk. You know where you are, for the first time tonight. There's only the one long curve on the whole of this line.
+
+A good hundred takes a minute and a half. It takes longer if you don't skip.
+
+"What's that?" says Flora. "Why've we gone slow?"
+
+> "It's nothing. I'm It. Are you ready? I'm shutting my eyes. *One. Two.*" -> ending-found
+> "I'll hide, then. You count." -> ending-hide
+> "Stay hidden for just a bit longer. There's something I've got to do first, and then I'll come and look for you. I promise." -> approach
+
+## footplate
+[art: footplate-fire | "I go by what I'm shown."]
+You go the whole length of the train. You go through the old coach, past the drawn blinds, and through the thirds, where somebody is knitting, and through a dining car, with all its glasses trembling. You go through the first-class, on the carpet. At the end of that there's a door with a bar across it, and beyond the door there's the night.
+
+It's like putting your head in a river. You hold on to a rail, and there's a ledge, and then a ladder; and you climb, with your bag on your back, up on to the coal, and over it on your hands and knees with the sparks going by. Then a hand comes up and gets hold of your sleeve.
+
+"Mind the pick!" shouts a boy. "Come down on this side! There! We never get anyone! Did you come over the *top?*"
+
+He's sixteen or so, and black from head to foot, and delighted. His name is Kit. He tells you that, and he tells you that he's been firing for four months, and it's the best thing in the world, and he wants to know if you've ever seen a fire like this one; and he hooks open the door to show you. You feel your eyebrows curl. It's white in there. It's like looking into the middle of the sun.
+
+"She's a beauty, isn't she?" yells Kit. "Mr Hallam says that she'll steam on wet newspaper!"
+
+There's another man on the footplate. He's on the far side, at the regulator, with his hand on the long steel handle and his shoulder to you. He has got on a greasy cap, and a muffler. He's looking ahead of him through the round glass, at the dark, and he doesn't turn his head.
+
+"Mr Hallam?" you say. "I wanted to ask you something."
+
+"Ask," says the driver. It isn't a loud voice. But you hear it quite easily under all that noise.
+
+"What did you see, at Arle Bridge? Was there a light?"
+
+Kit has stopped shovelling.
+
+"Signal was out," says the driver. "Wind had had it. There was nothing on the post, one way or the other. I looked for it." He moves his hand a very little on the regulator. "You're to stop, if it's out. That's the rule. And I had the chairman's own word, before we ever left, that I was to go through if I saw nothing against me. So I'd got the one thing in one ear, and the other in the other. I looked for a light, and there was none. I went on looking right up until I was past the box." He's silent, while the rails go by. "I go by what I'm shown," he says.
+
+"There was a man on the steps with a lamp."
+
+"Then he was behind me," says the driver. "I don't look behind me. It's not what I'm for."
+
+So that's how it was. You see it for the first time, from up here, with the wind making your eyes run. He'd felt the bridge go. He had come down those steps in the pitch dark with his lamp in his hand, a man of forty with a bad knee, and the engine had already gone by him. He stood there and swung it anyway, at the lighted windows, one after another; at anybody who was looking out.
+
+You pull the lamp out of your bag. The firelight jumps in the brass. "And if you *were* shown one?" you say. "If I showed you this, now?"
+
+He still doesn't turn round. But he has seen it. You can tell by his back.
+
+"That's a hand-lamp," says the driver. "In here it's something to see your tea by. If I'm to be shown a thing, it's got to be from the line, and it's got to be ahead." He eases the handle down another inch. "I've never passed a red in my life," he says. "I wouldn't know how."
+
+Kit looks at the lamp, and then at you. He's got a very young face, under the black. "Is there something wrong with the bridge?" he says.
+
+Neither of you answers him. After a time he bends down, and gets his shovel under the coal. He does it beautifully. He turns from the hips, and the coal goes just where he means it to. He holds the shovel out to you, over the gap, with his eyebrows up. *D'you want a go?* It would be warm work. It'd be good to do a thing like that, and do it right, and think of nothing else.
+
+But she's begun to slow. You can feel her lean. Ahead of you, through the round glass, the rails are bending away to the left, two thin white lines in the moonlight. It's the long curve; and there's a footpath, you remember, that cuts straight across.
+
+> Take the shovel. -> ending-driver
+> Go back over the coal while there's time, with the lamp. -> approach
+
+## blinds
+[art: drawn-blinds | The last coach.]
+The last coach is older than the rest, and there's only one lamp, halfway along, turned low. All of the compartments are empty. You go by them with your hand on the wall. At the end is one with its blinds pulled down, on the corridor side and, by the look of it, the other side as well. There's a line of light at the bottom.
+
+You lift your hand to knock. You don't know what to say if somebody says *come in*.
+
+"It's open, love," says a voice.
+
+It wasn't, a moment ago; you hear the bolt go back.
+
+He's sitting in the corner with his hat on his knees. It's his good suit, the navy one. You had brushed it yourself on Tuesday. He looks smaller than he used to, or else it's the seat that's big. He's wearing his grey gloves, and one of the thumbs is longer than the other.
+
+"Shut the door," says your grandfather. "There's a draught."
+
+You shut it. You sit down across from him, since your knees seem to want you to. You look at each other. He has been shaved, and he's got that bit of sticking plaster on his chin still. You'd told the man not to mind about it.
+
+"You got my lamp there?" says Josiah Lunn.
+
+"Yes."
+
+"I knew you would," he says. "I said it was a daft thing to ask you."
+
+You don't trust yourself with that yet. You look for something easier. "Why've you got the blinds down?" you say.
+
+He turns his hat round, a quarter turn, by the brim.
+
+"There's forty-one of them went off that bridge," he says. "I've known their names for thirty-three years, I could say them to you in order. I got in at Thornley on Saturday night, and there was the first of them, going up the corridor with a watch. I thought, *They'll know me. They will look at me, and they'll know who it was.*" He shakes his head. "I'm not a brave man, love. I came in here and shot the bolt."
+
+"It wasn't you. You showed them a light."
+
+"I did," says your grandfather.
+
+He tells you then. You've had it from him just once before, when you were ten, in about a dozen words. This time he takes it slowly. He'd felt the box shake, and he'd known, for there was nothing else out there that size to fall down. He had put his signal to danger, and he looked, and the lamp on the post was out. It was five past midnight. He could hear her on the bend. So he got the hand-lamp lit, down on the floor with his coat round it, and slid the red across, and ran.
+
+"I wasn't quick enough," he says. "You know what those steps are. The engine was by me before I'd got to the bottom. I'd missed the driver. I thought, *There's the guard. There's always the guard, he'll be looking out,* and I stood there and swung it, up and down, as high as I could get it. I saw all the windows go by. There was a lady had her head on her hand. And there was someone leaning out at the back, in the van, I saw the shape of him. I was shouting. And then it blew out." He looks down at the gloves. "I'd a full box of matches. I used the lot. I was still striking them when I heard it."
+
+Neither of you says anything for a while. The coach creaks. Through the crack at the side of the blind there's moonlight, coming and going.
+
+"I told them," says your grandfather. "But there was nobody left to say they'd seen it. After a bit you get so you're not sure yourself."
+
+His ticket's on the seat beside him. It is his square, careful, schoolboy's writing, that you know from the lids of jam jars. *Show them the light.*
+
+"I'll not manage it," he says. "I've been sitting here, thinking it over. I wouldn't get down those steps." He looks at you. His eyes are very blue. "I don't like to ask you twice."
+
+The train's going slower. You feel it lean into the long bend. It'll take her five minutes at the least to get round it, and there's a path, straight over the field, that he used to bring you along on a Sunday. It comes out at the box.
+
+There is a great deal that you haven't said to him. You'd thought about that, too, in the church. You had made a sort of list.
+
+> Stay where you are. Let the bridge look after itself, and tell him all of it now. -> ending-thanks
+> Hold out your arm. "Come on, Grandad. I'll take the steps in front of you." -> box-together
+
+## box-together
+[art: arle-box | Arle Box.]
+He's lighter than he was. You half lift him down on to the ballast, with one hand under his arm, and he says, "Steady, I'm not a parcel." The coach creeps past you with all its lit windows, bending away to the left. The wind's like a wall. You've got the bag over your shoulder, and he's got hold of your sleeve, and you go straight across the field in the moonlight with your heads down.
+
+He knows the way. He tells you where the ditch is.
+
+You have been to Arle Box only in daylight. There's no roof on it now, and a tree grows up through the stairs. Tonight it's whole. It stands up at the side of the line on its brick legs, with all its windows shining, and past it you see the bridge begin; you see the first of the iron go marching out over the water. Then you see where it stops. There's a hole in the night there the length of a street, and the river's going through underneath it with a noise like a crowd.
+
+"Don't look at it," your grandfather says. "I never do."
+
+There are twenty-two steps. He counts them under his breath. When he opens the door the warmth comes out to meet you: a stove, a kettle, a clock. The levers stand in a row, with their handles polished, and there's a duster folded over the end one. His mug's on the sill. He stops in the middle of the floor. He doesn't touch any of it, he just turns his head slowly from side to side.
+
+"They'd never let me back in," he says. "I left my dinner tin."
+
+It's there, under the bench. He picks it up, and holds it.
+
+And you can hear her. The windows have started to buzz in their frames. Far off on your left there's a spark of red, and a feather of steam with the moon on it, and she's coming round; she's well on her way round.
+
+"Signal's out," says your grandfather. He has seen that without looking for it. "It's always out. You'll need the lamp."
+
+You put it down on the bench, between you, and take off your gloves. It's heavy. It has been cleaned so often that the pattern has worn off the brass. You lift up the glass and there's the wick, as neat as a fingernail; he trimmed it nine days ago. He had you hold the scissors. He's got the matches out, from the shelf where they always were, and he strikes one. It goes out. His hands are shaking too much. He tries again, and drops it.
+
+"I can't," says Josiah. "Look at me. I can't do it, love, I'm all thumbs."
+
+He's more frightened than he was of dying. You were there for that, and he hadn't been frightened in the least; he'd been rather interested. But he's gazing at that small cold wick as if it had something to say to him. It's never once been lit, in all those thirty-three years. He had polished it and filled it, every Sunday, and put it back up on the shelf. You had used to wonder why he didn't light it. You were a child. You'd thought he was saving it.
+
+You take the matches from him. You kneel on the floor, and pull your coat round you, the way he told you. The first one flares and catches; and there's a flame, a bead of yellow, and then it stands up straight. You shut down the glass. The whole box is full of light.
+
+"There," you say.
+
+"There," says your grandfather, hardly aloud.
+
+You slide the red across. It turns his face red, and his white hair. Below you the rails are beginning to sing. The steps go down from the door into the wind, twenty-two of them, and at the foot there's a flat place by the line. If you're there within the minute, you'll be ahead of her.
+
+You both have your hands on it. He hasn't let go of the handle, and nor have you.
+
+> Let go. Put it into his hands, and walk down in front of him, to break the wind. -> ending-relieved
+> Keep hold of it. "Stand behind me," you say. "Tell me when." -> ending-old-light
+

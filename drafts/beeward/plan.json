@@ -1,0 +1,409 @@
+{
+  "title": "Telling the Bees",
+  "genre": "Medieval mystery · Lincolnshire",
+  "blurb": "Audley Priory, 1191. The golden hand that holds the saint's finger is empty, the bishop comes tonight, and three counties of pilgrims are camped at the gate. You're only the beeward's prentice. But you and the bees are the only ones allowed on both sides of the wall.",
+  "cover": "beeward-cover",
+  "start": "garden",
+  "passages": [
+    {
+      "id": "garden",
+      "summary": "Sunrise, the eve of the feast. The bee garden; the seven skeps; Brother Simeon telling them the news, as you must. He says the saint's gone home, she's in Charity; and he can't find his spectacles, which are on his nose. Temperance has been knocked crooked and is in a fury. A bell rings at the wrong time. In the church, with Prior Hugh on one side of the wall and Dame Emeline on the other: the golden hand, its crystal door open, empty. A smear of wax on the grille; no hinge forced. Lady Maud's here already, praying; the bishop comes at Vespers, and at Terce tomorrow he'll open the hand in front of three counties. No one must know. They both look at you: you're the only one who goes everywhere. Choices: begin where it was, with the sacristan, Brother Anselm; the kitchen, where all news goes, and where Dame Thomasin's shouting about a napkin; the gate, where a man's selling saints.",
+      "words": 1150,
+      "art": "beeward-garden",
+      "to": [
+        "church",
+        "kitchen",
+        "gate"
+      ]
+    },
+    {
+      "id": "church",
+      "summary": "Brother Anselm, sacristan, cleaning the empty hand, over and over. He's grey. He answers only what you ask, and very exactly. Is it stolen? 'No one has broken anything.' Who has the key? 'I have the key.' Did he see anyone? He looks at the wall. He can't tell a lie, and he's plainly not telling you something. The wax's from a sacristan's candle. In the grille there's also a thread of good grey wool, not a canon's: someone else has been here. Choices: he looked at the wall: the turning hatch; that window looks out on the lime tree, and whoever's in it will have seen.",
+      "words": 780,
+      "art": "golden-hand",
+      "to": [
+        "hatch",
+        "goose"
+      ]
+    },
+    {
+      "id": "kitchen",
+      "summary": "Dame Thomasin's kitchen: forty pies, a hundred loaves, pigs' trotters by the bucket for the bishop. She's one napkin short; she counts them. She thinks a fox has been at the candle ends as well. She lets you taste things. She tells you who comes through the hatch and when, by their hands. Lady Maud's steward came round at dawn for a poultice, for a sting. 'On the hand. I never saw a man look so guilty of being stung.' Choices: the hatch, and that napkin; Lady Maud's lodging, and her steward.",
+      "words": 780,
+      "art": "thomasin-kitchen",
+      "to": [
+        "hatch",
+        "lady"
+      ]
+    },
+    {
+      "id": "gate",
+      "summary": "The gate and the pilgrims' field, and Fulk Merriman with his tray: a feather of the archangel's, a tooth, a bit of a sail. He greets you as a colleague. He knows. He knew before you did: the Prior's man came to him at dawn, very casually, to ask what a finger might cost. Fulk's honest about being dishonest. He tells you one useful thing: nobody's tried to sell him one. 'If it was stolen, my duck, it'd have been through my hands by breakfast.' Choices: the great lady in the guest house, who's sent for him twice; the boy in the tree, who's been watching the pair of you.",
+      "words": 780,
+      "art": "pardoner-booth",
+      "to": [
+        "lady",
+        "goose"
+      ]
+    },
+    {
+      "id": "hatch",
+      "summary": "The turning hatch. You sit by it and watch what goes round: a pie, a psalter, a kitten. You climb inside, being small enough, and go round yourself. In the crack at the bottom: a crumb of candle wax, and a corner of parchment, with four words left on it in a neat small hand: 'ought I to do'. Dame Emeline speaks to you through the wall. Nothing came to her. If something was sent, somebody else was there first. Who comes to the hatch before Lauds? She can't say; it's dark; one only hears it turn. Choices: Brother Simeon gets up before Lauds; the only man here who deals in fingers is Fulk.",
+      "words": 780,
+      "art": "turning-hatch",
+      "to": [
+        "simeon",
+        "fulkbox"
+      ]
+    },
+    {
+      "id": "goose",
+      "summary": "Hob, ten, up the lime tree, with a view of everything and a list of prices. For a comb of honey he'll tell you what he saw by moonlight: two people. One was old and had a bundle. One had soft shoes; he went into the church by the south door, and out again quickly, and walked into Temperance in the dark, and said a word. He doesn't know which came first: he'd fallen asleep in between. Choices: the old one; the one with soft shoes.",
+      "words": 780,
+      "art": "lime-tree-hob",
+      "to": [
+        "simeon",
+        "steward"
+      ]
+    },
+    {
+      "id": "lady",
+      "summary": "Lady Maud de Cressy, in the guest house, with her hawk. She's courteous. She asks after the bees. She says that it would be a sad thing if there were any irregularity tomorrow. She'd be so sorry to see the priory close; her grandfather gave the land, and the water-meadow, which floods so nicely, and which she'd be prepared to take back. She doesn't ask you what's wrong, and you notice that. Her steward keeps one hand behind him. Choices: Fulk the pardoner's just going in at her back door, with his box; follow the steward.",
+      "words": 780,
+      "art": "lady-hawk",
+      "to": [
+        "fulkbox",
+        "steward"
+      ]
+    },
+    {
+      "id": "simeon",
+      "summary": "Noon in the bee garden with Simeon. A good hour and a bad one, by turns. He teaches you again how to tell the bees. He talks about Saint Audle as though they'd met. He's carried something: he remembers the weight of it. 'I took her home.' Where? He looks round at seven hives; it's gone. He weeps, and then he's cheerful, and thinks that you're somebody else, a boy called Wilfrid who was prentice here with him in the year of the great snow. Choices: the bell for Vespers: the bishop's horses; stay with him, and be Wilfrid for as long as he likes.",
+      "words": 780,
+      "art": "simeon-bees",
+      "to": [
+        "vespers",
+        "ending-memory"
+      ]
+    },
+    {
+      "id": "fulkbox",
+      "summary": "Fulk's box, nine saints in it, some of them twice. He shows you how it's done: a hare's bone, tea and smoke. (No tea: walnut juice.) He's got a finger ready for Prior Hugh, for eleven marks. It's very good. Lady Maud's sent for him too: she wants to know how you'd prove a false one. He's sold her the answer. He's rather ashamed about it; he likes this place; he had a fever here once and they nursed him for nothing. Choices: tell him to pack it up, and go back: there's the Vespers bell; take the hare's finger.",
+      "words": 780,
+      "art": "relic-box",
+      "to": [
+        "vespers",
+        "ending-ninesaints"
+      ]
+    },
+    {
+      "id": "steward",
+      "summary": "Guy, the steward, trying to get a ring off a swollen finger. You've got vinegar and an onion. He lets you do it. Nobody can lie very well to a person who's holding their hand. He'd gone in by night, for his lady; he'd got the grille open with a borrowed key; and the hand was empty. He swears it. He's been worrying ever since about who might think that he did it. And she knows. She's going to ask for the finger in front of everybody. Choices: the bell: the bishop; go straight to Lady Maud and ask her price; he'd like to be out of her service: ask him to stand up and say what he saw.",
+      "words": 780,
+      "art": "steward-hand",
+      "to": [
+        "vespers",
+        "ending-meadow",
+        "ending-guy"
+      ]
+    },
+    {
+      "id": "vespers",
+      "summary": "Vespers, and then supper. For everybody, whatever they've found: Bishop Baldwin, stout and gouty and bored, with his foot on a stool, eats honeycomb with a spoon. Lady Maud's at his right hand. Prior Hugh's smiling till it hurts; Dame Emeline's voice comes from behind the screen. Guy's hand is bandaged. Fulk's at the bottom of the table, singing. Brother Anselm carries in the dish of trotters, looks at it, and drops it. In the silence Brother Simeon says, clearly, that they needn't fret, the saint's in Charity. Everyone smiles: how true. The bishop doesn't smile; he's looking at you. He says that he'll open the hand himself. Choices: he's asked for you, to bring him more honey; follow Anselm, who's run out; Dame Emeline's tapped three times on the hatch.",
+      "words": 950,
+      "art": "bishops-supper",
+      "to": [
+        "bishop",
+        "anselm",
+        "emeline"
+      ]
+    },
+    {
+      "id": "bishop",
+      "summary": "The bishop's chamber. He wants to know about bees, really. He keeps some, badly. He tells you that he's opened forty reliquaries this year, and thirty-one were chickens. He's tired of it. He doesn't want them to be false. He's only once been told the truth without asking for it. He's not a fool, and he's fishing. His foot hurts. He'd like someone to tell him a thing because it's so. Choices: go out by way of the pilgrims' field, to see who it is that this is all for; he's asked you who Audle was, and you don't know: look it up; tell him that the hand's empty.",
+      "words": 780,
+      "art": "bishop-honey",
+      "to": [
+        "field",
+        "library",
+        "ending-honest"
+      ]
+    },
+    {
+      "id": "anselm",
+      "summary": "Brother Anselm, being ill behind the woodstore. He can't talk about it. You sit with him. He says that if a thing you've loved your whole life turned out to be something else, would it have been better not to look? He was a butcher's son. He says that he put it where it would be seen by the wisest person in the house, and it wasn't there in the morning, and no one's said a word, and he thinks it may be a judgment. He won't say what. Choices: he's asked you to see that the pilgrims have water: go down to the field; why trotters? Go and ask Dame Thomasin; he's going to run away tonight: go with him as far as the ford.",
+      "words": 780,
+      "art": "anselm-cloister",
+      "to": [
+        "field",
+        "pigs",
+        "ending-bacon"
+      ]
+    },
+    {
+      "id": "emeline",
+      "summary": "Dame Emeline, through the wall, and then, since she's tired of the wall, round the end of it with a lamp. Short-sighted, in her stocking feet. She reasons it out loud with you, like chess. The lock wasn't forced: a key. A sacristan who's stopped talking. Something sent to her that never came. A napkin gone. Who takes napkins from the hatch before dawn? 'Candle ends,' she says. There's a book, too, the first that the house ever had: who was Audle? A he or a she? Choices: go and look for that book for her; ask Dame Thomasin about her napkins, before she goes to bed; the book's on the canons' side, where no nun's been in a hundred years, and she'd like to go herself: hold the ladder.",
+      "words": 780,
+      "art": "emeline-screen",
+      "to": [
+        "library",
+        "pigs",
+        "ending-ladder"
+      ]
+    },
+    {
+      "id": "field",
+      "summary": "The pilgrims' field at night: a hundred little fires, onions, babies, a fiddle. You carry water. You ask people what they've come for. An old woman, Marjory, has walked eleven days with a pea in her shoe, and took the pea out on the second. A blind man who likes the crowd. A father with a boy who doesn't speak. They've all got a story about the finger. None of them's really about the finger. They want to know if Audle was a he or a she. Choices: the priory's bell for Matins, and something that Simeon said; the boy who doesn't speak has got hold of your sleeve, and would like to see a bee.",
+      "words": 780,
+      "art": "pilgrim-fires",
+      "to": [
+        "matins",
+        "ending-fires"
+      ]
+    },
+    {
+      "id": "pigs",
+      "summary": "The sty by lantern: Dame Thomasin saying good night to her pigs. She's cross about the trotters and sorry for Anselm: he used to help her in here when he was a boy, a butcher's son from Louth, and he knew every bone in a pig by its name; he could've put one together in the dark. Now he can't look at bacon since Tuesday. And her napkin: she puts them out in the hatch every night for the candle ends, for poor old Simeon. One hasn't come back. You begin to see it. Choices: the bee garden; ask her for the thing that you've just thought of: a finger-bone out of a trotter, to look at.",
+      "words": 780,
+      "art": "night-sty",
+      "to": [
+        "matins",
+        "ending-gertrude"
+      ]
+    },
+    {
+      "id": "library",
+      "summary": "The canons' book room, one rush light. The house's first book, chained. Old spelling. Audle, who kept the bees here before there was a house, and gave honey to anyone who came. There's a word that might be he, or she: a wormhole goes right through it. There's a drawing: a hive, and an open hand with all five fingers on it. 'Leyd under his bees,' or 'hir'. Whatever's in the golden hand came a hundred years afterwards, in a bad winter, from a second prior who doesn't say from where. Choices: the bee garden; that wormhole: the two halves of the house have been quarrelling over it for two hundred years, and there's a pen here.",
+      "words": 780,
+      "art": "book-room",
+      "to": [
+        "matins",
+        "ending-heorshe"
+      ]
+    },
+    {
+      "id": "matins",
+      "summary": "The bee garden, deep in the night. (True for all: you've come here because of what Simeon keeps saying.) Seven hives by moonlight. You put your ear to each, as he taught you. Faith's asleep; Hope's muttering; Temperance swears. Charity's awake, and humming on another note, a high, sweet, puzzled one; they've been fanning at the door. You don't open a skep at night. Nobody does. There's a light coming along the wall: it's Guy, or somebody, with a sack. Choices: smoke, gloves, and lift her; whoever it is mustn't have them: tip Temperance off the bench at him.",
+      "words": 780,
+      "art": "night-garden",
+      "to": [
+        "charity",
+        "ending-swarm"
+      ]
+    },
+    {
+      "id": "charity",
+      "summary": "You lift Charity. In the comb, already half sealed in with new wax, bright as glass, is a finger. The bees part for it. Brother Anselm's behind you, with a lantern. 'Don't kiss it,' he says. He tells you: it's a pig's. All of it comes together, for everybody: the cleaning, the napkin, the note, the hatch, and Simeon, who took it for candle ends, and unwrapped it, and brought the saint home. Simeon himself has come out in his nightshirt; he kneels down; he's perfectly clear for a moment. 'It isn't the bone, lad,' he says to Anselm. 'I always knew that it was a trotter. My mother kept pigs.' So there you are, the three of you, at Lauds, with a pig's knuckle in honey, and four hours. Choices: Simeon's patting the stone bench as if there were somebody in it; Lady Maud's window is lit; wake the Prior and the Prioress, both of them, now; the bishop asked you yesterday for something that was so.",
+      "words": 950,
+      "art": "charity-skep",
+      "to": [
+        "lime",
+        "maud",
+        "chapter",
+        "bishopdawn"
+      ]
+    },
+    {
+      "id": "lime",
+      "summary": "You clear the ivy off the end of the stone bench. It's been face down. It isn't a bench. With Anselm and a crowbar, and the skeps carried off one by one in the dawn, all but Temperance, you raise one edge a hand's breadth. Underneath, upside down: a carved skep, an open hand, and a name. Simeon isn't surprised. They told the bees, he says. They always have. There isn't time to turn it; it'd take twenty men. Choices: Terce is ringing: leave it, and take the napkin; get twenty men. There are a thousand pilgrims at the gate.",
+      "words": 780,
+      "art": "grave-slab",
+      "to": [
+        "procession",
+        "ending-slab"
+      ]
+    },
+    {
+      "id": "maud",
+      "summary": "Lady Maud at dawn, dressed, with her chessboard. She knows that it's empty. She doesn't know about the pig. She sets out her terms: the water-meadow, sealed, before Terce. You're only a prentice; you can carry a message. She's not a wicked woman; she's a widow with eleven tenants under water every spring, and the priory's sluice does it, and no one's answered her letters for four years. That's news. Choices: carry it back; there's the bell; play her for it.",
+      "words": 780,
+      "art": "lady-hawk",
+      "to": [
+        "procession",
+        "ending-chess"
+      ]
+    },
+    {
+      "id": "chapter",
+      "summary": "Prior Hugh and Dame Emeline, woken, one on each side of the wall, with Anselm in between, in the hatch. You put the napkin on the sill. Hugh laughs till he cries: he's so tired. He'd got as far as buying a hare's finger from Fulk. Emeline would like to know how long everyone's been kissing it: two hundred years, and there've been cures. What cured them? What do you say to a thousand people? They disagree, at the tops of their voices, through a wall. Choices: the bell: they've not decided, and you've got the napkin; tell them what you think about that wall.",
+      "words": 780,
+      "art": "wall-council",
+      "to": [
+        "procession",
+        "ending-wall"
+      ]
+    },
+    {
+      "id": "bishopdawn",
+      "summary": "The bishop's awake; his foot keeps him up. You put the napkin on his blanket. He knows what it is straight away. He isn't angry. He's opened forty of these this year. He tells you what he generally does: he shuts the little door, and says nothing, and goes home, and doesn't sleep. He asks you what you'd do. He really wants to know. He won't tell you what he's going to do himself: it'll depend, he says, on what he's asked, and who by. Choices: Prime's ringing, and he has to be got into his boots; ask him why he doesn't tell anybody how tired he is.",
+      "words": 780,
+      "art": "bishop-honey",
+      "to": [
+        "procession",
+        "ending-confession"
+      ]
+    },
+    {
+      "id": "procession",
+      "summary": "Prime to Terce. For everybody: the sun's up, and the gates are opened. A thousand people come in, singing two different tunes. You've got the napkin inside your tunic, and it's sticking to you. You walk beside Simeon with the smoker. Hob, the geese. Fulk doing a last bit of trade. Prior Hugh and Dame Emeline, on either side of the wall, going up it in step without knowing. Lady Maud with her eyes down. Bees have started following you: it's the honey. Somebody asks you if it's true that it cures you. Everybody's happy. That's the trouble. Choices: go in; you've got the thing on you, and there's an open gate: walk out with it, and drop it in the mere.",
+      "words": 780,
+      "art": "feast-procession",
+      "to": [
+        "feast",
+        "ending-road"
+      ]
+    },
+    {
+      "id": "feast",
+      "summary": "Terce. The church, both sides, and out of the doors. The golden hand on the altar, its crystal door shut. The bishop gets up, on his stick. Lady Maud rises, too, as pale as paper, and asks, for the honour of the saint, that it may be opened. Prior Hugh's shut his eyes. You're by the grille, with a napkin, with a pig's knuckle in it, glazed in honey, and Anselm beside you, and Simeon. Everybody's waiting. A few bees have come in after you. Choices: walk out in front, and tell them all what it is; put it back in the hand, and shut the little door; say nothing: open the great north door, and let the bees say it: take everyone out to the garden; Dame Thomasin's elbowing through, for she's recognised her napkin.",
+      "words": 950,
+      "art": "feast-crowd",
+      "to": [
+        "ending-truth",
+        "ending-hush",
+        "ending-tellbees",
+        "ending-thomasin"
+      ]
+    },
+    {
+      "id": "ending-memory",
+      "summary": "You stay, and are Wilfrid. He tells you everything he'd tell Wilfrid, all afternoon: and in the middle, quite plainly, where he's put the saint. You find that you don't mind so much about the rest. You lift Charity with him in broad daylight, both of you laughing. What became of the feast is told in a paragraph: the bishop got a jar of honey with a bone in it, and an old man to explain.",
+      "words": 430,
+      "art": "simeon-bees",
+      "end": "The Year of the Great Snow"
+    },
+    {
+      "id": "ending-ninesaints",
+      "summary": "You take the hare's finger. It's very good. The bishop opens the hand, and there's a finger. Everyone kisses it. It cures a woman's cough. And you find out, that night, where the other one was. So now there are two. Fulk comes back every year, to the feast, to look at his work, and can't meet your eye. The priory does well. You keep bees, and you don't go into the church much.",
+      "words": 430,
+      "art": "relic-box",
+      "end": "Some of Them Twice"
+    },
+    {
+      "id": "ending-meadow",
+      "summary": "You go to her and ask her price, and you carry it to the Prior, and he signs. She keeps her word: she says nothing, and the bishop's foot's too bad for him to get up. The hand's never opened. The priory's safe, and dry on one side, and poor. In the spring you find a finger in the hive called Charity. You've no idea what to do with it, so you tell the bees.",
+      "words": 430,
+      "art": "lady-hawk",
+      "end": "The Water-Meadow"
+    },
+    {
+      "id": "ending-honest",
+      "summary": "You tell him. He puts down his spoon. He's quiet. Then he laughs, and it hurts his foot. In the morning he gets up before the whole crowd and says that he has something to confess on the Church's behalf; he's got a list. He tells them that the hand's empty, and that somebody told him so without being asked; and he'd walk to Rome for that. They kiss the hand anyway. Later you find the finger. He has it on his desk.",
+      "words": 440,
+      "art": "bishop-honey",
+      "end": "Thirty-Two"
+    },
+    {
+      "id": "ending-bacon",
+      "summary": "You go with Anselm as far as the ford, at night, with a loaf. He talks. By the second mile he's told you all of it. By the ford he's laughing. A pig! You both sit down in the road. He can't go on, then, since there's nobody cross with him. You walk back. He tells it himself, from the pulpit step, in a shaking voice; he's never been so happy. He's the best preacher in three counties, and he eats bacon.",
+      "words": 430,
+      "art": "anselm-cloister",
+      "end": "As Far as the Ford"
+    },
+    {
+      "id": "ending-ladder",
+      "summary": "You hold the ladder. Dame Emeline climbs, at midnight, among the canons' books. The first book of the house, and a page that nobody's read in two hundred years: Audle, beeward, buried under the bees; and what the finger was: a joke, or a kindness, by the second prior, in a year when nobody came. She reads it aloud to the bishop from the top of the ladder in the morning. She's never gone back round the wall.",
+      "words": 440,
+      "art": "emeline-screen",
+      "end": "The Top Shelf"
+    },
+    {
+      "id": "ending-swarm",
+      "summary": "You tip Temperance. There's a scream, and it goes away over the wall, and gets fainter, for quite some distance. It's Guy, with a sack; he'd come for the hives, on orders. In the morning Temperance has settled, all of her, in the bishop's hood. You go up in front of three counties with your sleeves rolled up. By the time that you've got her out, nobody cares about a finger.",
+      "words": 430,
+      "art": "night-garden",
+      "end": "Temperance"
+    },
+    {
+      "id": "ending-slab",
+      "summary": "You get twenty men, and then a hundred. It comes up with a noise like a sigh. There's a hive carved on it, an open hand, all five fingers there, and AVDLE. No one says anything. It doesn't say if it's a he or a she. The bishop gets down on his bad knee. The bees come back to it by themselves. They've never moved the shrine since: it's outdoors, and it hums.",
+      "words": 440,
+      "art": "grave-slab",
+      "end": "Twenty Men"
+    },
+    {
+      "id": "ending-chess",
+      "summary": "You play her for it. You're not good. Simeon taught you, and he cheats. But she's lonely, and she talks. By the sixth move you've got the whole matter of the sluice; by the twentieth you've got an idea. It wants a gate, and six yards of ditch. You lose the game. She forgets to go to church. The bishop opens the hand on nothing at all, and Dame Emeline tells him that the saint's out. The tenants are dry by Michaelmas.",
+      "words": 440,
+      "art": "lady-hawk",
+      "end": "Mate"
+    },
+    {
+      "id": "ending-wall",
+      "summary": "You tell them. It comes out rather loud. They've been running one house for thirty years by shouting through a hole, and it's how this happened: someone sent a question to somebody and it never arrived, as there was a wall in the way. There's a silence on both sides. Then there's a tap; it's a hammer. At Terce the bishop finds a doorway with two people in it, covered in dust, and a crowd all in the same church. The finger comes second.",
+      "words": 440,
+      "art": "wall-council",
+      "end": "The Hatch"
+    },
+    {
+      "id": "ending-guy",
+      "summary": "Guy stands up at supper and says it, with his hand in a bandage: he was sent, he broke in, and there was nothing there. It clears the priory and ruins Lady Maud's plan. The bishop asks where it is, then, and Simeon tells him, for the second time. They all go out with lanterns, in the middle of the cheese. Guy's the priory's steward now. He mends the sluice. Temperance has forgiven him.",
+      "words": 430,
+      "art": "steward-hand",
+      "end": "A Stung Hand"
+    },
+    {
+      "id": "ending-fires",
+      "summary": "You take the boy to see a bee. It's midnight; you let one walk on his thumb. He says, 'It's warm.' His father sits down on the grass. By morning the whole field's heard, and they've all come to the garden and not the church. Nobody's gone near the hand. Simeon tells the bees who everyone is, one by one. It takes until dinner. It wasn't a miracle, the father tells people. He only wanted something to say.",
+      "words": 440,
+      "art": "pilgrim-fires",
+      "end": "The Boy and the Bee"
+    },
+    {
+      "id": "ending-gertrude",
+      "summary": "She lays out a trotter for you on the block, by lantern, bone by bone, naming them. The fourth one's Saint Audle. You'd know it anywhere; you've kissed it every year. She looks at you. She looks at the bone. She sits down on a pig. Then the two of you go and wake up Anselm, and tell him that he needn't carry it by himself. It's she who tells the feast, with a tray of pies.",
+      "words": 430,
+      "art": "night-sty",
+      "end": "Every Bone by Name"
+    },
+    {
+      "id": "ending-heorshe",
+      "summary": "You pick up the pen. You don't write he, and you don't write she. You write in the missing word so that it'll do for both. It's the only forgery ever done in that house, and it ends a war. They read it out at the feast, both sides, at the same time, and there's a moment when they find they've sung the same line. Somebody asks about the finger; they've stopped listening. In four hundred years a scholar's going to be very puzzled.",
+      "words": 430,
+      "art": "book-room",
+      "end": "The Wormhole"
+    },
+    {
+      "id": "ending-confession",
+      "summary": "You ask him. No one ever has. He tells you, one boot on. He's been so afraid that there's nothing in any of them. You take him out to the bee garden in his other sock, and Simeon tells the bees that he's here. He sits on the bench. He sends word that the hand won't be opened today, or ever: there's nothing in it, and he'd sooner that people knew. He stays a week. He's stung nine times.",
+      "words": 440,
+      "art": "bishop-honey",
+      "end": "The Bishop's Boots"
+    },
+    {
+      "id": "ending-road",
+      "summary": "You walk out against the crowd, all the way to the mere, and throw it in. You'd thought that you'd feel lighter. The hand's opened, and there's nothing in it at all. Dame Emeline says, in front of everybody, that the saint has gone out. For years people look for Saint Audle on the road; they put out bread. It does a good deal for travellers. You never tell anybody but the bees.",
+      "words": 430,
+      "art": "feast-procession",
+      "end": "The Mere"
+    },
+    {
+      "id": "ending-truth",
+      "summary": "You walk out and tell them. All of it, with the pig. There's the longest quiet of your life. An old woman says that she was cured by it. So she was, says the bishop. What of? Of being by herself, she says, on the road here with all these others. Simeon tells them that it isn't the bone. They'd like to kiss it anyway. It's sticky. The feast's called Trotter Day now; there are pies.",
+      "words": 480,
+      "art": "feast-crowd",
+      "end": "A Trotter"
+    },
+    {
+      "id": "ending-hush",
+      "summary": "You put it back. The bishop looks. He's a man who knows a pig. He looks at you, and at Simeon's face, and at the thousand; he shuts the crystal door. 'It is what it has always been,' he says; it's quite true. Lady Maud can't speak. He asks for a private word, afterwards, and a jar of honey a year, for ever. You know; Anselm knows; and the bees. It's a warm thing, and it's heavy.",
+      "words": 460,
+      "art": "golden-hand",
+      "end": "The Little Door"
+    },
+    {
+      "id": "ending-tellbees",
+      "summary": "You open the door, and they all come out after the bees, into the sun: bishop, pilgrims, Lady Maud. Simeon tells the bees, out loud, in front of everybody, about the pig, and the hand, and the year, and who's died; and he pats the bench. The Lady's hawk screams; Hob falls out of the tree on to the end of the slab, and the ivy comes off in his hand. A carved hand, open. Twenty men lift. The fullest ending. He or she? The bees know. Simeon's told them. You're the beeward after him.",
+      "words": 500,
+      "art": "grave-slab",
+      "end": "Telling the Bees"
+    },
+    {
+      "id": "ending-thomasin",
+      "summary": "'That's *mine*,' says Dame Thomasin, and unwraps it before three counties. She looks at it, close to. 'That's *Gertrude*,' she says. Or it might have been, or her great-great-grandmother. She laughs. It's the kind that you can't stand up to. It goes through the nuns, and over the wall. The bishop's crying. Nobody can ask anything solemn after that. Lady Maud's got the hiccups.",
+      "words": 440,
+      "art": "thomasin-kitchen",
+      "end": "Dame Thomasin's Napkin"
+    }
+  ]
+}

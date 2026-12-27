@@ -268,3 +268,393 @@ You look at the card, in its beautiful straight handwriting. There's a smut on t
 
 > Ring the cookhouse, and tell Dot. -> cutters
 > He'll be here in four minutes. Be standing up when he comes in. -> voss
+
+## partyline
+[art: party-line | Low Road: one wire, five houses.]
+Each of them has their own ring. Finch is one long, and Miss Enid's two short. You don't bother with that. You take hold of the handle, and give it one good hard turn that doesn't mean anybody, and put your headphones straight.
+
+*Click*, goes the wire. *Click. Click-click.* Then there's a rustle, and a hum, and a good deal of breathing. It's a bit like opening the door of a henhouse in the dark.
+
+"Who's that for?" says a brisk voice. That's Mrs Hallam, from the last farm.
+
+"It's for everyone," you say. "This is the Exchange. There's a fire at Sugarloaf."
+
+Nobody speaks. Somewhere behind one of them a clock's ticking, and a dog drinks out of a bowl.
+
+"What's it say?" says Abel Finch.
+
+"A *fire*, Mr Finch!"
+
+"I'm not deaf. What sort of a fire?"
+
+You tell them what you've got. It's gone from white to brown to black. It's on the far side of the valley from them, and the wind's from the north, and it ought to go down the west side and past. You say *ought to* twice. You hear how that sounds.
+
+"I have seen no notice of it," says Miss Enid Tuttle.
+
+"There wouldn't be a *notice*," says Miss Olive. "Kindly tell my sister, Exchange, that they don't send cards."
+
+"We had one in '08," Abel says. He's eighty-three. He's been waiting for somebody to bring it up. "Come down off Sugarloaf on a day like this. Wind in the north. I said to my wife, that'll go by us. And it did, too."
+
+"Well, then," says Mrs Hallam.
+
+"And then it came back," says Abel.
+
+There's a hum on the wire.
+
+"How do you mean, it came back?" you say.
+
+"Eh?"
+
+"How did it come *back*, Mr Finch?"
+
+"Took the fences," says Abel. "Took the shed. I had a very good dog." You wait, but that seems to be all of it. It was a long time ago. He's put it away somewhere, and he's only got hold of the one corner.
+
+You haven't got time to pull. You read to them off the back of a telegram form; it's what anyone in the bush knows, and you can hear them all nodding, and not one of them's done it. Leaves out of the gutters. Water in everything, the bath, the copper, the good vases. Wet sacks along the bottoms of the doors. Wool, not cotton. Know who you're going with.
+
+"I've got the car, and the float," Mrs Hallam says. You can hear her counting on her fingers. "I can take two horses, or eight people. It'll be the horses that make the fuss. My husband's down at the Ford road with the cattle. I'll send the boy after him."
+
+"I have a motor car," says Miss Enid.
+
+"Kindly tell my sister," Miss Olive says, "that so do I."
+
+"I'm not going anywhere," says Abel.
+
+"Nobody has to go yet," you say. "Only get ready to."
+
+"I'm ready," Abel says. "I'm sitting down."
+
+It goes quiet then, and you think it's over. You've got your hand on the cord. And somebody very small, who's been breathing through his mouth, says, "Excuse me."
+
+"Billy?" says Mrs Hallam. "Is that you on there, Billy Marsh? You know that you're not to listen in!"
+
+"Everybody was," says Billy.
+
+Nobody has an answer to that one.
+
+"I only wanted to ask," he says, "if it's all right to use the bath. I'm not allowed to run a bath with June in the house. Mum said. They've gone to Warrigal about the tractor, and they're not back till the ten past six. But if it's a fire, then does it count?"
+
+You shut your eyes for a moment. He's four miles out. It's him, and a baby.
+
+"It counts," you say. "You put the plug in, and fill it right up to the top, and don't you put June anywhere near it."
+
+"I know *that*," says Billy, rather shocked.
+
+They ring off, one after another. You count them. *Click*, Abel. *Click*, Mrs Hallam, already shouting for someone. You wait for the rest. There ought to be three more. But there's still a sound on the line, or there are several, laid one on top of the other, and nobody's said goodbye.
+
+There's a thin, dry sort of breathing, and that's Miss Enid. There's another exactly like it, half a second behind, and that's Miss Olive. They're each of them sitting in the dark on either side of a wall, holding on to the telephone, and waiting for the other one to hang up first. You've a feeling there's something that they'd like to say. You've a feeling it's to each other.
+
+And there's the one that goes through its mouth.
+
+> "Miss Tuttle? Both the Misses Tuttle? Was there something else?" -> sisters
+> "Billy? Stay on a minute. I'd like you to do some things for me." -> billy
+
+## voss
+[art: voss-counter | The public side of the counter.]
+The bell on its spring goes *ting*.
+
+"There you are," says Garnet Voss. "At last! One gets so used to a voice."
+
+He's a big man, handsome, in a pale linen suit, and he's brought the heat in with him like a dog. He takes off his hat. He puts it on the counter, between the scales and the stamp drawer. He's fifty or so. There's a clean handkerchief in his top pocket. And there's soot on his left cuff, the whole way round, as if he'd had his arm down a chimney.
+
+"I'm told you're doing wonders," says Mr Voss. "Eleven days! I said to Mrs Cope, you want to hang on to that one. It isn't a permanent position, is it? It could be. I'm on the board of one or two things. They listen to me, for some reason."
+
+"Thank you," you say.
+
+You can hear the shutters, through the open door behind you. *Click.* You ought to go to that.
+
+"I had a feeling," he says, "that there'd been some small confusion. On the line. One of those crossed wires." He's smiling. It's a very good smile, and it gets nearly to the top. "So I thought I'd just look in. I shouldn't like you to be worrying. You've got a lot of old people on that board, and they do so easily take fright. There was a woman at Bellfield in the last scare who drove her car into a dam."
+
+"It's black," you say.
+
+"I beg your pardon?"
+
+"The smoke's gone black, Mr Voss. It means that it's going."
+
+He looks at you. He's still got the smile, but he's stopped using it.
+
+"I see," he says. "You *have* been busy." He takes out the handkerchief and dabs at his neck. "Now, let's be sensible. I'll tell you what'll happen. If I'm right, and I've been thirty years in timber, it'll be in the creek by sundown, and out. And if you've been ringing round, there'll have been a panic, for nothing. People hurt, very likely. And they'll want to know who began it. I shouldn't be able to help you, then. I'd like to. But if we were both to say nothing, just for the hour, just until I hear from my man..."
+
+"You said an hour before."
+
+"Did I?"
+
+"At two o'clock," you say.
+
+The clock over the counter has a loud tick. You'd never noticed it. He puts one hand flat on the wood, and you see it's shaking, and so does he, and he looks at it with real surprise. He puts the other one on top.
+
+"It was *out*," says Mr Voss. It's a different voice, there's no brown in it. "I walked it myself. I walked all the way round. I'd got fourteen men wanting work, and a contract that had to be cleared by the Monday, and it was only a heap of heads! I put my hand on it. It was cold." He's not really talking to you. "You've got to live in a place, you know, afterwards. You don't know what that is. You came on a train. I've got to go into the hall at Christmas, and give out the prizes."
+
+You don't know what to say to him. You'd got ready for somebody cruel.
+
+And then something comes down between you.
+
+It's come in over the top of the door, on the wind. It turns over once or twice in the light, taking its time, and settles on the blotter, next to his hat. It's a gum leaf. It's as long as your finger, and curved, and black all through; and it's perfect. You can see all its veins. You can see where something had taken a bite from it, in the spring.
+
+Neither of you touches it.
+
+It's nine miles to Sugarloaf.
+
+You've no idea how long you stand there. He puts out a finger, in the end. It isn't even hot. It goes to nothing, to a sort of a grey thumbprint.
+
+"I'd better get up there," says Garnet Voss. He says it as if someone had just woken him. "I'd better see about..." He goes to the door, not very straight. The bell goes *ting*. You hear the car start, and turn round in the road, and it isn't until the noise has died away that you see he's left his hat.
+
+He hadn't said that you could tell people. He hadn't said that you couldn't.
+
+*Click. Click.*
+
+You go back in to the board. You leave the door propped open, with the hat, so you can watch the street. There are two of them down. One's the police house: that's the constable's shutter, for he always rings at three to say that there's nothing to report. He's only got the one motorcycle. He's twenty-six. But he's got a uniform, and people will come out on their steps for a uniform.
+
+And the other one's Low Road. You put in the cord to see who it is.
+
+"What time is it, please?" says Billy Marsh; and then he says, "Our sky's gone funny."
+
+> "It's ten past three, Billy. Tell me about your sky." -> billy
+> "It's ten past three, Billy, and I'll ring you back." There's something you've got to tell the constable. -> constable
+
+## cutters
+[art: cookhouse-dot | The cookhouse at Number Two.]
+"COOKHOUSE!" shouts Dot Marrable.
+
+The line's dreadful. It's like listening to somebody through a pan of frying onions. You put both hands over the headphones.
+
+"Dot, it's the Exchange! How close is it?"
+
+"How close is *what*, love?"
+
+"The fire!"
+
+There's a good long crackle. When she comes back on she isn't shouting any more. You hadn't known that she could do it.
+
+"Now, who's been telling you there's a fire?" says Dot. "We've been told that there isn't one. We've been told it's all in hand. The men've been told it at ten, and at noon, and again just now. I've got a bucket of ash in my scones, and it's all in hand." Something bangs. "It's what they were burning off yesterday. I said so. I said, you want to put some water on that. Well! I'm only the cook."
+
+"But can you *see* it?"
+
+"I'll do you better than that. Hold on. I'll put you out of the window."
+
+There's a scrape, and a clunk, and the sound changes. It opens out. You can hear flies, and a tin roof ticking in the heat, and two children, a little way off, playing some game that has counting in it. *Five, six, seven.* And past all that there's something else. It's so low that you take it for the line. It's like a goods train coming, a very long way away, when you've got your ear on the rail; you wait for it to get louder, or to go by. It doesn't do either. It simply goes on arriving.
+
+"That's been since dinner," says Dot, back inside. "The birds have all gone over. The wallabies went through at two o'clock, right through the yard, with the dogs just lying there watching them. You'd think that'd tell a man something."
+
+"Where's Mr Sable?"
+
+"Stood in the yard, looking at his watch. He's been told to give it an hour. He's not a bad fellow, Harry. He's got a wife, and there's no work anywhere else."
+
+You've got the telegram form in front of you, with your list on it. *Seventeen.* It's fourteen, and Dot, and Peg, who's ten, and Joanie, who's seven. There's one way down from there, and it's the tramway; nine miles of wooden rail through the bush.
+
+"Dot," you say. "I'd get out of there."
+
+*Crackle.* "Is that an order, Exchange?"
+
+You think about that. There's Mr Pell at Warrigal, with a pen in his hand; there's Mr Voss, whose mill it is; there's Mrs Cope, at the dentist's. None of them's given you an order that you could pass on. There's only a card on the wall that says not to.
+
+"I haven't got any orders," you say.
+
+"Ah," says Dot. "Then it'll have to be good advice."
+
+"Yes."
+
+"I like that better, anyway. You can't argue with an order. You can only not do it." You hear her take a breath, and it's as if she were filling a bath with it; and then you get the headphones away from your ears only just in time. "HARRY! HARRY SABLE! YOU COME IN HERE! I'VE GOT THE *EXCHANGE*!"
+
+There's a silence. There are boots on boards. You hear a man's voice, tired, a bit away from the mouthpiece. He's saying that he's got his instructions. You hear Dot say what she thinks he can do with them, and there's a ham mentioned. You hear him say *an hour*, and *the contract*; and then you hear somebody quite small say, "Mr Sable? Why's it going dark?"
+
+It goes on for some time, the quiet after that.
+
+"I'll get the sprags out," says the man's voice. "It'll take us a while to get the trolley loaded up. Tell them they can bring what they can carry. One bag. Dot! *One*. Not the stove."
+
+"He's coming round to it," Dot tells you. She's shouting again. "You're a good girl, or a good lad, whichever you are! We'll give you a ring on the way down, there's a box at every..."
+
+*Crackle.* It goes, and it comes back, "...save you a scone," and it goes. You wait. You try the key. There's just the frying, and then there isn't even that.
+
+Well, they know. They're moving, or they will be.
+
+You push up the shutter. Your hand's left a damp mark on the brass. While you were gone two more have come down. There's the police house. That'll be the constable; he rings at three, regular as a hymn, to say that he's got nothing to report. And there's Low Road. You put in a cord, to see who it is, and it's two people. You can hear them both breathing, exactly alike, with half a second in between.
+
+"Exchange," says Miss Enid Tuttle, "I believe I smell smoke."
+
+"She has *always* believed that," says Miss Olive.
+
+> The constable. He's got something to report now. -> constable
+> The Misses Tuttle, both of them, since they've asked. -> sisters
+
+## sisters
+[art: tuttle-twins | Two front doors.]
+"One at a time, please," you say.
+
+That's a mistake. There's a silence, in which each of them waits, with great courtesy, for you to notice that the other one's being difficult.
+
+You know the house. Con Doyle's told you about it. It's a long low weatherboard with a verandah, three miles out, and it's got two front doors and two front paths, and two letterboxes. Somebody once put a wall down the middle of it, right through what used to be the dining room. In all that time they've each talked to you, and to the baker, and the minister. They're on the same wire. They hear every word. They've simply never let on that there's anyone there.
+
+"Miss Enid," you say. "Miss Olive. There's a fire on Sugarloaf. It ought to go by you, but you should be ready to leave. Have you got water?"
+
+"I have a tank," says Miss Enid.
+
+"Kindly inform my sister," Miss Olive says, "that it's *our* tank. It's on my side. She's had the use of it."
+
+"Will you tell her, Exchange, that I'm aware of whose side it's on? And that her gutters are a disgrace. I can see them from my step. There's a tree growing in one."
+
+"There is not a *tree*. It's a fern. You may tell her that hers are worse, and that she's too short to know it."
+
+You've written down *gutters*. You look at the clock. You've got a valley full of people, and there are the two of them, seventy-one years old, sitting back to back on either side of a wall, and you're being used as a hatch.
+
+"Could you reach them?" you say. "The gutters?"
+
+Nobody replies.
+
+"I have the ladder," says Miss Enid, after some time.
+
+"I've got a *hoe*," Miss Olive says. She says it as though it had been pulled out of her.
+
+"Well, then," you say.
+
+You can hear them both looking at it. It's a big thing, by the sound; it's got something else behind it. The wind bumps against the house at their end, and you get it in both your ears, once from the left and once from the right.
+
+"There are the motor cars, too," you say. "You'd only need to take the one."
+
+"I don't see well after sundown," says Miss Enid stiffly. "I should have to have someone hold a lamp."
+
+"My wrist's bad," Miss Olive says. "I can't turn that wheel. I've not had her out since Easter." There's a pause. "I never *said* so."
+
+"You never said so," says Miss Enid.
+
+It's a moment before you see what's happened. You don't move. You're afraid that if you so much as breathe, they'll notice it as well.
+
+That wasn't to you.
+
+You hear a chair creak on the one side. On the other, somebody's put down a teacup, rather hard, and missed the saucer.
+
+"What was it about?" you say. It isn't your business. You've got no excuse for it at all. "When you stopped?"
+
+"The piano," says Miss Enid.
+
+"It was *not* the piano! It was Mr Lascelles."
+
+"It was what you said to him concerning the piano."
+
+"I never said a word to him about the... Exchange, will you *tell* her..."
+
+"Tell her yourself," you say.
+
+You'd no idea that you were going to. It came out in a voice you haven't got: it was firm. It was like a row of railings. You sit there, with your hand over your mouth.
+
+Down the wire there's the wind, and a loose bit of iron, tapping. The two of them are breathing. They've got quite out of step.
+
+And you notice that you can't see your list any more. You've been leaning closer and closer to it without thinking why. It can't be more than half past five; and the light round the edges of that blanket's gone from the colour of tea to the colour of a boot. *Click*, goes a shutter, over on the left. *Click, click.* The bakery. The school.
+
+You've got your fingers on the cord. If you pull it now, there'd be nobody between them. They'd have an open wire, and a wall. They'd have to talk or hang up. You think they might talk. You think that they might be out on the grass with a ladder in ten minutes, being rude to each other.
+
+You also think that they might not. One of them's only got to be proud for a second too long. And there are two cars there, with room for a good many, and only half a driver in each.
+
+*Click. Click. Click.*
+
+> Pull the cord, and leave them to it. Something's happening to the light. -> smoke
+> Let the others wait. Stay on, till you're sure of these two. -> ending-sisters
+
+## billy
+[art: billy-stool | The telephone at Marsh's, and the stool.]
+"I'm on the stool," says Billy. "I'm not tall enough, otherwise. I'll be tall enough in about a year."
+
+"What can you see from there?"
+
+"There's the calendar. And there's the window, if I lean." You hear him do it. "It's gone all brown over the top of the trees. It's like when you leave a banana. Is that the fire?"
+
+"Yes," you say. "It's a long way from you. It's on the other side of the valley."
+
+"How far can a fire see?"
+
+You've got your mouth open to tell him that they can't. "Not very far," you say. "It's got no eyes. It just goes wherever the wind pushes it."
+
+He thinks this over. He's got his hand on the wall; you can hear him picking at something. "June's still asleep," he says. "She's got a tooth coming. Mum and Dad went to Warrigal, for the tractor, and I'm in charge until the ten past six. I've got a list. It didn't have a fire on it."
+
+"Then we'll make another one. Have you got a pencil?"
+
+"I've got a *crayon*."
+
+So you do it, the two of you, item by item. It's a thing you'd never have thought of as being hard: to say what's wanted, and leave out what for. Shut all the windows. Fill up the bath, and the sink, and the copper, and all the saucepans.
+
+"There's frogs in the copper," says Billy. "They came into the laundry. There's eleven. They knew it was going to be hot. I think that they'll be glad."
+
+Boots on, and long socks. Your winter jumper, the wool one. I know. I know that it's a hundred and eleven. June's bonnet, and her thick shawl; wet two blankets, and leave them by the back door in the basin. He writes it all down. He asks you how you spell *basin*. You hear the crayon squeaking, and his breath going in and out through his mouth.
+
+"Do you have to stay there all day?" he says. "In the telephone?"
+
+"Till they send me home."
+
+"Is there somebody minding *you?*"
+
+"There's a card on the wall," you say.
+
+*Click.* It's on the same wire. Somebody's picked up. "Exchange? It's Mrs Hallam. I couldn't help hearing." She's brisk, she's short of breath, there's a horse kicking something behind her. "Billy Marsh, you're a good boy, and you just sit tight there. I'll be going by your gate with the float inside the hour. I'll fetch the pair of you. You have June in her basket."
+
+"Can the frogs come?" says Billy.
+
+"Certainly *not*," says Mrs Hallam, and she's gone.
+
+You let out a long breath. You hadn't known that you'd been keeping it. So there's one thing that's seen to. You find him on your list, *Marsh, 2*, and you put a little tick by him.
+
+"There you are," you say. "She'll be there directly."
+
+"Yes," says Billy. He doesn't sound very sure. He'll be thinking about the frogs. "Shall I still ring up? For the time?"
+
+"You won't be there, Billy. You'll be in the float." But he's waiting. You can hear it. He's eight, and he's got a system. "I'll tell you what," you say. "If you should still be there at a quarter past eight, ring me up. And I'll tell you."
+
+"A quarter past eight," says Billy. *Squeak*, goes the crayon. "What if the clock's stopped?"
+
+"Then you'll have to guess."
+
+"All right," he says. He doesn't ring off. "It was nice talking to you," says Billy politely; and then his shutter wants pushing up, and he isn't there.
+
+You sit back. The room's got very dark. You've been putting your nose closer and closer to that list. It can't be much after five; and there's a brown gloom come down, like the inside of a jug. Over on the left of the board there's a shutter fallen, and there goes another. You ought to see to that.
+
+It's four miles to Marsh's. She'd said, inside the hour. She's got two horses, and a husband out with the cattle, and a house to shut. She meant it. People do.
+
+Leaning up by the back door there's a bicycle. It's Mrs Cope's. It's got a basket on the front.
+
+*Never leave the board*, says the card. It's the last of the three. It's got a line underneath.
+
+> Mrs Hallam said that she'd fetch him, and she will. Back to the board. -> smoke
+> It's four miles. Take the bicycle. -> ending-bicycle
+
+## constable
+[art: constable-motorcycle | The law at Mundy's Creek.]
+"Constable Reece," says the police house, deeply. "Nothing to report."
+
+"I have," you say.
+
+He doesn't take it down over the telephone. He says, "Hang on," and two minutes later there's a roar and a skid outside, and he's standing there by the board, with his helmet under his arm. He isn't allowed in here. No one is. He's long and sunburnt, and he's got egg on his tie. He listens to all of it without interrupting: Sugarloaf, and the burning-off, and give it an hour.
+
+"Right," says Constable Reece. "Right." He believes you. You hadn't been ready for that, and your knees go a bit. And then he looks at you with a pair of very clear, very worried blue eyes, and he says, "What do you reckon we ought to do?"
+
+There's nobody else. That's what you both find out, in that moment, standing in a room the size of a pantry. There's a man at Warrigal with nine fires. There's Mrs Cope, with her mouth open in a chair. There's him, who's been here since August; and he's got a motorcycle, and a pair of handcuffs, and a football rattle that they issued him for emergencies.
+
+"Have you got a pencil?" you say.
+
+You do it on the back of a telegram form. He knows the faces, and you know the voices, and it's peculiar how seldom they've got the same idea about anyone. *Mrs Dunn's got a bad heart*, he says. *She hasn't*, you say, *she's got a sister in Perth that she tells it to.* You put down who's old. You put down who's got a car, and who's got one that goes. There's a column for people who won't budge, and it's longer than you'd like; he taps the first name with his pencil.
+
+"Abel Finch. I went to see him once about a dog licence. He offered me a chair, and then he went out and did two hours' ploughing."
+
+"What about the school?"
+
+"Mrs Pruett? She'll have them in a line before I've got my gloves off. It's the hall that I'm thinking of. I'll get them into the hall first, the ones who are on foot. It's got a tank." He's writing. He's got big, careful, boy's handwriting. He stops. "Who lit it?" says Constable Reece.
+
+It's a simple enough question. The board hums.
+
+You think about somebody saying *it was out*. You could give him the whole of it, in a dozen words. It'd be the truth. It would also be, very likely, the only thing that he thought about for the next hour.
+
+"Do you need that now?" you say.
+
+He looks at what he's written. He's got a crease between his eyes. He's trying to remember what the book says; you can practically see him turn the pages. "No," he says slowly. "I need it. But I don't need it *now*." And he puts the form away in his top pocket and does up the button. He's gone a bit red. "I've never done one of these," he says. "I did two floods, but they were somebody else's. If I sound as if I know what I'm talking about, it's just the hat."
+
+"You sound all right," you tell him. "Do it lower."
+
+He grins, and he's about fifteen. He goes out through the post office, putting on his gloves, and stops on the step. "It's got dark," he says.
+
+You come out as far as the counter. So it has. It was the middle of the afternoon when he got here. You can't have been more than, what is it, two hours? It's twenty-five past five. The street's as brown as a river. There's a hen going by, along the middle of the road, putting its feet down with great care, on its way to bed.
+
+*Click*, goes the board, behind you. *Click. Click-click.*
+
+He's turned round. He's got one hand on the door. "There's just this," he says. "I've been thinking about it. They've got a barrister, the Vosses. If it all comes out tomorrow, it'll be his word, and he's got better words than us. If I had it from you now, written down, and the time on it, and signed..." He looks up at the sky, and at you. He really doesn't know. "It'd take a bit of doing. But then nobody could ever say that it hadn't been like that."
+
+*Click. Click. Click.*
+
+> "Afterwards. Go and knock on doors." -> smoke
+> He's right. It ought to be written down while it's true. Get a pen. -> ending-goodname

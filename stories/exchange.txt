@@ -671,6 +671,8 @@ You've pulled down the blanket. There's nothing behind it to keep out. There was
 
 "Is it the end of the *world?*" That's the bakery.
 
+"It went by us in '08 and all," says old Abel Finch, whom nobody had asked. "And then it came back. I had a very good dog."
+
 There are twelve pairs of cords. You've only got the two hands. You go along the rows, and you say it over and over: yes, there's a fire. It's over the top of Sugarloaf. It's coming down the west side. Fill your bath. Hold the line, please. Hold the line.
 
 The tower drops. You take that before anyone.
@@ -1156,3 +1158,249 @@ Nobody breathes; not you, nor Mrs Cope.
 > Mrs Cope can take the others. You'll bring back the cars. -> turnback
 > Mrs Cope can take the others. You'll stay with Nell. -> towerlast
 > Mrs Cope can take the others. "It's sixteen minutes past, Billy. I'm here." -> child
+
+## turnback
+[art: turning-cars | Ferny Ford, turning round.]
+You ring Low Road, with one hard turn that doesn't mean anybody, and three people pick up before you've let go of the handle.
+
+"We heard," says Miss Olive Tuttle.
+
+"One could hardly help it," says Miss Enid. "That child has been standing at a *gate*."
+
+There's a scuffling. They're both of them putting on their coats, you can hear it, on either side of a wall. "Is your car out?" you say. "Whichever's is the..."
+
+"Mine," says Miss Enid. "She's to hold the lamp. I can't see after sundown."
+
+"And she's to do the wheel," says Miss Olive. "I've a bad wrist. You needn't tell her, Exchange. I'll tell her." Then you hear her do it. She puts down the telephone, and opens her front door, and walks along the verandah, eleven steps. She knocks on the other one. It's the first time in twenty years; and you've no time to listen to it.
+
+"Pick up Mr Finch on the way," you shout, in case anyone's still there. "Put him at the paddock gate, where the road comes in by the station! With a lantern! They've got to turn in there. He's to make sure that they turn in!"
+
+"I'm not going anywhere," says Abel Finch.
+
+"Mr Finch, it's coming back."
+
+There's no sound at all from the first house along. You think that he hasn't heard.
+
+"I'll get my hat," says Abel.
+
+That's the near end. The far end is five miles past the last telephone. There's a boy at Hallam's, who's fourteen, with a horse. He was going to go to bed. You tell him what he's got to say, and he says it back to you, and his voice cracks in the middle; and you hear the hooves go off up the road, flat out, in the dark, towards ninety people who've just made themselves comfortable.
+
+And there you are. There isn't a thing you can do. You look at the clock. You wait.
+
+You can see it, if you shut your eyes. There's a lot of nice people with a fire in a biscuit tin, and somebody's got out an accordion. There's a child of fourteen fallen off a horse in the middle of them, telling them that they've got to turn round, and drive back *towards* it. Who'd do it? You wouldn't. You'd say, who told you that?
+
+It's nineteen minutes. *Click.* It's Hallam's.
+
+"They won't come," says a man. He's out of breath. He's ridden that horse back himself. "Dunn's the name. I don't mean to be difficult. But I've got four kids in that car, and we're *safe* there. We can see it going out. You want me to drive them eleven miles, through the trees, back to where it is? On the say-so of a kid?"
+
+"It isn't his say-so," you tell him. "It's mine."
+
+"And who are you?"
+
+You haven't got a hat, or a uniform. You've got a pleasant voice.
+
+"Mr Dunn," you say, "I put you through to the hospital, last Tuesday, at ten to three in the morning. You were ringing up about your wife. I stayed on till they answered. You said, 'Are you still there?', and I said that I was."
+
+He doesn't say anything.
+
+"The wind's going to swing right round. It'll do it all in one go, and it's going to come straight up that road, with ten miles of fire in front of it. It'll be some time after half past nine. You're in the worst place in the whole valley. You've got to be in the black paddocks, by the station, where it's burnt already; there's nothing left there to burn. Leave the carts. Put everybody into the cars. Leave the wardrobe. There'll be an old man at the gate with a lantern, and he'll be very rude to you." You've run out of breath. "I'm still here," you say.
+
+There's a horse blowing. There's the wire, with a hum in it. You can hear him turn, and look back, up the road.
+
+"Right," says Mr Dunn.
+
+And then you do hear them. It takes a long time. It starts at Hallam's, one engine, and another behind it, and then there's a string of them, whining along in the wrong gear, going like the clappers; and the horns. Somebody's shouting out the numbers. "Seven! Eight!" The boy's got his telephone out on the road at the end of its cord. *Click*, and it's the empty Tuttle house, where someone's run in to use it: "Ten just gone! Eleven!" You're crossing them off from the bottom. You've broken your pencil, and you're doing it with a hairpin.
+
+"That's twenty-nine," the boy tells you. "There's just the steamroller."
+
+You'd forgotten about the steamroller.
+
+"Evening," says a slow voice. It's Mr Pym. "I had six on the coal, but they've got a lift now. I've turned her round. I'm at Hallam's gate. She does four miles in the hour, and it's six to the town." He's working it out. He's in no hurry whatever. "I don't believe I'll get there," says Mr Pym. "Do you? Only, I signed for her."
+
+There's a car waiting for him. You can hear its driver, not being patient. And over on your left there's a shutter just dropped that you know nobody rang.
+
+> "Leave it, Mr Pym. I'll sign for it. Get in that car." And back to the board. -> lines
+> "What's that field like, Mr Pym? Beside the gate? Is there a plough?" -> ending-steamroller
+
+## towerlast
+[art: nell-goat | The top of Mount Barrow, nine o'clock at night.]
+"I'd wondered about that," says Nell Dray.
+
+You've told her all of it: the south-west, and forty miles an hour, and the side that turns into the front. She'd let you get to the end. You can hear the hut creaking on its long legs, and a tin mug being set down on a sill.
+
+"It's a pretty sight, from here," she says. "It's like a town. You'd think there were streets. I've been sitting here, admiring it. I thought, what a long tail that's got." She breathes out through her nose. "I ought to have seen it. That's what they pay me for."
+
+"Nobody saw it."
+
+"No. Well." There's a match struck. "How long?"
+
+"Not before half past nine. Not after eleven. He couldn't tell me nearer than that."
+
+"*I* could," says Nell.
+
+You'd known that she'd say it. You'd been hoping you wouldn't hear it.
+
+"It comes up from the coast, doesn't it?" she says. "It'll get to the bottom end first. I'll see that bottom end lie over, and stand up again facing me. Say eight or ten miles off. It'd be with you ten minutes after that. *Ten minutes*, Exchange. You'd have them all with their heads down, and wet. Otherwise it's just going to walk in at the door." She smokes for a bit. "If I'm not here, there's no one can tell you."
+
+"And how long does it take to get down?"
+
+"To the bottom? By the track, with a goat? Three quarters of an hour. I'd have to start now. I'd be in the potatoes at Marsh's by half past nine, looking like a fool." It creaks. "Or there's a cleft. It's in the rock, right underneath me, two hundred yards down on the wet side. I keep the butter in it. You could get a woman in. It'd be close. It'd be a matter of leaving at the right time, and not standing there with your mouth open."
+
+There's something eating the notebook again. Nell tells it to stop, quite gently.
+
+"What would you say?" she asks you.
+
+You don't know what to do with that. You've been handing people about all day from one to another. You've told them what Mrs Cope said, or the constable, or the man in the Bureau. And there's this dry cool voice, that's sat up there since November, and rung in three times, and been thanked. It isn't asking for the Bureau. It's asking *you*. There are a hundred people who'll be getting into a creek, and ninety on a road. There's one person in a wooden box on the top of a hill, where all of it's going to arrive.
+
+You can hear the other end of the board. Mrs Cope's at work: *click, click, click*, as quick as knitting. Everybody's being got to. She's left you this one.
+
+"Is it bad of me," says Nell, "to be a bit pleased to be wanted? I shouldn't think that it'll last." There's a smile in it, very small, like a light a long way off. "I'll tell you something, while there's nobody on the line. I took this job because I don't care for people. I thought, I'll go and look at them from ten miles away. And it turns out you get fond of a thing if you look at it for long enough. I know when you all go to bed."
+
+The hut shifts. She's got up. You hear the little brass wheel turn, stop, and turn back.
+
+"Still going south," says Nell. "Nice and steady. Two-one-oh. I've got my boots on, and I've got the goat on a string. I'm at your disposal, Exchange. But I'd want you to say it. I don't want to be stood here afterwards, wondering if it was me."
+
+You find you're holding the mouthpiece in both your hands.
+
+There's staying until it turns, and then going like a rabbit. There's going now. And there's the other thing, which she hasn't said, and won't. That is that from the top of that tower, if she didn't leave at all, she could give you every yard of it; she could tell each of them, one after another, right up to the end, which way to turn their faces.
+
+> "Watch until it turns. Tell me, and then *run*. I'll be on the line." -> lines
+> "Go now, Nell. Take the goat, and go." -> ending-goat
+> "I need you up there. For all of it." -> ending-tower
+
+## child
+[art: potato-paddock | Nine acres of nothing.]
+"Are you by yourself as well?" says Billy.
+
+"No," you say. "I've got you. Now, I want you to help me look for something. I've never been to your house. You'll have to be the eyes."
+
+"All right."
+
+"I'm looking for somewhere with nothing on it."
+
+He thinks. You can hear June, not very far from the telephone, saying something to herself in a language that's mostly *b*. On the next cord Mrs Cope's voice is going like a sewing machine. You let it go. You've got your hand over your other ear.
+
+"There's the kitchen table," says Billy. "I cleared it."
+
+"Outside. A big place, with no trees, and no grass, and no sheds."
+
+You go all round the farm with him. You start at the back door. There's the yard; that's got a woodheap. There's the orchard. There's the dam, but it's dried up, and it's got a cow's skull in it, and he isn't allowed. There's the lucerne paddock, and that's been cut and it's all stubble, it goes *crunch*. There's the tank on its stand, with the stand made of wood. He tells it to you step by step, very carefully, like somebody carrying a full cup; and you go along behind him in the dark, putting your feet where he says, and everything he shows you burns.
+
+"Then there's only the potatoes," says Billy.
+
+"What's in the potato paddock?"
+
+"Nothing. That's the *point*. Dad ploughed it last week. He says that it's to give it a rest. It's just dirt, it's nine acres of dirt. It's boring."
+
+You put your forehead down on the edge of the board.
+
+"Billy," you say, "that's the best place I ever heard of."
+
+So you tell him what he's going to do. You don't say *fire*, or not much. You say, there'll be a big wind, and it'll be hot and very loud, and it's going to go right over the top of you. He's to take June, in her bonnet and in the thick shawl. He's to take the blankets, that he's to wet first in the bath. He's to walk out to the middle. It's got to be the very middle: he should count his steps from the fence, and when he gets to two hundred, stop. Then get down in one of the furrows, right down, on his front, with June underneath him, and the wet wool over the top, tucked in. His face in the dirt. And stay there.
+
+"Till when?" says Billy.
+
+"Till somebody comes, and says your name."
+
+"June won't like it."
+
+"No. You'll have to sing to her."
+
+"I only know 'Click Go the Shears'," says Billy.
+
+You wait until you've got your voice again. "That'll do very well," you say.
+
+He's writing it down. The crayon squeaks. He's got a question, and you can hear him not asking it. "The telephone doesn't go that far," he says at last. "It goes to about the dresser."
+
+"I know."
+
+"So who's going to tell me the time?"
+
+There's the hum of the wire. There's the clock over your door, with its big white face. It's twenty-five to nine. You'd have given your right arm, just then, for a longer piece of string.
+
+"You could count it," you say. "Sixty's a minute."
+
+"I can count to a *thousand*."
+
+"Well, then."
+
+There's a click, and a rustle. "Exchange," says somebody, breathing hard. It's Miss Olive Tuttle; there's a motor running behind her, badly. "We heard. We've got the car out. My sister's driving, and I'm to hold the lamp, and we've got to take that old fool Finch down to the paddock gate. Then we'll come back up for them. It's only a mile, from us. Tell him we're coming."
+
+"How long, Miss Olive?"
+
+"She's never been above fifteen miles an hour in her *life*," says Miss Olive.
+
+Half an hour, then. It might be a bit more. It might be before the wind, and it might not. You've heard people say *I'll fetch him* once already today; you put a tick next to it.
+
+He's heard. He's waiting for you. He's got his boots on. He's got a good clear voice, for eight, and it hasn't wobbled yet, not once; and it comes to you that that's because yours hasn't.
+
+You could send him out there now, this minute, while it's quiet and he can see where he's putting his feet. He'd be where he ought to be, by himself, in the dark, in the middle of nine acres. The old ladies would have to find him. Or else you could keep him. He could sit there on his stool, in the kitchen, with his blankets ready, and talk to you, until one of you hears the wind drop. *Then* he could run.
+
+> "Off you go, then, Billy. Two hundred steps. The Miss Tuttles are coming." -> lines
+> "Stay with me till I say. Tell me about the frogs." -> ending-lullaby
+
+## lines
+[art: dropping-shutters | Twenty to ten.]
+*Click.*
+
+You put in the cord. "Number, please," you say. There isn't anybody. There isn't a hum. It's like putting your ear to a brick.
+
+That was the school.
+
+You push up the shutter. It drops again, all by itself, and hangs there.
+
+They've all been told. There's that. Between the two of you, you and Mrs Cope, you've got to every one of them. The hundred from the hall are down at the creek, with Mrs Pruett calling the roll. Nell knows. The cars have been turned round, and most of them are in, and the last few are still somewhere on the road. The seventeen are in their hole, with orders not to stir. Billy's been told about the potato paddock, and that there's somebody on their way to him. You've got a mark beside each of them. It isn't a tick. You don't know what it is. You've done what can be done with a voice, and there's nobody you can hear any more who'll tell you if it was enough.
+
+*Click.* That's the church. *Click.* The forge.
+
+"It's the station yard," Constable Reece says, from the door. His voice has gone. "There's some sparks got into the sleeper stacks. There's thousands of them, all tarred. It's coming along the west end. It's nothing to do with the other thing; it's only just *our* one. But it's taking the poles." He's got a wet sack round his neck. "Everyone's out of Main Street. There's just you. You've got to come now. I'll carry you, if you like."
+
+"In a minute," you say.
+
+"That's an *order*." It's the first one he's ever given you. It's got a wobble in it.
+
+"In a minute, Tom."
+
+He looks at you. He wipes his face, and looks along the street; there's somebody shouting for him. "I'll come back," he says. "I'll come back for you. Five minutes." You hear him running.
+
+*Click.* That's Abel's end of Low Road.
+
+There's a whistle in your ear, two notes, up and down.
+
+"Now, don't take on," says Con Doyle. He's as easy as ever. There's a good deal of shouting and splashing going on beneath him. "I walked it. I came round by the creek. I'm up the big pole on the bridge. I've got what's left of my beautiful wire all tied together here with a bootlace, and she'll do. But you'll lose your end of it, by and by. Half an hour. The pole outside the bakery's got a hat on fire." He grunts. He's doing something that hurts. "Look behind your door. There's a hook. There's a leather case on it."
+
+There is. It's got a strap. It's been hanging there for as long as you've had the job; you'd thought it was somebody's binoculars.
+
+"That's my other test set," says Con. "It's a telephone with no home to go to. It's got a pair of clips on. If you were to plug all your cords together, the whole lot, every line that's still breathing, and the trunk as well, and leave them like that, then it'd all come down here to me on the one wire. You could walk out of there. You could clip on at this end, with your feet in the water, and never miss a word."
+
+*Never leave the board.*
+
+"Mundy's Creek," says Mrs Cope.
+
+You sit up.
+
+"I heard that. I have been considering the matter." She stops. She's got to do something about the cotton wool. "It's Post Office property," says Mrs Cope, "and I've told eleven of you, over the years, that you weren't to leave it. I should like to say that I never meant... You have my leave to go. I am giving it to you. I shall write it in the book."
+
+"Would *you* go?" you say.
+
+There's a long hum on the trunk line.
+
+"That," says Mrs Cope, "is not a proper question."
+
+There are fourteen lines left. You put them all through to each other, one after the other, like someone doing up a very long row of buttons. You'd have to, whichever it was. If there's nobody to join them up, they've at least got to have one another. The street's gone bright outside; it's flickering on the ceiling. You unhook the leather case. You put it down on the stool.
+
+*Click.*
+
+You hadn't expected that. It's the bottom row. It's the town mill.
+
+"Exchange," says Garnet Voss.
+
+There isn't any brown in it at all. It's just a voice. It might be anybody's.
+
+"I thought you'd gone," you say.
+
+"No. I stayed to do the pumps. The pumps have stopped." You can hear that they have. "I wondered if I might ask you for something. You've been very patient. I'd like to say a thing, and I'd like them to hear it. All of them. Whoever's left. Could you do that?" He clears his throat. "I don't believe I could do it twice," says Mr Voss.
+
+> Stay where you are. Somebody's got to be at the board. -> stay
+> Take the leather case, and go down to the bridge. -> river
+> "They're all on, Mr Voss. Go ahead." -> ending-voss

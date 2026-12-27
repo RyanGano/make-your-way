@@ -18,7 +18,7 @@
     },
     {
       "id": "tower",
-      "summary": "Nell, properly. What she sees: a white smoke at noon, a brown one at one, a black one now. White's grass, brown's bush, black's going. It's moving at the pace of a horse. She's reported it to Voss three times. She describes the valley laid out below her, which gives the reader the map: town, Low Road, the tramway, the railway. She's fond of her goat. Voss's car is going down Main Street towards the post office, very fast: she can see the dust. Choices: warn the farms on Low Road, all on one wire; wait for Mr Voss, and have it out with him.",
+      "summary": "Nell, properly. What she sees: a white smoke at noon, a brown one at one, a black one now. White's grass, brown's bush, black's going. It's moving at the pace of a horse. She's reported it to Voss three times. She describes the valley laid out below her, which gives the reader the map: town, Low Road, the tramway, the railway. She's fond of her goat. Voss's car is going down Main Street towards the post office, very fast: she can see the dust. Choices: warn the farms on Low Road, all on one wire; wait for Mr Voss, and have it out with him. REVISED: Nell's bearing is about two-six-five, nearly due west. She's reported it to Voss three times counting this one.",
       "words": 780,
       "art": "fire-tower",
       "to": [
@@ -48,7 +48,7 @@
     },
     {
       "id": "partyline",
-      "summary": "Low Road: one wire, five houses. You ring all the codes at once, and there they all are, breathing. You tell them what you know. Abel's seen worse, in '98. Mrs Hallam's brisk; she's got a horse float. The Misses Tuttle each addresses you, and neither addresses the other. Somebody quite small is on as well: Billy, who says that Mum and Dad have gone to help with a firebreak at Sugarloaf. What to do with sacks, gutters, buckets. Choices: the Misses Tuttle are both staying on the line, and won't say why; Billy's staying on as well.",
+      "summary": "Low Road: one wire, five houses. You ring all the codes at once, and there they all are, breathing. You tell them what you know. Abel's seen worse, in '98. Mrs Hallam's brisk; she's got a horse float. The Misses Tuttle each addresses you, and neither addresses the other. Somebody quite small is on as well: Billy, who says that Mum and Dad have gone to help with a firebreak at Sugarloaf. What to do with sacks, gutters, buckets. Choices: the Misses Tuttle are both staying on the line, and won't say why; Billy's staying on as well. REVISED: Billy's parents are at Warrigal for the day, back on the evening train. One shutter for Low Road.",
       "words": 780,
       "art": "party-line",
       "to": [
@@ -58,7 +58,7 @@
     },
     {
       "id": "voss",
-      "summary": "Voss in person at the counter: good hat, soot on one cuff. He's charming, and then he's reasonable, and then his hand's shaking. He asks you for one more hour. He offers to have a word about your permanent position. Whatever you say, he'll have to live here afterwards, and so will you. A flake of ash comes down between you on to the blotter, a whole gum leaf, black, with all its veins. You both look at it. He goes out without his hat. Choices: Billy Marsh's shutter's dropped, again; get the constable.",
+      "summary": "Voss in person at the counter: good hat, soot on one cuff. He's charming, and then he's reasonable, and then his hand's shaking. He asks you for one more hour. He offers to have a word about your permanent position. Whatever you say, he'll have to live here afterwards, and so will you. A flake of ash comes down between you on to the blotter, a whole gum leaf, black, with all its veins. You both look at it. He goes out without his hat. Choices: Billy Marsh's shutter's dropped, again; get the constable. REVISED: Low Road's shutter drops, and it's Billy. Voss lets slip: 'It was out. I walked it myself.'",
       "words": 780,
       "art": "voss-counter",
       "to": [
@@ -68,7 +68,7 @@
     },
     {
       "id": "cutters",
-      "summary": "Number Two: Dot, shouting over a line that crackles like a frying pan. Fourteen men, her two girls, Peg and Joanie. The foreman's told them to sit tight. She holds the receiver out of the cookhouse window, so that you can hear it: a noise like a train that doesn't arrive. You tell her what you'd do. 'Is that an order, Exchange?' 'I haven't got any orders.' 'Then it'll have to be good advice.' She'll have it out with the foreman. The line goes, and comes back, and goes. Choices: the constable; the two lights that have dropped together: both of the Misses Tuttle.",
+      "summary": "Number Two: Dot, shouting over a line that crackles like a frying pan. Fourteen men, her two girls, Peg and Joanie. The foreman's told them to sit tight. She holds the receiver out of the cookhouse window, so that you can hear it: a noise like a train that doesn't arrive. You tell her what you'd do. 'Is that an order, Exchange?' 'I haven't got any orders.' 'Then it'll have to be good advice.' She'll have it out with the foreman. The line goes, and comes back, and goes. Choices: the constable; the two lights that have dropped together: both of the Misses Tuttle. REVISED: Dot mentions yesterday's burning-off. The last choice: Low Road's shutter, and it's both Tuttles at once.",
       "words": 780,
       "art": "cookhouse-dot",
       "to": [
@@ -78,7 +78,7 @@
     },
     {
       "id": "sisters",
-      "summary": "Enid on one ring and Olive on another. Each wants you to tell the other something. 'Kindly inform my sister that her gutters are full of leaves.' You're the go-between for twenty years of silence: it was about a young man, or a piano, or whose turn it was, they don't agree. Two cars, and each can only drive with the other's glasses, or some such. You could join the two lines, take out your key, and make them talk. Late afternoon. Whichever, they start on the gutters. Choices: join them, and get back to the board: something's happening to the light; join them, and stay on the line yourself to see them through it, whatever else drops.",
+      "summary": "Enid on one ring and Olive on another. Each wants you to tell the other something. 'Kindly inform my sister that her gutters are full of leaves.' You're the go-between for twenty years of silence: it was about a young man, or a piano, or whose turn it was, they don't agree. Two cars, and each can only drive with the other's glasses, or some such. You could join the two lines, take out your key, and make them talk. Late afternoon. Whichever, they start on the gutters. Choices: join them, and get back to the board: something's happening to the light; join them, and stay on the line yourself to see them through it, whatever else drops. REVISED: They've always been on the same wire, each talking to you as if the other weren't there. Choices: pull out your cord, and leave them alone with each other; stay on to see them through it.",
       "words": 780,
       "art": "tuttle-twins",
       "to": [
@@ -88,7 +88,7 @@
     },
     {
       "id": "billy",
-      "summary": "Billy, eight, on a stool. He'd like the time. Then he'd like to know, just out of interest, how far a fire can see. June's asleep. Frogs have come into the laundry, eleven of them, and he's put them in the copper. You give him jobs: fill the bath, shut the windows, put on boots and woollen things, put June's bonnet on; ring me every half-hour, for the time. Mrs Hallam rings in: she'll be going by there with the float, she'll fetch him. So that's that. It's a quarter past five. Choices: back to the board: the room's gone brown; it's four miles, and there's a bicycle by the door: go yourself.",
+      "summary": "Billy, eight, on a stool. He'd like the time. Then he'd like to know, just out of interest, how far a fire can see. June's asleep. Frogs have come into the laundry, eleven of them, and he's put them in the copper. You give him jobs: fill the bath, shut the windows, put on boots and woollen things, put June's bonnet on; ring me every half-hour, for the time. Mrs Hallam rings in: she'll be going by there with the float, she'll fetch him. So that's that. It's a quarter past five. Choices: back to the board: the room's gone brown; it's four miles, and there's a bicycle by the door: go yourself. REVISED: You tell him to ring at a quarter past eight if he's still there; he won't be; Mrs Hallam's fetching him.",
       "words": 780,
       "art": "billy-stool",
       "to": [
@@ -108,7 +108,7 @@
     },
     {
       "id": "smoke",
-      "summary": "Half past five and it's night. The sun's a red coin, and then nothing. Hens go to roost. Every shutter on the board drops at once. For everybody: the fire's over Sugarloaf and running south down the west side of the valley; Dot, faint: they're coming down the tramway on the log trolley, all seventeen; Reece will send people out by Low Road, eastward, away from it; Mrs Hallam, somebody says, has got the Marsh children; Mrs Cope, from Warrigal, with a mouth full of cotton wool: she's put the Warrigal girl off the board and sat down at it: 'I am the other end of your line. Stand up straight'; Alby Quill has heard of an empty train at Warrigal, and can't ask for it without an order. Voss rings: tell them it's all in hand. Forty people want to know what to do. Choices: the general ring; the train; the tramway: seventeen people on a trolley with no brakes to speak of.",
+      "summary": "Half past five and it's night. The sun's a red coin, and then nothing. Hens go to roost. Every shutter on the board drops at once. For everybody: the fire's over Sugarloaf and running south down the west side of the valley; Dot, faint: they're coming down the tramway on the log trolley, all seventeen; Reece will send people out by Low Road, eastward, away from it; Mrs Hallam, somebody says, has got the Marsh children; Mrs Cope, from Warrigal, with a mouth full of cotton wool: she's put the Warrigal girl off the board and sat down at it: 'I am the other end of your line. Stand up straight'; Alby Quill has heard of an empty train at Warrigal, and can't ask for it without an order. Voss rings: tell them it's all in hand. Forty people want to know what to do. Choices: the general ring; the train; the tramway: seventeen people on a trolley with no brakes to speak of. REVISED: Reece, Mrs Cope as planned.",
       "words": 950,
       "art": "dark-street",
       "to": [
@@ -141,7 +141,7 @@
     },
     {
       "id": "tramway",
-      "summary": "The tramway: one wire, an old one, slung along it from tree to tree, with a telephone in a box at every siding. Dot stops at each, and rings. Seventeen on a log trolley, with a sprag of wood for a brake. Nine miles, all of it down. The fire's on their left. Con Doyle the linesman's up a pole, keeping that wire alive with his own two hands. The points at the bottom are set for the mill pond. Someone's got to change them. Choices: stay on with Dot, siding by siding; the station: Alby can get at those points, and he's got a guard coming up on the line who must know they're there; leave the points as they are: the pond's deep, and it's wet.",
+      "summary": "The tramway: one wire, an old one, slung along it from tree to tree, with a telephone in a box at every siding. Dot stops at each, and rings. Seventeen on a log trolley, with a sprag of wood for a brake. Nine miles, all of it down. The fire's on their left. Con Doyle the linesman's up a pole, keeping that wire alive with his own two hands. The points at the bottom are set for the mill pond. Someone's got to change them. Choices: stay on with Dot, siding by siding; the station: Alby can get at those points, and he's got a guard coming up on the line who must know they're there; leave the points as they are: the pond's deep, and it's wet. REVISED: Fire on their right. A tree across the line holds them up.",
       "words": 780,
       "art": "log-trolley",
       "to": [
@@ -152,7 +152,7 @@
     },
     {
       "id": "hall",
-      "summary": "The hall, by its one telephone: Mrs Pruett the schoolteacher, in charge of a hundred people, a piano, and somebody's cow. Wet blankets at the windows. Seven o'clock. The roar goes by to the west, like a sea; you hear it down the wire, and through your own wall. Then it's past. They start singing. Everybody says it's over. Somebody says, thank God, there's a change coming, you can smell it. They'd like to go home, or go off down Low Road after the others. Choices: something about that change bothers you: ring the weather bureau; tell them, change or no change, to go and sit in the middle of the cricket ground.",
+      "summary": "The hall, by its one telephone: Mrs Pruett the schoolteacher, in charge of a hundred people, a piano, and somebody's cow. Wet blankets at the windows. Seven o'clock. The roar goes by to the west, like a sea; you hear it down the wire, and through your own wall. Then it's past. They start singing. Everybody says it's over. Somebody says, thank God, there's a change coming, you can smell it. They'd like to go home, or go off down Low Road after the others. Choices: something about that change bothers you: ring the weather bureau; tell them, change or no change, to go and sit in the middle of the cricket ground. REVISED: Prompt for the bureau: they want to know what time it'll be cool enough to go home.",
       "words": 780,
       "art": "hall-blankets",
       "to": [
@@ -162,7 +162,7 @@
     },
     {
       "id": "lowroad",
-      "summary": "Low Road at dusk, by the telephones of the five farms as the cars go past. Thirty cars and carts and a steamroller. You track them from house to house: Abel counts them by; Miss Enid takes numbers; Miss Olive gives out water. Then at Ferny Ford there's a tree down, and they've stopped, all in a line, eleven miles out, among tall timber. It's safe there: it's east. The fire's gone by to the west; the glow's going down. The wind's dropping. Choices: something about that wind bothers you: ring the bureau; they've got saws: get that tree shifted, and get them right out over the ford before anything else.",
+      "summary": "Low Road at dusk, by the telephones of the five farms as the cars go past. Thirty cars and carts and a steamroller. You track them from house to house: Abel counts them by; Miss Enid takes numbers; Miss Olive gives out water. Then at Ferny Ford there's a tree down, and they've stopped, all in a line, eleven miles out, among tall timber. It's safe there: it's east. The fire's gone by to the west; the glow's going down. The wind's dropping. Choices: something about that wind bothers you: ring the bureau; they've got saws: get that tree shifted, and get them right out over the ford before anything else. REVISED: Tree six feet through at the ford; two and a half hours' sawing. Prompt for the bureau: is it safe to camp there for the night? The other choice: get them sawing now.",
       "words": 780,
       "art": "low-road-cars",
       "to": [
@@ -172,7 +172,7 @@
     },
     {
       "id": "guard",
-      "summary": "The train, coming up from Warrigal in the dark: Mr Lovelock, the guard, ringing from every halt on the way with a voice like a hymn. Mrs Cope passes him from box to box. Sleepers are alight. There's a trestle at Eleven Mile that he doesn't like. He's got eleven cattle trucks and he'd like to know if there's a tune anybody wants. (How the train came to be sent isn't said: for some readers you got it, for others it was Alby.) He's stopped, at the trestle. It'll bear one crossing, he thinks; perhaps two. Choices: before he goes over, find out about the weather: ring the bureau; tell him to come.",
+      "summary": "The train, coming up from Warrigal in the dark: Mr Lovelock, the guard, ringing from every halt on the way with a voice like a hymn. Mrs Cope passes him from box to box. Sleepers are alight. There's a trestle at Eleven Mile that he doesn't like. He's got eleven cattle trucks and he'd like to know if there's a tune anybody wants. (How the train came to be sent isn't said: for some readers you got it, for others it was Alby.) He's stopped, at the trestle. It'll bear one crossing, he thinks; perhaps two. Choices: before he goes over, find out about the weather: ring the bureau; tell him to come. REVISED: He's at Eleven Mile and wants to know what the wind'll do before he tries the trestle. He says that if he hears nothing he'll go back.",
       "words": 780,
       "art": "guards-van",
       "to": [
@@ -182,7 +182,7 @@
     },
     {
       "id": "trolley",
-      "summary": "The trolley, siding by siding, with Dot. Fifteen Mile; Slab Hut; the Horseshoe. The sprag's burning. They sing to keep the girls quiet. Then the tunnel: a hundred yards of it, cut through the rock, dripping. And in front of the tunnel, on the town side, there's a trestle alight. They're in there with the trolley across the mouth. They're all right. They can wait, or they can walk. The line's very faint. Wind's going down, Dot says. It's gone quite nice. Choices: something about that wind bothers you: ring the bureau; tell them to stop there, all night, whatever anybody says.",
+      "summary": "The trolley, siding by siding, with Dot. Fifteen Mile; Slab Hut; the Horseshoe. The sprag's burning. They sing to keep the girls quiet. Then the tunnel: a hundred yards of it, cut through the rock, dripping. And in front of the tunnel, on the town side, there's a trestle alight. They're in there with the trolley across the mouth. They're all right. They can wait, or they can walk. The line's very faint. Wind's going down, Dot says. It's gone quite nice. Choices: something about that wind bothers you: ring the bureau; tell them to stop there, all night, whatever anybody says. REVISED: Sidings: Seven Mile, Slab Hut, the Horseshoe. Prompt for the bureau: Dot asks if it's gone cool in town too.",
       "words": 780,
       "art": "tramway-tunnel",
       "to": [
@@ -192,7 +192,7 @@
     },
     {
       "id": "bureau",
-      "summary": "A quarter past eight. For everybody: the front's gone by on the west; the glow's going down; people are saying that it's over. You ask Mrs Cope for the Weather Bureau in the city. A junior called Mr Lamb, by himself, with a chart. He's delighted: there's a cool change coming, it's through at the coast already, it'll be with you by about twenty past ten. South-westerly, forty miles an hour. No one's told him there's a fire. You tell him. There's a silence. He asks you how long it is. Ten miles, north to south. He explains, in a very small voice, what happens to the side of a fire when the wind turns: the flank becomes the front. Everybody who's gone east is in front of it. Two hours. Then a shutter drops: Low Road, long short. 'What time is it, please?' says Billy. Nobody came. Choices: the thirty cars on Low Road; Nell, on Mount Barrow, right in its way and the only one who can see the wind turn; Billy.",
+      "summary": "A quarter past eight. For everybody: the front's gone by on the west; the glow's going down; people are saying that it's over. You ask Mrs Cope for the Weather Bureau in the city. A junior called Mr Lamb, by himself, with a chart. He's delighted: there's a cool change coming, it's through at the coast already, it'll be with you by about twenty past ten. South-westerly, forty miles an hour. No one's told him there's a fire. You tell him. There's a silence. He asks you how long it is. Ten miles, north to south. He explains, in a very small voice, what happens to the side of a fire when the wind turns: the flank becomes the front. Everybody who's gone east is in front of it. Two hours. Then a shutter drops: Low Road, long short. 'What time is it, please?' says Billy. Nobody came. Choices: the thirty cars on Low Road; Nell, on Mount Barrow, right in its way and the only one who can see the wind turn; Billy. REVISED: State for everyone the seventeen (in the tunnel), the train (going back), the tree at the ford, and the hall. You share out the calls with Mrs Cope and Reece; the choice is whose voice you stay with.",
       "words": 950,
       "art": "weather-man",
       "to": [
@@ -203,7 +203,7 @@
     },
     {
       "id": "turnback",
-      "summary": "Low Road has to be brought back. (True for all: they're stopped at Ferny Ford with a tree down.) The nearest telephone is Miss Olive's, and the nearest car is Miss Enid's. One must drive and one must hold the lamp. (Some readers have made them speak, some not: here they've no choice.) You're telling people to drive back towards a fire. Nobody'd do that for a voice. Abel Finch does it: he stands out on the road with a lantern, he was here in '98. They come back, to the burnt ground this side of the bridge. The last cart's the steamroller. Choices: back to the board: the wires are starting to go; the steamroller won't make it back, and its driver would like a suggestion.",
+      "summary": "Low Road has to be brought back. (True for all: they're stopped at Ferny Ford with a tree down.) The nearest telephone is Miss Olive's, and the nearest car is Miss Enid's. One must drive and one must hold the lamp. (Some readers have made them speak, some not: here they've no choice.) You're telling people to drive back towards a fire. Nobody'd do that for a voice. Abel Finch does it: he stands out on the road with a lantern, he was here in '98. They come back, to the burnt ground this side of the bridge. The last cart's the steamroller. Choices: back to the board: the wires are starting to go; the steamroller won't make it back, and its driver would like a suggestion. REVISED: The Tuttles drive, collect Abel, leave him with his lantern where they must turn in to the burnt paddocks. Hallam's telephone reaches the queue. Mr Pym's steamroller can't make it: on the way to `lines` he leaves it and gets a lift; the other choice is to stay with him.",
       "words": 780,
       "art": "turning-cars",
       "to": [
@@ -213,7 +213,7 @@
     },
     {
       "id": "towerlast",
-      "summary": "Nell. You tell her what's coming, and when. She's quiet. She says that she'd wondered about that. She's got three quarters of an hour to get down, if she starts now; but nobody else will be able to see it turn. Without her, no one'll have any warning: with her, they'll have ten minutes. She'd like you to tell her what you think. The goat's called Mrs Simpson. There's a rock cleft below the tower, wet, where she keeps the butter. Choices: she'll watch till the minute it turns, and then go for the cleft, and you'll be on the line till then; tell her to go now; ask her to stay up there to the end.",
+      "summary": "Nell. You tell her what's coming, and when. She's quiet. She says that she'd wondered about that. She's got three quarters of an hour to get down, if she starts now; but nobody else will be able to see it turn. Without her, no one'll have any warning: with her, they'll have ten minutes. She'd like you to tell her what you think. The goat's called Mrs Simpson. There's a rock cleft below the tower, wet, where she keeps the butter. Choices: she'll watch till the minute it turns, and then go for the cleft, and you'll be on the line till then; tell her to go now; ask her to stay up there to the end. REVISED: Mr Lamb can't give the minute. Choices: watch till it turns and then go for the cleft; go now; stay to the end.",
       "words": 780,
       "art": "nell-goat",
       "to": [
@@ -224,7 +224,7 @@
     },
     {
       "id": "child",
-      "summary": "Billy. Nobody came: Mrs Hallam thought Mrs Orr had, and Mrs Orr thought Mrs Hallam. He isn't cross. He's done the bath. You need a place with nothing on it to burn. You go through the farm with him, by ear, room by room, paddock by paddock: the dam's dry, the house is wood; Dad's potato ground, ploughed last week, nine acres, bare as a plate. He must take June to the middle of it, with wet blankets, and lie down in a furrow. The telephone won't reach. He'd like to know who'll tell him the time. You tell him to count. He's going to have to hang up. Choices: let him go, and get a car to him: there's one that's only half a mile off; the telephone's on a long cord: have him go as far as it will stretch, under the tank stand, and stay on with him until somebody comes.",
+      "summary": "Billy. Nobody came: Mrs Hallam thought Mrs Orr had, and Mrs Orr thought Mrs Hallam. He isn't cross. He's done the bath. You need a place with nothing on it to burn. You go through the farm with him, by ear, room by room, paddock by paddock: the dam's dry, the house is wood; Dad's potato ground, ploughed last week, nine acres, bare as a plate. He must take June to the middle of it, with wet blankets, and lie down in a furrow. The telephone won't reach. He'd like to know who'll tell him the time. You tell him to count. He's going to have to hang up. Choices: let him go, and get a car to him: there's one that's only half a mile off; the telephone's on a long cord: have him go as far as it will stretch, under the tank stand, and stay on with him until somebody comes. REVISED: Choices: send him now to the paddock, and trust the Tuttles; keep him talking in the kitchen until the wind drops, and then send him.",
       "words": 780,
       "art": "potato-paddock",
       "to": [
@@ -234,7 +234,7 @@
     },
     {
       "id": "lines",
-      "summary": "Twenty to ten. For everybody: you've passed the warning to everyone you could reach. Now the lines go: a click, a shutter falling that nobody's rung, and it's dead when you plug it. The school. The church. Abel. You call the roll. Con Doyle's whistle from a pole on the bridge, still cheerful: he's holding the last of it together, but the board'll be dead in half an hour, if the roof isn't. He's left his spare test set, a telephone on a strap, on the hook behind your door. Mrs Cope: you've leave to go. The constable, at the window: everybody out. A shutter drops: the town mill. It's Voss. Choices: stay; take the test set down to the bridge, and clip on there; Voss has something to say, and he wants everyone on the line to hear it.",
+      "summary": "Twenty to ten. For everybody: you've passed the warning to everyone you could reach. Now the lines go: a click, a shutter falling that nobody's rung, and it's dead when you plug it. The school. The church. Abel. You call the roll. Con Doyle's whistle from a pole on the bridge, still cheerful: he's holding the last of it together, but the board'll be dead in half an hour, if the roof isn't. He's left his spare test set, a telephone on a strap, on the hook behind your door. Mrs Cope: you've leave to go. The constable, at the window: everybody out. A shutter drops: the town mill. It's Voss. Choices: stay; take the test set down to the bridge, and clip on there; Voss has something to say, and he wants everyone on the line to hear it. REVISED: Station-yard fire explains the poles. Everyone's been warned; outcomes unknown; last carts still on the road. Before you'd leave you must cord everything together.",
       "words": 780,
       "art": "dropping-shutters",
       "to": [
@@ -255,7 +255,7 @@
     },
     {
       "id": "river",
-      "summary": "You leave the board, and it's like putting down a baby. The street, by its own light. The bridge, the swimming hole beneath it full of people up to their necks, and a horse. Con's at the top of the pole. He shows you where to clip on: the whole valley comes up the wire into your ear, small and clear, from the outside. You're sitting on a bridge rail with a telephone on a strap. Con has burned his hands. The wind stops. Choices: ring everyone who's left; there are children in the water, and somebody must get down there; the wire's parted at the top of the pole, and Con's hands are no good: climb.",
+      "summary": "You leave the board, and it's like putting down a baby. The street, by its own light. The bridge, the swimming hole beneath it full of people up to their necks, and a horse. Con's at the top of the pole. He shows you where to clip on: the whole valley comes up the wire into your ear, small and clear, from the outside. You're sitting on a bridge rail with a telephone on a strap. Con has burned his hands. The wind stops. Choices: ring everyone who's left; there are children in the water, and somebody must get down there; the wire's parted at the top of the pole, and Con's hands are no good: climb. REVISED: In the water under the bridge with the set held clear when the change comes.",
       "words": 780,
       "art": "bridge-pole",
       "to": [
@@ -266,7 +266,7 @@
     },
     {
       "id": "change",
-      "summary": "Twenty past ten. Nothing moves. For everybody, wherever you're ringing from. It's the quietest you've ever heard it. A minute, two. You've got whoever's left on the one line, all joined. They wait. Then the first breath of it comes, on the other side of your face, cool, and it smells of the sea; and someone down the wire starts to cry with relief; and the whole eastern side of the hills stands up. Ten minutes. You talk them through. You don't say it'll be all right. You say what to do: heads down, wet cloth, stay on the bare ground, don't run. You say it over and over. And you go on after the line's gone, in case it's only gone at your end. Choices: call the roll; stop talking, and listen: there's something on the roof, or on the water; a shutter drops, or there's a ring, on a line that's been dead for an hour.",
+      "summary": "Twenty past ten. Nothing moves. For everybody, wherever you're ringing from. It's the quietest you've ever heard it. A minute, two. You've got whoever's left on the one line, all joined. They wait. Then the first breath of it comes, on the other side of your face, cool, and it smells of the sea; and someone down the wire starts to cry with relief; and the whole eastern side of the hills stands up. Ten minutes. You talk them through. You don't say it'll be all right. You say what to do: heads down, wet cloth, stay on the bare ground, don't run. You say it over and over. And you go on after the line's gone, in case it's only gone at your end. Choices: call the roll; stop talking, and listen: there's something on the roof, or on the water; a shutter drops, or there's a ring, on a line that's been dead for an hour. REVISED: Not at a stated place. You hear it.",
       "words": 950,
       "art": "wind-turns",
       "to": [
@@ -277,14 +277,14 @@
     },
     {
       "id": "ending-sisters",
-      "summary": "You stay on while they talk. It takes the whole evening. It turns out it was about the piano. You miss everything else: Mrs Cope runs the valley from Warrigal by the trunk line, with cotton wool in her mouth, better than you'd have done. The Tuttles drive out together in one car, still arguing, and they've got nineteen people in it. The house burns down the middle; they rebuild it with a door in the wall.",
+      "summary": "You stay on while they talk. It takes the whole evening. It turns out it was about the piano. You miss everything else: Mrs Cope runs the valley from Warrigal by the trunk line, with cotton wool in her mouth, better than you'd have done. The Tuttles drive out together in one car, still arguing, and they've got nineteen people in it. The house burns down the middle; they rebuild it with a door in the wall. REVISED: You plug where Mrs Cope tells you with one hand, and listen with half an ear. Billy, June and the frogs are among the nineteen in the car.",
       "words": 430,
       "art": "tuttle-twins",
       "end": "Two Short, Three Short"
     },
     {
       "id": "ending-bicycle",
-      "summary": "You break the third rule and take the bicycle. Four miles, uphill, in the brown light. He opens the door. 'You're not Mrs Hallam.' 'I'm the Exchange.' He's disappointed: he'd thought that you'd be bigger. You get him, June and eleven frogs in a billycan home on the bicycle, against the wind. When you come in, the constable's at the board, with a cord in each hand and a third in his teeth. You teach him. The two of you do it together.",
+      "summary": "You break the third rule and take the bicycle. Four miles, uphill, in the brown light. He opens the door. 'You're not Mrs Hallam.' 'I'm the Exchange.' He's disappointed: he'd thought that you'd be bigger. You get him, June and eleven frogs in a billycan home on the bicycle, against the wind. When you come in, the constable's at the board, with a cord in each hand and a third in his teeth. You teach him. The two of you do it together. REVISED: The wind's against you going out.",
       "words": 430,
       "art": "billy-stool",
       "end": "Four Miles"
@@ -305,21 +305,21 @@
     },
     {
       "id": "ending-oval",
-      "summary": "They go and sit on the cricket ground, grumbling, all hundred of them, and the cow, in the middle of the pitch, under wet blankets and the piano cover. The change comes; the fire goes round them on both sides, like water round a stone. The hall goes. In the morning it's a ring of black with a green square in it. The curator's furious about the pitch. They play on it at Easter. You bat at eleven.",
+      "summary": "They go and sit on the cricket ground, grumbling, all hundred of them, and the cow, in the middle of the pitch, under wet blankets and the piano cover. The change comes; the fire goes round them on both sides, like water round a stone. The hall goes. In the morning it's a ring of black with a green square in it. The curator's furious about the pitch. They play on it at Easter. You bat at eleven. REVISED: A brown square in the black.",
       "words": 440,
       "art": "hall-blankets",
       "end": "Stumps"
     },
     {
       "id": "ending-ford",
-      "summary": "You get the tree sawn, the lot of them over the ford, and on to the plain by ten o'clock; it comes up behind them and stops at the water. Thirty cars in a paddock. You did it without ever finding out what it was about that wind; you hear it from the weather man, a week later, and have to sit down. Those who'd stopped in the town went into the creek. You keep the list of number plates that Miss Enid took down.",
+      "summary": "You get the tree sawn, the lot of them over the ford, and on to the plain by ten o'clock; it comes up behind them and stops at the water. Thirty cars in a paddock. You did it without ever finding out what it was about that wind; you hear it from the weather man, a week later, and have to sit down. Those who'd stopped in the town went into the creek. You keep the list of number plates that Miss Enid took down. REVISED: Enid's list includes 'Marsh, two, and frogs': the Hallams had come away without them, and the Tuttles hadn't. They finish sawing at ten.",
       "words": 440,
       "art": "low-road-cars",
       "end": "Ferny Ford"
     },
     {
       "id": "ending-train",
-      "summary": "He comes over the trestle, slowly, singing, and it goes down behind the guard's van like a set of matches. So there's a train in Mundy's Creek with no way out. He backs it into the railway cutting, all stone, with two hundred people in the trucks and the doors shut and the engine playing its hose on them. It smells of cattle and lasts for forty minutes. Mr Lovelock conducts. You're in the third truck with the receiver still in your hand.",
+      "summary": "He comes over the trestle, slowly, singing, and it goes down behind the guard's van like a set of matches. So there's a train in Mundy's Creek with no way out. He backs it into the railway cutting, all stone, with two hundred people in the trucks and the doors shut and the engine playing its hose on them. It smells of cattle and lasts for forty minutes. Mr Lovelock conducts. You're in the third truck with the receiver still in your hand. REVISED: A hundred people.",
       "words": 440,
       "art": "guards-van",
       "end": "Eleven Cattle Trucks"
@@ -333,42 +333,42 @@
     },
     {
       "id": "ending-steamroller",
-      "summary": "The steamroller can do four miles an hour. Its driver, Mr Pym, is very calm. You have him turn round and go straight at the grass paddock on the bend, back and forth, back and forth, till he's rolled himself a patch of bare earth the size of a tennis court, with eleven people on it who couldn't get back. In the morning there's a perfectly flat square in the middle of it all. It's the best tennis court in the district.",
+      "summary": "The steamroller can do four miles an hour. Its driver, Mr Pym, is very calm. You have him turn round and go straight at the grass paddock on the bend, back and forth, back and forth, till he's rolled himself a patch of bare earth the size of a tennis court, with eleven people on it who couldn't get back. In the morning there's a perfectly flat square in the middle of it all. It's the best tennis court in the district. REVISED: Mr Pym drags a borrowed plough behind it. End at the moment the fire's passed. The cars are in the black paddocks.",
       "words": 430,
       "art": "turning-cars",
       "end": "The Steamroller"
     },
     {
       "id": "ending-tower",
-      "summary": "Nell stays to the end, since you asked it of her. She gives you the front by bearings, minute after minute, and the whole valley moves by her voice, and everyone in it lives. Then she says, 'It's rather close. Good night, Exchange.' That's all. They name the lookout after her. You keep the line in the board, with its own shutter; you've never let them use it for anyone else. Sad and quiet, no description. The goat walks into town on the third day.",
+      "summary": "Nell stays to the end, since you asked it of her. She gives you the front by bearings, minute after minute, and the whole valley moves by her voice, and everyone in it lives. Then she says, 'It's rather close. Good night, Exchange.' That's all. They name the lookout after her. You keep the line in the board, with its own shutter; you've never let them use it for anyone else. Sad and quiet, no description. The goat walks into town on the third day. REVISED: She stays past the last moment when she could reach the cleft.",
       "words": 440,
       "art": "fire-tower",
       "end": "Bearing"
     },
     {
       "id": "ending-goat",
-      "summary": "You tell her to go now. She goes, with the goat, down the south side, grumbling the whole way that you've put out the valley's eyes. The change catches everybody without the ten minutes. It's close: people get into the creek with their shoes on, the school goes, and half the street. No one's lost. Nell isn't sure that she forgives you. She thinks it over for a year, and then sends you a cheese.",
+      "summary": "You tell her to go now. She goes, with the goat, down the south side, grumbling the whole way that you've put out the valley's eyes. The change catches everybody without the ten minutes. It's close: people get into the creek with their shoes on, the school goes, and half the street. No one's lost. Nell isn't sure that she forgives you. She thinks it over for a year, and then sends you a cheese. REVISED: She comes down early to Marsh's potato ground, and finds Billy and June there.",
       "words": 430,
       "art": "nell-goat",
       "end": "Mrs Simpson"
     },
     {
       "id": "ending-lullaby",
-      "summary": "You stay on with Billy. He's under the tank stand with June, and the tank's got a tap. You tell him the time every minute. You tell him about frogs, of which you know nothing, and he puts you right. You leave every other shutter to drop. Somewhere after ten the line goes. You go on telling him the time. At four in the morning a car pulls up, with two old ladies in it, one driving and one holding the lamp, and a boy asleep, and a baby in a hat box. He's got a message for you: the clock in the post office is four minutes fast.",
+      "summary": "You stay on with Billy. He's under the tank stand with June, and the tank's got a tap. You tell him the time every minute. You tell him about frogs, of which you know nothing, and he puts you right. You leave every other shutter to drop. Somewhere after ten the line goes. You go on telling him the time. At four in the morning a car pulls up, with two old ladies in it, one driving and one holding the lamp, and a boy asleep, and a baby in a hat box. He's got a message for you: the clock in the post office is four minutes fast. REVISED: You kept him in the kitchen till the wind dropped, then sent him out with June; the receiver's hanging; you go on telling the time to an empty kitchen. Mrs Cope took the other shutters.",
       "words": 440,
       "art": "potato-paddock",
       "end": "What Time Is It, Please?"
     },
     {
       "id": "ending-voss",
-      "summary": "You join up all that's left. Voss says it, all of it, in that beautiful voice, with nothing round it: it was me, I lit it, I asked the Exchange to keep quiet. Nobody answers. Then Dot, or somebody, says, 'Well, are you going to blow that whistle, or aren't you?' He blows the mill whistle until morning, and people walk to it through the smoke. The mill burns to its last wall. He does two years, and comes back, and nobody knows what to do about it. On the anniversary somebody asks him to blow it.",
+      "summary": "You join up all that's left. Voss says it, all of it, in that beautiful voice, with nothing round it: it was me, I lit it, I asked the Exchange to keep quiet. Nobody answers. Then Dot, or somebody, says, 'Well, are you going to blow that whistle, or aren't you?' He blows the mill whistle until morning, and people walk to it through the smoke. The mill burns to its last wall. He does two years, and comes back, and nobody knows what to do about it. On the anniversary somebody asks him to blow it. REVISED: The whistle brings people to the mill pond. Billy's heard on the wire.",
       "words": 440,
       "art": "voss-telephone",
       "end": "Everyone on the Line"
     },
     {
       "id": "ending-boots",
-      "summary": "She orders you out, in the voice, and you go, by the back, in wet boots, with the board under your arm: just the one strip of it, the twelve shutters for Low Road and Main Street. The post office goes down behind you. You sit in the horse trough with it on your knees. They set the new one round it. The scorch marks are still there. Mrs Cope says it's government property and that you should've had it signed for.",
+      "summary": "She orders you out, in the voice, and you go, by the back, in wet boots, with the board under your arm: just the one strip of it, the twelve shutters for Low Road and Main Street. The post office goes down behind you. You sit in the horse trough with it on your knees. They set the new one round it. The scorch marks are still there. Mrs Cope says it's government property and that you should've had it signed for. REVISED: One strip of the board, for Main Street and Low Road.",
       "words": 430,
       "art": "wet-blankets",
       "end": "The Door"
@@ -382,42 +382,42 @@
     },
     {
       "id": "ending-roll",
-      "summary": "You call the roll. It takes until dawn; one by one they answer, from wherever they've got to: other people's telephones, the railway, a boy on a horse. Nell, by mirror, from the top of the burnt hill: flash, flash. You tick them off in Mrs Cope's book. Two hundred and eleven. The last is yourself: Mrs Cope asks. 'And the Exchange?' You find that you haven't got any voice left. The fullest ending. Someone rings, quite early, to ask the time.",
+      "summary": "You call the roll. It takes until dawn; one by one they answer, from wherever they've got to: other people's telephones, the railway, a boy on a horse. Nell, by mirror, from the top of the burnt hill: flash, flash. You tick them off in Mrs Cope's book. Two hundred and eleven. The last is yourself: Mrs Cope asks. 'And the Exchange?' You find that you haven't got any voice left. The fullest ending. Someone rings, quite early, to ask the time. REVISED: From either place, you're back at the board by first light. Billy's parents. Most answers come by messenger.",
       "words": 480,
       "art": "exchange-board",
       "end": "Roll Call"
     },
     {
       "id": "ending-commissioner",
-      "summary": "You tell the railway commissioner everything, in his bath. He's an old engine driver, and nobody's asked him for anything but his signature in eleven years. He comes himself: he has the line cleared, he gets on the footplate at Warrigal in a dressing gown, and he brings the train through before eight, at sixty, with a cigar. The town's emptied by the time the wind turns. He signs the form afterwards, in soot.",
+      "summary": "You tell the railway commissioner everything, in his bath. He's an old engine driver, and nobody's asked him for anything but his signature in eleven years. He comes himself: he has the line cleared, he gets on the footplate at Warrigal in a dressing gown, and he brings the train through before eight, at sixty, with a cigar. The town's emptied by the time the wind turns. He signs the form afterwards, in soot. REVISED: He's at the Railway Hotel in Warrigal, on inspection.",
       "words": 440,
       "art": "engine-shed",
       "end": "The Commissioner's Bath"
     },
     {
       "id": "ending-pond",
-      "summary": "You let the points alone. The trolley comes down the last mile like the end of the world and goes into the mill pond at forty miles an hour with all seventeen aboard, and a ham. It's nine feet deep. They stop there, up to their chins, among the floating logs, for the whole night, the wettest people in the valley. The foreman can't swim; Dot holds him up by the braces. It's in the record books for the longest jump by a log trolley.",
+      "summary": "You let the points alone. The trolley comes down the last mile like the end of the world and goes into the mill pond at forty miles an hour with all seventeen aboard, and a ham. It's nine feet deep. They stop there, up to their chins, among the floating logs, for the whole night, the wettest people in the valley. The foreman can't swim; Dot holds him up by the braces. It's in the record books for the longest jump by a log trolley. REVISED: Twenty miles an hour, near end clear of logs. End on the girls.",
       "words": 440,
       "art": "log-trolley",
       "end": "The Mill Pond"
     },
     {
       "id": "ending-joint",
-      "summary": "You climb. The two ends of the wire are a hand's breadth apart, and there's nothing to join them with; so you hold one in each hand, and it goes through you: you can feel it, all the valley's voices, like bees. You hang there in Con's belt until dawn. You can't speak to anybody, or hear them. You're only the wire. They all got through to one another. Nobody ever knew it had been out.",
+      "summary": "You climb. The two ends of the wire are a hand's breadth apart, and there's nothing to join them with; so you hold one in each hand, and it goes through you: you can feel it, all the valley's voices, like bees. You hang there in Con's belt until dawn. You can't speak to anybody, or hear them. You're only the wire. They all got through to one another. Nobody ever knew it had been out. REVISED: You bridge the gap with the test set's own leads, so you've no telephone; you come down into the creek, and hear nothing.",
       "words": 450,
       "art": "bridge-pole",
       "end": "Con's Pole"
     },
     {
       "id": "ending-rain",
-      "summary": "You stop talking, and there's a tick, and then a tick. It isn't embers. It rains, big and warm and dirty, then properly. It comes down in the middle of it all, too late for the post office and the mill, and just in time for everybody else. People come out and stand with their mouths open. You've been told so many times, down so many wires, what it sounded like where they were, that you feel you've been in the whole valley at once. You go to sleep on the counter with the headphones on.",
+      "summary": "You stop talking, and there's a tick, and then a tick. It isn't embers. It rains, big and warm and dirty, then properly. It comes down in the middle of it all, too late for the post office and the mill, and just in time for everybody else. People come out and stand with their mouths open. You've been told so many times, down so many wires, what it sounded like where they were, that you feel you've been in the whole valley at once. You go to sleep on the counter with the headphones on. REVISED: You go to sleep where you are, still listening. The hall and the mill are lost. Billy's furrow and Dot's tunnel are among the places.",
       "words": 440,
       "art": "wind-turns",
       "end": "Rain"
     },
     {
       "id": "ending-wrongnumber",
-      "summary": "It's a line that's been out for years: the old Sugarloaf post, number nineteen, burnt in '98. You plug it in. It's a very clear line. A voice, an operator's voice, tired and polite, says that everybody's down at the creek; she's sent them all to the bridge; is that all right? You say that it is. She says, 'Then I'll close the board.' Abel tells you afterwards who had the exchange in '98. Con says that there's no wire on nineteen. A light, eerie ending, kind and not frightening.",
+      "summary": "It's a line that's been out for years: the old Sugarloaf post, number nineteen, burnt in '98. You plug it in. It's a very clear line. A voice, an operator's voice, tired and polite, says that everybody's down at the creek; she's sent them all to the bridge; is that all right? You say that it is. She says, 'Then I'll close the board.' Abel tells you afterwards who had the exchange in '98. Con says that there's no wire on nineteen. A light, eerie ending, kind and not frightening. REVISED: A voice simply comes up on the wire, and says that it's number nineteen. '08.",
       "words": 440,
       "art": "dropping-shutters",
       "end": "Wrong Number"

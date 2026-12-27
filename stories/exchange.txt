@@ -18,7 +18,7 @@ You look up at the clock over the door. "Four minutes past two, Billy."
 
 "It's a hundred and eleven."
 
-"June's asleep. I'm minding her. There's a frog in the sink." He thinks. "That's all," says Billy, and he hangs up, and his shutter waits for you to push it closed.
+"June's asleep. I'm minding her till Mum and Dad's train. There's a frog in the sink." He thinks. "That's all," says Billy, and he hangs up, and his shutter waits for you to push it closed.
 
 It's a small room, at the back of the post office at Mundy's Creek, and there's one window in it, with a blanket over the glass to keep the sun out. There's a stool. There's a glass of water, warm as tea. In front of you is the board: forty little brass shutters in rows, a shelf of cords, and a set of headphones with a dent in it from somebody else's head. When a person in this valley winds the handle on their telephone, a shutter drops. You put in a cord, and say two words. They tell you who they want, and you ring, and put in the other end of the cord; and there are two people talking to each other who might be ten miles apart, and you did that.
 
@@ -30,7 +30,7 @@ Pinned up over the board there's a card, in a handwriting like a row of railings
 *Never repeat.*
 *Never leave the board.*
 
-That's Mrs Cope, the postmistress. She's thirty years in the job, and she took the early train to Warrigal this morning to have four teeth out. She looked at you for some time before she went. "You've a pleasant voice," she said. "That isn't the same as a firm one."
+That's Mrs Cope, the postmistress. She's thirty years in the job. She took the early train to Warrigal this morning, to have four teeth out, and she looked at you for some time before she went. "You've a pleasant voice," she said. "That isn't the same as a firm one."
 
 *Click.*
 
@@ -52,6 +52,12 @@ You give her the store. *Click, click.* That's both of the Misses Tuttle on Low 
 
 *Click.* The stationmaster, Alby Quill, would like it noted that the two-ten is eleven minutes late, and that this is because of the rails, which have got longer. He'd like the time that you noted it.
 
+*Click.* "Constable Reece," says Constable Reece, deepening it. He's twenty-six, and he's the whole of the police. "Has anybody handed in a set of false teeth?"
+
+*Click.* That one's the trunk line, the only wire that goes out of the valley, twenty-six miles down the railway to the town. "This is Mrs Cope," it says, "at the dentist's. I have three minutes. Is the board clean? Are you sitting up?"
+
+You sit up.
+
 *Click.*
 
 It's the shutter at the end of the top row, a bit apart from the others. It doesn't drop often. You put in the cord.
@@ -66,7 +72,7 @@ That's Nell Dray. There's a hut on legs on the top of Mount Barrow, ten miles of
 
 "I've had him twice," says Nell. "He thanked me."
 
-You ring Garnet Voss for her. He owns both of the mills, and most of what's between them. You hear him say, "My dear Miss Dray," and you take out your key like an honest person, and stop listening, and look at the wall.
+You ring Garnet Voss for her. He owns both of the mills, and most of what's between them, and it's his company that pays for the tower. You hear him say, "My dear Miss Dray," and you take out your key like an honest person, and stop listening, and look at the wall.
 
 The blanket over the window's moving. There's a wind getting up. It's been blowing from the north since breakfast, straight off a thousand miles of nothing, and it finds the gaps between the boards and leans in on you like somebody opening an oven to see if you're done.
 
@@ -89,3 +95,176 @@ You've got the cord in your hand. Behind the blanket the light's a peculiar colo
 > Put him through, and then ring the tower, and ask Nell what she can really see. -> tower
 > Put him through, and then ring the District Fire Officer at Warrigal, kindness or no kindness. -> district
 > Put him through, and leave the key open, and listen. -> listen
+
+## tower
+[art: fire-tower | The tower on Mount Barrow.]
+"Tower," says Nell Dray.
+
+"It's the Exchange. I wanted to ask you something."
+
+There's a pause. In the pause you can hear the wind going through her hut, and something small and hard walking about on a wooden floor.
+
+"Nobody does, as a rule," says Nell. "Go on."
+
+"What can you really see?"
+
+She doesn't answer straight away, and you like her for it. You hear a chair scrape. When she comes back on she's got a different voice, lower, with her eye up against something.
+
+"Noon," she says, "I had white smoke. White's grass, or it's green stuff, or a man with a billy. I rang Mr Voss. One o'clock, I had brown. That's bush. I rang him again. It's a quarter to three now, and it's black, with a bit of a lean to it, and black's *going*. When it's black it's making its own arrangements." The chair scrapes. "He told me that it was tree-heads. It may have been tree-heads yesterday."
+
+"How fast is it?"
+
+"I've been timing it between two dead trees," says Nell. "About as fast as a horse, when the horse isn't in a hurry."
+
+You find you've picked up the pencil. There's nothing in front of you to write on but the back of a telegram form. "I've never seen the valley," you say. "Not from above. I came in on the train, at night. I only know what everybody sounds like."
+
+"Do you, now?" says Nell; and then she gives it to you, as if she were laying a table.
+
+"You're in the bottom. Your town's about the size of my thumbnail. There's the creek running through it, and there's a bald patch, that's the cricket ground, and the bridge. Railway comes in from the south. Warrigal's down there somewhere, twenty-six miles, under the haze. North-west of you, that's the left-hand side of the page, there's Sugarloaf, with Number Two mill behind its shoulder. There's a tramway goes up there from the town, nine miles; I can see the cut. Now come across to the right. I'm up here in the top corner, on Barrow. And there's Low Road, coming out of the town and running up the creek towards me, past the farms. Five roofs. Then trees. Then trees. Then the ford."
+
+You've drawn it. It looks like a hand with the fingers spread.
+
+"Now lay your pencil on Sugarloaf," Nell says, "and draw it straight down the page. That's the wind. That's where it's going. It'll come down the *left* side of you, if it's got any manners. It'll go by."
+
+"And if it hasn't?"
+
+"Well, I've only got the one page," says Nell.
+
+The hard little feet come clicking over to the telephone. There's a sound like somebody eating a newspaper.
+
+"That's Mrs Simpson," says Nell. "She's a goat. I'd not have you think that I'd company." She moves the receiver away; you hear her say, "Not the *chart*, you devil." Then she's back. "I'll tell you what I don't care for, Exchange. I've had that man on the line three times. I say to him, there's smoke at two-six-five, and he says thank you. He never says, how much? He's never once asked me *how much*. Now, if it was my timber..."
+
+She stops. When she goes on, it's got no expression in it at all.
+
+"There's a motor car just come out of the gates at the bottom mill. It's putting up a good deal of dust. It's gone by the hall. It's going along Main Street a sight faster than I'd go along Main Street." You hear the little brass wheel squeak as she turns the telescope. "It'll be a big fawn one," says Nell. "With the hood down. I'd say he's coming to see you."
+
+You look round at the door. It's shut. Beyond it there's the post office counter, and the public side, with the brass grille and the weighing scales, and a bell on a spring.
+
+He's got nothing to be cross about. You haven't said a word to anyone. Except that now you *know*; and it's odd how much heavier that makes the headphones.
+
+"Ring me," says Nell. "Whenever you like. I'm not going anywhere." The line hums. "It's a pleasure to be asked," she says stiffly, and she's gone.
+
+*It'll come down the left side of you.* You look at your bit of paper. There are five farms up the right-hand side, all of them on the one wire, and not one of them's got a window that looks west. If somebody were to tell them now, they'd have three hours. It takes about three hours to clean out a gutter, and fill a bath, and find a cat.
+
+Out in the street, a motor car stops, hard. A door slams.
+
+> Turn your back on the door, and ring Low Road. All five farms at once. -> partyline
+> Go out to the counter, and meet him. -> voss
+
+## district
+[art: district-officer | Nine fires, one telephone.]
+It takes you six minutes to get him. You go down the trunk line to Warrigal, and the girl on the board there tries the fire office, and the shire hall, and a public house.
+
+"Pell," says a voice like a rusted gate.
+
+"This is the Exchange at Mundy's Creek. We've got a fire behind Sugarloaf."
+
+"Join the queue," says the District Fire Officer.
+
+He isn't being rude. You can hear another telephone ringing in the room with him, and then another. Somebody's calling out the names of places, one after the other, like a porter: Tarn's Gap, Bellfield, the Two Sisters. "I've got nine," says Mr Pell. "I've got nine fires, and four hundred square miles, and thirty-one men, and one of the lorries has boiled. How big is it? Whose is it? Who's seen it?"
+
+"The tower on Mount Barrow. Smoke at two-six-five. She's reported it three times."
+
+"To *me?*"
+
+"To Mr Voss."
+
+"Ah," says Mr Pell. It's a small sound, and there's a good deal in it. A pen scratches. "And what does Mr Voss say?"
+
+You look at the card up on the wall. *Never repeat.* You've got your mouth open. Eleven days, you've been here. You've not repeated so much as a birthday.
+
+"He says it's a bit of burning-off," you say. "He says that it's in hand. He'd rather I didn't mention it."
+
+There's nobody shouting in the room at Warrigal, just for a moment.
+
+"Today," Mr Pell says. "He was burning off *today?*"
+
+"I don't know. I only put them through."
+
+"Right," says Mr Pell. "Now you listen to me. I can't send you anybody. I haven't got anybody. If I had a man to send you I couldn't send him on a maybe, on the word of a, no offence, of a telephone exchange. I've got to have a second sighting, in writing or as good as. I've got to have a name to go in the book." He breathes out. "What's your name?"
+
+You tell him.
+
+You hear him write it. He asks you how to spell it. It's a strange thing to have happen to you, after eleven days of being a piece of furniture.
+
+"Then you're my second sighting," says Mr Pell.
+
+"But I haven't seen anything! There's no window. There's a blanket on it."
+
+"Then go and take it down."
+
+You get off the stool. The headphones have a long cord, and it just reaches. You unhook the corner of the blanket, and the light falls in on you as if it had been leaning there. It's the yard, and the tank, and a paling fence; and above the fence, over the roof of the bakery, to the north-west, where there's always been a round blue hill, there isn't any hill. There's a brown wall. The top of it's boiling, very slowly, like milk.
+
+"Oh," you say.
+
+"That'll do," says Mr Pell. "Fourteen fifty-two. Seen by." He writes. His voice has got a little less like a gate. "I'll get to you when I can. It might be the morning. Until then you've got what you've got. How many people are there up there?"
+
+"Two hundred and eleven." It's on a list, over the board, for the Christmas telegrams.
+
+"Then it's your two hundred and eleven. Get them started. They won't want to. They'll say that they'll see how it goes. You tell them: water in everything that'll hold it. Leaves out of the gutters. Wool on, not cotton. Every one of them's to know who they're going with, and where they're going to. The people who get into trouble," says Mr Pell, "are the ones that are still looking for the cat." Another telephone begins to ring. "And find out who's closest to it. If there's anybody upwind. Do that first. I've got to go. *Tarn's Gap*, yes, go ahead..."
+
+You're left with the hum.
+
+You hang the blanket up again; you can't work with that looking at you. It doesn't help. You know it's there now.
+
+*Who's closest?* That's Number Two, nine miles up the tramway: fourteen men, and Dot. It's just the other side of that hill. But he said, get them started, and the ones who'll take the longest are the farms along Low Road. There are five of those, on a single wire, with nobody younger than sixty in three of them; and you could ring them all with one turn of the handle.
+
+Two hundred and eleven. You move the list to where you can see it, and lick the pencil.
+
+> Number Two. They're nearly on top of it. -> cutters
+> Low Road, all five at once. -> partyline
+
+## listen
+[art: voss-telephone | The first rule.]
+There's a little black key under each pair of cords. You push it forward to speak, and you pull it back when you've done. It makes no noise. It's only that everybody in thirty years has always pulled it back.
+
+You leave it where it is.
+
+"Harry," says Mr Voss.
+
+"It's about time," says a man's voice. The line spits. That's Harry Sable, the foreman at Number Two. "I've been trying to get you since ten."
+
+"I've been out. How does it look?"
+
+"How does it *look?* It's over the snig track. It's in the gully." He's got his hand round the mouthpiece, you can tell, there's a boxy sound. "I told you yesterday. I said it was no day for it. You could've lit those heads with a hard stare."
+
+"It was out, Harry. I walked round it myself, last night. I put my hand on it."
+
+"Well, it wasn't out *underneath*," says Harry Sable.
+
+You're holding the edge of the shelf. It's an ordinary sort of a quarrel. They might be talking about a dog that had got through a fence.
+
+"Can you hold it?" says Mr Voss.
+
+"We could have held it at ten o'clock. If I'd had somebody tell me I could take the men off the saws." There's a crackle, a long one, and you think for a moment that you've lost them. "I want to bring them down," he's saying. "I want to get them on the trolley, and bring them all down now, while it's still going the other way."
+
+Mr Voss doesn't say anything. You can hear a clock in the room with him. It's got a slow, expensive tick.
+
+"If the whole of Number Two comes rolling into town at three in the afternoon," he says, "then it's a fire. You see that. There's a ban on. It's a magistrate, and it's the contract, and it's every man on the books out of a job by Easter. It might yet go out, Harry. It might drop into the creek and go out. They do. Give it an hour."
+
+"There's kids up here," says the foreman. "Dot's got her two girls."
+
+You breathe in.
+
+It isn't loud. It's hardly anything. But you've got a good clear headset, with a dent in it, and the mouthpiece is an inch from your lips; and the slow clock ticks twice.
+
+"Is there someone on this line?" says Mr Voss.
+
+He says it quite pleasantly.
+
+You pull the key back. You sit there with your heart going like a sewing machine, and look at the two cords, lying side by side in their holes as if there'd never been anything the matter. You've broken it, then. It's thirty years old, that rule, and it took you eleven days. You wait to feel wicked. What you feel is that you've been handed something hot, and there's nowhere to put it down.
+
+*It was out. It wasn't out underneath.* It isn't a bit of burning-off. It's a fire, on a day when you can't strike a match in the street, and it's got into a gully with nine miles of trees in front of it. There are seventeen people sitting on top of it who've been told to give it an hour. And you know; and he knows you know. Or he thinks somebody does. There's only the one somebody that it could be.
+
+Both the shutters fall together. They've rung off.
+
+You take out the cords. On the other side of the door there's the post office counter, with its bell on a spring. It's four minutes' drive from the big house to Main Street, and he's got a fast car. He'll be charming about it. He'll lean on the counter, and he'll ask if you're enjoying the work.
+
+Or there's the cookhouse. That's another telephone, not the foreman's; it's on the wall next to the flour. She was on to you for the store only half an hour ago. You could have Dot in ten seconds.
+
+You're not supposed to repeat things.
+
+You look at the card, in its beautiful straight handwriting. There's a smut on the corner of it. You put up your finger to brush it off, and it smears. It's ash.
+
+> Ring the cookhouse, and tell Dot. -> cutters
+> He'll be here in four minutes. Be standing up when he comes in. -> voss

@@ -77,3 +77,23 @@ The click of a shutter. Con's whistle down the wire. "What time is it, please?" 
 ## Pictures
 
 Strong black ink with heavy shadow and one light source: the lamp, the window, the glow. Faces at telephones. Weatherboard buildings with verandahs, tall straight gum trees, corrugated iron. The operator: a slim figure in a white shirt with sleeves rolled, headphones on, always seen from behind.
+
+## Rulings from the plan review (these win over anything above)
+
+- **Low Road has one shutter** for all five farms. When it drops, it's a surprise who. Order out of town: Finch (1 mile), Tuttles (3), Marsh (4), Hallam (6), then timber to Ferny Ford (11). The codes are only for ringing *out*.
+- **The seventeen** (fourteen men, Dot, Peg, Joanie). True for everybody by `bureau`: they were held up by a tree across the tramway, the trestle on the town side of the tunnel's alight, and they're inside the tunnel, told to stay.
+- **The train** (nine cattle trucks). True for everybody by `bureau`: it's standing at Eleven Mile, can't risk the trestle there, and is going back to Warrigal.
+- **The cars.** About ninety people in thirty cars and carts, stopped short of Ferny Ford by a fallen tree six feet through. Nobody's hurried to cut it, since they think it's over. In `bureau` it's too late to: two and a half hours' sawing.
+- **After `bureau`** you, Mrs Cope and Constable Reece share out the calls, so the cars, Nell, Billy and the hall are all warned on every route. The choice is only whose voice you stay with. Reece walks the hundred at the hall down to the creek and the cricket ground.
+- **Rescue of Billy:** the Tuttles have heard him on the party line. One of them drives and the other holds the lamp. They pick up Abel, leave him with his lantern where the cars must turn in, and go on to Marsh's. At `lines` nobody knows yet if they got there.
+- **Where the cars go:** back down Low Road to the paddocks west of the station, burnt black since seven.
+- **Billy's parents** went to Warrigal on the morning train to see about a tractor, and can't get back. By night they're standing behind Mrs Cope.
+- **The change** is due "between half past nine and eleven". Nell can see the southern end of the fire swing first: that's where the ten minutes' warning comes from. It comes at twenty past ten.
+- **Why the town burns before that:** embers in the sleeper stacks at the station yard, at the west end of Main Street, from about nine. It creeps along the street, taking the poles.
+- **After `change`, on every route, the post office survives,** scorched. The hall and the mill are lost.
+- **`river`:** before you go you cord every live line together with the trunk, so that Con's wire at the bridge has all of them on it. In `change` you may be at the board or down under the bridge: say nothing that's false for either.
+- **Endings before `bureau`:** you never ring the weather man, so Mrs Cope does, late. She gets the cars turned, gets Nell into the cleft, and the Tuttles fetch Billy and June. Each ending gives a clause to whoever it would otherwise forget.
+- **Two hundred and eleven** people in the valley. The old fire was in **'08**. Voss's company pays for the fire tower, which is why Nell reports to him first.
+- **From the town:** the fire's to the west and north-west. Going down the tramway it's on the right.
+- Go easy on the number eleven: keep it for your days in the job, the ford, and the frogs.
+- No more than one or two endings may close on a memento.

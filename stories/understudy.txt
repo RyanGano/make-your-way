@@ -90,7 +90,7 @@ It smells of roses and hot light bulbs. There are flowers on every surface, and 
 
 Coat, on the hook. Good boots under it. Her bag's on the chair, wide open, purse on top. The phone's on the dressing table, face up, and it lights as you look at it: *Agent (9)*. Whoever's got Judith, or wherever she's gone, she didn't think she'd be long.
 
-You don't touch anything for a bit. You like Judith. She learned your name on the first day. She'd say, "Watch what I do with this bit and then do something better," and you'd laugh, and it was only a while afterwards you saw that she meant it.
+You don't touch anything for a bit. You read a few of the cards, with your hands behind you. *Break everything, darling.* *From all at the Lyric.* There's one in crayon, from a niece, with a drawing of a door on it, and a very long arm coming out. You like Judith. She learned your name on the first day. She'd say, "Watch what I do with this bit and then do something better," and you'd laugh, and it was only a while afterwards you saw that she meant it.
 
 The paper is folded open at the crossword. She does one every night, in ink, in the last twenty minutes before the half. She told you why, once. "I'm frightened out of my wits, darling," she said, filling in nine across. "I have been every night for forty years. This way it only gets one half of my brain." She's done all of it but a single clue. She's ringed that, hard. *17 down. Way out for one who waits (4).*
 
@@ -399,6 +399,8 @@ You read it over his arm.
 
 *Plink,* goes the bucket.
 
+You read it a second time, more slowly. It's the word *discourtesy* that gets you. It's what you'd say if you had trodden on a duchess.
+
 "'To a door,'" you say.
 
 "We've always taken it for a misprint. My father thought that it ought to be *to a Doro*, he had an aunt called Dorothea. There *is* no door. I've been round there with a torch. It's just black paint, and a lot of old scenery." He takes the phone back, and wipes it on his sleeve. "There's one more thing that I've never been able to make out. I only found it when I did the books. It's his own account, his private one. There was a payment out of it every single week, from 1946 until he died; and he'd left instructions, so that it went on after that, until 1977. It wasn't a great deal. It was made out to the stage-door keeper. But the theatre *paid* the stage-door keeper. He was paying the same wage again, out of his own pocket, and he'd never told anybody. I thought at first that it must be, you know. Something discreditable."
@@ -513,6 +515,8 @@ She doesn't answer. She goes over to the printer, and takes out the page, and fo
 "You didn't answer me," you say.
 
 She looks at you for a time. She's got purple shadows under her eyes. You think that she might be going to cry, and you hope that she won't, because you'd have to do something about it.
+
+She takes a breath to say it. You see her get as far as the edge. And her eyes go past you, to the wall over the desk, where there's a poster, framed, from 1931: the name of the play, and the name of the woman who wrote it, and *First Performance*. There was only ever the one. She looks at that for quite some time.
 
 "Ask me when it's over," Leonie says.
 
@@ -1001,7 +1005,7 @@ There's a kitchen, and a table. You've got what there was in the first two acts,
 
 "You did."
 
-"I couldn't sleep. I was listening for it, and I couldn't hear. I thought, *what if she's opened it*." He's making it up. He hasn't a clue, either; you've never seen a man so happy, or so scared. "I'd got quite used to it," Cobb says. "It's company."
+"I couldn't sleep. I was listening for it, and I couldn't hear. I thought, *what if it's been opened*." He's making it up. He hasn't a clue, either; you've never seen a man so happy, or so scared. "I'd got quite used to it," Cobb says. "It's company."
 
 There's a breath from out front. They know. They've got that brown old paper by heart, some of them, it's been in all the magazines; and there's nobody going by the paper. You can feel four hundred people sit up slowly in the dark. It's like walking out on ice. You put down one foot, and it holds. You give Cobb some bread. He asks you what you're frightened of. And you think about it; you honestly think about it; and what you hear Harrow say, in the end, is: "That it'll be for somebody else."
 
@@ -1160,5 +1164,588 @@ Or you could leave it be. You could just open the green door. There's quite a wi
 *Nine,* you count, with her slippers. *Eight.*
 
 > "Tell her to fly it," you say to Noor. "All of it. Now." -> ending-crew
-> Take your one shoe, and go and prop open the green door. -> ending-strike
+> Find one of your shoes, and go and prop open the green door. -> ending-strike
+
+## ending-cancelled
+[art: foyer-chair]
+[end: Tonight's Performance]
+Lomax hears you out. She doesn't interrupt. Then she takes the pencils from behind her ears, one after the other, and lays them down side by side on the book.
+
+"Stand down, everybody," she says into the headset. "Thank you. That's a stand-down."
+
+It's the box-office manager who's supposed to tell them, but Leonie gets there first. She's in the foyer, in her odd shoes, and she climbs up on the counter, among the ice-cream tubs. There are four hundred people there with their coats on. "It's me," says Leonie. "I'm so sorry. There isn't a third act. There never was. I wrote it, in January; I put tea on it." And she waits, with her eyes shut, for somebody to throw something.
+
+It's the oddest thing. Nobody does. There's a long sort of a pause; and a woman near the door says, slowly, "So we *still* don't know who it is."
+
+"No," says Leonie.
+
+"Oh, thank *goodness*," says the woman.
+
+And that does it. They're off. They don't go home. Hardly anybody asks for their money. They sit down, all the way up the stairs, and they have it out. It's Death, says a man with a beard. It's the *milkman*. It's her daughter. It's God, or the council. There's a critic from the *Guardian* on the third step, with his shoes off, in tears, being told by a lady of eighty that it's perfectly obvious, it's Harrow. Philip Ashcombe is behind the bar in his shirtsleeves, giving away the gin. Someone's sent out for chips.
+
+It's gone eleven by the time that it goes quiet. It's one of those gaps you get. They've all stopped to breathe, all at the same moment; you can hear the bucket. *Plink.*
+
+*Knock,* it goes. It's a long way off. It's down there in the dark, beyond the stage. *Knock.*
+
+Nobody moves a muscle.
+
+*Knock.*
+
+"That's a *person*," says Noor.
+
+You've never seen Winslow run before. He's got his keys out. You all go after him, the entire audience does, through the pass door and across the stage, by the light of their phones; and when they've finally dragged seventy years of scenery off that wall, and there's a green door there that no one ever knew about, it's the woman from the foyer who's nearest. She looks at it. She looks round at you.
+
+"Well, go *on*," she says. "Somebody open it."
+
+## ending-iron
+[art: wings-dark]
+[end: The Fresh Air]
+It's lovely out here.
+
+It's raining on Paradise Row. You stand under a street lamp, in a grey cardigan, with your face turned up. A bus goes by, and there's a man on the top deck eating crisps; he looks at you, and you look at him. You breathe in. You breathe out. That's all you wanted. In a minute you'll go back.
+
+*Knock.*
+
+You're leaning on the wall of the theatre, you see. It's just bricks, and then there's a steel door with no handle, that you've walked past every day. You'd taken it for the electric.
+
+*Knock.* It's right by your ear.
+
+*Knock.*
+
+"Hello?" you say.
+
+"*Oh, for heaven's sake,*" says the door. "*Who's that?*"
+
+You've never run so fast. You're round at the hatch, and you've got Winslow by the cardigan, and you can't get the words out, and you don't need to; he looks at your face, and he goes white, and he's got the key in his hand. It takes both of you to turn it. There's a cupboard. There's Judith Farrar, sitting on a bucket. "I've been knocking for an *hour*," she says. She takes in the slippers. "Aren't you supposed to be on?"
+
+"I dried," you say. "I only came out for a second."
+
+"How long ago?"
+
+You think. It can't be above two minutes. You can hear them, right through the wall, on the other side of that second door; it's Gideon. He's still going. He's on his second varnished biscuit, and he seems to be telling them about Hull.
+
+"What was the line?" says Judith.
+
+"It'll be the wind."
+
+She's on her feet. She shakes herself, like a dog. It's coming down in stair rods, and you're the both of you drenched; and she takes your hand, and you leg it, up the alley and in past Irving, and she never even breaks step. She goes straight on. She walks out of the wings, into all that light, in a long grey cardigan, streaming wet. There's one great gasp. They'd seen somebody walk off, and here's somebody walk on. She's forty years older, by the look of her, and she's wringing out her sleeve.
+
+She looks at Cobb. She looks at the door.
+
+"It'll be the *wind*," says Harrow.
+
+They tell you that it's the biggest laugh there's ever been in that building. The notices are ecstatic. They all want to know how the change was done. There's a professor in Durham who's written a chapter on it.
+
+You're on again on the Saturday. You've promised everyone that you'll go before you start.
+
+## ending-paint
+[art: green-door]
+[end: Through the Letterbox]
+"*I'm sixty-one,*" says the letterbox. "*I've done two films with a bear. I have never in my life been asked to play a door. Go away, you're wasting time.*"
+
+So you go up on Act Three with nobody in the wings knowing anything, bar Lomax, and Noor, and you.
+
+You start with Leonie's. It goes like clockwork, it always does. There's the coward, and the debt. You get as far as the knife; you've got the eleven steps in front of you, and that ugly name, all ready. You put your fingers on the latch. And you find that you don't want to say it. You'd sooner ask.
+
+"Is that you?" says Harrow.
+
+*Knock,* it goes. It's only the one. There's a gap. And then, out of the dark, from behind the kitchen, and from the other side of ninety years, there's a voice. It's cracked, and quite soft. It isn't in the script.
+
+"*I don't know,*" it says. "*Who were you expecting?*"
+
+There's four hundred people out there and you'd swear their hair stood up all together. Gideon, in the wings, has sat down on a stagehand.
+
+"I thought you'd be angry," you say.
+
+"*I was. It was a long while back. I've rather forgotten what it was about.*" You hear it breathe. "*It's cold out here,*" says the voice. "*I like your jokes. I've heard them all. I come for them, mostly.*"
+
+You hadn't expected to laugh. You lean your forehead down on the canvas. You're laughing, and there's water running down your face, and you haven't got any idea what's going to come out of your mouth. It's the best conversation you've ever had. It goes on for eleven minutes. You never open it. You sit there on the floor, with your back against the one side of a door, and she's got hers against the other; and the light goes down, very slowly, on the both of you, talking.
+
+The papers go mad for it. *An astonishing recorded voice,* it says in *The Times*; *uncannily responsive. One would swear it was alive.*
+
+"*Recorded,*" says Judith. She's got a hot-water bottle, and a blanket, and a very large gin. They'd got the last flat off the wall at a quarter to eleven. She won't hear of doing it any other way, now. She's asked for a cushion.
+
+## ending-promise
+[art: stage-door-keeper]
+[end: I Couldn't Tell You]
+He shuts his eyes. You see his shoulders come down, by about two inches.
+
+"Thank you," says Winslow.
+
+He goes off, into the rain, with his key. You're back in the wings by the time that he brings her in, wrapped up in his own scarf, blue with cold, and swearing like a navvy. She'll do. She puts her icy hand against your cheek. "Go and finish it," says Judith. "I'll be listening. I'm in the habit."
+
+You've got a third act that you know to be a lie. You start it. There isn't anything else. You go as far as the latch; and then you don't say it, you can't, and you've nothing else to put there. So you do what everyone's always done. You just stand there, with your hand on it. After a time Lomax brings the curtain down.
+
+They clap, and clap. It's what they've known all their lives. A few of them look a little let down, and a good few look relieved.
+
+You never do ask him what's on that page. It'd be easy enough. You're there for five years, on and off; you've sat on that coal box a hundred times, and had the jam one, with the tin right there, under Irving, by your elbow. You'll see him looking at you, now and then. "Go on," he says once. "You can ask. I couldn't tell you, but you can *ask*." And you both laugh, and he puts the kettle on.
+
+He sends you a card for every first night. It's always the same, in square blue capitals: *LISTEN.*
+
+It comes in the post one spring, from a solicitor, in a big box with holes in. There's a cage. There's a bird, who's got to be Irving the fourth or fifth. There's a photograph in a black frame. And there's the seed tin, with a bit of tape run round the lid, and it's been stuck on fresh.
+
+*YOU'D ONLY TO SAY,* says the label.
+
+It's on your shelf. You've never opened it. You think about it, most days. It's a funny thing to own. It weighs nothing at all; and people come round, and have a drink, and they'll say, "What's in there?"
+
+And you find that you've got just the face for it.
+
+## ending-ashby
+[art: act-three-latch]
+[end: The Accusation]
+"Hello, Ashby," says Harrow. "I wondered when you'd come for the rest of it."
+
+It's perfect. You feel it leave your hand. There's the gasp, that great sweet gasp, from every one of them at once; and there's the blackout, like a slap.
+
+You've never heard a noise like it. It goes on for nine minutes. They're on their feet, they're standing on the seats. You bow, and you bow. Someone's shouting for the author; and somebody shouts, "*Shame!*", and points up at the bar, at the big oil painting. There's one seat empty. It's in the third row, on the aisle. He's folded his programme, and left it there.
+
+It's only when it's over, and the house is going out, all talking at the tops of their voices, that Noor hears it. She goes round the back by herself with a torch. It takes them half an hour to get Judith out. She doesn't say very much. She's been listening to the whole thing. She gives you a kiss. "You did it beautifully," says Judith; and you know her well enough to go cold.
+
+It's on every front page. *THE MAN AT THE DOOR.* They're sold out for a year. They mend the roof. They take the name down off the front of the building with a crane, and there's a committee about the primary school. You're in it for eight months, and you win something, it's glass. You're not hoovering now.
+
+It's the following spring when the woman from the British Library rings up. She's been having a look at the manuscript. She'd just like to check something. It's about the tea stain, on page four. It's come back from the lab; and it's a bit of a puzzle, you see, since it's not altogether tea.
+
+"It's got satsuma in it," she says.
+
+You'd sat down on the stairs, with the phone in your hand. You hadn't thought of him for a while. You think about him now. He'd had his face in his hands; and then when you'd got to the latch, he had taken them away. He'd wanted to see it properly. He had looked straight at you.
+
+You'd known. That's what you'll have to say, if anybody asks. You'd been listening to that knock all night, and you'd known quite well it wasn't him. But it was such a good line.
+
+## ending-swerve
+[art: act-three-latch]
+[end: Not Ashby]
+You take your hand off the latch.
+
+It's a tiny thing to do. But you can feel all four hundred of them come up against it, like a stair that isn't there. In the corner, Lomax's pencil has stopped. You turn round. You come down to the edge of the light, in your slippers; you look for him, and he's taken his hands away from his face. He's waiting for it. He's got his chin up. He looks about six.
+
+"I don't know who it is," you say to Philip Ashcombe.
+
+It isn't Harrow's voice, quite, and it's not yours.
+
+"I had a name for them," says Harrow. "I'd got it all worked out. I'd sit here, of a night, and add it up. It's a great comfort, having somebody to blame. You can get through a whole winter on it." *Knock,* goes the wall. "But I've been listening. I've had nothing else to do but listen. And that's not him." You've got to stop, for a second. "I don't know who it is. I never have. I think I made him up," says Harrow, "because I couldn't stand the gap."
+
+At the very back of the stalls there's an exit light, and beneath that there's somebody standing with a satsuma. You see her put it down.
+
+You go back up. It's eleven steps. You sit down in the chair. You don't open it, and you don't say that you won't. *Knock,* it goes, once more. You put your head on one side.
+
+"Yes," says Harrow. "All right. I heard you."
+
+The light goes. You never know, after, if it was Lomax, or if she'd just forgotten to breathe.
+
+It isn't a big noise, when it comes. It starts off with one person. It's in the third row; he's on his feet, he's clapping with his hands up over his head, like a kid at a circus, with the tears running into his collar.
+
+They have Judith out in time for the last bow. She comes on covered in cobwebs. No one's told the audience a thing, and they think it's part of it, and they're not wrong.
+
+It's Leonie who does the programmes. She sits up all night with a biro, by the photocopier. She crosses it out by hand, on every one, four hundred times. *Act Three: M. Sallow.* And next to it, in her awful writing, *No. By L. Strand, and whoever was on.*
+
+## ending-silence
+[art: act-three-latch]
+[end: Three Knocks]
+You let go of it. You stand there with your arms at your sides, with your back to them.
+
+You're not going to. It's quite a relief. It's not that you're frightened; you're only being honest. *You* don't know who's there. How on earth would you know? You'd like them to hear it, that's all. You'd just like to give them the same as you've had.
+
+*Knock.*
+
+It's so quiet that it's got a shape. *Knock.* You can hear a watch. You can hear a tummy rumble, in the circle, and nobody laughs. *Knock.* And there's that rest. You've got used to it. You could set your breath by it. You hear them all begin to do it, four hundred people, in, and out, waiting; and it comes again.
+
+You couldn't say how long it goes on for. Lomax says it was a minute and fifty seconds. She says that she had her finger on the blackout for the whole of it, and couldn't press.
+
+Then somebody knocks *back*.
+
+It's up in the balcony. It's somebody's knuckles, on the wooden rail. *Knock. Knock. Knock.* It's quite shy. You feel your neck go cold. There's a pause; and there's another one, over on the left. There's one in the stalls, on the arm of a seat. They're not making a joke of it. They're doing it very slowly, and with great care, the way you'd put your hand down on somebody's sleeve. It goes along the rows. It's like rain starting. It's the whole house, it's all four hundred of them, in the dark; and they've all of them got the same thing to say, and it's only, *Yes. Us too. We're in here.*
+
+The wall's gone quiet. It's listening.
+
+And the lights go.
+
+Nobody claps. They simply sit there; and in the middle of that, muffled, and rather indignant, from a long way back, there's one more. *Knock.*
+
+"That's a *person*," says Noor out loud, into an open headset.
+
+They have the lights on. They have every stagehand in the building up there. They bring Judith Farrar down to the front of the stage at twenty-five past ten, in a foil blanket; she gets the biggest round of the night. "I thought that nobody could hear me!" says Judith. "And then you *all*..." It's the only time you've ever known her stuck for a line.
+
+They do it every night, now. People come for it. They come back, and they bring somebody.
+
+## ending-question
+[art: house-lights]
+[end: Any Advance on the Milkman]
+There's a dreadful silence. Harrow's never talked to them before. It isn't that sort of play.
+
+"I'm asking," you say. "I've been sat here since 1931. I've gone through everybody I can think of." You come down to the front, and shade your eyes. "You must have some idea," says Harrow. "You've been staring at it all night."
+
+Nobody'll look at you. They've all gone very British. And then there's a click, and the lights come up, all the big dusty chandeliers; it's Lomax. She's got her chin on her fist. It's hard to be certain, from here. You think that she might be having the time of her life.
+
+"It's my mum," says a man in row F.
+
+He's fifty, and he's in a fleece. He's gone red to the ears. "I don't mean," he says. "I just mean, that's who I thought. She used to ring up. She'd do three rings, and then she would hang up, so I'd know she was all right; it was to save the money. I'd be watching the telly. I'd think, *That'll be Mum.*" He sits down. The lady beside him, who's never set eyes on him, has got hold of his arm.
+
+It's the police, says someone. It's *always* the police, at that hour. It's the baby. It's the bloke from the big house. "It's the milkman," says a wag in the gods, and gets his laugh, and there's another voice up there says, "No, but he *was*, though; it was him that found my gran." It goes on for twenty minutes. You've never known anything like it. They're turned round in their seats. They're telling each other. You go up and down with a bit of bread in your hand, and all you do is nod. *Knock,* goes the wall, every so often, and they all stop dead, and look at it; and then it's, "Well, I'll tell you who I *hope* it is."
+
+There's a girl on the end of row C with her feet not touching the floor. She's had her hand up for ages.
+
+"Yes?" says Harrow.
+
+"I think there's somebody *stuck*," she says.
+
+You look at her. You turn round, and look up the stage. You can hear the penny drop. It drops through every floor in the building. It's got Noor's face on it.
+
+"Oh, you *clever* girl," you say.
+
+It's the only time, as far as anybody knows, that the last act of *Harrow Opens the Door* has been performed by a search party. They get her out by ten to eleven. She'd brought a crossword clue.
+
+## ending-back-wall
+[art: green-door-stage]
+[end: A Real Door]
+You go round. You get your cardigan caught on the brace. You hadn't thought about that; and there's a creak, and a sort of sigh, and Harrow's kitchen, very slowly and with great dignity, falls on its face.
+
+You're left standing in a cloud of dust with a piece of wallpaper on your head.
+
+Nobody laughs. They're all looking past you. It's a great black barn of a place, with ropes in it. They can see a ladder, and a fire bucket, and they can see a stagehand with a cheese roll halfway to his mouth. And away at the back there's a whole forest leaning on a wall; and it's coming from behind that.
+
+*Knock.*
+
+"It's never been *that* one," you say. You're not sure who to. "I've been stood at the wrong door."
+
+Somebody comes and stands next to you. It's Cobb. He's in his nightshirt, and he's got his sleeves rolled up. "I'll give you a hand with that," he says, "shall I?" And you both take hold of Venice.
+
+It's not graceful. It's two people, in slippers, lugging scenery. It's five full minutes, in front of four hundred people, and not one of them so much as coughs. You find out later there were men in the stalls who'd got their jackets off. You drag away a drawing room. You drag off the end of a forest; and there's a strip of green there, in the black paint, and Gideon says, "*Oh*," in no voice that he's ever used on a stage.
+
+*Knock.*
+
+There's a knob. You get both your hands round it. You haven't got a plan. You don't know what's behind there. You've never been so frightened, and it's not that kind of fright: it's Christmas morning. It cracks like a pistol. You put your foot up against the bricks, and pull.
+
+It opens.
+
+There's somebody standing there. They're in the dark, in a long grey cardigan, that's been darned so many times it's more darn than cardigan. They've got grey hair, and there are cobwebs in it. They've got one hand up, in a fist, ready to knock.
+
+You look at Harrow. Harrow looks at you.
+
+"Well," says Judith Farrar, blinking in the light, "you took your *time*."
+
+It's not what Marguerite wrote. There's an old man at the stage door who'll tell you that, if you ask him nicely; he'll go so far as to say it wasn't a million miles off. But when the lights had gone down, he'd come through from his cubbyhole. He'd stood there in the wings, with his hand on his mouth. He had been waiting a very long time to see that thing swing open, and he wasn't about to be fussy.
+
+## ending-paradise
+[art: green-door-stage]
+[end: Paradise Row]
+There's a road.
+
+It's got a van parked in it, with one wheel up on the kerb. It has a street lamp, and a wet hedge, and a row of bins. It's raining. It's not stage rain, there's nothing pretty about it; it's just coming down, orange in the lamplight, and running along the gutter with a crisp packet on it. There's a house over the way with a telly on.
+
+The cold comes in past you. You can feel it go down the stage. You hear it get to the front row, and you hear them feel it, and pull their coats round them; and it goes on, up the stalls, and row after row they shiver, and sit up, and smell it. It's leaves. It's the chip shop. It's a Tuesday.
+
+A man's going by with a dog. He's got his hood up. He stops. He looks in at you; and then he looks over your shoulder, and sees four hundred people, sitting in the dark in rows, all looking at him.
+
+"All right?" says the man.
+
+"Yes," says Harrow. "Thank you. I think so."
+
+"It's a filthy night," he says.
+
+"Yes," you say. You hold out your hand, in the wet. "Isn't it?"
+
+He nods. The dog has a shake. They go off along the pavement; you can hear its claws for a long way.
+
+That's it. That's all it ever was. You could laugh. You stand there on the step, with your toes just over the edge. There's all that light behind you, and it's warm, there's a kettle. You think of her, with her hand on this knob. She'd wanted so much for somebody to see.
+
+You pull your cardigan round you, and step down on to the pavement, and close the door behind you, quietly, as you would if there was someone asleep.
+
+So you never see it. You've only been told. You're out on Paradise Row, in your slippers, with the rain running down your neck. It's perfectly quiet in there. You count. You get to nineteen; and you've started to think, *Well, that's that. I've killed it.* And then it comes through the bricks. It's like the sea. You put your palm against the wall and you can feel it, coming up your arm, on and on.
+
+The steel door's still hooked back. There's an old man standing in it, in a wet cardigan. He's got an umbrella up, and he's brought it for you.
+
+"She'd have liked the dog," says Winslow.
+
+## ending-ask-in
+[art: green-door-stage]
+[end: Come In, You're Soaked]
+There's a lad on the step. He's got a motorbike helmet on, and rain coming off him in strings; he's holding a big flat box.
+
+"Two pepperoni and a veg," he says, "for the fly floor."
+
+He looks up. You see him see it: a stage, and a lamp, a very long way off, and beyond that, all the faces. His mouth comes open. He starts to back away. "Sorry," he's saying. "Sorry, mate, it just said, the door on Paradise Row..."
+
+You could let him. You could've shut it. But you've sat in there for such a long time with a loaf of bread, haven't you, getting ready for something with teeth. You look at him. He's about nineteen. He's got a plaster on his chin.
+
+"Come in," says Harrow. "You're *soaked*."
+
+You hold out your hand. And the boy, who tells everyone, afterwards, that he couldn't have said why, wipes his feet. He wipes them ever so carefully on the step. He comes in.
+
+Gideon's there. He's come on from the wings, in his nightshirt, with a kitchen chair. Nobody told him to. He puts it down by the lamp. You take the lad by the elbow, and walk him down all that long bare stage, dripping, and sit him in it; you take off the cardigan, and put it round him. There's only the one mug. You give him that. He holds it in both hands. He's looking at the lamp, and at you, and out into the dark, where there's somebody quite distinctly crying.
+
+"Have you come far?" says Harrow.
+
+"Just from Tennyson Street," he says. He thinks about it. "It's horrible out there. I've been knocking for ages." He hadn't been. It was Noor. But he'd got the feel of it. "I'd nearly gone," says the boy.
+
+"I know," you say. "I'm sorry. I'm so glad that you didn't."
+
+And Lomax takes it down, slowly, to just the lamp; to three people, and the steam coming up off a cup.
+
+It's never the same. That's the beauty of it. They keep the street door hooked back, every night, for the run, and there's a sign on the lamp post; it only says *Please Knock*. There's been a nurse. There've been two drunks, and a hen party. There was a policeman who'd come to say that there'd been complaints about people knocking. There was a woman who stood there for a full minute, and shook her head, and said, "Not tonight, love. But thanks."
+
+You never know. You just open it. You've got rather good at telling people that they're soaked.
+
+## ending-winslow
+[art: green-door-stage]
+[end: Mr Winslow Opens the Door]
+You don't think he'll come.
+
+He looks behind him, to see who you mean. He shakes his head. He's got his hands up, in front of him, as if you'd offered him a baby. It's sixty-three years that he's sat on the other side of that wall. He's never set foot on it with the curtain up. It's Judith who does it. She takes his arm, and says something in his ear, and gives him a small, firm shove.
+
+So there's an old man on the stage. He's in a wet cardigan with a biro in the pocket. He comes up past the lamp. His shoes squeak. Nobody out there has the faintest idea who he is, and there's not one of them that breathes. They can see how he walks. He's walking like someone going up to an altar.
+
+You step aside. You hold out your hand towards the knob, the way that you'd say, *After you.*
+
+He stops in front of it. He's oiled those hinges every Sunday since he was thirty. He's had his arm in behind there, up to the shoulder, with a can and a rag, and never once seen it. He puts his fingers on the green. He straightens his cardigan. And then his back goes straight too, and you see it; he knows just what to do. It's only his job. It's the best part in the house.
+
+He opens the door.
+
+There's the rain, and the lamp post, and a van. There's a hedge. There's nobody there at all.
+
+He looks out at it. He looks to the left, and the right. He puts out his hand, palm up, and lets it get wet. He's got a face like a shut door, she used to say; and it isn't, now. You could walk right into it.
+
+"There you are, Daisy," says Winslow.
+
+He says it to the street. It's quite an ordinary voice. It'd hardly carry past the lamp; and you'll never meet anybody who was there who didn't hear it. He stands back, then. He holds the door wide open, with one arm, as he's held it for all of them, every night, the great ones and the dreadful ones; and he waits, just as long as you would for an old lady with a stick. He nods to someone. He lets it swing to.
+
+It closes with a click. He turns round, and there are four hundred people, and he'd forgotten.
+
+"I'll put the kettle on," says Winslow.
+
+## ending-understudy
+[art: wings-watching]
+[end: The Understudy]
+You stay where you are. You've got the page on your knee, and one finger on the line.
+
+She gets up. She's put the bread away; she's put out her hand to the lamp, and thought better of it. You've counted those eleven steps so often. You see her start on the first of them, and it's right, it's all right, and she's going the way that she's always gone. She's looking at where the brown door ought to be. There isn't one. Whatever they've done, back there, they have done it at a run; there's a warm little pool of light, and then there's just a great deal of dark, with bricks at the far end. And Judith Farrar stops. She's got her hand out. You see her eyes go.
+
+She's lost. No one else can tell. There's a small muscle that jumps, under her ear. It's cold out there; it was dark in that cupboard, and it's dark now, and there's nothing in front of her that she knows.
+
+You don't lean forward. You don't wave. You know how it's done, you've had the best teacher in England. You breathe out; and on the end of the breath, flat, and quiet, as you'd speak to somebody on a ledge, you put it there where she can find it.
+
+"*It's the green one,*" you say.
+
+She doesn't turn her head. But you see it go in. You see her shoulders drop; and Harrow looks up, and sees it, away up there at the end of everything, a door with a step. And smiles. You've never seen that smile. You don't believe that she's ever had it before.
+
+She goes to it. She takes her time. You hear the handle turn, and there's a breath of rain; there's a street lamp, and somebody's van. She stands there on the sill with the wind in that old cardigan. There isn't a sound in the house. "Oh," says Harrow. "It's only *out*."
+
+You can't see very well. You've got something in your eye. There's a hand on your shoulder, that smells of pickle.
+
+"That's the job, that is," says Gideon Pryce in your ear. "That's the whole of it. Nobody'll ever know." He gives you a squeeze that you'll have the marks of for a week. "*I* know," he says.
+
+She's nineteen curtain calls. She comes off, with her arms full of roses, soaking, and shaking like a leaf, and walks straight past the man from *The Times*. She drops the entire lot into your lap.
+
+"Wednesday matinee," says Judith. "You're doing it. I'm going to sit in row C, with a bag of sweets." There's something else, stuck in among the thorns. It's the crossword. She has filled in the last one. "And if I see you copy one single thing that I did," she says, "I'll scream."
+
+## ending-duet
+[art: two-harrows]
+[end: Both Sides of the Door]
+You go off by the window, and round the back, in the dark, till you're behind it. It's just raw canvas from this side, with *HARROW U.S. DOOR* on it, in chalk. You can see the light through the cracks. There's a bit of string that holds the latch.
+
+You've never been on this side of it while there was a show on. It's cold here. You hadn't thought it would be. You can hear her moving about in there: a cup, and a chair. It sounds so *nice*. You put up your hand.
+
+*Knock,* you go.
+
+You've been listening to it all night. You know how it's done. You give it just what you got; it isn't angry. *Knock.* It's only to say you're here. *Knock.*
+
+It's a long, long time. You hear the slippers come across. She's stopped. She's right there; there's a quarter-inch of cloth between the two of you, and you can hear her breathe, and she can hear you. You lay your palm flat on it. You'd swear that it was warm.
+
+The latch goes up. It's you, and it's her. You both of you pull it, and it swings.
+
+There's a gasp out front. They'll have been thinking they knew, by now. They'll have thought that you would look at one another. You'd thought so, too. But you've got there, you're face to face in the one doorway, in your two old cardigans; and she's not looking at you. She's looking past you at the dark. And you're not looking at her. There's a table in there. There's a lamp, and some bread.
+
+She goes out. You go in. You pass so close that your sleeves catch.
+
+You're standing in the kitchen. You touch the kettle. It's still hot. You turn round, and there's Harrow, out there on the step, with her face tipped up, having a look at the sky, as though she'd never seen so much of it. You've left the door open. Neither of you thinks to shut it. It's just a gap in a wall now, with a room on both sides.
+
+You sit down. It's been such a long way. You cut yourself a slice.
+
+Out there in the dark, somebody has begun to hum.
+
+"It's not what Daisy wrote," says Winslow afterwards. He's had to be found a chair. "It isn't a *bit* what she wrote." He blows his nose, on and off, for some time. "She'd have pinched it, though," he says. "She'd have had that off you before you'd got your coat on."
+
+## ending-crew
+[art: crew-ropes]
+[end: Fly It]
+"*Stand by, everything,*" says Lomax.
+
+She's never said that before. Noor hears it, and her eyes go round. There's a creak, up above you, as two men take hold. You've got about four seconds. There are a dozen of you standing there in your socks like a bus queue. There's nowhere to go. "Oh, *heck*," says Philip Ashcombe.
+
+"*Go.*"
+
+And the house goes up. It goes all in a piece, with the window, and the stove-pipe, and the brown door with its cheap latch. It just lets go of the floor. It goes up into the dark, as light as a thought, with its wallpaper flapping, and the light comes in under it like a tide, and gets you in the knees, and then the belt, and then the eyes.
+
+You can't see a thing. You can hear, though. You can hear four hundred people all say the same word, and it isn't really a word.
+
+Judith's standing there, with her hand out. She'd been one step from the latch. She's looking at a gap; and through the gap there's a lot of very dirty people. There's a girl with a torch in her mouth. There's a man with a chairman's haircut and a hole in his sock, holding one end of a tree. Nobody moves. You're none of you actors, apart from you, and you've clean forgotten how. It's Bev who thinks of it. She takes one step to the left. So does the next; and you all do. You shuffle apart, down the middle, like a pair of curtains.
+
+There's a wall there behind you. There's a green door.
+
+"Oh," says Harrow. She looks at you all, at one black face after another. You could swear that she's trying not to laugh; and she's crying, too, it's making tracks. "Have you been there," she says, "the *entire* time?"
+
+"Yes," says someone. It's Philip Ashcombe. It seems that it just came out.
+
+She goes through the lot of you. She touches them, as she goes by, on a sleeve, or a shoulder. She gets there. She puts her hand on the knob; and Winslow, who's standing next to it with his key, quite lost to the world, steps back, and takes off a hat that he isn't wearing. And it opens; there's the rain, and a street lamp, and someone's cat.
+
+It's you she makes come down. It's *all* of you, in a line, in your socks. You take the call along with her. Lomax won't, she never has. But they've got the desk light on her, somebody has turned it round, and she's sitting there with her arms folded, scowling, as pink as a rose.
+
+They kept it in. You can't do it any other way, now. There's a dozen stagehands in Equity who weren't before. They've had to be given a dressing room. They've started having *views*.
+
+## ending-strike
+[art: green-door]
+[end: A Draught]
+It's a brown lace-up, size not very important. You kneel down, and pull at the green door, and it comes to you without a whisper. You wedge the shoe under it. You get out of the way.
+
+You feel it go by you. It's a proper wind. It's been hanging about on Paradise Row all night, waiting for someone to ask it in. It lifts your hair up. It goes over the bare boards, with a crisp packet and some leaves; it finds the back of that big wooden kitchen, and noses along, and it leans.
+
+You can't see her. You've only got the sound. *Three,* go the slippers. *Two.*
+
+The latch goes *tick*.
+
+There's a line of light, straight up and down. It's as thin as a wire, and it gets wider. No one's touched it. Judith's got her hand out; you can see her fingers, now, and they're still a good foot away. The brown door opens towards her. It's quite slow. It isn't creepy, or it's not only that. It's like when you've been talking to somebody for a long time about a thing, and they say, *Oh, for goodness' sake, come here.*
+
+She's looking straight at you. She can't see you; there's a light in her eyes. She can see a long black space with nothing in it, and a small green rectangle, miles off, with rain in it. You can hear the bus go by. You can hear everything, a siren, and someone laughing in a doorway. A leaf comes in. It bowls along over the sill, across the kitchen lino, and stops against her slipper.
+
+Harrow bends down. She picks it up. She has a look at it, on both sides, as if there might be something written there.
+
+"Well, you'd better come in, then," she says to it.
+
+And that's the blackout.
+
+She has got you up against the prompt desk before the noise has even begun to die down. "Who was it?" she's saying. "Was it a line? Was it fishing line? Who *did* that?" Noor opens her mouth, and Lomax looks at her.
+
+You've got one shoe on. You've put your other foot behind you.
+
+"I couldn't tell you," you say.
+
+Judith looks you up and down. She gets as far as the sock. She starts to grin.
+
+"No," says Judith Farrar. "Quite right. *Don't.* I'd pay good money not to know."
+
+## ending-author
+[art: house-lights]
+[end: Author]
+"I *can't*," says Leonie. "I'm not even wearing the same—" She looks down at her shoes.
+
+You hold the curtain open for her.
+
+There's a ripple of clapping, when they see it move. It dies off. They'd been expecting somebody taller. She stands there in the middle, in front of all that red velvet, with the light on her. She's got a satsuma in her hand. You don't think she knows. She shades her eyes, and you think for a second that she's going to bolt.
+
+"I'm Leonie," she says. "I direct the— I'm the one that found it. I didn't. I didn't find it." She swallows. "There isn't a third act. She never wrote one that anyone's got. There's a hole there; and I was so— it's been driving me up the wall, since I was fifteen, I couldn't *sleep*, and I went and filled it in. I'm sorry. I wrote it, all eleven pages. It says a thing about a real person. He had a grandson. He's in the third row. And I haven't any reason in the world to think that it's true." She's peeling the satsuma. She's doing it in one long curl. "I just wanted somebody to be there," says Leonie.
+
+You've known her for six weeks, and you have never heard her go on to the end of so many sentences.
+
+It's awfully quiet. You watch through the gap. There are critics writing. The man in the third row has got to his feet; and you hold your breath, and he sits down again. He'd only been going to get his handkerchief.
+
+"Well, can we *see* it?" says a voice.
+
+It's from right up at the back of the gods. It's a woman, and she sounds quite put out. "I've come from Carlisle," she says.
+
+There's a laugh. It's a kind one. Someone says, "Hear, hear." And Leonie turns round, with juice running down to her elbow, to look for you.
+
+So you do it. You do it with the book in your hand, and all the lights on. You read out the title. "*Act Three*," you say, "*by Leonie Strand*." Gideon plays it with a sandwich. You've changed the name, you just say *what's-his-name*. It isn't Marguerite's, and it's not the truth; but it turns out that once it has stopped pretending, it's a cracking bit of melodrama, and they boo in all the right places. And when you've got to the latch, and there's a knock, and it's plainly not from anywhere that it ought to be, she puts her head on one side.
+
+"I didn't write that," says the author. "Somebody go and see who it is."
+
+## ending-job
+[art: foyer-chair]
+[end: A Job for Life]
+He hasn't got a pen. You borrow one from the girl on ices. He writes it on the back of a programme, against the wall, beneath his grandfather. *Resident Actor.* He puts the figure in. It isn't a fortune. But it says *per annum*, and you've never had one of those.
+
+You go on. It goes like a dream; you've never been so good. There's something with the sound, in the first act, a knock where there shouldn't be one, and you use it. And at the end of Act Two you lay your hand on the latch, and it comes down in the dark, and they roar. You go and sit in the dressing room. You tell Lomax that you're not well. She gives you a look, you'll remember it, and she doesn't say a word.
+
+They get their curtain speech, and off they go. They don't seem to mind. It's what everyone's always done.
+
+They hear Judith at about eleven, when it's quiet. She's in a cupboard, back there. There's a door that nobody knew about. They get her out, and it's closed up again, very respectfully; it's in the deed. She goes to New Zealand and does a series. She writes to you once. *Did you find out?* it says, and you've been meaning to answer that.
+
+It's a good job. You've got a little house, with a garden. You do the panto, and you do the Shakespeare, and every fifth spring it's *Harrow*. You've done it five times. You've got older into it; they say you get better every time. People come from Japan. You could do it in your sleep: the kettle, and the chair, and the bread. There's eleven steps. There's the latch.
+
+And there's always the knock. That's what's so odd. It isn't Noor, she's at the National. There's nobody in there, you had them look. You've had the pipes done. It comes at the same place, near enough; it's from up at the back. It's three, and it's slow.
+
+You stand there with your hand on it, and you count to four, and down comes the curtain. You're in your slippers by ten.
+
+You've never once mentioned it to anybody. You've a pension to think of. You just turn up the radio, in the car, going home.
+
+## ending-night-off
+[art: gideon-sandwich]
+[end: The Gideon Pryce Harrow]
+"All of it?" says Gideon.
+
+"You know it. You always say you do."
+
+"I know every *word* of it," Gideon says. He's gone quite pale. He's put down the sandwich. "I've known it since 1974. I've played that wretched neighbour in five productions, and stood there, night after night, looking in at that window..." He can't go on. He holds out both of his arms to Bev. "Is there one in a forty-eight?"
+
+There isn't. She slits it up the back.
+
+So the pair of you go out past Irving, arm in arm, in the rain, in two grey cardigans. It isn't like you. You've never walked out of anything. But Judith's teeth are chattering, and you couldn't have said your own name; and there's a pub on the corner of Paradise Row with a fire in it. You get the table by the radiator. She has a brandy. You have some chips. Nobody so much as looks at you. "You don't get this," says Judith after a time. "Do you know, I've not had a Tuesday night in forty years? Look at them all. They're just *sitting* here."
+
+It's Noor who rings. It's a video. She's got the phone propped up against the sound desk, and it's all on its side. You wedge it in the ketchup.
+
+He's doing the lot. He's doing Harrow at the table, and he goes round and he's Cobb, putting his head in at the window; he's got a hat for it. He does the man from the gas. He's doing the *knock*, he's got a wooden spoon. It ought to be the funniest thing that you've ever seen. It is, for about ten minutes. He's got them howling. And then he sits down on the floor, that huge old man, with the hat in his hand; and you see him look up at the window, where there's nobody, and he's got to do the both of them, and he can't be in two places. "I said I shouldn't come," says Cobb. And he waits, for somebody to answer him.
+
+Judith has taken hold of your hand. Your chips have gone cold.
+
+"Oh, the old *devil*," she says. The tears are pouring off her chin. "He's been able to do *that?* All this *time?*"
+
+They want him for the West End. He's been on the wireless. There's to be a statue, or he says so. He's quite unbearable. He has two sandwiches, now, and he sends one of them back.
+
+But he always tells it the same, you've heard him. Somebody will ask him what the best night was. He'll think. "Well," says Gideon Pryce, "there was a Thursday, in Hull."
+
+## ending-alarm
+[art: green-door]
+[end: Everybody Out]
+You've always wanted to do it. It's a very satisfying little crunch.
+
+You can hear the bells in Leeds. Four hundred people get to their feet, and sigh, and look for their umbrellas. They're awfully good about it. They go out by all the exits, in an orderly fashion; and there's only one bit of pavement that's wide enough to hold them, and that's round at the back.
+
+So there they are, on Paradise Row, in the rain, with their coats over their heads. They stand there in rows, from habit. There's a street lamp. And there's nothing to look at, but the back of a theatre: it's just bricks, and a steel door that you'd take for the electric.
+
+*Knock.*
+
+It goes very quiet. You're coming round the corner, flat out, in a grey cardigan, with Winslow's key in your hand, and you nearly fall over.
+
+They've heard it. They've heard that for an hour and a half, sitting indoors, in the warm. *Knock.* They're all looking at that door. They look at it, and somebody at the front takes a step back; and a woman puts an arm across her little boy. It's one thing, isn't it, when you're in there with Harrow. It's a bit different when it's you who's out here. *Knock.*
+
+And they see you. It goes along the whole crowd like the wind. There's Harrow, on the pavement. Harrow's *out*. You hadn't thought. You hadn't got a thought in your head, but there's a woman in a cupboard. They make a way for you, without being asked. You walk up through the middle of them, with the rain bouncing off the road. There's only the sound of your slippers. You put in the key.
+
+It sticks. You put your shoulder to it. It opens.
+
+It's all lit up in there. They've got the stack off, on the inside; Lomax must've had them at it since the bell went. The other one's open, too, the green one, right behind. So you can see clear through. There's a lit stage and a kitchen chair. There are four hundred empty red seats going up into the dark. And there's somebody standing on the sill, in between, in a long grey cardigan, with cobwebs in her hair and her fist up.
+
+She looks at you. She looks out past you, at all those people in the wet.
+
+"Well, don't just *stand* there," says Judith Farrar. "Come in."
+
+And they did. They all did. They went in by the green door, one after another, and wiped their feet. You've never met two people who can agree on what it was they saw that night, or whether it had finished. They'll tell you that it was the best third act they ever were in.
+
+## ending-apology
+[art: green-door-stage]
+[end: My Discourtesy to a Door]
+"Me?" says Philip Ashcombe. "Oh, no. No, I couldn't. I'm not..." He looks at his hands. He looks at that row of neat green holes. "It was him, wasn't it?" he says. "It was the first night. He'd put up the money. He wanted a proper ending." His voice is quite steady. "He nailed it shut."
+
+No one says so. There isn't anyone here who knows, but one, and he's come in from the stage door with a key in his hand. He's an old man in a cardigan. He doesn't say it, either. He only takes off his glasses.
+
+"Give me a minute," says Philip Ashcombe. And he runs. You can hear him going up the stairs, two at a time, in his socks.
+
+So that's the third act. There isn't any set. It's a bare stage, and a lamp, and a black brick wall; and on the far side of a green door there's Judith, back on her bucket, by choice this time, with a torch and a rug and the other half of Gideon's sandwich. And you're in the chair. You're Harrow. You've got your back to it.
+
+*Knock,* it goes.
+
+You don't get up. You just look into the wings, and wait.
+
+He comes on as if the floor might give. He's got no shoes. He's got black all down his shirt; and he's holding a claw hammer, from out of a glass case. You see them all see that. You feel them stiffen. He walks right up the stage, all that way. He stops before the door. He seems to have forgotten that there's anybody there.
+
+"I've come about my grandfather," says Philip Ashcombe to the green paint.
+
+*Knock.* It's quite gentle.
+
+"He's dead. He was very fond of you. He thought that he was helping." He's got to stop. "I don't think that he ever got over it. He used to stand up there, in the bar, with his hat on. He'd listen for you to get to this bit. I never knew what he was waiting for." You can hear him breathing. "I think he was hoping that somebody'd *open* it," he says. "I should have come before. I'm so sorry. It was so *rude*."
+
+He bends down, and lays the hammer on the step. He gives the front of his shirt a bit of a tug, to straighten it. And he puts out his hand, and he opens the door for her.
+
+She's standing there, in the grey, in the light of a street lamp from somewhere back behind her, with the rain coming down. She looks at him. She takes her time.
+
+"Well," says Harrow, "that's all right, then."
+
+She holds out her hand. He takes it. You find that you've got up; and you're all three of you standing there, on the sill, looking out. There's a man going by with a dog.
 

@@ -964,7 +964,7 @@ You could wait it out; you could give him ten minutes, light the lamp again, and
 
 ## three
 [art: three-girls | A committee.]
-You all sit down on the floor, in a ring, with the lamp in the middle. It takes some time. There are four hundred years sitting there, not counting the cat, and most of their knees go off like pistols.
+You all sit down on the floor, in a ring, with the lamp in the middle. It takes some time. There are three hundred years sitting there, not counting the cat, and most of their knees go off like pistols.
 
 "There's the Girl," says Fausto. He has her propped up on the trolley against the dome. "She is not in question."
 
@@ -1139,3 +1139,131 @@ The maresciallo turns his chair round. He looks at her for a very long time.
 > "It was the cat." -> dawn
 > Hold out both your wrists. -> ending-arrest
 > "Why don't I help you with that?" you say. "What's the word for the opposite of stolen?" -> ending-false
+
+## dawn
+[art: dawn-cafe | Six o'clock. Nobody's put the chairs out yet.]
+The café isn't open. That has never stopped Lalla. By six o'clock there are two tables pushed together in the empty square, and the machine's hissing, and Nando has come out from behind the bar with a tray, as if he'd worked there all his life.
+
+She's up. She's home, in her own frame, on her own hook, and the curtain's drawn. The horror's in the broom cupboard. You can see the yellow museum from here, at the top of its steps, with all the paper lemons hanging limp. There isn't anything about the front of it to say that anyone's been in.
+
+There are five chairs. Beniamino stood and looked at the fifth for some time before he sat down in it. He's put his cap on the table. He's quite bald, and he looks very much younger.
+
+"Thirty-one years we've had a Wednesday," says Lalla. "You could've *come*."
+
+"I didn't play cards," says Beniamino.
+
+"No more does Fausto."
+
+You're so tired that the cups have got edges of light on them. But Fausto hasn't touched his coffee. He has straightened his tie; he's moved the sugar to one side. He undoes the buttons on his borrowed jacket, and takes out three folded papers, and he lays them down in a row on the marble, squaring up the corners. "I opened something, last evening," he says. "During the party. I've kept it until there should be hot coffee. I'm afraid that none of you is going to like it."
+
+There's a policy of insurance on the Girl with the Lemon, against theft. It's for three hundred million lire. It was taken out in January, and it's not payable to the museum at all; it's to be paid to Count Ottavio Malvezzi. There's a letter, dismissing Beniamino Costa, on account of *the shocking events of this morning*. It's got today's date. It was typed on Friday. And there's a sheet that's brown with age, in the most beautiful handwriting, that starts, *Most esteemed V.*
+
+"That's *yours*," says Lalla. "That's to the client." And then, "Where did you *find* it?"
+
+"In the Count's strongroom," says Fausto.
+
+It takes about as long as it takes to stir a cup of coffee.
+
+They put it together between them, passing the papers from hand to hand. It was the Count who hired them, in 1931, to rob his own museum. That was whose face Zita saw. He's never stopped being short of money. And last January, when Beniamino was ill for a week, he'd sat up here by himself, with what he took to be the real Girl hanging on the wall; and he'd sold her, to that American lady with the yacht, Mrs Pruitt. It was Zita's copy. He never knew. And he'd had the horror slapped together, to fill up the hook. He *wanted* it to be found out. He was going to sit there at nine o'clock, in the front row, and cry *Thief!* There'd be three hundred million lire. And there would be Beniamino, with his bunch of keys, going down those steps between two carabinieri from the city.
+
+Beniamino has picked up the letter. He reads it through. He folds it, along the same creases, and puts it back on the table exactly where it was.
+
+"He brought me a lemon," he says. "When I had the flu."
+
+Nobody can think of anything to say to that. Nando cuts the largest pastry in half, and gives him both halves.
+
+"Well, it's all up with him now," says Lalla. "They'll plug in their machine at nine o'clock, and she'll be the right one. There's been no theft. There's no insurance. He can whistle for it."
+
+"Unless he goes and looks," you say.
+
+And they all turn round, since you've stopped with your cup halfway. The sun has just got to the front of the museum. There's a terrace up there, over the great door, with a balustrade, and an urn at each end. There's somebody on it. He's sitting on the top step, by himself, in a crumpled white suit. It's last night's. He's got a paper bag on his knee; and he's not eating anything. He's only sitting there, looking at the sea.
+
+"He *has* looked," says Fausto quietly.
+
+He hasn't shouted. He hasn't called anybody. He's a long way off, and thin as a stick, and you can't see his face. It's three hours until nine.
+
+You could go up there. You don't know what you'd say. You could wash your face, and put on a clean shirt, and be in the front row, next to Beniamino, whatever happens. Or there's this: she's home. That was the job. It's Sunday, it's going to be a lovely day; and Nando's just now asked you if you'd like the apricot or the almond.
+
+> Go up and sit down next to the Count, before anybody else does. -> terrace
+> Be there at nine, and stand by Beniamino. -> exam
+> "The almond," you say. "And another coffee." -> ending-breakfast
+
+## terrace
+[art: count-terrace | Yesterday's suit.]
+He doesn't look round. You sit down on the same step, a little way along. The stone's still cool. There's a fishing boat going out, very small, dragging a long crease behind it across the bay.
+
+"I suppose that it was you," says Count Malvezzi.
+
+"There were a few of us."
+
+He nods. He hasn't shaved. The violets have worn off, and he smells just like anybody would who had sat up all night in his clothes. "I walk about," he says. "I don't sleep. I went in there at five o'clock with my candle, to look at that *object*, and make sure that it was as bad as I remembered. I drew the curtain." His throat moves. "I thought that I'd died," the Count says. "I really did. I took my pulse."
+
+You wait.
+
+"I sold her," he says. "You'll know that, I dare say. In January, in a hotel, out of a brown paper parcel. I got a very good price. I went back upstairs with the cheque, and I was sick into the bath. I thought, *well, that's done; there's nothing left now that I can do that's worse.* It was almost restful." He's turning over the neck of the paper bag, tighter and tighter. "And there she was. She was looking at me. I don't understand it. I don't want to have it explained. She was laughing. I couldn't think what I had said."
+
+A shutter goes up somewhere in the town. You can see the café from here, the two tables pushed together, and four small figures round them, all very carefully looking the other way.
+
+"My father owed money to everyone in this province," says the Count. "I found out when they read the will. I was twenty. I'd been brought up to be a Malvezzi; there wasn't any *other* thing that I knew how to be. So I sold a spoon. And then it was a chair. You've no idea how easy it is. You only ever need to do the next one." He opens up the bag, at last, and he looks into it. "These come from weddings," he says. "People leave them on the tables. I go to all of the weddings. I've been living on them, more or less, since about 1958."
+
+It's a dreadful thing to be told, and he says it as if he were giving you his address.
+
+"You'd have let them take Beniamino," you say.
+
+You see it go in. He doesn't put up his hand.
+
+"Yes," says the Count. "I had it typed." His mouth's trembling, and he's cross with it. "He's been here for forty years. He says, 'Good evening, Excellency,' to me, every evening; he's the only one who does it as though it were just a thing that you'd say to a person. I couldn't look at him. I've had him moved on to nights for the whole of the summer, so that I shouldn't have to pass him on the stairs. I took him a lemon." He can't look at you, either. He looks at the boat. "I'd have done it," he says. "I want to be quite clear. I'd have sat there in the front row, and I should have done it very well."
+
+The clock strikes seven. Behind you, through the open doors, you can hear people dragging chairs about, and a calm, pale voice asking someone to be careful, please, of Olaf.
+
+And the Count holds something out to you, without turning his head. It's the bag. There are about six left. They're pink and white, and a bit dusty. You've an idea that it's the first time in his life he's done that; he doesn't seem to be sure how far you're meant to stretch out your arm.
+
+You take one.
+
+"What am I to *do*?" says Ottavio Malvezzi.
+
+> "Be there at nine. The rest's up to you." -> exam
+> "If you could put one thing back," you say, "what would it be?" -> ending-almonds
+> "Put it right," you tell him. He gives you his word, as a Malvezzi. Take it, and go home to bed. -> ending-word
+
+## exam
+[art: xray-olaf | Dr Halvorsen, and Olaf.]
+Olaf hums.
+
+He stands in front of the end wall of the Long Gallery, on four rubber feet, all black iron and brass and thick cloth cables, like a sewing machine that's gone to the bad. Every gilt chair in the place is full. There are people along the walls, and on the window sills. The small boys have got up on the shoulders of the general. It's nine o'clock on Sunday morning, and already so hot that the varnish smells.
+
+You've got Beniamino on one side of you, with his cap on, exactly straight. Fausto, Lalla and Nando are on the other. Maresciallo Tombolo's by the door, in his good uniform. And in the front row sits the Count. He's as white as his suit. There's a paper bag on his knee, and he's got both hands folded on top of it, and he hasn't said one word to anybody.
+
+Dr Halvorsen draws back the curtain herself.
+
+You hear it go through the room. It isn't a gasp. It's more as though four hundred people had all been holding something heavy, since about Easter, and had just been told they could put it down. The Girl looks round at them, over her shoulder, from among her carved leaves; and a boy, on his father's arm, near the front, says loudly, "She's *better*."
+
+"Please," says Dr Halvorsen. "Nobody is to move the floor."
+
+It takes a long while. She won't be hurried. There's a crackle, and a smell like a thunderstorm; there's a glass plate, that she carries away in a black cloth, to a table with trays on it. She rocks it to and fro. You can see her back. It's very straight, in its white coat. You can hear the tap dripping. The Count's knuckles have gone the colour of candles.
+
+And you see the back of her neck turn pink.
+
+"Oh," says Dr Halvorsen. She says it in Norwegian. She lifts the plate out, all wet, and holds it to the window; and she's forgotten that there's anybody there.
+
+It's the Girl, in greys, like a ghost. And there's another girl underneath. It's the same one. But she's not looking over her shoulder. She's been painted full face, straight at you, with her head thrown back, and her eyes screwed up, and the lemon falling clean out of her hand. She's *roaring* with laughter. Anyone would laugh, just to see it. People do. It starts at the front, and runs back through the rows, as they hand it on.
+
+"He painted her like that first," says Dr Halvorsen. Her voice isn't quite steady. "And then he turned her away, so that we should have to wonder. Nobody has known this. For three hundred and fifty years." She wipes her hands down her coat. She turns to face them; and she's tall, and pale, and as pink as a sugared almond. "It is genuine," she says.
+
+You'd have thought that the roof had come off. The band's playing all three tunes. Somebody has kissed the bishop. You've been thumped on the back by the whole of the Via dei Limoni. You look at Beniamino, and he hasn't moved, only there's a tear that's got as far as his collar. And the Count's sitting just where he was, with his eyes shut.
+
+"But I have a question."
+
+It's not a loud voice. It's just very clear. It gets quiet again by degrees.
+
+"I always look at the back," says Dr Halvorsen. "People forget that there's a back. There are four holes, where this picture is fixed to its frame. They are extremely worn." She's got out her little notebook. "I have counted the marks. Somebody has had her out of this frame, and has put her in again. It wasn't once. I make it sixty-one times." The pale eyes start at one end of the front row, and move along it. "It was somebody with small hands, I think," she says, "who took very great care. I should like to know who it was. And I'd like to know *why*."
+
+There's no sound at all. There's a rustle, then, from right at the back. A large lady has got to her feet. She's got a hat on the size of a cartwheel, and the colour of a peach. Mrs Pruitt folds her arms. She isn't looking at Dr Halvorsen. She's looking at the back of the Count's neck.
+
+"I'd be kind of interested in that myself," she says.
+
+Lalla has got hold of your sleeve. Fausto's studying the clouds on the ceiling, with close attention. You can feel the thump of your own heart, going like the big drum. It's sixty-one times; and there's just one person in this room who's young enough, and quick enough, to get up first.
+
+> Stand up. Tell them. Start with Zita, and don't leave anything out. -> ending-attribution
+> Look at the ceiling. -> ending-genuine
+> Turn to Beniamino. "Have you got the card?" you ask him. -> ending-loan

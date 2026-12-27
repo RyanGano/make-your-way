@@ -130,22 +130,24 @@
     },
     {
       "id": "train",
-      "summary": "Alby Quill, stationmaster, and the train. It's at Warrigal with steam up: eleven empty cattle trucks and a guard's van. It wants a form. Who's to sign? You go up the line, voice by voice: the night clerk at Warrigal, the traffic superintendent at his dinner, somebody's wife. Mrs Cope, at Warrigal's board, puts you through to a man who's never in to anyone. In the end you've told a railway commissioner in his bath. 'On whose authority?' 'The Exchange, sir.' It's coming. It'll be two hours, if the bridges hold. Choices: get people to wait at the hall, by the station; stay on with the guard, who's got to be talked up the valley.",
+      "summary": "Alby Quill, stationmaster, and the train. It's at Warrigal with steam up: eleven empty cattle trucks and a guard's van. It wants a form. Who's to sign? You go up the line, voice by voice: the night clerk at Warrigal, the traffic superintendent at his dinner, somebody's wife. Mrs Cope, at Warrigal's board, puts you through to a man who's never in to anyone. In the end you've told a railway commissioner in his bath. 'On whose authority?' 'The Exchange, sir.' It's coming. It'll be two hours, if the bridges hold. Choices: get people to wait at the hall, by the station; stay on with the guard, who's got to be talked up the valley; the commissioner's still on the line, dripping, and he'd like to be told exactly what's going on.",
       "words": 780,
       "art": "engine-shed",
       "to": [
         "hall",
-        "guard"
+        "guard",
+        "ending-commissioner"
       ]
     },
     {
       "id": "tramway",
-      "summary": "The tramway: one wire, an old one, slung along it from tree to tree, with a telephone in a box at every siding. Dot stops at each, and rings. Seventeen on a log trolley, with a sprag of wood for a brake. Nine miles, all of it down. The fire's on their left. Con Doyle the linesman's up a pole, keeping that wire alive with his own two hands. The points at the bottom are set for the mill pond. Someone's got to change them. Choices: stay on with Dot, siding by siding; the station: Alby can get at those points, and he's got a guard coming up on the line who must know they're there.",
+      "summary": "The tramway: one wire, an old one, slung along it from tree to tree, with a telephone in a box at every siding. Dot stops at each, and rings. Seventeen on a log trolley, with a sprag of wood for a brake. Nine miles, all of it down. The fire's on their left. Con Doyle the linesman's up a pole, keeping that wire alive with his own two hands. The points at the bottom are set for the mill pond. Someone's got to change them. Choices: stay on with Dot, siding by siding; the station: Alby can get at those points, and he's got a guard coming up on the line who must know they're there; leave the points as they are: the pond's deep, and it's wet.",
       "words": 780,
       "art": "log-trolley",
       "to": [
         "trolley",
-        "guard"
+        "guard",
+        "ending-pond"
       ]
     },
     {
@@ -253,12 +255,13 @@
     },
     {
       "id": "river",
-      "summary": "You leave the board, and it's like putting down a baby. The street, by its own light. The bridge, the swimming hole beneath it full of people up to their necks, and a horse. Con's at the top of the pole. He shows you where to clip on: the whole valley comes up the wire into your ear, small and clear, from the outside. You're sitting on a bridge rail with a telephone on a strap. Con has burned his hands. The wind stops. Choices: ring everyone who's left; there are children in the water, and Con can't hold on: get down there.",
+      "summary": "You leave the board, and it's like putting down a baby. The street, by its own light. The bridge, the swimming hole beneath it full of people up to their necks, and a horse. Con's at the top of the pole. He shows you where to clip on: the whole valley comes up the wire into your ear, small and clear, from the outside. You're sitting on a bridge rail with a telephone on a strap. Con has burned his hands. The wind stops. Choices: ring everyone who's left; there are children in the water, and somebody must get down there; the wire's parted at the top of the pole, and Con's hands are no good: climb.",
       "words": 780,
       "art": "bridge-pole",
       "to": [
         "change",
-        "ending-swimming"
+        "ending-swimming",
+        "ending-joint"
       ]
     },
     {
@@ -383,6 +386,27 @@
       "words": 480,
       "art": "exchange-board",
       "end": "Roll Call"
+    },
+    {
+      "id": "ending-commissioner",
+      "summary": "You tell the railway commissioner everything, in his bath. He's an old engine driver, and nobody's asked him for anything but his signature in eleven years. He comes himself: he has the line cleared, he gets on the footplate at Warrigal in a dressing gown, and he brings the train through before eight, at sixty, with a cigar. The town's emptied by the time the wind turns. He signs the form afterwards, in soot.",
+      "words": 440,
+      "art": "engine-shed",
+      "end": "The Commissioner's Bath"
+    },
+    {
+      "id": "ending-pond",
+      "summary": "You let the points alone. The trolley comes down the last mile like the end of the world and goes into the mill pond at forty miles an hour with all seventeen aboard, and a ham. It's nine feet deep. They stop there, up to their chins, among the floating logs, for the whole night, the wettest people in the valley. The foreman can't swim; Dot holds him up by the braces. It's in the record books for the longest jump by a log trolley.",
+      "words": 440,
+      "art": "log-trolley",
+      "end": "The Mill Pond"
+    },
+    {
+      "id": "ending-joint",
+      "summary": "You climb. The two ends of the wire are a hand's breadth apart, and there's nothing to join them with; so you hold one in each hand, and it goes through you: you can feel it, all the valley's voices, like bees. You hang there in Con's belt until dawn. You can't speak to anybody, or hear them. You're only the wire. They all got through to one another. Nobody ever knew it had been out.",
+      "words": 450,
+      "art": "bridge-pole",
+      "end": "Con's Pole"
     },
     {
       "id": "ending-rain",

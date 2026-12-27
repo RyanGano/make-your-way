@@ -186,6 +186,8 @@ The man with the shiny shoes comes down behind you, backwards, like everybody.
 
 "And don't think I don't respect it," says the man, and the strange part is that he means it. He lays his palm flat on her side for a moment. Then he takes out a notebook, and licks a pencil, and writes something down. "I'll have her in pieces by the end of the week."
 
+"Not a screw before midnight," says Hasan. "Captain's orders."
+
 You've got up on the tool chest, among the spanners. From here you can look at him properly. You've met bad people: there was one who threw things. They have a sour smell, under the arms. This one hasn't. He smells of rust and aniseed, and good dinners eaten on his own. It would be a great deal simpler if he were sour.
 
 One of the men with the yellow ribbon has come down after him. The man in the shoes takes him by the elbow, over by the coal, where it's noisy. He thinks that nobody can hear. People believe that about noise. All you have to do is turn an ear.
@@ -577,7 +579,7 @@ After a while you notice that you're washing the stone.
 
 At the top of the steps there's a tea garden, with a plane tree, and a string of lanterns that nobody's lit yet. A waiter's leaning in the gate with a tray under his arm. He's young and mournful, and he's got a napkin over his shoulder. He knows you; at any rate he knows the pair of you: on Cemal's day off you've come over here with him once or twice, and Cemal's had a glass of tea, and you've had the chair.
 
-"Look at that," says the waiter, to a man with a newspaper. "That's the old ferryman's cat. That's the very place. You weren't here, were you? I had to hold the lantern. They carried him up there." He points with the tray. Behind the garden, the hill goes up into the sun, roof on roof, till it gets to a long pale building with its windows shining. "Eleven streets. There's a dog in every one of them. He kept on trying to get off the stretcher. He said he'd a boat to catch in the morning." He shakes his head. "It'll be tonight, too, won't it, her last run? Poor old boy. And no one's been to ask."
+"Look at that," says the waiter, to a man with a newspaper. "That's the old ferryman's cat. That's the very place. You weren't here, were you? I had to hold the lantern. They carried him up there." He points with the tray. Behind the garden, the hill goes up into the sun, roof on roof, till it gets to a long pale building with its windows shining. "Eleven streets. There's a dog in every one of them. He kept on trying to get off the stretcher. He said he'd a boat to catch in the morning." He shakes his head. "It'll be tonight, too, won't it, her last run? Poor old boy. And no one's been to ask. Only a fat fellow in a good coat, first thing, off the first boat. Which hospital, he wanted to know. He gave me ten lira not to bother the people on the ferry with it." He frowns at the tray. "I thought that was considerate, at the time."
 
 He goes in; and when he comes back he's got a saucer, and he puts it down in the shade, beside a chair with a cushion on it. It's cream. You can smell from here that it's cream. The cushion's red, and it's been in the sun all day.
 
@@ -585,8 +587,124 @@ He goes in; and when he comes back he's got a saucer, and he puts it down in the
 
 Your legs have been going since dawn. They're shorter than you generally give them credit for.
 
-You look at the hill. You look at the saucer. And then, past the end of the landing, there's a barge going by, low in the water, with a load of old iron; and on the top of the iron, with his coat over his arm, and his nice shoes up on a crate, sits the man who smells of rust. You can hear his whistling all the way across. The barge is making for the mouth of the Golden Horn. That's where *she'll* be going. You could be on it in two jumps. If you're quick, you could see what's waiting for her and be back here before dark.
+You look at the hill. You look at the saucer. And then, past the end of the landing, there's a barge going by, low in the water, with a load of old iron, and the wind's coming off it. Rust, and aniseed: it's *his* smell, the man with the shiny shoes, as strong as a signature. The barge is making for the mouth of the Golden Horn. That's where *she'll* be going. You could be on it in two jumps. If you're quick, you could see what's waiting for her and be back here before dark.
 
 > Up the hill. All eleven streets. -> hill
 > On to the barge, and see to the boat first. -> yard
 > The saucer. Just until your legs stop shaking. -> ending-tea
+
+## locker
+[art: cat-ribbon | Behind the locker, where nobody else fits.]
+You go in backwards, as a rule. In thunder it's best to be able to see out. But today you go in head first, whiskers flat, with one shoulder and then the other, and let yourself down into the dark.
+
+It's narrow, and it's warm from the pipe. There's a wall of cold iron on one side and a wall of wood on the other. It smells of dust and paint and, all along the bottom, of you. You've left some fur here, in eleven years of bad weather. There's a button. There's a dead moth you've been saving.
+
+And there's the tin, lying on its corner with its lid sprung open.
+
+You've never seen the inside of it from the inside. It's been round your whole life like the edge of a plate. You put your head in. There's yesterday's cheese paper. There's one olive, gone wrinkled, rolling about by itself. You look at that for longer than an olive deserves.
+
+Under the olive's the thing that crackles.
+
+It's slid half out, on to the floor. It's paper, folded in three, thick as a leaf. You'd ordinarily sit on it, but there isn't the room, so you go over it with your nose instead, from one end to the other, the way you'd go over a stranger.
+
+There's an office, first of all: floor polish, old radiators, ink. There's a great many hands, and none of them cared about it much. A postman, and his dog. And then there's another smell on top of all of those, new, and pressed in hard. It's a thumb. You'd know that thumb anywhere, it's been behind your ears. He's held this very tightly, and he's opened it and shut it, over and over, till the folds have gone soft.
+
+Round the middle there's a ribbon. You can't tell what colour it is. It's the kind of dark which people call red. And holding the ribbon down there's a round lump of wax with a pattern squashed in it, and you put your nose to that, and stop.
+
+Tea, and bread. A bit of white moustache.
+
+He's kissed it.
+
+You sit back, as far as you can, which isn't far. You don't read. You've always thought of it as a thing people do instead of looking out of the window. But you do know what it means if something's been kissed. In your experience he's only ever done that to one other thing, on the top of its head, when it was asleep; and it wasn't asleep.
+
+So this is what he had. It's what he wanted to tell them all this morning. He was going to come up that gangway, on his heavy foot and his light one, and sit on his bench, and open his tin; and first he'd have given you a sardine; and then he'd have given the captain *this*.
+
+Something goes dark.
+
+There's a slot of light at the top, where you came in, and there's an eye in it. It's a wide, pink, cheerful eye.
+
+"Is that you down there, Lunch Box?" says the man with the shiny shoes. He says it gently. His breath comes down, all aniseed. "You haven't got a bit of paper, have you? I'll give you a whole chicken for it."
+
+You don't say anything. You move your foot on to the ribbon.
+
+"Two chickens," says the eye. It waits. It goes away, and four pink fingers come instead, feeling along the top of the wood, the length of your tail above your ears. They can't get any lower. You think about biting one. You think that it's probably what he deserves, and that it's certainly what he'd taste of.
+
+"Hoy," says a voice from farther along, Hasan's, the engineer. "What did the captain tell you? Not till midnight!"
+
+"Dropped my pencil," says the man. The fingers go. The shoes go too, *tick, tick, tick*, along the deck, but they don't go far. You hear them stop by the rail, and one of them start tapping.
+
+Well. It's quiet again. You've got your back to the pipe, and your feet on the thing that everyone wants, and there isn't one person on the boat who can get at you.
+
+But it's no use to anybody down here. That's what bothers you. A thing that's been kissed ought to be *given* to somebody.
+
+You could take it up. It's got a good loop in the ribbon, about the right size for teeth. It's as long as you are, nearly, and you'd have to go backwards; and then you'd have to find somebody to give it to who'd look down.
+
+Or you could leave it just where it is. There's no safer place on two continents. What it needs is the man that it belongs to, and it seems that he's in a bed, in a hospital, on top of the hill at Üsküdar; and it's a long time since anybody brought you anything you wanted, so perhaps it's your turn to fetch.
+
+Or you could simply stay here. You're comfortable. It's your boat. You'd like to see them try.
+
+> Take it by the ribbon, and pull. -> ribbon
+> Leave it safe in the dark, and go and find Cemal. -> hill
+> Stay put. Let them try. -> ending-gap
+
+## ribbon
+[art: red-ribbon | A letter, going the length of the deck by itself.]
+It must look very odd, from above. But nobody ever looks down, so nobody sees it: a sheet of stiff paper with a ribbon round its middle, going along the side deck backwards, in jerks, with a tail in front.
+
+You've waited until the shoes had been called away, and half the afternoon has gone. It's the ten past four from Üsküdar. The benches are full of schoolbags.
+
+You try the boy first, the one who came in Cemal's cap. You drag it right across his boots. He looks down, he does; he starts to say something; and he sneezes, and has to go and hold on to a post.
+
+You try the captain. She's at the rail of the upper deck, where she can see along the side, calling down to the ropes. You stand on the stair beneath her with your mouth full, and make the best noise you can. "Not *now*, sir," she says.
+
+"WHAT'S THAT?" screams something on the rail. "IS THAT FOOD? IT'S GOT A *BOW* ON!"
+
+It's one of the gulls, a big one. She's called Martı, you believe. She does the harbour news. She's got one mad pale eye fixed on the ribbon, and she's edging along sideways. "GIVE US IT! WHAT'S IT SAY? BIG NEWS! GIVE US A *BIT*!"
+
+You growl at her. That's when you hear it, behind you. *Tick. Tick. Tick.*
+
+"Now what," says a gentle voice, "have you got there?"
+
+He's very quick, for a man in shoes like that. The hand's coming down, large and clean, with the ring on it, and your teeth are caught up in the ribbon, and you can't even swear.
+
+"Excuse me," says somebody else. "I think that's mine."
+
+And another hand gets there first. It's small, it's got ink on it, and it smells of orange.
+
+She's a schoolgirl, nine or so, with a thick black plait and a violin case. That's Elif. She goes over in the mornings and back in the afternoons. She's picked up the paper as calmly as if she'd dropped it; and she looks up at the man, right up, past all the buttons.
+
+"It's my homework," says Elif.
+
+He opens his mouth. There's a lady on either side of him, with shopping. They've begun to look at him in the way that ladies do. "Is it," he says. "Clever girl." And he goes and leans on Cemal's locker, with his arms folded, and watches.
+
+Elif sits down on the deck behind the lifebelts with you beside her. She undoes the ribbon. She has to do it slowly, on account of the long words, and she whispers it, with her finger going along underneath.
+
+"'With ref-er-ence to your letter. The steam ferry *Güvercin*... is to be *kept*.'" She stops. "'As a museum. Pro-vided that this paper is signed, by the boat's senior hand. And given to the harbour-master. Before midnight. On her last day.'" She turns it over. She turns it back. "That's today," says Elif.
+
+You look from her face to the paper. So that's what it says! It's very small for it.
+
+"The senior hand's the old man," she says. "With the walk. But he isn't here. And last night," and she's talking faster now, "I was looking through my grandfather's telescope. We live at the top of the hill, up there. There was a blue light on the steps at Üsküdar after the last boat came in, going round and round. And I put it in my book, and I didn't know what it was." She looks at you, eye to eye. "It was *him*," she says. "Wasn't it? He's in the hospital. That's why nobody's signed it."
+
+You put your paw flat on her knee. It's the most that you can do.
+
+She's up, and she's gone, along the deck to the foot of the stair, plait flying. "Please, Captain! Please, it's about the..." You hear the bell, and the engine going astern, and that brisk voice overhead. "Not *now*, child! Stand back from the rope!" The landing's coming up on the bow, with fifty people waiting to get on.
+
+Elif comes back. Her chin isn't quite steady.
+
+"My mother's meeting me," she says. "She never listens till after supper. But I'll *make* them. I'll make my father bring me back for the last one, I'll cry if I have to." She folds the letter in three, and ties the ribbon round it again, in a bow. She looks over at the locker, and at the man leaning on it, who smiles, and lifts his hat. "He'll follow anyone who's got it. He'd take it off you in the street. Where was it, before?"
+
+You look at the gap.
+
+"Can *he* get in there?"
+
+You look at him, and you look at the gap, and you let her see what you think of that.
+
+"Then that's the best place for it," says Elif. She holds it out to you. "Hide it," she says. "And then get somebody. I can't think who. Somebody who'll come."
+
+The boat bumps. They're calling her. You've got the ribbon in your teeth again, and the shiny shoes have come away from the locker, and begun to walk. You're smaller, and there's a bench that you can go under.
+
+On the rail the gull's eye is going round like a wheel. "GIVE IT ME!" she shrieks. "I'M *FAST*! I'LL TELL EVERYBODY!"
+
+> Back down the gap with it. Then stay aboard, go over the water, and find Cemal on his hill. -> hill
+> Back down the gap with it. Then ashore here, to fetch the harbour-master to it. -> harbour
+> Let the gull have it. She *is* fast. -> ending-fishwrap

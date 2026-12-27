@@ -1,1 +1,5 @@
-{ "reviews": {} }
+{
+  "reviews": {
+    "plan": true
+  }
+}

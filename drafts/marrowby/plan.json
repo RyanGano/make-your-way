@@ -7,7 +7,7 @@
   "passages": [
     {
       "id": "platform",
-      "summary": "Thornley Junction in fog. The funeral, the lamp, what your grandfather was blamed for, his last words. The porter tells you the last train's gone, nothing runs to Marrowby, and locks up. At two minutes to twelve a train comes in, board: MARROWBY. Doors: third class, where a woman is knitting; first class, lit blue and gold; the open luggage van at the back. You board.",
+      "summary": "Thornley Junction in fog. It is the fourteenth of November. The funeral, the lamp, his grey scarf round your neck, what your grandfather was blamed for, his last words. The porter tells you the last train's gone, nothing runs to Marrowby, and locks up. At two minutes to twelve a train comes in, board: MARROWBY. Doors: third class, where a woman is knitting; first class, lit blue and gold; the open luggage van at the back. You board.",
       "words": 1100,
       "art": "thornley-platform",
       "to": [
@@ -59,7 +59,7 @@
     },
     {
       "id": "hide",
-      "summary": "You shut yourself in the linen cupboard and overhear Thring and Sir Hector: 'There was a light, sir.' 'There was no light. The inquiry said so.' The guard opens the door, unsurprised, and gives you a blank ticket and the rules. He asks what you heard, and doesn't wait for the answer. Choices: get some air at Candle Halt; go and ask Sir Hector about the light; follow the guard to his van. True after: as `guard`.",
+      "summary": "You shut yourself in the linen cupboard and overhear Thring and Sir Hector: 'There was something, sir.' 'There was no light. The inquiry said so.' The guard opens the door, unsurprised, and gives you a blank ticket and the rules. He asks what you heard, and doesn't wait for the answer. Choices: get some air at Candle Halt; go and ask Sir Hector about the light; follow the guard to his van. True after: as `guard`.",
       "words": 850,
       "art": "ticket-guard",
       "to": [
@@ -80,13 +80,12 @@
     },
     {
       "id": "waiting-man",
-      "summary": "Edwin Marsh, who has been waiting under the clock and thinks it has been about ten minutes. The chestnuts are still hot. The whistle goes. Choices: hold the door of the train and call her by name; let the train go and stay to keep him company; get back aboard with a message.",
+      "summary": "Edwin Marsh, who has been waiting under the clock and thinks it has been about ten minutes. The chestnuts are still hot. The whistle goes. Choices: hold the door of the train and call her by name; or let the train go and stay to keep him company.",
       "words": 700,
       "art": "candle-clock",
       "to": [
         "ending-clock",
-        "ending-halt",
-        "lowmoor"
+        "ending-halt"
       ]
     },
     {
@@ -102,7 +101,7 @@
     },
     {
       "id": "cards-honest",
-      "summary": "He isn't offended; he's relieved. The story of his friend Harry Bell and the farm. He gives you the marked pack. There's a new pack in the steward's drawer, sealed since 1911. He asks for one honest hand. Choices: deal it; or he should save it for Harry: you go forward, because the train has begun to slow for the river.",
+      "summary": "He isn't offended; he's relieved. The story of his friend Harry Bell and the farm. There's a new pack in the steward's drawer, sealed since 1911. He asks for one honest hand. Choices: deal it; or he should save it for Harry: you go forward, because the train has begun to slow for the river.",
       "words": 650,
       "art": "card-table",
       "to": [
@@ -112,7 +111,7 @@
     },
     {
       "id": "lowmoor",
-      "summary": "Lowmoor camp, a wartime platform: soldiers, singing, lanterns, tea in tin mugs. Private Danny Pell gets on with one good sock and one bare foot in his boot, looking for a seat, and tells you about the parcel with one sock in it and his mum. Choices: take him along the train to look for a woman knitting; get down and have tea with the others, who call you over; wish him well and go back to the guard's van.",
+      "summary": "Lowmoor camp, a wartime platform: soldiers, singing, lanterns, tea in tin mugs. Private Danny Pell gets on with one good sock and one bare foot in his boot, looking for a seat, and tells you about the parcel with one sock in it and his mum. Choices: take him along the train to look for a woman knitting; get down and have tea with the others, who call you over; wish him well and go along to the guard's van.",
       "words": 800,
       "art": "lowmoor-soldiers",
       "to": [
@@ -123,7 +122,7 @@
     },
     {
       "id": "sock-match",
-      "summary": "You bring Danny to Mrs Pell. Very little is said. The heel can't be turned without wool. You have your grandfather's grey scarf, which she can unpick. Choices: give it; or go and find wool in the last coach, where there's a compartment with the blinds down and somebody in it is wearing the same grey.",
+      "summary": "You bring Danny to Mrs Pell. Very little is said. The heel can't be turned without wool. Introduce her for readers who haven't met her. You have your grandfather's grey scarf, and she knows the wool: there's a gentleman in the last coach, behind the blinds, with gloves of the very same. You give her the scarf either way. Choices: stay and hold the wool for her; or leave them to it and go and see who's behind the blinds.",
       "words": 750,
       "art": "sock-knitter",
       "to": [
@@ -144,7 +143,7 @@
     },
     {
       "id": "brakevan",
-      "summary": "The guard's van: stove, kettle, and thirty-three years of log books: 'Did not arrive.' Thring tells you what happens at the river, every night, and that he's tired. He says no light was shown, and looks at his boots. Something giggles among the trunks. Choices: see who's behind the trunks; go forward to the engine and ask the driver; knock at the compartment with the blinds down, which he has never been able to open; offer to take a turn as guard so he can rest.",
+      "summary": "The guard's van: stove, kettle, and thirty-three years of log books: 'Did not arrive.' Thring tells you what happens at the river, every night, and that he's tired. He says no light was shown, and looks at his boots. Something giggles among the trunks. Choices: see who's behind the trunks; go forward to the engine and ask the driver; knock at the compartment with the blinds down, which has been locked these four nights; offer to take a turn as guard so he can rest.",
       "words": 800,
       "art": "guards-van",
       "to": [
@@ -167,7 +166,7 @@
     },
     {
       "id": "footplate",
-      "summary": "Along the train and over the coal. Kit, who talks; the driver, who doesn't turn round. 'I go by what I'm shown.' He was shown nothing. If he were shown a red he'd stop, he's never passed a red in his life. Choices: stay and learn to drive; go back along the train, with the lamp, before the river.",
+      "summary": "Along the train and over the coal. Kit, who talks; the driver, who doesn't turn round. 'I go by what I'm shown.' He was shown nothing. A red would stop him, but only from the line ahead: a lamp waved about in here is only a lamp. Choices: stay and fire for Kit; go back along the train, with the lamp, before the river.",
       "words": 750,
       "art": "footplate-fire",
       "to": [
@@ -177,7 +176,7 @@
     },
     {
       "id": "blinds",
-      "summary": "The compartment with the blinds down opens for you. Your grandfather, in his good suit, with his hat on his knees. He's ashamed to be seen. He tells you about the lamp, once and in full: red, on the box steps, and it blew out as the last coach passed him. His ticket: 'Show them the light.' Choices: stay here with him and say what you never said; take his arm, and get down with him at the box.",
+      "summary": "The compartment with the blinds down opens for you. Your grandfather, in his good suit, with his hat on his knees. He's ashamed to be seen. He tells you about the lamp, once and in full: red, on the box steps; the engine was already by him; only somebody at the tail of the train could have seen it, and it blew out as the last coach passed. His ticket: 'Show them the light.' Choices: stay here with him and say what you never said; take his arm, and get down with him at the box.",
       "words": 800,
       "art": "drawn-blinds",
       "to": [
@@ -187,7 +186,7 @@
     },
     {
       "id": "box-together",
-      "summary": "The train slows on the bend; the two of you climb down and get to Arle Box ahead of it, in the wind. It's as he left it: levers, kettle, duster. His hands won't light the lamp. Choices: light it and put it in his hands; light it and hold it yourself, with him behind you out of the wind.",
+      "summary": "The train goes at a walking pace round the long bend; the two of you climb down and take the footpath straight across to Arle Box, ahead of it, in the wind. It's as he left it: levers, kettle, duster. His hands won't light the lamp. Choices: light it and put it in his hands; light it and hold it yourself, with him behind you out of the wind.",
       "words": 700,
       "art": "arle-box",
       "to": [
@@ -197,7 +196,7 @@
     },
     {
       "id": "approach",
-      "summary": "The gaslights sink. The wind gets up; the river can be heard. From the window: the curve of the line, a dark signal box, and the bridge with its middle gone. Sir Hector is ordering full steam. Thring stands with his hand near the brake and doesn't touch it. Nobody else seems to see it. Your lamp has oil in it; he trimmed it every Sunday. Choices: jump down on the bend and run for the signal box; light it red and hang out from the step with it; sit down with the others and trust it.",
+      "summary": "The gaslights sink. The wind gets up; the river can be heard. From the window: the curve of the line, a dark signal box, and the bridge with its middle gone. The train goes at a walking pace round a long bend before the straight, and there's a footpath across. The communication cord hangs slack: it's no good past Lowmoor. Sir Hector is ordering full steam for the straight. Thring says, unasked, that no light was ever shown, and looks at his boots, near the brake; every night they come to this and it's 11.58 again. Nobody else seems to see it. Your lamp has oil in it; he trimmed it every Sunday. Choices: get down and take the path to the signal box; take the path and go past the box, to the line itself, and stand between the rails; sit down with the others and trust it.",
       "words": 800,
       "art": "broken-bridge",
       "to": [
@@ -208,7 +207,7 @@
     },
     {
       "id": "box",
-      "summary": "Arle Box, empty, as he left it on the night: his mug, his duster, the train register open with his last line. You understand that he was telling the truth: there's red glass on the steps. The train's lights come round the bend. Choices: swing the lamp from the steps as he did; stay in the box and set the signals properly from here, by the book, tonight and after.",
+      "summary": "Arle Box, empty, as he left it on the night: his mug, his duster, the train register open with his last line. You understand that he was telling the truth: there are spent matches all the way down the steps, where somebody tried to light a lamp again and again in the wind. The train's lights come round the bend. Choices: go down with the lamp and stand on the line, where the driver can't miss it; stay in the box and set the signals properly from here, by the book, tonight and after.",
       "words": 750,
       "art": "arle-box",
       "to": [
@@ -218,7 +217,7 @@
     },
     {
       "id": "red",
-      "summary": "Red light on the rails, and the train stops. (Works whether you're on the box steps or have come down from the footboard: at the end you're on the ballast by the engine with the lamp.) The first time in thirty-three years. Silence. Doors open; faces. The driver says, 'That's a red.' Thring gets down. Sir Hector orders him to go on. Choices: hold up the lamp to Thring's face and ask him what he saw; tell the driver to take them back to Thornley, away from the river.",
+      "summary": "Red light on the rails, and the train stops. (You are standing between the rails with the lamp, on every route.) Introduce Kit, the young fireman, and the driver's back. The first time in thirty-three years. Silence. Doors open; faces. The driver says, 'That's a red.' Thring gets down. Sir Hector orders him to go on. One blind lifts in the last coach. Choices: hold up the lamp to Thring's face and ask him what he saw; tell the driver to take them back to Thornley, away from the river.",
       "words": 700,
       "art": "red-lamp",
       "to": [
@@ -238,7 +237,7 @@
     },
     {
       "id": "crossing",
-      "summary": "You show green. The far bank has lights on it: a station. The bridge is there as long as the green light's on it. The guard clips tickets; yours is still blank. He says this is the river and the living get down here, as a rule. Choices: write on your ticket and ride across; get down here and hold the light till they're over; walk in front of the engine with the lamp, all the way.",
+      "summary": "You show green. The far bank has lights on it: a station. The bridge is there as long as the green light's on it. The guard clips tickets; yours is still blank. He says this is the river and the living stay this side, as a rule. Choices: write on your ticket, hang the lamp on the front of the engine and ride across; stay here and hold the light till they're over; walk in front of the engine with the lamp, all the way.",
       "words": 800,
       "art": "lamp-walk",
       "to": [
@@ -284,28 +283,28 @@
     },
     {
       "id": "ending-sock",
-      "summary": "She unpicks your grandfather's scarf and turns the heel while Danny holds the wool. He puts it on. Both tickets are clipped. She tells him he never wrote. He says thank you for the socks. They get down together; you go on in an empty compartment, and wake with a thread of grey wool tied round your finger.",
+      "summary": "She unpicks your grandfather's scarf and turns the heel while Danny holds the wool. He puts it on. Both tickets are clipped. She tells him he never wrote. He says thank you for the socks. The train halts and they get down together, and you get down too, because it's getting light: a country road, two people walking ahead of you, and then a road.",
       "words": 430,
       "art": "two-socks",
       "end": "The Second Sock"
     },
     {
       "id": "ending-found",
-      "summary": "You count a hundred, aloud, with the last ten slow. You look in all the wrong places first. 'Found you.' She's furious and delighted. At the next stop there are two boys on the platform, out of breath. The guard cries, tidily. You wake with one small button.",
+      "summary": "You count a hundred, aloud, with the last ten slow. You look in all the wrong places first. 'Found you.' She's furious and delighted. The train halts where the ticket is clipped, and there are two boys on the platform, out of breath. The guard cries, tidily. You wake with one small button.",
       "words": 420,
       "art": "hiding-girl",
       "end": "Found"
     },
     {
       "id": "ending-hide",
-      "summary": "Flora counts. You're very well hidden, between the trunks. You hear her stop, somewhere past ninety, called away by somebody, a door, laughing. The train goes on. It's a good place. You'll give it another minute. Eerie.",
+      "summary": "Flora counts. You're very well hidden, between the trunks. You hear her stop, somewhere past ninety, called away by somebody, a door, laughing. It's a good place. You give it another minute. It gets very quiet. Then, in the grey light, the lid of a trunk lifts and a voice says 'Found you', and you're in the left-luggage office at Thornley with the porter staring. Eerie, then not.",
       "words": 400,
       "art": "luggage-van",
       "end": "Your Turn to Hide"
     },
     {
       "id": "ending-driver",
-      "summary": "Kit gives you the shovel, and by the river you're part of the work. It's the best thing you've ever done. The driver steps aside from the regulator without turning round. You come in to Thornley at 11.58, a bit black about the face, on time for once.",
+      "summary": "Kit gives you the shovel, and by the river you're part of the work. It's the best thing you've ever done. At the bend the driver shuts the regulator and tells you, without turning, that this is as far as you go. He says you'll do. You walk home along the line and in the spring you're taken on at Thornley shed. One night in November you're shown a red at Arle where there's no signal, and you stop.",
       "words": 400,
       "art": "footplate-fire",
       "end": "By What I'm Shown"
@@ -319,7 +318,7 @@
     },
     {
       "id": "ending-cord",
-      "summary": "You pull the cord. The train stops in a meadow by moonlight. Nobody's done that before. The penalty is five pounds and the guard has to fill in a form, which takes until sunrise. The passengers get out and paddle, dance, eat Quint's sandwiches. The gentlest and silliest ending. The bill comes by post.",
+      "summary": "You pull the cord. The train stops in a meadow by moonlight. Nobody's done that before. The penalty is five pounds and the guard has to fill in a form, which takes until sunrise. The passengers get out and paddle, dance, share a hamper from the dining car. The gentlest and silliest ending. The bill comes by post.",
       "words": 400,
       "art": "cord-meadow",
       "end": "Improper Use"
@@ -333,21 +332,21 @@
     },
     {
       "id": "ending-thanks",
-      "summary": "You don't go to the box. You sit with him, and say it: thank you for the porridge, for the Sundays, for walking you to school in the rain. He's embarrassed, and very happy. He falls asleep on your shoulder before the river, and there's no jolt. You wake alone at Thornley with his hat.",
+      "summary": "You don't go to the box. You sit with him, and say it: thank you for the porridge, for the Sundays, for walking you to school in the rain. He's embarrassed, and very happy. He falls asleep on your shoulder. Before the river Thring knocks and says it's time the passenger got down, and that he'll see to Mr Lunn. You stand on the ballast with his hat.",
       "words": 430,
       "art": "drawn-blinds",
       "end": "What You Never Said"
     },
     {
       "id": "ending-relieved",
-      "summary": "He swings it himself. The train stops. The guard comes down the line and says, 'I saw it, Mr Lunn. I saw it that night.' Then the formal words of one signalman handing over to the next. He crosses on the footplate. You sign the register: train passed.",
+      "summary": "He swings it himself. The train stops. (He may swing it: it only had to be brought and lit by the living.) The guard comes down the line in front of everyone and says, 'I saw it, Mr Lunn. I saw it that night.' Then the formal words of one signalman handing over to the next. He crosses on the footplate. You sign the register: train passed.",
       "words": 450,
       "art": "arle-box",
       "end": "Relieved"
     },
     {
       "id": "ending-old-light",
-      "summary": "You hold the light; he stands behind you as he did when you learned to ride a bicycle. The train stops, and takes him on, and goes over. The guard touches his cap to him. In the morning there's the river, broken piers, a heron, and the lamp, still warm.",
+      "summary": "You hold the light; he stands behind you as he did when you learned to ride a bicycle. The train stops, and takes him on, and goes over. The guard says, before them all, 'I saw it that night, Mr Lunn,' and touches his cap. In the morning there's the river, broken piers, a heron, and the lamp, still warm.",
       "words": 430,
       "art": "river-morning",
       "end": "Goodnight, Josiah"
@@ -361,42 +360,42 @@
     },
     {
       "id": "ending-box",
-      "summary": "You work it by the book: bells, levers, signal to danger, signal lamp lit from yours. The train draws up at the signal and waits. It isn't the finish, only a stop; the guard waves; it fades with the light. You take the ruined box on a lease. Every fourteenth of November you light the lamp, and every year it waits a little longer.",
+      "summary": "You work it by the book: bells, levers, signal to danger, signal lamp lit from yours. The train draws up at the signal and waits. It isn't the finish, only a stop; the guard waves; it fades with the light. You take the ruined box on a lease. Every fourteenth of November, the one night you can see it, you light the lamp, and every year it waits a little longer.",
       "words": 420,
       "art": "arle-box",
       "end": "Arle Box"
     },
     {
       "id": "ending-turn-back",
-      "summary": "The driver runs them back. No river tonight. All the way home the passengers are talking, for the first time, about tomorrow. At Thornley they stay on: there's one more November. The guard writes 'Turned back at Arle. Red shown.' It isn't finished, but it's in the book.",
+      "summary": "The driver runs them back. No river tonight. All the way home the passengers are talking, for the first time, about tomorrow. They'll run again tomorrow night, and you can't see them till next November. The guard writes 'Turned back at Arle. Red shown.' It isn't finished, but it's in the book.",
       "words": 400,
       "art": "stopped-train",
       "end": "Return Working"
     },
     {
       "id": "ending-testimony",
-      "summary": "He writes it, signs it, has Sir Hector sign it. The train goes over while the ink's drying. You wake at Arle in the grass with the page in your hand, dated 1901, and take it to the newspaper, the railway and the churchyard, in that order. They cut two words on the stone.",
+      "summary": "He writes it, signs it, has Sir Hector sign it. Then you show the green, and the train goes over while the ink's drying. You wake at Arle in the grass with the page in your hand, dated 1901, and take it to the newspaper, the railway and the churchyard, in that order. They cut two words on the stone.",
       "words": 450,
       "art": "newspaper-lamp",
       "end": "Evidence"
     },
     {
       "id": "ending-marrowby",
-      "summary": "You write on your ticket: 'See him across.' The train goes over. The town turns out on the platform, thirty-three years of it. Josiah is there with his hat on, waiting, having come over ahead (he won't say how). He takes the lamp. There's a train back: there's always one back, the guard says, for a return. The fullest ending.",
+      "summary": "You write on your ticket: 'See him across.' The train goes over. The town turns out on the platform, thirty-three years of it. The blind goes up in the last coach and Josiah gets down with his hat on; he's been aboard all night. He takes the lamp. There's a train back: there's always one back, the guard says, for a return. The fullest ending.",
       "words": 500,
       "art": "marrowby-station",
       "end": "Marrowby"
     },
     {
       "id": "ending-stepdown",
-      "summary": "You get down and hold the green till the last coach is over and the tail lamp has gone. Then it's morning. The ticket in your hand has been clipped, and there's writing on it, and it isn't yours: 'With thanks. J. Lunn.'",
+      "summary": "You stay and hold the green till the last coach is over; the blind is up, and he lifts his hat to you. Then it's morning. The ticket in your hand has been clipped, and there's writing on it, and it isn't yours: 'With thanks. J. Lunn.'",
       "words": 420,
       "art": "river-morning",
       "end": "This Side of the River"
     },
     {
       "id": "ending-lamp",
-      "summary": "You walk over the river in front of the engine, sleeper by sleeper, with nothing under some of them. You don't look down. Kit sings. On the far side the lamp goes out by itself. A long walk back by the road bridge in the morning, nine miles, and you're not tired.",
+      "summary": "You walk over the river in front of the engine, sleeper by sleeper, with nothing under some of them. You don't look down. Kit sings. On the far side, with the last coach over, the lamp goes out by itself. A long walk back by the road bridge in the morning, nine miles, and you're not tired.",
       "words": 430,
       "art": "lamp-walk",
       "end": "Walking in Front"

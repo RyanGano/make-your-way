@@ -26,16 +26,17 @@ On the night of **14 November 1901** the 11.58 from Thornley, the last train of 
 bridge had already lost its middle span. Everyone aboard was lost.
 
 - **Josiah Lunn**, signalman at Arle Box, had felt the bridge go. He put his signal to danger, and when the wind blew out the
-  signal's own light he stood on the box steps and swung his hand-lamp, red. The train went by him. The lamp blew out
-  in his hand as it passed. The inquiry found "no light was shown", and blamed him. He told the truth once and never again.
+  signal's own light he got down the box steps and swung his hand-lamp, red. The engine was already
+  past him; only someone at the tail of the train could have seen it. It blew out in his hand as the last coach went by, and he used up a box
+  of matches trying to light it again. The inquiry found "no light was shown", and blamed him. He told the truth once and never again.
 - **Amos Thring**, the guard, was leaning out and *saw the red lamp*. He had his hand on the brake. The train was eleven minutes
   late, and **Sir Hector Vane**, chairman of the line, was aboard and had told him not to stop again for anything short of the
   Last Trump. He let go of the brake. He thought: it'll be nothing.
-- Every night since, the train has run again from Thornley. It takes up anyone, from any year, who died with
+- Every night since, the train has run again from Thornley. The living can see it, and board it, only on the **fourteenth of November**, which is tonight. It takes up anyone, from any year, who died with
   one thing left undone, and lets them down when it's done. But it has never reached Marrowby. At the bridge there's no light, it runs on into the
   dark, and it's 11.58 at Thornley again. The guard writes "Did not arrive" in his book.
-- It can't arrive until three things happen: somebody shows the red light, the train stops for it, and Thring says aloud
-  what he saw. The light has to be Josiah's lamp, and carried by someone living.
+- It can't arrive until three things happen: somebody shows the red light, the train stops for it, and Thring says what he saw
+  in front of everyone. The light has to be Josiah's lamp, brought and lit by someone living, and shown from the line ahead.
 
 **Josiah** brought you up. He has died, four days ago, aged seventy-four. He is on this train tonight, in the last compartment of the
 last coach with the blinds down, because he can't bear to be seen by the people he thinks he killed. Only some routes find him.
@@ -46,7 +47,7 @@ His last words to you: "Take the lamp to Marrowby. See me across." You took it f
 ## Rules of the train (told in `guard` and in `hide`)
 
 1. Everyone aboard has a ticket. What's on it is the thing they left undone, in their own hand.
-2. When it's done the guard clips the ticket and they get down at the next stop.
+2. When it's done the guard clips the ticket, the train halts wherever it is, and they get down.
 3. Yours is blank, because you're living. The living aren't common, but they aren't forbidden. You may write on it.
 4. The living should be off before the river. The guard doesn't say what happens if they aren't, because he doesn't know.
 5. The passengers don't remember the nights before. Only the guard does. Sir Hector remembers and denies it.
@@ -58,7 +59,7 @@ the last coach (old, dim, one compartment with the blinds down), and the guard's
 Clocks aboard stand at two minutes to twelve. Outside the window there's fog, then moonlit country that's
 never quite any year.
 
-Stops: **Thornley Junction**; **Candle Halt**, one platform, one clock; **Lowmoor**, an army camp in the war; then no stop
+Stops: **Thornley Junction**; **Candle Halt**, one platform, one clock; **Lowmoor**, an army camp in the war; then no timetabled stop
 but the **Arle**, with the signal box on the near side; and **Marrowby**, on the far side.
 
 ## Passengers and crew
@@ -97,3 +98,8 @@ trimmed the wick every Sunday. The blank ticket and the stub of pencil. Two minu
 Quiet pen-and-ink with deep night blacks and a few clear lights: fog, windows, lamps. Older and stiller than the other stories, like
 illustrations to a 1930s book of ghost stories. The reader is only ever hands, or a figure from behind in a long coat and hat. Thring has grey whiskers and
 a peaked cap. The lamp is a small square railway hand-lamp with a round lens. No lettering.
+
+Before the river the line goes round a long bend at walking pace, and a footpath cuts straight across it to Arle Box. The communication
+cord works as far as Lowmoor and hangs slack after that.
+
+Josiah's grey scarf is round your neck from the start.

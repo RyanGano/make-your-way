@@ -121,5 +121,31 @@
       "voice": "Has no words of its own. Speaks only in short scraps it has overheard from generations of bakers: 'Mind your backs.' 'Shut that door.' 'Oh, there's a love.' 'Who's had my good knife?' Strings two or three of these together to get its meaning across, one to three short phrases at a time. Hears everything and can't see at all. Kind, eager to help, anxious, very old, easily pleased.",
       "at": ["understand", "ask-want"]
     }
+  },
+  "exchange": {
+    "billy": {
+      "name": "Billy Marsh",
+      "role": "eight years old, at the last farm but one on Low Road",
+      "voice": "A small, polite, very responsible boy on the telephone. Asks what time it is, and says 'Thank you.' Literal, exact, likes lists, counting and systems. Knows a great deal about frogs and will explain it. Says when he's in charge of his baby sister June. Never says he's frightened; asks an odd practical question instead. Short sentences. Calls the reader Exchange.",
+      "at": ["partyline", "billy", "bureau", "child"]
+    },
+    "nell": {
+      "name": "Nell Dray",
+      "role": "fire-watcher in the tower on Mount Barrow",
+      "voice": "Forty, dry, unhurried, very observant. Gives things as bearings and in plain facts, and never exaggerates. Answers the telephone 'Tower.' Says she doesn't care for people, but knows when every house in the valley goes to bed. Talks to her goat, Mrs Simpson, in the middle of sentences. Pleased to be asked things, and stiff about being pleased. Calls the reader Exchange.",
+      "at": ["tower", "smoke", "towerlast"]
+    },
+    "cope": {
+      "name": "Mrs Ivy Cope",
+      "role": "postmistress of Mundy's Creek",
+      "voice": "Sixty, crisp, formal, exact. Complete sentences and no contractions when she's being official. A bit thick and muffled, since she had three teeth out this morning, but never complains of it. Quotes the rules for telephonists. Corrects posture down the wire: 'Sit up straight.' Praise comes disguised as criticism. Fearless with officials. Calls the reader Exchange, or nothing at all.",
+      "at": ["smoke", "bell", "train", "bureau", "lines", "stay"]
+    },
+    "con": {
+      "name": "Con Doyle",
+      "role": "the linesman",
+      "voice": "Easy, joking, never in a hurry, always at the top of a pole. Opens with a two-note whistle down the wire. Calls it 'my beautiful wire'. Makes light of anything that hurts, and changes the subject to the view. Kind to beginners. Gentle Irish-Australian lilt, lightly done, no thick dialect.",
+      "at": ["tramway", "lines", "river"]
+    }
   }
 }

@@ -16,7 +16,7 @@ the story's `log.md`.
 - **Unfinished work never reaches `main`.** It lives on the story's own branch,
   `claude/story-<id>`. The only thing you ever push to `main` is a finished story, using the
   steps under "Publish".
-- **Never force-push,** and never touch branches that aren't `claude/story-*`.
+- **Never force-push,** and never touch branches that aren't `claude/story-*` or `claude/art-queue`.
 - **Change only** `drafts/`, `stories/`, `art/`, `agent/ideas.md` and the README's story table.
   If a tool or the site needs a fix, describe it in your final summary instead.
 - **Never print, echo or commit** `CF_API_TOKEN` or `CF_ACCOUNT_ID`.
@@ -27,13 +27,16 @@ the story's `log.md`.
 1. `node tools/draft.js clock`, then `npm ci`.
 2. `git fetch origin`, then list the drafts: `git branch -r --list 'origin/claude/story-*'`. Ignore
    any whose id is already in `stories/index.json` on `main`; those are published.
-3. **Draft found:** check out that branch, tracking the remote one, and merge `origin/main` into it.
-   With more than one draft, take the one whose status shows the least left to do.
-   **No draft:** start one, as described under "Start a new story".
-4. **Make sure you're alone.** If the branch's last commit is under 15 minutes old, another run may
+3. **Review pictures first.** Do "Review the pictures" below for every set that's ready, and publish each
+   story that this finishes.
+4. **Draft found:** check out that branch, tracking the remote one, and merge `origin/main` into it.
+   With more than one draft, take the one whose status shows the least left to do. Pass over stories
+   that are only waiting for pictures on the art queue.
+   **No draft to work on:** start one, as described under "Start a new story".
+5. **Make sure you're alone.** If the branch's last commit is under 15 minutes old, another run may
    still be working. Wait 10 minutes and fetch again. New commits mean it is: end this run. No new
    commits mean it was cut off: carry on.
-5. `node tools/draft.js status <id>` tells you where things stand and what's next. It reads the
+6. `node tools/draft.js status <id>` tells you where things stand and what's next. It reads the
    actual files, so trust it over any note. Then read `drafts/<id>/bible.md` and the last few
    entries of `drafts/<id>/log.md`.
 
@@ -120,21 +123,48 @@ If a later fix changes more than a few lines, check the seams around it again.
 
 ## Pictures
 
+You write the prompts and judge the results. The nightly art agent (`agent/ART-AGENT.md`) does the
+drawing, 30 a night, from a list on the branch `claude/art-queue`. Never draw pictures yourself: the free
+quota is shared.
+
+Keep that branch in its own checkout, and run every `art-queue.cjs` command there:
+`git fetch origin claude/art-queue && git worktree add -B claude/art-queue ../art-queue origin/claude/art-queue`,
+then `npm ci` in it. Commit and push it after each set you deal with. If a push is rejected, `git pull --rebase`.
+If that conflicts, `git rebase --abort`, `git reset --hard origin/claude/art-queue`, and make your changes again.
+
+### Ask for them
+
 1. Write each picture's prompt in `art/prompts.json` under `scenes`, **from the finished text**: the
-   details the passage is actually about, only things that can be seen, no lettering. If the story
-   wants its own look, add a style block under `styles`. `art/inkwold-art-review.md` shows what goes
-   wrong when prompts leave out the defining details.
-2. `node tools/gen-art.cjs <name> ...`, about five at a time. Open every one with Read and compare it to
-   the text.
-   - Good: `node tools/draft.js picture-ok <id> <name>`.
-   - Wrong subject, lettering, colour, or mangled people: improve the prompt and redraw with `--force`.
-     After three tries, keep the best if it doesn't contradict the text, and say what's off in the
-     note: `picture-ok <id> <name> "no crow on the sign"`. If it does contradict the text, change
-     the scene to something the model can draw.
-3. Commit each batch with its thumbnails, `art/index.json`, prompts and `progress.json`.
-4. The free quota is about 80 pictures a day, shared with other projects, and resets at 00:00 UTC. If it
-   runs out, or the credentials or network are missing, do everything else first. If pictures are
-   all that's left, note it in `log.md` and start another story on its own branch.
+   details the passage is actually about, only things that can be seen, no lettering. Give the story
+   its own look with a block under `styles`. `art/inkwold-art-review.md` shows what goes wrong when prompts
+   leave out the defining details. Describe a character in the same words every time they appear.
+2. `node tools/art-queue.cjs add <id> --from <the story's checkout>`. Commit and push both branches.
+3. If pictures are all that's left, note it in `log.md` and go on to another story.
+
+### Review the pictures
+
+`node tools/art-queue.cjs status` marks the sets that are **READY TO REVIEW**. Don't review a set while some
+of it is still being drawn. For each one that's ready:
+
+1. `node tools/art-queue.cjs sheet <id>` puts the set on one page. Open it with Read and look at the set **as a
+   set**: one hand, one look, the same weight of line and black, and each character the same person throughout.
+2. `node tools/art-queue.cjs status <id>` lists each picture with its prompt and notes. Open every new one full
+   size and compare it to the text. It fails if it contradicts the text or misses the point of
+   the scene, or has lettering, colour, or mangled people or animals.
+3. Then decide:
+   - **The set is good.** `ok <id> --all`, then `accept <id> --to <the story's checkout>`. That copies the pictures
+     over, approves them there, and takes the story off the list. Commit and push the story branch first,
+     then the queue.
+   - **Mostly good.** `ok` the good ones. For each of the others, `redo <id> <name> "<what's wrong>" "<new prompt>"`.
+     Write the new prompt to match the pictures you've kept, as well as the text: say what those have in
+     common. After three tries, choose the best with `pick <id> <name> <try>` if it doesn't contradict the text,
+     or change the scene to something the model can draw.
+   - **None, or nearly none, are good** (fewer than about a quarter). More of the same won't fix it. Work
+     out why, and change the approach: a simpler or different style, `--model sdxl`, fewer people in a scene, one
+     repeated kind of picture (objects, places, silhouettes) that the model does well. Rewrite the prompts to suit
+     with `redo`, then `rethink <id> "<why, and what changes>" [--style "..."] [--model sdxl]`. Only three trial
+     pictures are drawn next. If those work, `go <id>` asks for the rest; if not, rethink again. After two failed
+     rethinks, stop asking the model: say so in your final summary, with your best suggestion.
 
 ## Publish
 

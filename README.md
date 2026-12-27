@@ -98,6 +98,10 @@ In weeks with plenty of credits left, it can also run on Wednesday, Thursday and
 
 The agent needs a cloud environment that allows `api.cloudflare.com` and `ryangano.github.io`, and has `CF_ACCOUNT_ID` and `CF_API_TOKEN` set, for the drawings. Cloud runs can't delete branches, so a published story's branch stays until you delete it.
 
+### The nightly art agent
+
+A second scheduled Claude session draws the pictures for stories that aren't published yet. It follows `agent/ART-AGENT.md` and gets up to 30 a night. The list of pictures, with each story's style, every prompt and any problems, is [`art-queue/QUEUE.md`](../../blob/claude/art-queue/art-queue/QUEUE.md) on the `claude/art-queue` branch. The story agent adds sets to the list, reviews each story's pictures together, and asks for redraws or takes the finished set off the list. `tools/art-queue.cjs` has the commands.
+
 ## Drawings
 
 The illustrations are black-ink line art, generated with Cloudflare Workers AI (FLUX schnell). Each scene has a prompt in `art/prompts.json`, which also holds the shared line-art style and the order to draw scenes in. Generated images go in `art/<name>.webp`, with a small copy in `art/thumbs/` for the map, and `art/index.json` lists the scenes that have one. A scene with no image yet is simply shown without a picture.

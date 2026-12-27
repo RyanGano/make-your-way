@@ -192,7 +192,10 @@ async function main() {
   console.log(`\nMade ${made}. ${all.length} images in art/index.json.`);
 }
 
-main().catch((e) => {
-  console.error(String(e.message || e));
-  process.exit(1);
-});
+module.exports = { MODELS, W, H, QuotaError, callWorkersAi, loadDotEnv };
+if (require.main === module) {
+  main().catch((e) => {
+    console.error(String(e.message || e));
+    process.exit(1);
+  });
+}

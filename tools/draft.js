@@ -161,7 +161,7 @@ function remaining(d) {
   const undrawn = names.filter((n) => n in d.prompts && !fs.existsSync(file(n)));
   const unseen = names.filter((n) => fs.existsSync(file(n)) && progress.pictures?.[n]?.hash !== hash(file(n)));
   if (noPrompt.length) add("art", `Write prompts for ${noPrompt.length} of ${names.length} pictures: ${some(noPrompt)}`);
-  if (undrawn.length) add("art", `Draw ${undrawn.length} of ${names.length} pictures: ${some(undrawn)}`);
+  if (undrawn.length) add("art", `Get ${undrawn.length} of ${names.length} pictures through the art queue (tools/art-queue.cjs): ${some(undrawn)}`);
   if (unseen.length) add("art", `Look at ${unseen.length} drawn pictures and approve or redraw them: ${some(unseen)}`);
   if (story && !unwritten.length && !noPrompt.length) for (const p of checkArt(story, d.prompts)) add("art", p);
   const listed = new Set(readJson(at("art/index.json")));

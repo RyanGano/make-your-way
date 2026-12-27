@@ -436,3 +436,157 @@ You sit there. It's no good. You can't tell them; you've known it all along, rea
 
 > Go and see those steps. -> stairs
 > Go down behind the locker. -> locker
+
+## cap
+[art: stolen-cap | Forty years of Cemal, in your teeth.]
+You take it from above.
+
+There's a rack along the side deck where the lifebelts live, and from the end of it, if you flatten yourself, you can see straight down on to the top of anyone who's mopping. The cap goes by underneath. You let it get one pace past. Then you lean out, hook it with one paw, get your teeth in the peak, and go.
+
+"Hey!" says the boy.
+
+It's bigger than you thought. It comes down over your eyes, and you do the first ten yards entirely by smell: engine oil, tea, bread, rain. *Cemal.* It's like running along inside him. You clear a bench. You go under a lady. There's a shriek, and a basket of quinces going over, and the boy's great wet boots slapping along behind.
+
+"Puss! Oh, please! *Puss!*"
+
+Round the stern, up the port side, through a card game. He's got long legs, but he says sorry to everybody, and that slows him down. You go round once more, for the pleasure of it. By the second time there are people cheering, and a man's got money on you.
+
+Then the slapping stops. You look back from under the peak.
+
+He's sat down on a coil of rope. He's got his elbows on his knees, and he's a bad colour, a bit like the olive. He isn't angry. You'd been counting on his being angry.
+
+"Fair enough," he says, when he's got some breath. "It's not mine. I know it isn't."
+
+You put the cap down, and put yourself down on it.
+
+"I'm Ferit." He sneezes. "I'm not even a deckhand. I'm in the ticket office at Kadıköy. They rang up at five this morning, and said, 'Can you coil a rope?' I said no. They said, 'You'll do.' And I came aboard, and it was lying there by the gangway, in a puddle, and I thought, I'll dry that out for him on my head. Then I thought that people were being so nice to me. And then I worked out it was the cap that they were being nice to." He wipes his nose. "I was going to take it up to him after work. If they let you in."
+
+Your ears turn round by themselves.
+
+"To the hospital," says the boy.
+
+There's a gull somewhere, and the thump of the engine, and a child being told not to lean. All of that seems to go on quite a long way off.
+
+"That's all they said, in the office. 'You're standing in for the old man who fell.' On the steps, over at Üsküdar, coming off the last boat. He's done something to his leg. I thought everybody knew. I thought, that's why they've all been crying." He looks up. He looks along the deck, at the tea lady, blowing her nose, and at the window of the wheelhouse, with a straight back in it. "They do know," says Ferit. "Don't they?"
+
+*No*, you say.
+
+"I mean, somebody must have told the captain. The office would've. They'd think that *I'd*..." He stops. You can watch it arrive. It goes down him slowly, from the ears. "Nobody asked me," he says. "I'd have said. I just thought I was no one to go bringing it up."
+
+He gets halfway to his feet; he looks at the wheelhouse, and the captain's back; and he sits down again. You know that look. It's a kitten's, at the foot of its first ladder. "She called me 'you'," he says. "She said, 'You, don't touch anything.' I'll tell her. I will. When we've landed. When she isn't steering." He puts his hand over his mouth, and breathes carefully for a bit. He's going to be sick again. He's not going to tell anybody anything for some time.
+
+When he's better he feels in his pocket, and brings out a cheese pastry in a piece of paper. He looks at it. He breaks it, and holds half of it out to you, on the flat of his hand, with his face turned away so as not to sneeze.
+
+It isn't the right breakfast. It hasn't got any olive to refuse.
+
+You eat it anyway. It would have been rude not to, and he's only young.
+
+So Cemal's in the hospital, with something the matter with his leg, over there on the other side of the water. And no one knows it, aside from a cat, and a boy who's frightened of a captain. That's the trouble with people: they'll pass on anything to one another, colds, money, sandwiches, and the only thing you want them to hand along gets put down somewhere by each of them, in case it's a nuisance.
+
+You get up. You pick up the cap by the peak. He doesn't try to stop you.
+
+"Will you give it back to him?" says Ferit.
+
+He's the second person this year who's asked you a sensible question.
+
+You know where a thing of Cemal's ought to go. There's a gap behind his locker where nobody can get at it. The tin's down there already, and there's something in that tin you haven't got to the bottom of. On the other hand, the bow's swinging in to Üsküdar. You can see the landing coming, and the wet steps, nine of them, shining in the sun.
+
+> Leave the cap with the boy, and go and see those steps. -> stairs
+> Take it down behind the locker, to that crackle. -> locker
+
+## school
+[art: school-violin | Arithmetic, from the inside.]
+You go to school in blue velvet, in the dark, with your nose in your tail.
+
+It isn't uncomfortable. It swings. You go up a street, and across something with trams, and in at a gate, and then you're put down on a hard floor among a great many shoes, and a bell rings, and a voice starts on about sevens. Arithmetic smells of chalk and warm wool. You sleep through most of it. As far as you can tell, so does everybody.
+
+At eleven o'clock there's another bell, and music.
+
+"Page nine," says a lady's voice. "Bows up. Elif, dear, where's your instrument?"
+
+"Here, miss," says Elif, holding it up in its cloth.
+
+"Then whatever have you got in your..."
+
+There's a silence. A crack of light opens along the edge of the lid. You've always felt that if you're going to be discovered, you should be discovered *doing* something, so you stand up, stretch, first the front half and then the back, and sit down again on the velvet with your tail round your feet. Twenty-six faces look at you.
+
+You're a very great success.
+
+It takes some time for the noise to go down. You're stroked by a boy with jam on him. You're drawn, twice. A small fat girl in the back row begins to cry because she hasn't got one. The teacher, whose name is Miss Nermin, and who smells of violets and chalk, claps her hands and says that this is a music lesson and that is a *cat*; but she's come round to the front of her desk, and she's got her hand on your head, just behind the torn ear, and it seems to have forgotten to go away again.
+
+"It's off the ferry," Elif says. "It's looking for somebody, miss. I said that your sister might know."
+
+"Did you," says Miss Nermin.
+
+"It's the old man who works on the *Güvercin*. He's got a short leg. I think there was an accident. I think that it was him, and nobody's noticed."
+
+You keep still. Miss Nermin's hand has stopped moving.
+
+"Now, that's odd," she says slowly. "My sister was on the night shift. She came in this morning when I was having my egg. She said that they'd had an old ferryman brought in, soaked to the skin, with a broken leg, and he wouldn't let them have a fish. She had to put it on the window-sill for him. He's been awake all night. He won't tell them where it hurts. He just asks what time it is; and then he says, 'Who's going to give my friend his breakfast?'"
+
+It's quite quiet now, in the music room. One of the violins gives a small *ping* all by itself.
+
+"They asked him for the friend's name," says Miss Nermin. "So as to telephone. And he said that there wasn't one. He said, 'I just call him *Friend*.'"
+
+*Arkadaş*, that is. She says it in the ordinary way, as you would to anybody. It's just a word. People shout it at one another across the street.
+
+You find that you've got up. You're standing on the edge of the case, and the hair's on end all the way along your back, and you're looking at the window.
+
+Elif looks at you, and then at Miss Nermin.
+
+"Nobody's allowed out until four o'clock," says Miss Nermin. She says it to the clock. "It's a rule, and it's a very good one. Nobody in this class may leave the building." She turns round, and starts to write something on the blackboard, with a good deal of squeaking. "It *is* rather warm in here, though," she says, with her back to everybody. "Elif. Would you see to that window?"
+
+It goes up with a bang. There's the whole morning outside, with a fig tree in it, close up to the wall. Elif holds the sash up with both arms. She's gone pink.
+
+"I go home on the ten past four," she whispers. "I'll look out for you. *Go on.*"
+
+You step on to the sill. Twenty-six people say goodbye, in a whisper, which is a good deal louder than talking.
+
+From the fig tree you can see how the land lies. Behind the school the hill goes up and up in steps, all roofs and washing, to a long pale building at the top with rows of windows. It must be that. And below, the other way, at the bottom of the street, there's a scrap of blue, and a funnel you'd know anywhere, and the landing.
+
+It was only a teacher who said it, who'd heard it from a sister, who was tired. People get things wrong. There must be other old men. You want to put your nose on the place, and then you'd *know*.
+
+> Down to the landing, and those steps. A nose can't be told stories. -> stairs
+> Straight up the hill. -> hill
+
+## stairs
+[art: wet-steps | The Üsküdar landing. Nine steps.]
+There are nine steps, green at the edges, and the fourth one tips.
+
+You wait for the boat to empty itself, and for the last pair of boots to go by; and then you start from the bottom.
+
+It's rather like listening to one voice in a crowd. A thousand people have come up here since the rain stopped. There's boot polish and orange peel. There's a dog, who can't have been well. You keep your nose down close, and go along each step from the one end to the other, and then up to the next, and you don't let yourself hurry. First step, nothing. Second step, a dropped sweet. Third.
+
+Fourth.
+
+Oh, there he is.
+
+It's the rain that's kept it. It's down in the crack, where the stone's worn, as clear as if he'd just that moment sat back and lit the lamp: rope, and engine oil, and tea, and bread. Your whole face opens. You even look up. You do, you look up, like an idiot, to see him.
+
+Then you get the rest of it. There's something on top of the bread and the rope, sharp and thin, like a struck match. It takes you some time to think what that is, because in all your life you've never once smelled it on him. He was afraid.
+
+And there's fish.
+
+It isn't the harbour's fish. It's a sardine from the man with the blue box in Karaköy, salted a little, wrapped up in last Tuesday's newspaper. There's a corner of the paper here still, trodden flat into the green. You know that parcel. It's come up the gangway in his pocket on more evenings than you could count. So he'd been running up these steps, in the dark and the rain, at his age, on those knees, with your breakfast held inside his coat.
+
+You sit down on the fourth step. People go round you. One of them says, "Mind the cat."
+
+You would like it to be known that you didn't ask him to.
+
+After a while you notice that you're washing the stone.
+
+At the top of the steps there's a tea garden, with a plane tree, and a string of lanterns that nobody's lit yet. A waiter's leaning in the gate with a tray under his arm. He's young and mournful, and he's got a napkin over his shoulder. He knows you; at any rate he knows the pair of you: on Cemal's day off you've come over here with him once or twice, and Cemal's had a glass of tea, and you've had the chair.
+
+"Look at that," says the waiter, to a man with a newspaper. "That's the old ferryman's cat. That's the very place. You weren't here, were you? I had to hold the lantern. They carried him up there." He points with the tray. Behind the garden, the hill goes up into the sun, roof on roof, till it gets to a long pale building with its windows shining. "Eleven streets. There's a dog in every one of them. He kept on trying to get off the stretcher. He said he'd a boat to catch in the morning." He shakes his head. "It'll be tonight, too, won't it, her last run? Poor old boy. And no one's been to ask."
+
+He goes in; and when he comes back he's got a saucer, and he puts it down in the shade, beside a chair with a cushion on it. It's cream. You can smell from here that it's cream. The cushion's red, and it's been in the sun all day.
+
+"There you are, Smokey," the waiter says. "You stop here with us. No sense in going up there. They'd never let you in."
+
+Your legs have been going since dawn. They're shorter than you generally give them credit for.
+
+You look at the hill. You look at the saucer. And then, past the end of the landing, there's a barge going by, low in the water, with a load of old iron; and on the top of the iron, with his coat over his arm, and his nice shoes up on a crate, sits the man who smells of rust. You can hear his whistling all the way across. The barge is making for the mouth of the Golden Horn. That's where *she'll* be going. You could be on it in two jumps. If you're quick, you could see what's waiting for her and be back here before dark.
+
+> Up the hill. All eleven streets. -> hill
+> On to the barge, and see to the boat first. -> yard
+> The saucer. Just until your legs stop shaking. -> ending-tea

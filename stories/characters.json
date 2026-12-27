@@ -95,5 +95,31 @@
       "voice": "Gentle, careful, a worrier. Keeps potted succulents. Asks how the reader's head is before anything else.",
       "at": ["wakecrew", "escapeup", "negotiate"]
     }
+  },
+  "midnight-baker": {
+    "dorrit": {
+      "name": "Dorrit Pask",
+      "role": "baker, and owner of Pask's bakery in Great Snedding",
+      "voice": "A short, square woman of sixty-eight who has baked every night for forty-one years. Talks in instructions and short flat statements, asks questions she already knows the answer to, sniffs at fuss. Never says thank you; the most she'll say is 'That'll do'. Kind underneath and would hate to have it noticed. Changes the subject if anyone mentions her hands. 1950s English small-town speech. Calls the reader 'you' and never guesses whether they're a man or a woman.",
+      "at": ["shop", "shelter", "dorrit-lease", "reunion"]
+    },
+    "wilf": {
+      "name": "Wilf Oddie",
+      "role": "the paper boy, aged ten",
+      "voice": "Small, quick, serious, in a cap too big for him. Speaks fast, in facts and exact numbers. Honest, and careful about sentences that are nearly lies. Lives with his gran, who is deaf. Loves finding the hole in an argument. Goes quiet and offhand about anything that really matters to him. 1950s English boy's speech.",
+      "at": ["dough", "wilf", "ovens", "dawn"]
+    },
+    "lisle": {
+      "name": "Conrad Lisle",
+      "role": "owner of Lisle's Loaves, the sliced bread sold in forty towns",
+      "voice": "Fifty-seven, thin, immaculate, grey gloves. Very soft-spoken, very polite, formal complete sentences, never raises his voice. Dry and precise about business. Always declines food and won't say why unless the story has already told it. Tired and a little sad behind the manners. Lived in Great Snedding for a time as a boy.",
+      "at": ["gentleman", "confront", "taste"]
+    },
+    "lodger": {
+      "name": "the Lodger",
+      "role": "the bakery's sourdough starter, a hundred and forty years old, in a crock",
+      "voice": "Has no words of its own. Speaks only in short scraps it has overheard from generations of bakers: 'Mind your backs.' 'Shut that door.' 'Oh, there's a love.' 'Who's had my good knife?' Strings two or three of these together to get its meaning across, one to three short phrases at a time. Hears everything and can't see at all. Kind, eager to help, anxious, very old, easily pleased.",
+      "at": ["understand", "ask-want"]
+    }
   }
 }

@@ -1,13 +1,13 @@
 {
   "title": "Telling the Bees",
   "genre": "Medieval mystery · Lincolnshire",
-  "blurb": "Audley Priory, 1191. The golden hand that holds the saint's finger is empty, the bishop comes tonight, and three counties of pilgrims are camped at the gate. You're only the beeward's prentice. But you and the bees are the only ones allowed on both sides of the wall.",
+  "blurb": "Audley Priory, 1185. The golden hand that holds the saint's finger is empty, the bishop comes tonight, and three counties of pilgrims are camped at the gate. You're only the beeward's prentice. But you and the bees are the only ones allowed on both sides of the wall.",
   "cover": "beeward-cover",
   "start": "garden",
   "passages": [
     {
       "id": "garden",
-      "summary": "Sunrise, the eve of the feast. The bee garden; the seven skeps; Brother Simeon telling them the news, as you must. He says the saint's gone home, she's in Charity; and he can't find his spectacles, which are on his nose. Temperance has been knocked crooked and is in a fury. A bell rings at the wrong time. In the church, with Prior Hugh on one side of the wall and Dame Emeline on the other: the golden hand, its crystal door open, empty. A smear of wax on the grille; no hinge forced. Lady Maud's here already, praying; the bishop comes at Vespers, and at Terce tomorrow he'll open the hand in front of three counties. No one must know. They both look at you: you're the only one who goes everywhere. Choices: begin where it was, with the sacristan, Brother Anselm; the kitchen, where all news goes, and where Dame Thomasin's shouting about a napkin; the gate, where a man's selling saints.",
+      "summary": "Sunrise, the eve of the feast. The bee garden; the seven skeps; Brother Simeon telling them the news, as you must. He says the saint's gone home, she's in Charity; and he can't find his spectacles, which are on his nose. Temperance has been knocked crooked and is in a fury. A bell rings at the wrong time. In the church, with Prior Odo on one side of the wall and Dame Emeline on the other: the golden hand, its crystal door open, empty. A smear of wax on the grille; no hinge forced. Lady Maud's here already, praying; the bishop comes at Vespers, and at Terce tomorrow he'll open the hand in front of three counties. No one must know. They both look at you: you're the only one who goes everywhere. Choices: begin where it was, with the sacristan, Brother Anselm; the kitchen, where all news goes, and where Dame Thomasin's shouting about a napkin; the gate, where a man's selling saints.",
       "words": 1150,
       "art": "beeward-garden",
       "to": [
@@ -88,7 +88,7 @@
     },
     {
       "id": "fulkbox",
-      "summary": "Fulk's box, nine saints in it, some of them twice. He shows you how it's done: a hare's bone, tea and smoke. (No tea: walnut juice.) He's got a finger ready for Prior Hugh, for eleven marks. It's very good. Lady Maud's sent for him too: she wants to know how you'd prove a false one. He's sold her the answer. He's rather ashamed about it; he likes this place; he had a fever here once and they nursed him for nothing. Choices: tell him to pack it up, and go back: there's the Vespers bell; take the hare's finger.",
+      "summary": "Fulk's box, nine saints in it, some of them twice. He shows you how it's done: a hare's bone, tea and smoke. (No tea: walnut juice.) He's got a finger ready for Prior Odo, for eleven marks. It's very good. Lady Maud's sent for him too: she wants to know how you'd prove a false one. He's sold her the answer. He's rather ashamed about it; he likes this place; he had a fever here once and they nursed him for nothing. Choices: tell him to pack it up, and go back: there's the Vespers bell; take the hare's finger.",
       "words": 780,
       "art": "relic-box",
       "to": [
@@ -109,7 +109,7 @@
     },
     {
       "id": "vespers",
-      "summary": "Vespers, and then supper. For everybody, whatever they've found: Bishop Baldwin, stout and gouty and bored, with his foot on a stool, eats honeycomb with a spoon. Lady Maud's at his right hand. Prior Hugh's smiling till it hurts; Dame Emeline's voice comes from behind the screen. Guy's hand is bandaged. Fulk's at the bottom of the table, singing. Brother Anselm carries in the dish of trotters, looks at it, and drops it. In the silence Brother Simeon says, clearly, that they needn't fret, the saint's in Charity. Everyone smiles: how true. The bishop doesn't smile; he's looking at you. He says that he'll open the hand himself. Choices: he's asked for you, to bring him more honey; follow Anselm, who's run out; Dame Emeline's tapped three times on the hatch.",
+      "summary": "Vespers, and then supper. For everybody, whatever they've found: Bishop Gervase, stout and gouty and bored, with his foot on a stool, eats honeycomb with a spoon. Lady Maud's at his right hand. Prior Odo's smiling till it hurts; Dame Emeline's voice comes from behind the screen. Guy's hand is bandaged. Fulk's at the bottom of the table, singing. Brother Anselm carries in the dish of trotters, looks at it, and drops it. In the silence Brother Simeon says, clearly, that they needn't fret, the saint's in Charity. Everyone smiles: how true. The bishop doesn't smile; he's looking at you. He says that he'll open the hand himself. Choices: he's asked for you, to bring him more honey; follow Anselm, who's run out; Dame Emeline's tapped three times on the hatch.",
       "words": 950,
       "art": "bishops-supper",
       "to": [
@@ -225,7 +225,7 @@
     },
     {
       "id": "chapter",
-      "summary": "Prior Hugh and Dame Emeline, woken, one on each side of the wall, with Anselm in between, in the hatch. You put the napkin on the sill. Hugh laughs till he cries: he's so tired. He'd got as far as buying a hare's finger from Fulk. Emeline would like to know how long everyone's been kissing it: two hundred years, and there've been cures. What cured them? What do you say to a thousand people? They disagree, at the tops of their voices, through a wall. Choices: the bell: they've not decided, and you've got the napkin; tell them what you think about that wall.",
+      "summary": "Prior Odo and Dame Emeline, woken, one on each side of the wall, with Anselm in between, in the hatch. You put the napkin on the sill. Hugh laughs till he cries: he's so tired. He'd got as far as buying a hare's finger from Fulk. Emeline would like to know how long everyone's been kissing it: two hundred years, and there've been cures. What cured them? What do you say to a thousand people? They disagree, at the tops of their voices, through a wall. Choices: the bell: they've not decided, and you've got the napkin; tell them what you think about that wall.",
       "words": 780,
       "art": "wall-council",
       "to": [
@@ -245,7 +245,7 @@
     },
     {
       "id": "procession",
-      "summary": "Prime to Terce. For everybody: the sun's up, and the gates are opened. A thousand people come in, singing two different tunes. You've got the napkin inside your tunic, and it's sticking to you. You walk beside Simeon with the smoker. Hob, the geese. Fulk doing a last bit of trade. Prior Hugh and Dame Emeline, on either side of the wall, going up it in step without knowing. Lady Maud with her eyes down. Bees have started following you: it's the honey. Somebody asks you if it's true that it cures you. Everybody's happy. That's the trouble. Choices: go in; you've got the thing on you, and there's an open gate: walk out with it, and drop it in the mere.",
+      "summary": "Prime to Terce. For everybody: the sun's up, and the gates are opened. A thousand people come in, singing two different tunes. You've got the napkin inside your tunic, and it's sticking to you. You walk beside Simeon with the smoker. Hob, the geese. Fulk doing a last bit of trade. Prior Odo and Dame Emeline, on either side of the wall, going up it in step without knowing. Lady Maud with her eyes down. Bees have started following you: it's the honey. Somebody asks you if it's true that it cures you. Everybody's happy. That's the trouble. Choices: go in; you've got the thing on you, and there's an open gate: walk out with it, and drop it in the mere.",
       "words": 780,
       "art": "feast-procession",
       "to": [
@@ -255,7 +255,7 @@
     },
     {
       "id": "feast",
-      "summary": "Terce. The church, both sides, and out of the doors. The golden hand on the altar, its crystal door shut. The bishop gets up, on his stick. Lady Maud rises, too, as pale as paper, and asks, for the honour of the saint, that it may be opened. Prior Hugh's shut his eyes. You're by the grille, with a napkin, with a pig's knuckle in it, glazed in honey, and Anselm beside you, and Simeon. Everybody's waiting. A few bees have come in after you. Choices: walk out in front, and tell them all what it is; put it back in the hand, and shut the little door; say nothing: open the great north door, and let the bees say it: take everyone out to the garden; Dame Thomasin's elbowing through, for she's recognised her napkin.",
+      "summary": "Terce. The church, both sides, and out of the doors. The golden hand on the altar, its crystal door shut. The bishop gets up, on his stick. Lady Maud rises, too, as pale as paper, and asks, for the honour of the saint, that it may be opened. Prior Odo's shut his eyes. You're by the grille, with a napkin, with a pig's knuckle in it, glazed in honey, and Anselm beside you, and Simeon. Everybody's waiting. A few bees have come in after you. Choices: walk out in front, and tell them all what it is; put it back in the hand, and shut the little door; say nothing: open the great north door, and let the bees say it: take everyone out to the garden; Dame Thomasin's elbowing through, for she's recognised her napkin.",
       "words": 950,
       "art": "feast-crowd",
       "to": [

@@ -938,3 +938,287 @@ You've got four hours. There are two windows lit, over in the guest house. The o
 > Lady Maud's awake. Find out what she means to do. -> maud
 > Wake the Prior, and wake Dame Emeline. Both at once. -> chapter
 > The bishop's awake. Go up, and show him. -> bishopdawn
+
+## lime
+[art: grave-slab | What the bees have been standing on.]
+"It's a bench," says Brother Anselm.
+
+"Is it?" says Brother Simeon. He looks at the two of you as you'd look at a pair of nice, slow puppies. "Who'd want a bench that long?"
+
+You get down on your hands and knees with the lantern. You've scrubbed the top of this stone every spring for three years. It's one great slab, longer than a man, and it lies on two rough blocks. The skeps have worn seven pale rings on it. You've never looked at the rest; nobody would. It's just what the bees stand on. There's ivy all down the ends, as thick as a rope.
+
+You push your hand in under the edge, between the stone and the block. It ought to be rough. That's how you'd leave the bottom of a bench. You feel cold, and grit, and a snail. And then you feel a *line*.
+
+It's as smooth as a spoon. It goes along, and it curves, and comes back.
+
+"There's something carved on it," you say. "It's on the underneath."
+
+"It was the right way up when I came," says Simeon. "Old Godric showed us. It was lying in the grass, and there were bees on it then. And then the building men came, that wanted everything flat." He sniffs. "They'd have had it for a doorstep. So we turned her over, him and Wilfrid and me. We took a whole night. We thought, she'll not mind lying on her face for a bit. I did mean to tell somebody."
+
+Nobody's got anything to say to that.
+
+It's Brother Anselm who goes for the crowbar. You take the skeps off from that end, Temperance first, since it's best to get it over; you set them down in the grass, one after another, saying who you are. He puts the bar in under the corner. He's thin, but he's a butcher's son; he leans, and all the cords come out on his neck. It doesn't move. You get on the end of it, with him. Simeon gets on as well, he can't weigh more than a goose.
+
+It gives a groan. There's a gap. It's as wide as your hand, and then it's as wide as your head.
+
+"I can't hold it," says Anselm, through his teeth. "Be *quick*."
+
+You lie down on your back in the thyme, and you put your arm in up to the shoulder.
+
+It's like meeting someone in the dark. You go over it with your fingertips. That's round, and it's got ridges on it, it's going up in rings; it's a skep! It's a straw skep, somebody's cut every turn. There's a little arch, for the door. And over from that there's another shape. It's flat, and it's got a hollow in the middle. You spread out your hand on it, to feel how big it is. And it *fits*. There are your fingers, lying along four stone fingers; and there's your thumb. It's an open hand. It's all there.
+
+There's lettering as well. You trace it with your nail. *A*, and a *V*. There's a *D*.
+
+"They're *here*," you say. It comes out all hollow, against the stone. "Brother Anselm, it's the *grave!* They've been here the whole time. They're underneath the bees!"
+
+"Well, I know that," says Simeon.
+
+You roll out. The bar comes down, and the slab goes home, with a thud that you feel in your teeth. You lie there on the grass, the three of you, looking up. It's gone grey overhead. A bird's trying out one note.
+
+Two hundred thousand people must have walked past this. They'd have been on their way to kiss a pig. They'd wiped their boots on the grass; and they'd said, *Look, Mother, bees.*
+
+"I said good night to it," says Brother Anselm. "Every night. I used to look out of my window, and I'd say it to the church." He's got honey on his nose. He turns his head, and looks at the stone. "I was only facing the wrong way," he says.
+
+You put them all back. It takes a long time, and Fortitude doesn't care for it. You tuck in the ivy. It'd want twenty men to turn that over, and there isn't the time; there isn't time for anything. For there's a noise coming up over the wall, and it's a thousand people putting on their shoes.
+
+*Dong.* It's Prime. They're opening the gates.
+
+You've still got the napkin. Simeon had it, all this while, it was inside his hood. You wrap up what's got to be wrapped up.
+
+You could go in with it, and see what the morning brings. Or you could stop at the gate, and shout. There are blacksmiths out there. There are ploughmen. You wouldn't need to look very far for twenty.
+
+> Put it in your tunic, and go down to meet them. You'll know what to do when you get there. -> procession
+> Run to the gate. "*Has anyone got a strong back?*" -> ending-slab
+
+## maud
+[art: lady-hawk | Lady Maud, a little before dawn.]
+She's dressed. She might not have been to bed. She's at the table by the window, with one candle, and the chessmen in front of her, and she doesn't seem surprised to see a prentice in wet feet.
+
+"I thought that it would be the Prior," says Lady Maud. "Do sit down. You're dripping."
+
+You sit in the other chair. You've an idea nobody has for a while. The hawk opens one eye.
+
+"I'm not very good at this sort of thing," Lady Maud says. "I was brought up to be, and I find that I don't care for it. So I shall say it plainly. I know that there's nothing in the hand. I'm not going to tell you how. I shall be in church at Terce; and when his lordship holds it up, I'm going to ask him to open it, for the honour of the saint. Unless I have the water-meadow. I've written it all out. It only wants a seal." She moves a paper, by one corner, until it's straight. "I should be obliged if you'd take that to him."
+
+You look at it. It's quite short.
+
+She doesn't know about the pig. It comes to you, sitting there with it inside your tunic, going soft: she thinks it's only *lost*. She's no idea at all what she'd be asking for.
+
+"Why do you want it?" you say.
+
+"I beg your pardon?"
+
+"The meadow. It's only got frogs in."
+
+You weren't being clever. You'd just like to know. She has picked up one of the pawns. She looks at that, not you.
+
+"When your brothers want to keep their hay dry," she says, "they shut the sluice. It's stiff, and nobody's mended it, so once it's down it stays down. And the river's got to go somewhere. It comes over on to my side, and it's in at eleven cottages. They're quite small. They stand on the only bit that nobody wanted. In March there was a woman sitting on her own table, with a week-old child. I'd gone down in a boat." Her voice is just the same as ever. She could be talking about the weather. "I wrote to Prior Odo. I've written to him four times. I kept the copies. I dare say they're underneath something."
+
+You know what they're underneath. You've seen that desk.
+
+"Did you *tell* anybody?" you say.
+
+"I'm telling you."
+
+"I mean, before you... I mean, did you just go and *say* it?"
+
+"One doesn't," says Lady Maud. She has gone faintly pink, along the bones. "I am a de Cressy. I don't go and stand in a man's yard, and wave my arms. I'd written *four times*. If a person won't read what you've written, then you have to put it somewhere where he'll look." She sets down the pawn. It isn't quite in the middle of the square. She moves it. "My husband did all that," she says. "He was a loud sort of man. People liked him so much. I've often thought that I ought to have paid attention to how it was done."
+
+The candle's burning down. It's getting light behind the shutters, and you can hear them stirring in the field. She's looking at the board, with her hands folded.
+
+You'd come up here ready to hate her. It had been so nice and simple, on the stairs. And all you can think is that there's a man in ink, on one side of the yard, with four letters under his abacus, who can't sleep for wool; and there's a lady on this side; and there isn't even a *wall*.
+
+"Whose move is it?" you say.
+
+"It's yours," says Lady Maud. She says it before she's thought. Then she glances up, quite quickly, and there's something in her face you've seen on a dog outside a door. "Do you *play?*"
+
+*Dong*, goes the bell. That's Prime.
+
+She's holding out the letter.
+
+> "I'm not your messenger, my lady. You'd better come and tell him yourself." Go: that's the bell. -> procession
+> "A bit. Brother Simeon taught me. He cheats." -> ending-chess
+
+## chapter
+[art: wall-council | The hatch, before dawn.]
+You throw gravel at the Prior's shutter, and Brother Anselm goes and says something through a slit to the Prioress. By the time that the sky's gone grey they're both of them there, one on each side of the wall. You're in the hatch. It was the only way they'd all be able to hear.
+
+You put the napkin on the sill, and undo it.
+
+"What *is* it?" says Dame Emeline. "I can't see. Is it sticky?"
+
+Prior Odo's got his cloak on over his shirt, and one slipper. He's holding a candle. He looks, and he looks at Brother Anselm; and Brother Anselm tells him. He says it quite clearly this time. He's getting better at it.
+
+Nobody makes a sound for as long as it takes to say a Paternoster.
+
+Then there's a peculiar wheezing noise. You think that he's ill. The Prior's slid down the wall, till he's sitting on the ground with his bare foot stuck out in front of him; and the tears are pouring down his face. "A *pig*," says Prior Odo. "I was going to give that man eleven marks for a *hare!*" He's laughing. He can't stop it. "I haven't slept since Christmas. I've been adding it all up. I've added it from the top, and I've added it from the bottom, and I thought, well, at least there's the finger. It's the only thing in the whole house that we'd not *borrowed!*"
+
+"Fifty years," says Dame Emeline's voice. She isn't laughing. She's interested. "Then what have they been cured by?"
+
+"I beg your pardon?"
+
+"People have been cured. I've written them down. There was a woman who hadn't left her bed for two years; and that man with the stammer. I don't say all of them. But they came here, and they went away better. If it wasn't that, then what was it?"
+
+You think of what they say, when they've had a cup of water. You've heard it, every feast day of your life. *I met such a nice woman on the road.*
+
+"I should say it was the walk," says the Prior, wiping his eyes.
+
+"I should say it was the company."
+
+"It was *Audle*," says Simeon. He's sitting on the grass. No one had noticed that he was there. He seems to think it's perfectly obvious.
+
+It goes quiet again. A blackbird's started up.
+
+"We shall have to tell them," says Dame Emeline.
+
+"We can't *possibly* tell them!" The Prior's back on his feet. "Emeline, there's a thousand people. They've got *blisters*. They'll pull the roof down, and I shouldn't blame them. We'll bless it. We'll keep it shut. That de Cressy woman's given me until Terce: I'll sign. Let her have the meadow!"
+
+"And next year?"
+
+"I'll be dead next year!"
+
+"You said that last year. It's a lie, Odo."
+
+"It's a very *old* one!"
+
+"Will you come nearer? I can't hear you, you're mumbling."
+
+"I'm not mumbling! There's a *wall* here!"
+
+They're shouting. They've got their heads down, on either side of it, a yard from each other, with their noses nearly on the stones, bawling, like two people in a gale. You're in the middle, with your knees up round your ears. You've got an old napkin in your lap. You can see both of them, if you turn your head. She's got her hand flat on the wall. He's got his on it, too. It's nearly in the same place. Neither of them knows that.
+
+They've been doing this for thirty years. You'd just thought that it was how it was done.
+
+"He asked you what he ought to do," you say. It's so loud, in the barrel, that it makes you jump. "Brother Anselm did. He asked you, on *Thursday*. And you never got it."
+
+They've both stopped.
+
+*Dong.* It's Prime. It's light. You can hear a thousand people out there, putting their shoes on.
+
+"We'll have to go in," says Prior Odo. "We haven't decided anything. What do we *do?*"
+
+Nobody answers him. They're waiting for each other. Someone's got to pick up that napkin.
+
+> Pick it up. You'll carry it, and you'll see what the morning brings. -> procession
+> Tell them the rest of it. Tell them about that wall. -> ending-wall
+
+## bishopdawn
+[art: bishop-honey | The room over the gate, before dawn.]
+"It's open," says a voice. "It's always open. It's this foot, I can't get up to lock it."
+
+He's in the big chair, in his furred gown, with a rug round him, and that enormous white bandage up on the stool. He hasn't been asleep. There's a book on his knee, and he's not been reading it either. He looks at you: the wet feet, and the honey, right up to the elbow.
+
+"Ah," says Bishop Gervase. "I wondered if it'd be you."
+
+You'd got something ready. You'd made it up, on the stairs. But he's just an old man with a red nose, in the small hours, and it goes out of your head. You go across the floor, and put the napkin down on the rug, and undo the knot.
+
+The candle's got a thief in it. It flares up. There it lies, in a puddle, with its bow on.
+
+He doesn't touch it. He bends forward, and his chair creaks. He looks at it for no more than a moment. He's had a lot of practice.
+
+"Third one along," says the bishop. "Off the fore."
+
+"Yes, my lord."
+
+"They'd have had it in the pot." He sits back again. He lets out a long breath through his nose, and you wait for him to be angry; and he isn't. He only looks as if somebody had put another blanket on top of him. "That's forty-one," says Bishop Gervase. "I had thought, you know, this time. I don't know why. I think it was the honey."
+
+You tell him about it, since he doesn't ask. You tell him that it was a hard winter, and they'd nothing to eat, and somebody had wanted something for people to come to. You say that the boy who'd fetched it is sixty-nine now. You say who found it out, and that he'd been ill with it. You don't leave out the bees. He listens to it all with his eyes shut.
+
+"What do you *do?*" you say, when you've run out. "When it's a chicken?"
+
+"I'll tell you what I do." He doesn't open them. "I look at it. I shut the little door. I say, 'God be praised'; that's always true. I give them a blessing, and I get on my horse. And then I don't sleep. I've told myself that it's kindness. I dare say that it is, half of it. The other half is that I'm a stout old man with a bad foot, and there's a thousand people looking at me. I haven't the *courage*." He opens one eye. It's as bright as a robin's. "Now I'll ask you. You're, what? You're the one who does the smoke. You've got a thing in your hand; and it isn't what they think it is. And they've walked there. What would you do?"
+
+He really wants to know. You can tell. He's leaning forward again.
+
+You think about it. You look at the thing on the rug. "I'd want to see their faces first," you say.
+
+"Hm!" says the bishop.
+
+It's getting light in the cracks of the shutter. He begins wrapping up the napkin again, himself. He does it rather neatly, and he ties the knot. Then he holds it out to you.
+
+"You'd better have this," he says. "I've not seen it. I'm an old man, and I was asleep. I'll go up there, at Terce, and I'll do what I'm asked. It'll depend on what it is, and who by." He wriggles his good toes. "I've got to have my boots on. Give me your shoulder. That's it. *Ow.* No, go on."
+
+It's like trying to put a cow through a cat door. You're down on the floor, hauling, with your foot against the chair. You can see right up under his eyebrows from there. He's grey. He's got a crumb of wax in his beard. He's looking over your head at nothing, like the last man left at a feast; and you wonder who *he* tells.
+
+*Dong*, goes the bell for Prime. Down in the field they've started to sing.
+
+> Get the other boot on. Take the napkin, and go. -> procession
+> "My lord? Does anybody know that you're so tired?" -> ending-confession
+
+## procession
+[art: feast-procession | The feast of Saint Audle, Prime to Terce.]
+They come in singing two different songs.
+
+The gates are back, and the sun's on the road, and up it they come, with green boughs, and banners, and babies on their shoulders: Louth, and Horncastle, and Grimsby, and that whole village that brings its own drum. The one half has got ahead of the other by a verse. Nobody minds. They've washed their faces. You never saw such a lot of clean necks.
+
+You walk up at the side, by Brother Simeon, with the smoke pot. He's got a flower in his hat. He's nodding to everybody. "That's a good crowd," he says. "She'll be pleased." You don't know how much of last night he's still got. He's got hold of your sleeve.
+
+It's inside your tunic. It's on the left. It's got warm, and it's coming through the napkin, and you can feel it sticking to you, every time that you breathe. You're quite sure that it shows.
+
+"God bless you, dear," says an old woman in very flat shoes. "Is it true that he cures you?" She doesn't wait. She's laughing at something that somebody's said behind her.
+
+They're so *happy*. That's what is so dreadful. You could stand it if they were solemn. There's Hob, with his geese, forty of them, in a line, with ribbons on, hissing. There's red-headed Fulk Merriman; he's got his tray, but he isn't selling. He's got a small girl up on his neck, so that she can see. There's Dame Thomasin with a face like the sunrise, and all her nine girls, and the pies. And Brother Anselm's walking in front with the cross. He slept for an hour, on the grass. He's still as white as paper. But he's looking where he's going.
+
+The two halves of the house come out to meet them. There's the wall, and it goes along beside the path here, all the way up to the church. The canons are on this side of it, two by two, and Prior Odo's in front, very round, with ink on his ear. On the other side are the nuns. You can only see the tops of their veils. But you're up on the bank, and you can see over; and there's Dame Emeline, feeling her way along by the stones. They've got their heads bent, he and she. They're exactly level. They've come to the same step, left and right, and left, and there's no one there who could tell them.
+
+Lady Maud's on the path. They've made way for her. She walks by herself, very upright, looking at the ground. Her man's a good long way behind her, farther than he usually is. She's as pale as wax. You'd expected her to look pleased.
+
+And the bishop's come out on the steps, on two sticks, and he's watching you.
+
+*Zzm*, goes something, past your ear.
+
+You put up your hand. There's another. There are three of them, and they're going round your head; one's settled on the front of your tunic, on the left side. She's walking up and down there in a puzzled sort of way. It's the honey. You try to blow her off. There's a couple more on your collar. You look back, down the path, over all of those heads and boughs, to where you can see the top of the lime tree. There's a thin gold thread coming from there. It isn't a swarm. They're only coming to see. They come one after another, over the singing, as straight as a string; and it ends at you.
+
+"They'll want to know," says Simeon comfortably. "You've not told them how it comes out."
+
+"I don't *know* how it comes out, Brother."
+
+"No," he says. "They don't mind that."
+
+You've got to the turn. If you go straight on there are the steps, and the big west door, with everyone going in under it, out of the sun, like corn going in at a mill. It's nearly Terce. And on the left there's a gate standing open. There isn't anyone near it. There's a white road there, that goes over the hill; and at the end of that you can see the mere, with the light on it, about as big as a dropped plate.
+
+It'd be so easy. You'd only have to go the other way. It isn't heavy. Whatever anybody asked for then, there'd be nothing to find.
+
+> Up the steps, with all the rest of them. -> feast
+> Turn left. -> ending-road
+
+## feast
+[art: feast-crowd | Terce.]
+It's dark, after the sun, and then it's gold.
+
+They've lit every candle in the place. The people fill up the whole of the nave, on both sides, right back to the doors, and out of them. There are boys sitting in the windows. You've been let through to the front, with Brother Simeon, and you're standing by the end of the grille, where the wall stops. From here you can see all of them. You can see them on the south, and see them on the north; and they can't see one another.
+
+The hand's on the altar. They've washed it. The little crystal door is shut.
+
+They've sung. The bishop's got himself up, on his two sticks, and somebody takes them away; and he stands there, swaying a bit, and puts both arms round the golden hand, and lifts it. It's heavy. He lifts it up, as high as he's able. There's a sigh, like wind over barley. A thousand faces go up, all at once. It's caught the light. You've seen that every year since you were a baby, and it still goes down your back like cold water.
+
+"Blessed Audle," says Bishop Gervase, "pray for us."
+
+"*Pray for us*," they say.
+
+You think, for a moment, that it might be all right.
+
+"My lord," says a clear voice.
+
+Lady Maud has stood up. There's a rustle, all through the church. She's holding on to the bench in front of her. She's the colour of a candle. She doesn't look at the Prior, or you. She's looking straight in front of her, like someone who's got to the end of a plank, and can't go back, since they've told everyone that they'll jump.
+
+"For the honour of the saint," says Lady Maud. Her voice cracks. She begins it again. "For the honour of the saint, my lord. I should like to see it opened."
+
+Nobody's breathing. You look at them. There's the Prior; he's got his eyes shut tight, like a child who's waiting to be smacked. All that you can see of Dame Emeline is one small spotted hand, on the end of the wall. Fulk's got his head down. Over by the pillar there's Guy, with a glove on, looking at his lady as if he'd run to her if he dared.
+
+"Must I?" says Bishop Gervase.
+
+He says it very low. It isn't to her. He's put the hand down on the altar, and his fingers are on the crystal; and he's turned, and he's looking at you. He's got a crumb in his beard. *Let this one be true*, says his face. You can read it from here.
+
+It's come loose, inside your tunic. You've got hold of it, through the cloth. It's warm. There's honey running down your ribs. There are bees on your sleeve, a dozen of them, and there's some on your hat, and there's one that's walking along the bishop's cuff. Brother Anselm's beside you. You can feel his elbow. He's not shaking. And on the other side there's Simeon, smiling at the candles, humming.
+
+You're only the prentice. Nobody ever notices a prentice. It's extraordinary how much room there is, all of a sudden, on that bit of floor.
+
+There's a bang. It's from the north side. Somebody's coming through, and she isn't doing it quietly. "That's *mine!*" someone's saying, in a whisper like a landslide. "I can see it from here! It's sticking out of the child's collar! That's my good *napkin!*"
+
+You've got about as long as it takes for a big woman to get past six rows of nuns.
+
+> Walk out in front. Hold it up. Tell them what it is. -> ending-truth
+> Go to the bishop as if you'd come to hold the candle. Slip it back in the hand, and shut the little door. -> ending-hush
+> Don't say a word. Go down to the great north door, and throw it open, and let the bees go home. "Come and see," you tell them. -> ending-tellbees
+> Stand still. Let her get here. -> ending-thomasin

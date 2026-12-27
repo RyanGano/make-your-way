@@ -1003,3 +1003,260 @@ Not yet. You put it into your pocket, behind the badge.
 > Platform Nought, with Pim, now, before anybody can tell you not to. -> thirteen
 > With a *bite* out of it? Go and open that door. -> chute
 > Take the envelope out again, and give it back to him. -> ending-unopened
+
+## hearing
+[art: unclaimed-hearing | The nineteenth bell.]
+Miss Ply has put on her good hat. It's a boat.
+
+She sits behind the counter, in the middle, with the book open in front of her. You're on the other side. You've never stood on this side before; the rail's higher than you'd think. Behind you the whole of the Concourse has gone quiet to listen.
+
+"Item 418," she says. "Not a lamp. One sun, small. Who claims it?"
+
+"*I* do," says Madam Orsolo. She's put on all of the necklaces. She lays down her ticket, dry now, and lovely, and tells them about the snow, and her mother's hall. People are dabbing at their eyes. When she's finished Miss Ply takes the ticket by one corner and holds it to the light.
+
+"Has anyone asked the Index?" says Miss Ply.
+
+Nobody has. It comes to you that nobody ever does. "Is that ticket genuine?" you say.
+
+*CLACK*, says the Index. It's been waiting six bells. The slips come out of it so fast that they pile up on the floor. *It is not. Nor was the one for the harp. Nor was the cradle. Nor were the engagement rings, items 4 to 12. A list follows.* It follows for some time. Madam Orsolo listens to about the first yard. She looks round at all of the faces; and she draws her gloves on, finger by finger, and shrugs, so that everything on her glitters.
+
+"One does what one can," says Madam Orsolo. She walks out through the middle of them, with her beak in the air. No one stops her. At the door she looks back at the hatbox, only for a second. You wouldn't call it greedy, that look. You don't know what you'd call it.
+
+"Captain Brack?"
+
+"I've no claim, ma'am," the Captain says. "I never had. I've come to hear whose it is."
+
+"Then is there anyone else?"
+
+You don't look round. You mustn't. You look at your hands on the rail, and you wait, and there's a dreadful silence, and it goes on.
+
+"What number are we at?" somebody whispers.
+
+*Clack.* The Index takes its time. You know perfectly well what it says on that board, you can see it from here: it's six hundred and seventy-three. *Eight hundred and twelve*, says the slip.
+
+It's the only lie it ever told. You see Miss Ply read it. A crease comes at the corner of her mouth, and goes.
+
+"Eight hundred and twelve," she says.
+
+He can't see over the counter. All that she'd have is a pair of furry ears. So Sergeant Tin takes a pace forward, *clash*, and goes down on one knee, and Pim gets up on it, and holds on to the rail. He puts his drawing down, and smooths it flat. He's shaking all over.
+
+"It isn't mine," says Pim.
+
+There's a stir. "Speak up!" says someone at the back; and someone else tells them, fiercely, to hush.
+
+"It's *ours*. It's for all of us. This is what we thought it would look like. Jem did the edges." He's whispering, but there's not another sound in that enormous place. "We've got the hill ready. There's a hook. Mr Appleby painted it. When it went out everybody said, plant things anyway. So we did, and they came up white, but they came *up*. And there's a baby, she's called Dora, and she's two and a half, and she thinks we're making it up. My gran says it was yellow. I only remember it red." He has to stop, and get his breath. "I know what it does," says Pim. "It goes on your face. I had it on my face when I was six, and I was eating a jam sandwich. I didn't know that you'd got to *notice*."
+
+He gets down. He's forgotten the drawing. The hatbox is humming so loudly that the pens are rolling about in the tray.
+
+Miss Ply doesn't write anything.
+
+"There's no form," she says at last, "for a town." You've never known her hunt through a book before. You see the pages go over. She's got it open at the very back, among the old timetables, and at your own line, with the ribbon in it. "I should have to... yes. It could be entered *on behalf of*. One would rule an additional column." She rules it. You could hear it in the street. "And there remains item 417," says Miss Ply.
+
+She takes off her boat, and puts it down.
+
+"One person, medium. Has anybody come for the clerk?"
+
+You look at the rail.
+
+You can hear them not saying it. They're all there, just at the side of your eye. You can see Dolly, twisting her apron. The Superintendent's hanging on to the end of the counter, and his mouth's opening and shutting. The drawers of the Index are going in and out, in and out. None of them would look at you. You know why it is. It's in the staff handbook, on the first page, under *Umbrellas*: *members of the Department may not claim.*
+
+"I'm obliged to ask it three times," says Miss Ply.
+
+High up in the roof there's a groan, as something heavy starts to swing. It's the big bell. It's early, or you're all late.
+
+You look at that open book. It's upside down to you. There's your line, and today's date in the margin; and beside it is a timetable, brown with age, for the year when they'd changed all the trains. You're good at reading upside down. You've done it for a year. There's something not right about the number of the days.
+
+> The bell. Get hold of the hatbox, and of Pim. -> lastbell
+> The Superintendent has let go of the counter. He's trying to say something. Wait for him. -> ending-superintendent
+> "Miss Ply? How many days were there in a year, sixty years ago?" -> ending-evidence
+
+## thirteen
+[art: platform-nought | Platform Nought, waiting.]
+"Is this it?" says Pim.
+
+It's a long low platform, with the signs taken down. One bench. One lamp on a bracket, not lit. The rails come out of the dark, run by, and go into the dark, and they're bright on top, as if somebody had been along with a cloth.
+
+"I think so," you say. "I've been here before."
+
+You sit down on the bench. It's hard, and a bit too low. You try to feel something about it. Pim climbs up next to you. He's got a bun out of his pocket, that somebody gave him, and he breaks it in half, and in half again, and lines up the pieces along his knee, so as to know how many there are to go.
+
+It's easier for him down here. You can see that. He's put his collar down. He looks all round him with those great black eyes, and tells you things you'd never have noticed: there's a spider, he says, over that arch, asleep. There's a notice on the wall. He reads it out to you, off the bare plaster, as it seems to you, till you hold up the hatbox and see the letters, as thin as hairs. *THE NOUGHT LINE. ALL PLACES NOT SERVED BY OTHER LINES. FARES ARE TAKEN ON THE STEP. CHILDREN AND LAMPS FREE.*
+
+"So I'm free," says Pim. "And that is." He looks at the box. He looks at your pocket, where there's a white corner sticking out. "What's yours?"
+
+"It took my name, last time."
+
+"What was it?"
+
+"It's in here." You take it out, and show him. "I've not opened it."
+
+He doesn't touch it. He puts his hands behind him. "Is it because of us?" says Pim. "You needn't, if it's because of us. If you open it you'll have it to lose again." He's thought it out much faster than you had. "You could just tell me the tune, and I'd go. I'm quite good at trains."
+
+The strange thing is that he would. He'd do it all by himself, and he wouldn't say a word about it until he got there.
+
+You can't think of an answer. So you undo one buckle of the strap, and let a bit of light out. It slides over the platform, and up the wall, and gets as far as the lamp on its bracket. And the lamp comes on. No one's lit that for sixty years. It just seems to have thought that it would.
+
+You hum. He's got the tune by the second time round. He does it very low, through a mouthful of bun.
+
+That's how you miss it at first. There's another note, underneath. It's in the bench, and it's in your teeth. The dust along the platform edge starts to creep. And down on the left there's something, very small, that isn't dark.
+
+"It's coming," whispers Pim. He's got you by the sleeve. "It's *coming!*"
+
+You're both on your feet. It doesn't hurry. It has one yellow lamp in front, that swings. It comes in like somebody trying not to wake you, with a long soft breath, all black and brass, and very old; you can see red plush, and little tasselled blinds, and nobody at the windows. It stops. A door's exactly opposite. It opens by itself. Below it there's a step, worn down in the middle like a spoon.
+
+You pick up the box. You're thinking about what you'd least like to leave. You've got a brass badge. You've got a year; it isn't a long one, but it's all been *yours*, every single day, right from the bun. You put up your foot.
+
+"No," says Pim.
+
+He's got in front of you. He's about as high as your third button. He puts both of his hands flat against your waistcoat, and pushes.
+
+"It isn't fair," he says. He isn't whispering. It rings right along the arch. "You've paid it! You paid it *once!* You can't keep on having to give things up just to bring us something. I shan't let you. We'd rather have the *dark*."
+
+You don't know what your face is doing. The train sighs. It's in no hurry at all.
+
+And somebody calls out, a long way up.
+
+"*Four hundred and seventeen!*" It's coming down the goods stairs, with a noise of feet, a lot of them. There's a clash, clash, clash, like a drawer of knives. There's something with wheels on it being bumped down a step at a time, going *clack!* "*Item four hundred and... oh, bother the number!* Clerk! *Clerk!* Are you there?" That's the Superintendent. You've never heard him run before. And over it all, in the roof, something very big has begun to groan, and swing.
+
+They want you for the list, of course. It'll be the twentieth. You ought to go up. You wouldn't want it said that you'd hidden.
+
+The door stands open. In the carriage a lamp's come on over a seat.
+
+> Take Pim by the hand, and go up to meet them. -> lastbell
+> Sit down again. Let this one go by, and the one after. There's got to be another way. -> ending-wait
+> Take the envelope out, there on the step. Open it, and pay whatever it costs. -> ending-fare
+
+## chute
+[art: brass-chute | The round brass door.]
+There's a wheel in the middle of it, like the ones they have on safes. You've polished it. You've never turned it.
+
+"Allow me," says Sergeant Tin, and he does it with one hand.
+
+It swings out, without any noise at all. You'd been ready for something: a roaring, or flames, or a bad smell. It's just a hole. It's round, and quite dark, with smooth brass sides, and slopes away downward like a slide in a playground. A warm air's coming up it. It lifts the hair off your forehead.
+
+You sniff. You sniff again.
+
+"What's it smell of?" says Pim.
+
+You know, and you can't think how. There isn't any, on Halfway; you've only had it on the soles of boots. It's green. It's a bit sweet, and somebody's just been cutting it.
+
+"Grass," you say.
+
+You lie down on your front, and Pim sits on your legs. The Sergeant's got you by the ankles, for good measure. The hatbox is on the floor by your shoulder, shining through its lid, and lights up the first few yards. You've got a ginger nut. You let go of it, over the edge, and it goes off down the brass, *tick-a-tick-a-tick*, and you count. You get up to forty. You never do hear it land.
+
+"*Hello?*" you call.
+
+It goes away from you, getting smaller. *Hello, hello, lo.* There's just the warm wind. You can feel your own heart, thumping on the brass.
+
+And there's a rattle.
+
+It's far down. It's coming up. It's quite a cheerful sort of rattle, and it gets louder, and quicker; it's got a rope with it, or a string; and something small and square shoots out over the lip, and hits you on the nose.
+
+It's a biscuit tin. It's very old, it's got a picture of a coronation on the lid, and it's tied up with garden twine. You sit up. You've all got your heads together. Your fingers have gone stupid, and it's Pim who does the knot.
+
+There's a sandwich inside. It's half of a sandwich. It's ham. You'd know that bread anywhere; you see him cut it, every evening, with his tongue between his teeth. A bite has been taken out of it. And folded up small underneath is a bit of paper, which has been written on with a great many pencils, in a great many different hands, all round the edges and up the sides.
+
+*Thank you as ever*, says the top one. *Lovely crust today.* The next one says, *Is it Tuesday?* Somebody's put, *Would it be possible to have the other half of a trombone?* And in the middle, underlined, in capitals, with what looks like sixty signatures:
+
+*MORE MUSTARD.*
+
+You read it aloud. No one says anything. You read it again.
+
+"But there are *people*," says Pim.
+
+There are people. They're down there now. They've got pencils. It's never been a hole with nothing at the bottom, not in all this time; they've had their tea there every day, and they've been saying thank you. You look at the wall over the counter, with its gold letters. *Disposal.* You're laughing, or it might be the other thing.
+
+"Look," says the Sergeant. "Down there. Light! Of a sort!"
+
+You all hang over the edge. He's right. When your eyes get used to it there's a spot, a long way down, like a sixpence at the bottom of a well: it's silvery, and cold, and not very bright.
+
+"That's only a moon," says Pim. He'd know. "They haven't got a proper one either."
+
+Something creaks behind you, like a new shoe.
+
+Miss Ply is standing at your shoulder. You couldn't say for how long. She must have come up as soon as the wheel turned. She's bent forward from the waist, farther than you'd have thought she could without tearing, and her long grey hand is on the edge of the brass. The warm damp air's blowing straight into her face. You can see all her folds going soft. She doesn't seem to notice.
+
+"Nine million," says Miss Ply.
+
+"They're all right," you tell her. "They want mustard."
+
+"I never looked." It's hardly even a rustle. "You asked me. Somebody ought to have asked me. I put *Disposal*, for it was on the form; and I went home, and had a dry biscuit." She puts out one finger, and touches the paper, on the place where they've all signed it. "They have put *Thank you as ever*," she says.
+
+Above you, in the roof, a great weight's begun to stir. You feel it before you hear it. The bell's starting to swing.
+
+> The bell. They'll be calling your number. Take Pim, and go out and face it. -> lastbell
+> You aren't afraid of it now. Go down and see. -> ending-heath
+> Quick: a pencil. Write back. -> ending-sandwich
+
+## lastbell
+[art: twentieth-bell | The twentieth bell.]
+*Bong.*
+
+That's one.
+
+The twentieth bell has twenty strokes, and it doesn't hurry. You've come out into the middle of the Concourse, under the clock, with the hatbox on its strap and Pim by the hand. The seams of the box are all white with light. The envelope's in your pocket. You couldn't say who had fetched them; but here they all are. They've come out from behind the counter, and up the stairs, and in from the rain, and made a ring.
+
+*Bong.*
+
+"Item 418," says Miss Ply. She has the book open on her arm. "Ticket number eight hundred and twelve."
+
+Pim holds it up. It's gone soft, he's been hanging on to it for so long. She stamps it. *On behalf of a town*, she writes; and she reads the whole of it out, in her voice like a page turning: one sun, small, to the people of Small Hours. Nobody disputes it. There's a black and white feather lying on the floor by the door of the Terminus Hotel, and a ticket torn neatly into four.
+
+"Is it *ours?*" says Pim.
+
+"It is," says Miss Ply.
+
+He doesn't jump or shout. He puts his face against the side of the hatbox, stripes and all, and stays there. *Bong. Bong.*
+
+"We'll go behind," somebody's saying. It's Captain Brack; he's got a coil of rope on his shoulder, and he's so out of breath that he's steaming. "The boy's said yes. He never even let me finish asking! If there's a train for where that's going, then she'll tow. We'll lie up a day and a night beside it, when it's hung. We'll sing for our supper." You can hear them from here, through the great window. It isn't seeds any more. *Bong.*
+
+And there is a train. You can feel it in the floor. It's come early, or it's come on purpose. Down at the one end of the Concourse are the goods stairs, with a lamp lit at the bottom that's never been lit, and the rails humming. And right at the other end's the door of Lost Property. You can see through it to the back wall, and a round brass gleam.
+
+You're about halfway between them. That seems right.
+
+*Bong.*
+
+"Item 417," says Miss Ply.
+
+She's got to do it. You nod to her, so that she'll know you know. You let go of Pim's hand; he takes hold of yours again straight away. You wish you'd got your cap on. You stand up as straight as you can.
+
+"One person, medium. Received a year and a day ago, at this hour. The rule is that anything not claimed by the last stroke goes down the Chute. I have asked once. I've asked twice." You'd never heard paper shake. "Does nobody," says Miss Ply, "claim this clerk?"
+
+*Bong.*
+
+No one says a word. You can see them: Dolly, with the corner of her apron in her mouth. The Sergeant, rigid. The Superintendent's looking at his slippers. They're staff. It's in the handbook, on page one.
+
+*Bong. Bong.*
+
+"Does it say *who?*"
+
+He's whispered it. He's still got his cheek on the box. "The rule," says Pim. "When you read it out. Does it say who's allowed?"
+
+Miss Ply looks at him. Then, although she knows it by heart, she turns back to the very first page, and runs her finger down it, right to the bottom. You can hear it go.
+
+"No," she says. "It doesn't. It has never said."
+
+*Bong.*
+
+*CLACK!* It's gone off like a gun. A slip comes shooting out of the Index and lands on your boots, and one comes after it, and another. *MINE*, it says. *Item 417. Mine. Medium. Good with umbrellas. I can show that I know it. Takes two sugars and says one. Hums on the stairs.*
+
+"Mine!" squeaks Dolly. "I found it! It was me that *found* it, it'd got its hands under its cheek!"
+
+"PRESENT!" bellows Sergeant Tin. "One officer! Wound me up!"
+
+"I've got a..." The Superintendent's pulling things out of his waistcoat: string, and a pencil, and half of a biscuit. "I've got a ticket somewhere. I wrote it out that first night. I've had it on me all the..." He's found it. It's quite worn through at the folds. "Please," he says.
+
+They're all holding something up. The tall lady from the tea stall is waving a paper bag. There's a man with an umbrella, and they're both of them shouting. There's a lady in one blue glove; there are the twins, who say they'll have half each. "He's ours," says Pim, "or she is, they were coming to *us!*", and Captain Brack's got his cap in the air. You can't see them properly. Somebody seems to have got rain in your eyes.
+
+*Bong*, says the bell; and *bong*. You've lost count. It's fourteen.
+
+A last slip's come out. It's in the best type, and it's got a border.
+
+*Claimed property*, it says, *travels free.*
+
+It all goes on in a ring round you, with six strokes left. The train's in. You can hear its door open, a long way down; and it wouldn't cost you a thing, not one day of it. You've got a name in your pocket. You've got a very small lamplighter by the hand, who's humming your tune, and he's got it right. Miss Ply's written something in her column, and is looking, with an odd sort of look, at all those tickets, waving. And you can smell grass.
+
+> Open the envelope. Then get on that train, and finish what you started. -> ending-lamplighter
+> Give Pim the strap, and teach him the last bit. He's ready. You're staying. -> ending-apprentice
+> "Miss Ply? Who claims *you?*" -> ending-ply
+> There's one place where nobody's lost. Hold hands, everybody. All of you. Jump. -> ending-together

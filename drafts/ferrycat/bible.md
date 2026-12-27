@@ -62,6 +62,9 @@ Cemal hasn't come. The boy in his cap. The men measuring. The last crossing's at
 ## Rules for the merges
 
 - **The tin.** In the opening you knock it down behind the locker, into the gap only a cat can reach. It stays there, on every route, until a passage or ending says that it's fetched. Its contents (the letter) aren't known to be important until `ribbon` or `lamps`.
+- **Elif** lives high on the Karaköy side, goes to school in Üsküdar, and watches the boats through her grandfather's telescope. After `ribbon` she goes home, and makes her father bring her across for the last crossing.
+- **After `ribbon`** the letter is back in the tin, down the gap, on every route that goes on.
+- **Meeting Cemal** happens in `ward`, `nightward` or `landing`, and nowhere later. He tells you about the letter in each. From `escape`, `lamps` and `crossing` on, he and you are together and it's known where the letter is.
 - **Where Cemal is** must be found out by every route before `ward`; passages before that must not assume it, except on routes that all show it.
 - **Time.** Dawn `basket`; morning the first round; noon to afternoon the second; dusk the hospital; night the last crossing.
 - You can't read, so nobody can say in narration what the letter says until a human reads it aloud.

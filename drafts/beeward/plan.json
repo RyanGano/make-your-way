@@ -291,7 +291,7 @@
       "summary": "You tell him. He puts down his spoon. He's quiet. Then he laughs, and it hurts his foot. In the morning he gets up before the whole crowd and says that he has something to confess on the Church's behalf; he's got a list. He tells them that the hand's empty, and that somebody told him so without being asked; and he'd walk to Rome for that. They kiss the hand anyway. Later you find the finger. He has it on his desk.",
       "words": 440,
       "art": "bishop-honey",
-      "end": "Thirty-Two"
+      "end": "The First Time He Found Anything"
     },
     {
       "id": "ending-bacon",
@@ -368,28 +368,28 @@
       "summary": "You ask him. No one ever has. He tells you, one boot on. He's been so afraid that there's nothing in any of them. You take him out to the bee garden in his other sock, and Simeon tells the bees that he's here. He sits on the bench. He sends word that the hand won't be opened today, or ever: there's nothing in it, and he'd sooner that people knew. He stays a week. He's stung nine times.",
       "words": 440,
       "art": "bishop-honey",
-      "end": "The Bishop's Boots"
+      "end": "The Bishop's Other Boot"
     },
     {
       "id": "ending-road",
       "summary": "You walk out against the crowd, all the way to the mere, and throw it in. You'd thought that you'd feel lighter. The hand's opened, and there's nothing in it at all. Dame Emeline says, in front of everybody, that the saint has gone out. For years people look for Saint Audle on the road; they put out bread. It does a good deal for travellers. You never tell anybody but the bees.",
       "words": 430,
       "art": "feast-procession",
-      "end": "The Mere"
+      "end": "Audle's Out"
     },
     {
       "id": "ending-truth",
       "summary": "You walk out and tell them. All of it, with the pig. There's the longest quiet of your life. An old woman says that she was cured by it. So she was, says the bishop. What of? Of being by herself, she says, on the road here with all these others. Simeon tells them that it isn't the bone. They'd like to kiss it anyway. It's sticky. The feast's called Trotter Day now; there are pies.",
       "words": 480,
       "art": "feast-crowd",
-      "end": "A Trotter"
+      "end": "The Third One Along"
     },
     {
       "id": "ending-hush",
       "summary": "You put it back. The bishop looks. He's a man who knows a pig. He looks at you, and at Simeon's face, and at the thousand; he shuts the crystal door. 'It is what it has always been,' he says; it's quite true. Lady Maud can't speak. He asks for a private word, afterwards, and a jar of honey a year, for ever. You know; Anselm knows; and the bees. It's a warm thing, and it's heavy.",
       "words": 460,
       "art": "golden-hand",
-      "end": "The Little Door"
+      "end": "What It Has Always Been"
     },
     {
       "id": "ending-tellbees",

@@ -286,3 +286,219 @@ You put your hand inside your coat. The parcel's as warm as you are.
 > Go in at Halfway House. The dogs need an hour, and he's owed a letter. -> halfway
 > Drive on to the fork. The children first, then everybody else. -> fork
 
+## pieter-reads
+[art: halfway-house | Violet ink.]
+He wipes his hands first.
+
+He takes it by the edges. He gets up to read it, and stands with his back to you, close to the lamp. You look at the wall. There's a shelf with four good cups on it, and a calendar with every day crossed off in pencil, very neatly. You hear the envelope tear. You hear him unfold a sheet of paper. After that you don't hear anything at all for as long as it would take to boil an egg.
+
+"She says," says Pieter Lund. He stops, and starts over again. "She says that she's been a fool."
+
+You turn round. He's laughing; there's no sound in it. It's just shaking him.
+
+"Sanna Holt," he says. "Down at Grimsund. I asked her in the spring of 'one. I wrote it, I'm no good at saying a thing. I got one back. 'Dear Mr Lund, it is quite impossible.' *Quite.* I've got it by heart, it's not long. So I came up here. I thought, there's a job that wants a man who isn't expecting anybody." He holds out the page to you, and then takes it back; he can't let go of it. "She says it was her father stood over her. She says she's been thinking of writing for ten years, and that he died in August. She says, am I still in the same mind?"
+
+He sits down. He goes on looking at it. The colour is coming and going in his face like the lights outside. You're grinning at him; you can't help it, you feel as if you had done it yourself. You cut him a slice of his own bread. It's the best quarter of an hour that you've ever spent in the postal service.
+
+And then you see it come to him. You'd hoped that it wouldn't.
+
+He was at the door, you'll remember, when you came in. You'd said it in the first breath, along with the leg, and the serum: the wire, and the eleven seconds. You were tired, it just ran out of you. He'd nodded. He was looking at the bag.
+
+"One of them's a mistake," says Pieter.
+
+"One in seven."
+
+"*He is.*" His lips hardly move. "Do not deliver. He is... She might have thought better of it. She'd post it, and then she'd think, *He is a poor man. He is a hermit. He is forty-five.*" He has laid the page down on the table and put both of his hands flat on top of it. "It'd be like her," he says. "She'd be up all night. She'd be there on the step when they opened."
+
+You could say that it's nonsense. You're almost sure that it is. *Most urgent,* it had said, *in error;* that's some clerk. That isn't a woman who draws circles over her *i*s. But you'd be reading it through the envelope. You don't know. You can see what it's doing to him, too, not knowing; he was perfectly all right for eleven years, with only the stove. And you came in out of the dark, and gave him this.
+
+"There's a way to find out," you say.
+
+"The wire's down."
+
+"There's the trail."
+
+He stares at you.
+
+"It's five days, to Grimsund," says Pieter. "I've no dogs. I'm paid to keep the window lit. I can't just..." He looks at the calendar. He looks round the whole room, at the four cups and the one chair with a cushion. You watch him see it. "I've got a clean shirt," he says slowly.
+
+It's a mad idea. You've got a hundred miles still to go, and seven dogs to do it with. You could spare him two, if it came to that; you'd be slower. He'd need Bosun, who's strong, and Old Tam, who knows the way home from anywhere. He'd be gone before he had time to talk himself out of it. Or there's what the post is *for*. He could write her three words. You'd carry it back with you, on your way south. It'd be with her by the spring, and he could sit here safe and warm, and wonder.
+
+The stove gives a pop.
+
+"Don't you start," Pieter tells it.
+
+> "Take Bosun, and Old Tam. Put the shirt on. Go and ask her." -> ending-pieter
+> "Write to her. I'll take it south when I come back." Then get your mittens. The fork's four hours off. -> fork
+
+## camp
+[art: snow-camp | Three hours.]
+You sleep for about a quarter of one.
+
+The byre's dark, and it reeks of fish, and seven dogs have arranged themselves on you like sandbags. You ought to have gone out like a lamp. You lie there. The bag's underneath your head. Every time you turn over, a corner of something gets you behind the ear.
+
+*One letter. Written in error. He is.*
+
+It could be the light. If they've changed their minds about the light, and you hand that over, a man will put out the only lamp on ninety miles of coast because of a piece of paper that nobody means any longer. It could be Pieter's. You can hear him through the wall. He isn't asleep either. He's telling the stove that it's no business of theirs. It could be the black one; and you think of a woman you've never met, coming to a door and wiping her hands on her apron. If it was that one, then you'd be walking up to her with an axe behind your back, and *you wouldn't know.* You'd say good evening.
+
+You sit up. You put the bag on your knees.
+
+There's a lantern on a hook. There's a bucket. There is a small iron spirit stove, for thawing out harness, and a kettle on it. It's been left just on the simmer.
+
+You look at that kettle for quite a time.
+
+It'd be so easy. You've seen it done. You had an aunt who did it, on Sundays, with the blinds down. You hold the flap over the spout, and count to thirty, and slide in a knife. It lifts like the skin on hot milk. You'd have them all open in ten minutes. You'd *know*. You could do up six of them again, good as new, and put the seventh one in the fire; and you'd go round that coast like an angel, and nobody would ever be hurt. It'd only be reading. It's what anyone with a heart would do, isn't it? It's only that you've got to do it tonight, when there isn't anyone awake to ask.
+
+Magistrate has lifted up his head. He's lying across the door. He doesn't look at you with any reproach. He's just noticed that you've moved.
+
+You think of the way that Pieter Lund had looked at the bag. He never looked at you. He had been looking at it for years, that bag, coming in at his door and going out again with nothing for him. And he'd never asked. He had known that if there was something, he'd be given it, and if he wasn't given it, there was nothing there. You could build a house on that. Most of the people on this coast have.
+
+You take the letters out. You've only got to feel for them. The black edge has a ridge you can follow with your thumb. The buff one crackles. You go right down to the bottom, and there's the old soft one; and you bring that up too, under the lantern.
+
+*The Post,* it says.
+
+It's a funny thing that you hadn't thought of it before. It's a rule, isn't it? You only give a letter into the hand that it's written to. You don't open another person's. You turn it over, and turn it back. There isn't a name. There isn't one word there to say that it's for Aud.
+
+Aud isn't the Post. She'd said so. She had hold of your sleeve.
+
+The kettle has begun to sing, very softly. You've got an hour and a half. You could harness up, and do a sensible thing. It's blowing, outside. You can hear it going over the turf like a hand going over a dog's back.
+
+> Hold the first of them over the spout. Open all of them. Know. -> ending-open
+> Take the kettle off the heat. Open just the one. It's addressed to you. -> aud-letter
+> Leave them all alone. Get the dogs up. It's four hours to the fork. -> fork
+
+## aud-letter
+[art: aud-letter | To the Post.]
+It isn't sealed. It has only been folded, and folded again, so many times that it comes open by itself.
+
+*To whoever has the bag,* it says.
+
+*I am writing this at Skarra, 3rd February 1883, and I do not know who you are. Perhaps you are not born. I shall be dead or lamed or you would not have it.*
+
+You bring it nearer to the lantern. It's her writing; but it's quicker than you know it, and there are blots.
+
+*There was a man at Kettle, Nils Aker, a fisherman. He asked a girl in the south to marry him. He asked by the November post. I carried it. At Christmas I had her answer in the bag. I knew her writing. I knew her as well, I had been to school with her, she was proud. I thought, that is a no. I had seen his face. I thought I would give him his feast first. I told him there was nothing for him.*
+
+*I gave it to him on the 20th of January. I was pleased with myself. He opened it in front of me.*
+
+*It was a yes. She said she would come up on the last boat before the ice, if he would send word by return, and if she did not hear she would know that he had thought better of it. The last boat was the 2nd.*
+
+The dogs are breathing, all round you. You read on. There's a line that has been scratched out so hard the pen's gone through.
+
+*She married a chandler. He never asked me why it was late. He looked at the postmark and then he looked at me, and he said, "Thank you, Post." He has said it to me every time since. I could stand it if he had hit me.*
+
+*So this is what I have to tell you, and it is not much. You will be tired and it will be dark and you will be holding something, and you will think you know what is in it. You do not. I would have sworn on my life. You are not carrying what is in them. You are only carrying that they* come. *It is a small thing to be trusted with. It is all they have got.*
+
+You think that that's the end. You turn over. There are three more lines, on the back. The ink's different. It's blacker; it was written a good while after.
+
+*I have thought about it more. I am fifty now. I still say the above. But I will say this too. A letter is a person telling another person something that is so. If it is not so then it is not a letter. It is only paper that will hurt somebody. I do not know how you would tell. I never have had to. If you ever do, God help you, do not do it by yourself in the night, and do not do it to be kind.*
+
+*Mind their feet.*
+
+*A. Renning.*
+
+You sit with it on your knee. The lantern needs trimming.
+
+She'd carried that round the coast for thirty years. She had put it in with all the others, every week, right at the bottom. She'd gone past Nils Aker's door with it. She'd said to you, *It lives in there.* She couldn't deliver it, and she couldn't leave it at home.
+
+You fold it up along its old lines. Something's changed; the bag's no lighter. You go through the wall and find Pieter Lund, up and dressed, scrubbing a clean table. You tell him about the fever, all eleven of them, since it has come to you that you may not be the only pair of legs on this trail. He's got skis. He hears you out. "I could take it," he says at once. "The serum. If you'd something else that you had to do. I'm slow. But I don't stop."
+
+You hadn't asked him. You stand there in the doorway with the snow coming in.
+
+You could go on. It's what she'd want, it's what it says. It's four hours to the fork. But there's one letter in that bag, isn't there, that you *do* know was written in error. You've just read it. It's got the wrong name on it. It ought to say *Nils Aker*; or it ought to say *Aud*. And she's sitting back there, twenty miles off, with her leg on a barrel, thinking that you'll never get up the nerve.
+
+> Give Pieter the serum, turn the dogs round, and take it back to her. -> ending-aud
+> Put it at the bottom of the bag, where it lives. Go on. -> fork
+
+## fork
+[art: the-fork | Two cairns.]
+The fork is a pair of cairns, taller than you are, with a lantern bracket on each that hasn't had a lantern in it since the old king died. You get there at the blackest part of the night. You put your back to the left-hand one, out of the wind, and try to feel your face.
+
+It has got up in the last two hours. It comes from inland, down off the tops, with snow in it as fine as flour. The dogs have their tails round their noses.
+
+Both ways go to Kettle.
+
+To the left there's the Shelf. That's the sea. It freezes from the shore out, and it stretches flat across the mouth of the bay, from here to Kettle Point, as straight as a ruler. It's forty miles, and with luck you'd be there by noon. It's also got the whole ocean moving about underneath it. Aud goes that way one year in three. She'll stand here for as long as an hour, making up her mind, and she's told you what she's listening for, and you hadn't understood her. You listen now. There's a noise out there in the dark. It's a groan, very long and low. Then something goes off like a rifle.
+
+To the right there's the Comb. It's up and over; it's a pass, with a spine of rock on both sides, and the wind combs through it. That's how it got the name. It's sixty miles. No one's ever drowned on it. They've been found in the spring, though, sitting down, quite comfortable.
+
+You put your hand in your shirt. It's there. It's as warm as a loaf. Dr Vann will be listening for you by now. There are eleven of them in one room.
+
+That's two things to choose from. You'd be glad if that was all.
+
+The telegraph goes up by the Comb. You can see the poles, marching off over the snow, each with a hum in it like a hive. You walk up to the first of them and put your ear against the wood; it's Aud's trick. There's nothing. It isn't humming at all. You wipe the rime off your eyelashes, and look along the line. The third pole's leaning. The fourth is down. It's lying flat in the snow, with the wire curled round it, and every so often a thread of green light comes sliding down out of the sky and runs along that loose end, and spits.
+
+So it wasn't only the aurora. It's *there*. It's a few hundred yards off, and it's just a bit of wire that's come apart. There's a man somewhere at the other end of that, in the warm, with his finger on a key, and he knows how the sentence ends. You've got pliers. You've a coil of copper in the tool roll, for mending the runners. You've got Aud's old pocket sounder, in a tobacco tin, and thirty words.
+
+It'd cost you an hour. It might cost you more than that. You've never done it.
+
+And there's one other thing you could do; and you stand there with your back to the stones, and make yourself look at it. You've a bag that you can't trust. You don't know which. You might go round this whole coast, knocking on doors, and at one of them you'll do somebody a harm that can't ever be mended, with your hat in your hand. No one could blame you if you said: *I can't deliver this.* You could turn round. You could put it all in Aud's lap, serum and everything, and say that you weren't up to it. It'd be the honest thing.
+
+Magistrate hasn't lain down with the rest of them. He's sitting in the snow at the head of the line, with his one ear going round like a weathercock. He's waiting to be told.
+
+> Left. The Shelf, and the short way. -> shelf
+> Right. The Comb. It's long, but it stays where it's put. -> comb
+> Leave the dogs in the lee, take the pliers, and go and find that break. -> line
+> Turn them round. Take it all back to Skarra. -> ending-back
+
+## shelf
+[art: sea-ice | The Shelf.]
+For two hours it's the best going you've ever had.
+
+The wind's behind your shoulder. There's hardly any snow on it. It's green ice, clear as bottle glass, and when the moon gets out from the cloud you can see down. You wish that you couldn't. There are white bubbles, hung there in strings, and under those there's a sort of blackness that seems to be going the other way. The dogs' claws make a noise like knitting. You count off the miles by your own breathing. Ten. Fifteen. Eighteen.
+
+It talks. You're getting so that you can tell one voice from another. There's a groan, that's only the tide. There's a crack that runs off, whooping, away to the horizon, and that's just the cold; it's shrinking. It's when it goes quiet that you want to look out.
+
+It goes quiet.
+
+Magistrate sits down.
+
+He doesn't slow up first. He simply stops, and sits, and Soot and Cinder run up over the top of him; there's a tangle that takes you a quarter of an hour, with your mittens in your teeth. When you've got them straight you take hold of his collar and walk him forward. He walks with you for six paces. Then he sits down again. His ear's as flat as a hand.
+
+You go on by yourself, a step at a time. You prod with the brake pole. It's solid; it goes *tock*. You try it over to the right. *Tock.* It's thick, it's as good as any of the rest. There's a kind of a line across it, though. It's no wider than a pencil stroke. It goes away to both sides, dead straight, as far as you can see. You kneel down and hold the lantern to it. It's wet.
+
+You look at that line. It moves. It isn't much; it's a slow small rise and dip, the way that a sleeper's blanket goes.
+
+You've got a sheet of ice here as big as a county, and it isn't joined on.
+
+He wants to go round. He has got to his feet, and he's pointing with his whole body, away out to the left. You can see where. There's a long hook of old ice, all ridged up, that must be fast to the bottom; and it bends round towards the Point, a great deal farther than you'd like. It'll be three hours. It might be more. There's a cramp in your chest, just where the parcel is. You keep thinking about how quiet it must be, in that room, with eleven of them trying to breathe.
+
+It's a pencil line. He's eleven years old, and he's never been wrong, and he's let everybody know it. But you've been across three cracks like that tonight, and he hadn't turned a hair. You could be over in the time it takes to say it. *Watch the ear.* You could make him. He'd go, if you made him. He's a dog.
+
+Or there's the sky. It's clearing, from the west. In an hour the moon will be right out, and you'd be able to see what you've got. You're on a good big piece, as far as you can judge. It's four feet thick. You could turn the sled over, and get in behind it with the dogs, and not do anything stupid in the dark.
+
+> "Up. *Up*, sir. Over." You haven't got three hours. -> shelf-break
+> Let him have his way. Go round by the old ice, however long it takes. -> kettle
+> Stop where you are, on the big floe, till the moon's clear. -> ending-adrift
+
+## shelf-break
+[art: sea-ice | The pencil line.]
+He goes. He turns his head and looks at you first.
+
+Magistrate's over, and the sisters. Bosun's over, with a grunt. You feel the front of the runners bump on the line, and lift, and you've just got time to think, *There, you old woman*.
+
+It doesn't crack. It tips.
+
+The whole edge goes down behind you, like a trapdoor, without any noise, and there's black water coming up it in a smooth hill. The sled stands on its tail. You've let go of the bar. You're on your stomach, sliding backwards, and your boots are in; and then it's your knees; and it's not cold, it isn't anything so ordinary as cold, it's like being hit across the legs with a plank. You get an arm round the upright. You hang there.
+
+Everything's very clear and slow. The moon has come out.
+
+You can see the sled, half in and half out, with the water going in and out through the slats. You can see the bag. It has come off its hook. It's floating, a yard away from you, the right way up, as calm as a duck. There are two dogs in. Pepper and Old Tam were on the back trace. They're swimming. They're both looking at you, with their ears flat, and the lines are wound round and round them, and every time that the sled settles by an inch it pulls them down an inch as well.
+
+On the far side, up on the good ice, five dogs are flat on their bellies, digging in, with their eyes starting out of their heads. They're holding it. They're holding all of it; the sled, and the two in the water, and you. They can't do it for ever. You can see Bosun's back legs start to slip.
+
+You've got the serum. It's high up, under your chin. It's still dry.
+
+You've got a knife in your boot, and that's under the water. You can reach it.
+
+If you cut the trace, just there, where it comes over the bow, then you've let the sled go. It would go straight down. It'd take the bag along with it, and everything else you own in the world. But there'd be nothing dragging on them, and Pepper's young, he'd be out in one jump, and you could get Tam by the scruff.
+
+Or you could lie flat. You could keep hold of this upright, and get your other hand to the line, and not cut anything. You could shout. There's one dog up there in front who's four times as strong as he looks, and he *knows* what to do, he's known all along. It would be up to him. You'd be asking him to pull six hundredweight up out of the sea, on ice, for somebody who hadn't listened.
+
+*Mind their feet,* Aud always says. It's an odd thing to be thinking of.
+
+The water has reached your belt.
+
+> Lie flat. Hold on to the line. Shout for Magistrate. -> kettle
+> Get the knife. Cut the dogs free, and let the sled go. -> ending-nothing
+

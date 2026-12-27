@@ -1028,7 +1028,7 @@ There's no answer to that. She's sixteen. She's got a net needle stuck through h
 
 It's put in the hand that it's written to. It isn't this one. But you've come a long way since you were sure of things. She's right that you're going. She's right that it's been hers, all along.
 
-And you haven't told her. You realise that, all at once. She thinks there's only the one thing in that bag, and it's as plain as an axe. She doesn't know there was a wire. She doesn't know there's a *second* letter, with a date on the back of it. You could show them to her. You could put the two of them side by side, on that upturned barrel, under the lantern, and just talk it through out loud; and she's quick, you can see that. She's a great deal quicker than you are.
+And you haven't told her. You realise that, all at once. She thinks there's only the one thing in that bag, and it's as plain as an axe. She doesn't know there was a wire. She doesn't know there's a *second* letter, with a stamp on the back of it. You could show them to her. You could put the two of them side by side, on that upturned barrel, under the lantern, and just talk it through out loud; and she's quick, you can see that. She's a great deal quicker than you are.
 
 It'd be giving her hope, though. You've had a hundred miles of it. You know how much that weighs, too.
 
@@ -1038,4 +1038,596 @@ Out in the yard the dogs have started up. It's only a word or two. They've heard
 
 > Put it in her hand. "You'll know when. Or if." -> ending-tove
 > "Sit down," you tell her. "There are two. I want you to look at something." -> ending-told-two
+
+## ending-open
+[art: seven-letters]
+[end: Steam]
+You do it quickly. You don't enjoy it. It takes nine minutes.
+
+You read about a lighthouse. You read eleven years of somebody being sorry, in violet ink. You read a clerk's three stiff lines, with a black border; and a rough, cheerful page from a man called Lofty, all about a dog. You read Aud's last, and wish you'd read it first.
+
+You know which one it is. It's as plain as day, when you see them all together. You couldn't tell anybody how you know. That's the trouble. You put that one in the fire, and stick the rest down with flour paste. They dry crooked.
+
+And you go round. The serum gets there. The children live. You put a letter into Pieter's hand, and he looks at it for some time before he looks at you. He's running his thumb along the flap. "Thank you, Post," he says. The Keeper says it. At Nettle Bay you say that there's just the bill, and the one from Lofty; and a big woman with a plait turns that over, twice, and hands it on to her daughter. When a man comes in at the door on two odd skis, there's such a noise that nobody hears you leave.
+
+You did right. You've been over it. No one was hurt. You saved a woman from the worst hour there is.
+
+But they all of them saw the flaps.
+
+No one ever says a word about it. It's only that the bag's lighter, the next year. It's bills, and it's seed catalogues. People have started saying that they'll wait till the spring, and tell it to her themselves. You pull up in the yards, and they come out and pat the dogs. They're very civil. You drive a hundred and forty miles out, and a hundred and forty back.
+
+Aud never asks you. She'd only had to pick up the bag, when you came in. She'd held it for a moment, in the one hand, the way you'd weigh a fish.
+
+## ending-aud
+[art: aud-chair]
+[end: The Seventh Letter]
+She's in the chair by the stove, with her leg on the barrel. She hears the dogs, and she goes the colour of ash. "Who's dead?" says Aud.
+
+"Nobody. Pieter's gone on with the serum. He'll be in Kettle by tonight." You put the bag down on her knees. You've got the old brown letter in your hand. "I've come back with this one," you say. "It's been written in error."
+
+You've never seen her so angry. She calls you things that you hadn't known there were words for. There's a coast out there, she says, there are people *waiting*; and you've turned round for a bit of old paper! She throws the poker. You let her run down. You're still holding it out.
+
+"It's addressed wrong," you tell her. "You've been carrying it for thirty years, and you've gone past his door with it every week. It isn't to me. You know who it's to."
+
+The stove ticks. She's looking at the fire.
+
+"He'll be seventy," says Aud.
+
+"Then you'd better get your coat on."
+
+It takes you an hour to lash the chair to the sled. You drive, and she tells you what you're doing wrong. You go by the Comb, with her leg sticking out in front of you like a bowsprit, and she swears at the wind and it drops. You do the round, the pair of you. She puts every one of them into the hand that it's written to, and she never says a word about any wire; only, at Nettle Bay, she holds on to the black one for a bit, and says, "Marit, there's some doubt about this. Would you leave it shut till I've had a chance to ask?" And Marit looks at her, and says that if it was anyone else.
+
+But that's later. It's Kettle first. You stop where she tells you to. There's an old man, on a step, mending a creel.
+
+She can't get down. She holds it out to him. Her hand's shaking.
+
+"That's for you, Nils," says Aud. "It's late."
+
+He takes his time over it. He reads right to the end, and turns it over, and he reads the back. Then he folds it up, and puts it in his cap.
+
+"I know," says Nils Aker. "I always did. I was only waiting for you to say." He moves the creel along. "Will you not come in, Aud? I've the kettle on."
+
+## ending-back
+[art: skarra-hut]
+[end: The Post Comes Back]
+You tell it to her standing up. You've had fifty miles to get it straight, and it still comes out in a heap. You say that you can't, that you don't know which it is; that you'd sooner give them nothing than do somebody a harm. You say that it's the honest thing.
+
+Aud doesn't shout. You'd been ready for it. She hears you all the way to the end. Then she looks at your coat; at the place where it sticks out, in front, over your ribs.
+
+She doesn't say anything at all.
+
+You look down at it, too.
+
+You'll never know how long you stood there. The next thing that you remember is the yard, and the cold, and your own hands doing up a buckle. The dogs had only just lain down. They got up. Bosun got up. Magistrate looked round at you; he let you put him at the head of it, and he took you out again through that gate, in the track that you had just made coming in. You ran beside them. You ran the whole way over the Comb.
+
+You come into Kettle a day and a half late.
+
+She takes the parcel from you, at the door. "It's warm," she says. She doesn't ask what kept you. There are eleven beds in there. Ten of them have got somebody in them.
+
+You go on. There isn't anything else to do. You put the rest of them in people's hands. You don't stop to think about what's in there. There was a mistake in it, right enough. It wasn't yours; it came out all right, in the end; a man walked in at a door. They'll tell you the story, at Nettle Bay, if you've got an hour. They make it very funny.
+
+It was a boy called Anders. He'd wanted to know the names of the dogs.
+
+You've had the Winter Post for twenty-six years. You've been late, for ice, and you've been late for bears. They'll tell you, along that coast, there was never one like you for getting through. You go out in weather that Aud would've sat down in.
+
+You've never once turned round.
+
+## ending-pieter
+[art: halfway-house]
+[end: Eleven Years]
+"What'll I say to her?" says Pieter. He's got his clean shirt on, inside out. He has put on two left boots. You turn him round, and start again from the bottom. "I can't just turn up there, with a *dog*."
+
+"Two dogs."
+
+"What if it's a mistake?"
+
+"Then you'll have been to Grimsund," you say. "You'll have seen a tram."
+
+He's got an old hand sled that he uses for the peat. You put Bosun and Old Tam to it. Tam's been to Grimsund before, and he stands there with his eyes half shut, like a cabman. Bosun can't believe his luck; it's downhill. Pieter kisses the stove. He does, on the lid; it burns his nose. He gives you the key to the bread crock. You see him go off along the shore under the green lights, with his scarf flying, bolt upright, and holding on with both his hands. He's singing. You don't think he knows that he's doing it. It's a hymn, and he's got it at about twice the speed.
+
+You turn up the lamp in his window. That's what he's paid for. You write on the calendar, under the date, so there'll be no misunderstanding, *GONE TO ASK.*
+
+You're slower with five. You feel it, up on the Comb. But you get there. It's all delivered, serum and lighthouse and all; and one of them *had* been written in error, as it turned out, and you'd never guess what came of that. It wasn't his. You had never really thought that it was.
+
+It's May before you know. You're going by with the last of the ice. You can see it from a mile away: there's something in the window. You think that there's been a fire. You get nearer, and it's curtains. They're yellow.
+
+There are five cups on the shelf. She's small, and round, and she's got flour up to the elbows; she's arguing with the stove. "It *draws* to the *left*," she's telling it. Pieter is sitting at the table. He has got a slice of white, and a slice of brown. He's looking from the one to the other, like a man who's been asked to choose between his children.
+
+"There's two sorts now," he says to you. He's got tears in his eyes. "There's two sorts of *bread*."
+
+There's still that calendar, on its nail. He's never crossed off another day.
+
+## ending-adrift
+[art: sea-ice]
+[end: The Floating Post Office]
+It's a very sensible decision. You turn the sled on its side, and get down behind it with the dogs, and wait for the moon.
+
+The moon comes out. You stand up to see what you've got. You've got an island. It's about as big as a football field; it has a nice smooth edge all the way round. The Shelf's over there. It's getting smaller.
+
+"Ah," you say.
+
+Magistrate doesn't look round.
+
+You go up the coast quite slowly, in beautiful weather. By noon on that first day you're off Kettle Point, not half a mile out; there's a sealer's skiff there, with two brothers in it, laying a net. They stop rowing. They look at you. You undo your shirt, and hold up the parcel, and you shout, and one of them stands up in the boat, and catches it, against his chest, like a ball. You never saw two men row like that. "What about *you?*" one yells, over his shoulder.
+
+"I'm all *right!*" you shout. You've got a tin of Pieter's biscuits.
+
+It's four days. You organise things. You've a corner for the fish, and there's a corner for the dogs. You put the bag up on the brake pole, so that it'll be seen. You do the feet twice a day. In the evenings you read the envelopes. You find that you aren't worried any more about which one it was. Nobody can get a letter delivered less than this.
+
+A whaler nearly runs you down on the Sunday. They get you up in a sling, one dog at a time. She's bound for Grimsund. The captain says that he's fished a man off a hatch cover this winter already, and he's thinking of putting up a sign.
+
+And there's a clerk on the quay. He's a thin young man with ink on his cuff. He hasn't slept for a week. He sees the bag come up over the rail, and you, and seven dogs. You've never been looked at with so much love.
+
+"You've *still got it?*" he says. He gets hold of the rail. "You haven't... You didn't *give* it to anybody?"
+
+"I was held up," you say.
+
+He sits down on a bollard and puts his head between his knees. "Thank God," says the clerk, "for the *post*."
+
+## ending-nothing
+[art: sea-ice]
+[end: Nothing to Deliver]
+You cut it. It parts with a crack; and all at once there isn't any weight.
+
+Pepper's out in one bound. You've got Tam by the scruff, you heave, and you both roll. The rest of them have shot forward in a heap. You turn over on your elbows; and you see the sled go. It goes down backwards, very quietly. The lantern's still alight. You watch it get small and green. The bag stays up for longer. It's going round. It has got all that air in it. Then it leans over, like somebody nodding off, and there's a string of bubbles, and it's just the sea.
+
+You count them. There are seven. They've all got all their feet.
+
+You walk in to Kettle. It's twenty miles. There are seven dogs loose around you, close as a coat, and you've got a parcel under your chin, dry as a bone. It saves eleven children. They make a great fuss of you.
+
+And then you've got to go on. You hadn't thought there would be anything harder than the ice. You go to every one of those doors, on foot; it takes you nine days. You take off your hat. "There was a letter for you," you say, "and I lost it." You look at them while you're saying it. You think that you owe them that. "It had a crest on it. I don't know what it said."
+
+"Did it?" says Halvard Brekke. "I dare say they'll write again." They never did. He's still up there.
+
+It's evening when you get to Nettle Bay. She's a big woman, with a plait. She sees that you've got nothing in your hands.
+
+"There were two for you, and a bill," you tell her. "One of them had a black edge on it. I had it for three days. It went down off the Shelf. I'm sorry. I don't know what was in it." Your voice goes. "I think that you ought to know that it was there."
+
+She has gone very white. She's got hold of the table. She looks at you, and at your boots, that are tied on with string; and she looks at seven dogs, sitting in the snow in a ring, and every one of them alive.
+
+"You'd better come in," says Marit Osk. "Sit down. You'll have to—"
+
+There's a gust. The lamp jumps, in the window. The door has opened behind you.
+
+"What's for supper?" says somebody.
+
+## ending-wire
+[art: pole-wire]
+[end: Eleven Seconds]
+It's like holding a wasp.
+
+*WHO,* you send.
+
+There's nothing. You think that you've lost it. Then the sounder goes mad. It's all in a rush, you can't follow; it's a man who's been shouting down a well for two days, and it's just answered. *SLOW,* you send. *SLOW. WHO LIVING.*
+
+*JOREN OSK,* it says. *FULMAR. MY ERROR. MY ERROR. BLACK EDGE. DO NOT DELIVER.*
+
+*WHERE.*
+
+*WALKING HOME.*
+
+You laugh out loud, on your knees there, in the drift. There's a red river coming down the sky. It gets to the far pole, and it jumps. You can smell your own hands. You don't let go. You know that you've got a very little time, and there's a thing that you can do now, that nobody's ever been able to, in all the years there's been a post. You don't have to carry it. You bend down, and put your lips together, and you send it slowly, so that there won't be any mistake.
+
+*KETTLE. CAPE. NETTLE BAY. ALL STATIONS. SOMEBODY RUN AND TELL MARIT.*
+
+You hear it go. You hear it click through, one after another, away down the coast; there's a key on a kitchen dresser at Kettle, and there's one on the windowsill of a lighthouse. *TELL MARIT. TELL MARIT.* There's a boy at Nettle Bay who minds the key for a penny a week. He'd been asleep with his head on it. They say he went through the door without opening it.
+
+It lasted for eleven seconds, by the clerk's watch. Then the whole sky came down the wire.
+
+They tell you that you were blown about ten yards. The dogs came and lay on you. You got to Kettle by the afternoon, driving with your elbows. She did what she could. You've still got all ten; they're a bit stiff, in the mornings, and they never have been any good since for buttons.
+
+He got home on the Friday. The whole of the village was out on the ice, with lamps, right up to the Point. He was *livid*. He'd been practising what he'd say for a hundred and thirty miles.
+
+You did still have the letter. You gave it to her. You always do. She's got it in a frame.
+
+## ending-relay
+[art: man-on-skis]
+[end: Relay]
+"I can't take your dogs," says Joren.
+
+"They're not mine. They're the Post's." You're strapping him to the handlebar by his belt, so that if he falls asleep he'll stay up. "And you're not taking them. You're delivering something." You feel for it, in the bag. You don't need a light. You put it into his mitten, the small stiff one, with the edge. "It goes to the hand it's written to," you say. "I'd be obliged if you'd see to it."
+
+He looks at it for quite a while. "That's me," says Joren. "I'm in there." He puts it in his cap.
+
+"Watch the ear," you tell him.
+
+"Who d'you think taught *her* that?" he says. And he gives a whistle, two notes, one up and one down; you've never heard it before; and they go off down that hill as if somebody had opened the gate of heaven. You stand there. You listen till you can't hear them.
+
+It's extraordinarily quiet. You're on top of the Comb, in the middle of the night, by yourself, with a parcel. You start walking.
+
+You don't remember very much. It's ten miles. You sang for some of it. There was a time when you were sure that Aud was there, on the left, with a tray. You fell down, and it was nice; and you put your hand in your shirt, and there was something there as warm as a cat, and you got up. You came in to Kettle on your knees. They'd seen you, and thought you were a dog.
+
+He'd got home by breakfast.
+
+You've only heard how it went. He tells it, and Tove tells it, and they don't agree. He'd meant to hang up his hat. He'd got a joke. But he got to the door, and he just stood there; so in the end he knocked. She came. She was wiping her hands. She looked at a man with ice in his beard, holding on to the door frame, and Aud Renning's dogs in the yard.
+
+He took it out of his cap.
+
+"This came for you," said Joren. He was crying so hard that he could barely get it out. "It's *wrong*, Mam. It's all wrong. I came as quick as I could."
+
+## ending-serum
+[art: kettle-hut]
+[end: First Things First]
+He sulks for about a minute. Then he says it, before you can. "She'd skin me," says Joren. "If she knew that I'd driven past a doctor."
+
+So he comes in with you. The serum goes round. It's a long night, and at the worst of it there are eleven children who can't sleep and can't breathe; and there's a man in the corner, with his feet in a bucket, and he's got a voice like a foghorn.
+
+"Did I ever tell you," says Joren Osk, "about when I was dead?"
+
+He tells them the lot. There's the gull, on the hatch cover; he does the gull. He does the clerk. "'I'm very sorry, Mr Osk is deceased.' And I said, '*Is* he? What of?'" You see Dr Vann stop, with a spoon halfway, and her mouth twitch. There's a boy called Anders, who's six, and burning up, and he's got his eyes fixed on that big cracked face. He's hanging on to every word of it, as you'd hang on to a rope. He's not going to go to sleep till he's found out how it ends. He's still awake at four; and at five, he's cool.
+
+"That's eleven," says Dr Vann in the morning. She has a look at the feet. "And that's nine," she says. "You're a very stupid man. Another night, and I'd have had them all."
+
+"I only use eight," says Joren.
+
+You take him home on the next day, in the blue. He's rolled up in a quilt. He goes over his jokes. But when you've come round the Point he stops talking; and you stop the dogs. It's there. It's low, and yellow. It's as steady as a nail.
+
+It's been lit since October. It'd been burning all of last night, while you were sitting in the warm, and he was doing the gull. He doesn't say so. He only looks at it.
+
+"She'd have said the same," says Joren. "She'd have said, feet first."
+
+You never do need the letter. She has seen the dogs, she's come out on the step; you hear her shout, "It's the Post!" And then you see her stop. She's counting. There's one too many on that sled.
+
+## ending-together
+[art: lamp-window]
+[end: Home Before the Letter]
+He won't lie down. He wants to be sitting up for it.
+
+You run the last mile on your own feet, to spare the dogs. You've got one hand on his back. You can feel him shaking, right through the coat; it's not the cold. It's very late, and there's no wind. The bay's like a floor. There's a row of dark houses, and there's the one that isn't.
+
+"She's moved it," says Joren in a whisper. "It's used to be on the left."
+
+It's a brass lamp, off a ship. It's been filled right up. It's shining out over all that ice, on nobody, with everything that it's got. You're near enough now to see a jug beside it; and you see somebody's shape go across behind, and stop, and put out a hand, and move it by an inch.
+
+The dogs come into the yard without a sound. They always bark. You've never been able to account for it.
+
+"I can't do it," says Joren. "I had a joke. I've forgotten it. You go. You go first. You're the *Post*."
+
+So you go up to the door, and knock.
+
+You hear the chair. You hear her come. She's wiping her hands, she's a big woman with a plait; and she's got a smile all ready for you, a good one. It's cost her something. You see her look down at the bag, and you see what she does with her face. She's been expecting you since October.
+
+You take off your hat. You've got it in your hand, with its black edge. You'd thought of a dozen ways to say this.
+
+"There's a letter for you, Marit," you tell her, "but it was written in error."
+
+And you step to one side.
+
+You go and see to the dogs. You do their feet, all twenty-eight. You go very slowly, and you do them all twice. You can hear it from there. You could've heard it from the Cape. It goes on, and it stops, and there's a girl's voice, shrieking; and then it all starts over again. Magistrate's sitting there in the snow, with his back to it. He has got his ear turned right round.
+
+"I know," you say to him. You put your forehead down on his. "I know it. Good dog."
+
+It's a long time before anyone comes out. It's the girl. She's got a bowl of soup in each of her hands, and her nose is running.
+
+"Mam says you're to come in," says Tove. "She says you're to have the good chair." She looks over at the window. "She says, can I put that lamp out now? And I said, no. I said, let's leave it."
+
+## ending-quarantine
+[art: kettle-hut]
+[end: Kettle]
+You go back in, and she shuts the door. She hangs a yellow rag on the outside of it. The bag stays where it is, up on its nail, between a ladle and a hat.
+
+It's three weeks and two days. You learn a good deal. You can boil a sheet. You can get a spoon into anyone. You have the fever yourself for a bit; it's not so bad, there's a small hoarse voice by your ear, that's telling you, over and over, "*Magistrate. Soot, and Cinder. Bosun, he's the fat one.*" It gets to be nineteen, and it gets to be twenty-six. You don't lose any. Dr Vann laughs, once. You've a witness.
+
+You look at the bag, of a night. It worries you to begin with. Then it doesn't. It's a queer thing, but it seems to you that they're changing in there. It's as though they were cheeses. The bill's gone past being final. That long one's got a date in it, you suppose; *on receipt,* it'll say, and it's not been received, so it hasn't happened. There's a light that's still going round, up there in the north; you see it in the sky, at two in the morning, when you go out for the snow. And the little stiff one's got quieter, and quieter.
+
+The rag comes down on a Thursday. There's a rim of red along the edge of the sea. It's the first sun in nine weeks. The whole of Kettle's standing out on the ice, to look, with their hats off.
+
+You take the round up just where you'd dropped it.
+
+At Nettle Bay it's a man who comes to the door. He's got a stick, and he's got a bit of toast in his other hand.
+
+"You're *late!*" says Joren Osk. He's absolutely thrilled. "D'you know, I ran the whole way? I nearly died! I thought that you'd have been here *weeks* ago! Mam! It's come! It's my *letter!*"
+
+He takes it out of your hand, and wipes the butter off his thumb, and reads it out to them, standing on a chair.
+
+You always say that there's nothing like getting through on time. You say it to all of the young ones. But you do think, now and then, about that nail.
+
+## ending-relight
+[art: cape-light]
+[end: Nineteen Thousand and One]
+Your fingers find the box. You can't feel your thumbs. The first one breaks.
+
+"What are you doing?" says Hask.
+
+"I'm lighting a lamp."
+
+"You can't. It's been..." The horn goes. It's so close that the glass hums. You hear him breathe in; and then he doesn't say anything else. The second match flares up, in your cupped hands, and there are three faces. You reach in through the little brass door. You don't know which of the wicks it is. You've no idea what you're doing.
+
+A hand comes down over yours. It's small, and it's as hard as a hoof.
+
+"Not like *that!*" roars Halvard Brekke. "You'll have the mantle off! You turn it *up*, first! Has nobody taught you *anything?*"
+
+It catches. It goes round the ring, blue, and yellow, and then white; it hits the lens, and that great thing wakes up from top to bottom. He's thrown his whole weight on the lever. The mill groans. It starts to walk. You see it go out of the window like a door being flung open, over the rocks, and there she is. She's *there*, she's right underneath you; she's got ice all over her rigging, and she's heeling round so hard that you can see her copper. There are people on the deck with their mouths open. She goes by the end of the reef with a noise like tearing cloth. You could have dropped your hat on her. And somebody down there laughs. You can hear it quite clearly. It's just some woman, who has had a fright.
+
+Nobody speaks for a long time. The light goes round.
+
+"I'll have to write this down," says Mr Hask. He's sitting on the floor. He has got his notebook on his knee, and he can't make the pencil work. "I've got to put what time it was received. It was 7.52. I put 7.52." He looks up. It goes over his face, and leaves it, and goes over it. "Would you say that it was *today?*" says Hask. "It's been very dark. I find I'm not at all sure what day it is."
+
+He wrote a good many letters, after that, down in Grimsund. He'd stopped using the word *regret*.
+
+You go down in the morning, all two hundred and eleven. There's a tall lad on the shore trail, on a pair of odd skis, with his hands cupped round his mouth. He wants to know if you're the Post. He's in a great hurry. It seems that he's dead.
+
+## ending-dark
+[art: dark-light]
+[end: Dark on Receipt]
+It's nineteen lamps. You've got them strung on the sled, and round your neck, and Hask has two in his teeth. There are sixteen dogs, and they've caught it from you, they're howling like the end of the world. You go up and down on that ledge, with the spray freezing as it lands. Halvard's got the hand horn. He's blowing it with his whole body. You swing, and yell, and swing.
+
+She sees you. You watch her see you. She starts to come round.
+
+It's not enough. She doesn't strike hard. It's a long sort of groan, and she leans over on the end of the reef, forty yards out, quite gently, like an old woman sitting down.
+
+It's Magistrate who takes the line. You tie it to him, and he looks at the water, and he looks at you. You don't say anything. You take your mitten off. He goes in. You've never been so ashamed, or so proud. There's a moment when you can't see him; and then there's a man on the deck, leaning right down, with his arms out.
+
+There are nineteen aboard. They come in along that rope one after another. The dogs are lying flat on the ice, in a row, all holding. Mr Hask's in the sea. He's up to his neck. He's got no hat; he's catching them by the collar, and he's counting out loud, in a high cracked voice, "*Eleven. Twelve. Mind the step, madam. Thirteen.*" He goes in again. He isn't witnessing it at all.
+
+They get everyone. They never get the ship.
+
+That's the end of the light at Cape Sorrow. It isn't lit again. There's a letter about it, in the spring, and nobody writes back. But if you go along that coast now, in the dark weeks, there's a lamp in every window. There's one in every single window, from Kettle right round to Nettle Bay, and they burn all night. No one ever said that they should. There are forty-three. The ships have learned to read it. They say it's like being talked home.
+
+Halvard does the oil. He's got a cart.
+
+One of the men that you'd pulled out was lying there coughing in your lap. He'd seen the bag. "Is that the post?" he said. "Is there anything for Osks'? Only, he's *alive*, you know. Joren is. We met him in Grimsund. Has nobody *said?*"
+
+## ending-keeper
+[art: cape-light]
+[end: Addressee Deceased]
+He sharpens it first. He does it over the coal bucket, with a clasp knife, to a very fine point. He flattens out the envelope on the brass.
+
+He has got a beautiful hand. You hadn't expected that. They taught them, in those days. He writes it slantwise across the front, with a loop on the *d*.
+
+*Addressee deceased. Return to sender.*
+
+He blows on it. He holds it off at arm's length; then he hands it to you.
+
+"There," says Halvard Brekke.
+
+"But you aren't," says Hask.
+
+"What does he say?"
+
+"HE SAYS THAT YOU'RE NOT DEAD!"
+
+"I'm *seventy*," says the keeper, with dignity. "It's only a matter of time."
+
+You look at Hask. He's a man who believes in things that are written down. You can see him going over it; he's looking for the way in. It's been offered, and it's been refused. There's a form for it. It'd have to go back by the winter post, to Skarra, and it'd have to wait there for the ice to clear. It would get to Grimsund in May. There would need to be an inquiry. They would have to write to somebody, to confirm it; and they'd write to the Keeper. His mouth's begun to work.
+
+"I believe that's quite in order," says Mr Hask. He takes out his handkerchief, and blows his nose, for a long time.
+
+It comes back in November. It's a new one, with a longer number. You bring it up all those steps. Halvard's got the pencil waiting. It takes them nine years; there's a whole drawer, down there, that's nothing else. He'd had a bit of a cough the last winter. And you brought up the letter, as usual, and he looked at it; he looked at it, and winked, and he wrote, *Moved away.*
+
+And there was that other one. You'd clean forgotten. You had it with you, that same night, at the bottom of the bag. You'd got as far as Nettle Bay with it, and there was a young man just coming in at the gate on skis. He'd wanted to see it. "I say," said Joren Osk. "It's *me*. What do I do with this?"
+
+"Have you got a pencil?" you said.
+
+## ending-hask
+[art: hask-sled]
+[end: By the Letter]
+He takes it. You don't think that he meant to. It's what your hand does, if somebody holds out a letter.
+
+"That's not the procedure," says Hask.
+
+"HE SAYS IT'S NOT THE PROCEDURE!"
+
+"He can do as he likes!" says Halvard. "I'm off to put the soup on!" He hangs his rag over the rail. He gives the brass a pat. "It wants winding at midnight!" he bawls; and he goes off down the stairs, holding the rope, and you go with him. You look back from the turn. There's a man in a fur coat, all by himself in the middle of that great lamp, with a piece of paper in his hand. It goes round him.
+
+You have your soup. It's fish. You sit across from one another, and don't say much. You're both looking at the window. Every nine seconds the snow goes white, right out to the sea.
+
+It's eight o'clock. It's nine. You hear the horn, three short; Halvard puts his palm down on the table. It's coming in past the reef. It's ten. *He'll do it now,* you think. *He's waiting till she's in.* It goes white. It goes white. The old man has shut his eyes. At midnight you hear something, over your head. It's a heavy, slow, clanking sort of a noise; it goes on for ten minutes; somebody's not used to it.
+
+Halvard opens one eye. "He's doing it left-handed," he says.
+
+You wake up with your cheek on the table. It's morning, or it's what they have. Mr Hask's standing at the foot of the stair. He's got his coat over his arm, and there's oil on his cuffs, and a black smear across his forehead. He looks about nineteen.
+
+"There were eleven ships," he says. "I'd put down nine. There are two that never report." He sits down. He seems surprised at how his legs work. "They all *say* something," says Hask. "When they see it. Did you know that? They sound the horn. I'd thought it was to do with fog."
+
+He's still got the envelope. He lays it on the table. He takes out his pen; and he writes along the bottom, in very small letters, *Instruction unclear. Refer back.*
+
+He asks if he might see the others, before you go. It's only professional. He turns over the one with the black edge, and he looks at that stamp. "I know this clerk," says Mr Hask slowly. "He never checks. I'd leave that shut, if I were you, until I've had a word." And he's got his coat on, and he's off, up to the hut, with the pliers, to see what's the matter with that wire.
+
+## ending-delivered
+[art: lamp-window]
+[end: To the Hand It's Written To]
+You put it in her hand. You've never failed.
+
+She turns it over. She doesn't open it standing. She goes and sits down in the chair that's been pulled out. She takes a knife off the table, and slits it along the top, quite neatly, and she reads it. It's three lines.
+
+"Thank you, Post," says Marit Osk.
+
+She folds it up. She puts it in the pocket of her apron; and she gets to her feet, and fills up your bowl. You hadn't asked. She stands there with the ladle. "He was always hungry," she says. The girl hasn't moved. She's got the knife in her lap, and she's staring at the wall.
+
+You can't eat it. You do. You say what there is to say. You've got your coat on, and you're at the door; and she comes by you, wiping her hands. She goes over to the window. She stands and looks at the lamp for a time. It's a good one. She puts her hand behind the glass. She blows it out.
+
+It's very dark, out in the bay.
+
+You drive. You don't care which way. You did it right; you did it just the way that it's always been done. *He is.* You've gone ten miles, and you're out beyond the Point, when Magistrate stops. He won't go on. There's something on the trail.
+
+It's a man on skis. He's got no lantern. He's standing quite still, and he's turning his head from side to side.
+
+"Is that somebody?" says the man. His voice is all but gone. "Can you help me? I can't... I was going by the light. There's always a light. I had it, I had it right in front of me. It's *gone out*." He puts out his hand. "I don't know where I am," he says. "I live here."
+
+You don't remember getting him on. You remember the sound of the runners. You'd never asked them for it before, not like that. They gave it to you. You were standing up on the back, and you had the lantern off its hook, and you were swinging it, and yelling, the entire ten miles, with your throat raw, over and over, so that she'd hear.
+
+There's one window. It's black. You're almost at the gate; and you see a match.
+
+## ending-told
+[art: nettle-kitchen]
+[end: He Is]
+You say it just as it came. You say it in the voice that Aud used. "*Post Skarra. Most urgent. One letter in your bag written in error. Do not deliver. Repeat not. He is.*" And you stop.
+
+"He is *what?*" says the girl.
+
+"It went down. I don't know. That's all there was."
+
+"One letter," says Marit. "Which?"
+
+"It didn't say."
+
+You've got it out by now. You're holding it, with the edge towards her. You don't give it, and you don't take it back. She looks at that quarter-inch of black for so long you can hear the lamp burning. You see her think it all through. She's got there quicker than you had. You see it get into her eyes, like something coming up from a very long way down, and you see her *stop* it; she takes it by the neck, and holds it there.
+
+"There's seven letters in a bag," she says.
+
+"There were."
+
+"So it might be any one of them."
+
+"Yes," you say.
+
+She puts out her hand. She takes it from you. She doesn't open it. She goes across to the window, and she props it up, very carefully, against the foot of the lamp. The other one, the grubby one, goes next to it. Then she comes back, and sits down.
+
+"Well, we'll see," says Marit Osk.
+
+So you sit there. There are three of you, round a table. No one says to go to bed. There's a clock. Tove's got a net on her knee, and she isn't mending it. Marit gets up at one, and trims the wick; and she gets up at three. *He is.* It's in the room with you, like a fourth person. It's sitting in that chair. Nobody looks at it. You think that you've never known anyone as brave as this, and it's all being done with a teapot.
+
+It's a bit after seven when it happens. You've got your head on your arms. There are seven dogs out there in the yard, dead to the world, under a foot of snow.
+
+Magistrate barks.
+
+He never barks. It's just once. It's not how he'd do it for a stranger.
+
+The girl's on her feet. Marit isn't. She's holding on to the table, with both hands. She's looking at two letters, and a light. You can hear it now; you all can. It's skis. One of them's longer than the other.
+
+"*Is* he," says Marit.
+
+## ending-kept
+[art: lamp-window]
+[end: That's All There Is]
+"No," you say. "That's all there is."
+
+You do it well. You hadn't known you could. You look straight into those kind blue eyes, and you lift up the flap of the bag, to show her how empty it is, with your thumb folded over the edge.
+
+"Ah," says Marit. And her whole face comes back. It's dreadful how easy it was. "You gave me a turn! You want to watch that, you've got a look on you like a wet week!" She cuts you some more bread. You sleep on their floor. In the morning she kisses you, on both cheeks, and she tells you to look out for him, on the road.
+
+It's a mile before you can breathe.
+
+It's the first lie that the Post ever told along that coast. You had thought it'd be light; it's only a bit of card. It drags. You'd swear that the dogs can feel it. You keep on putting your hand in to see if it's still there. She'll light that lamp tonight. She'll light it tomorrow. You've done that. You've put her in a boat, and you've pushed it out, and *you* know that there's no bottom to it; or you don't know. You don't know! You've got to carry it now, for ever, and never find out.
+
+You come up to the Point. There's somebody there.
+
+He's sitting on a rock with one ski off. He's banging the snow out of his boot. He's got the thickest beard you ever saw, and it's all ice. He looks round; and he sees the dogs, and the bag. He goes grey.
+
+"Have you been?" he says. "Have you been to Nettle Bay? Did you *give* it to her?"
+
+You can't say a word. You just undo the flap. You hold it out.
+
+He takes it in both his mittens. He turns it over. It's not been opened. He looks at you, and you see him work it out, what you'd done. He's laughing. He can't stop; it's hurting him. He gets hold of you by the front of your coat, and he puts his frozen face into your neck. "You *liar*," says Joren Osk. "Oh, you beautiful *liar*."
+
+You never told her. He never, either.
+
+It was years after. You were going out by that door, and you had your hat on. "You want to keep your thumb straight," said Marit. She didn't look up from her net. "When you're showing somebody a bag."
+
+## ending-tove
+[art: net-shed]
+[end: Sixteen]
+She doesn't say thank you. She undoes the top button of her coat, and slides it down inside.
+
+"Go to sleep," says Tove. "You're no use to anybody."
+
+You lie on the nets. You hear her moving about; she's hanging things up, and taking them down again. The last thing you see is her back. She's sitting on the upturned barrel, very straight, with her arms wrapped round herself, as if she'd got a bird in there.
+
+She's gone when you wake up. It's six o'clock. You go out into the yard. There's the window, and that lamp, with the oil right up to the brim. There's a pair of ski tracks that go off up the hill at the back.
+
+She told you about it, when you'd known her for a good while. She said she'd sat there till four, and she'd thought, *I'll give it to her at breakfast.* And then she'd thought about how it would go. Then she got cross. "I thought, who *says?*" said Tove. "It's just some clerk. He's never even met him. If Joren was dead, there'd be a *hole*. I'd been looking for that hole since October, and I'd never found it. So I thought, right. If he's not dead, then he's late; and if he's late, then he's coming, and there's only the one way he *could* be coming, he's such an idiot, he'd do it by the Comb." She'd got her skis on by then. She'd taken a loaf.
+
+She went eleven miles. She met him just this side of the Point. He was going round in a circle.
+
+She'd skied straight up to him, and got the letter out of her coat. She hit him with it. She'd hit him with it four or five times, round the head. "*You're dead!*" she was screaming. "It says here you're *dead!* I've had to go to bed in the *dark!*"
+
+"Hello, Tove," said Joren.
+
+They came in at the gate together, at about ten. He'd got an arm over her shoulders, and she had him by the belt. You had your mouth full. Marit was standing at the stove with her back to the door.
+
+You've had the Post for twelve years, and your knees have gone. You've been thinking that you'd like somebody to take it on. She's twenty-eight. She doesn't need telling twice; she doesn't need telling once. You hold out your mittens to her. They're black on the palms.
+
+"There's one thing that you ought to know," you begin.
+
+"Don't be daft," says Tove. "I know."
+
+## ending-told-two
+[art: two-envelopes]
+[end: The Same Clerk]
+You lay them side by side on the top of the barrel. You tell her about the wire. You go through it, a word at a time, and she listens, with her thumbnail in her teeth.
+
+"Do it again," says Tove.
+
+She's got the soft one. She holds it to the lantern, and she squints along it, sideways, as you'd look for a fault in a line. "It says *deceased*," she says. "On the back. It's upside down." You hadn't seen that. You'd looked at it for three days. She has already picked up the other one. "It's the same *y*," says Tove. "Look. It goes round twice. It's the same man. It's the same *ink*. So he did that; and he did that. Then he'd..." You can see it coming. It comes up her face like a tide. "So if somebody sends a wire. They'd only do that if—"
+
+"I don't know it," you say.
+
+"No. But if—"
+
+"I *don't* know. You've got to have that bit as well. You can't have the one without the other."
+
+She has put both her hands over her mouth. Her eyes are enormous. "Don't say it," says Tove, from behind them. "I won't, if you don't. If we say it, it'll hear." She's sixteen; she's shaking all over. She gives herself five seconds. She counts them. Then she wipes her nose on her sleeve, and gathers the two letters up, and squares off the edges. "Right," she says. "We'll do it in order. You tell her what we *know*. And I'll say what we don't. And then we'll tell her what we think. And she can hope whatever she likes, she's a grown woman."
+
+That's what you do. You stand there in that warm kitchen, the pair of you, side by side, like two children who've broken a jug. You say it in order. Marit doesn't interrupt. She's sitting with her hands in her lap. When you've got to the end she stays like that; she asks to see the *y*.
+
+She looks for a long time.
+
+She doesn't cry, and she doesn't sing. She gets up. She goes to the pan, and takes off the lid; and she stands there and considers it. Then she fetches down the big jug, and puts in some more water, and an onion, and another handful of barley.
+
+"What's that for?" says Tove.
+
+"Well, it won't go round *four*," says Marit.
+
+She gets down a bowl. She puts it in front of the empty chair. And you all sit there, and look at the steam coming up off it; and by and by, a long way away, out past the end of the yard, there's a dog that has started to bark.
+
+## ending-warned
+[art: lamp-window]
+[end: Not Surprised]
+You go by him flat out. He's got his mouth open. "*You're nearly there!*" you bawl, over your shoulder. "*I'll put the kettle on!*" You catch about half of what he shouts after you.
+
+You take the last mile like a runaway cart. You're off the sled before it's stopped. You don't knock. You've been knocking on that door in your head for two days, and you'd always known what you'd say; and you get there, and it's opened, and there's a great big woman with a plait and a ladle. She's got a face all ready for bad news.
+
+"There's-a-letter-in-here-that-says-he's-dead," you say, "and he *isn't!*"
+
+She hits you with the ladle.
+
+It's on the ear. It's only from surprise. She drops it, and she gets hold of you, she picks you right up off the floor. You can't breathe. She isn't making any noise. She's just holding on, and rocking. You've got your nose in her plait, and it smells of tar. "Say it again," says Marit into your shoulder. You say it. "Again," she says.
+
+There's a girl behind her. She's got her back up against the wall, and she's slid down it.
+
+"He's on the trail," you get out. "He's about an hour behind me. He's on *skis*. He looks awful."
+
+And that does it. You'd never seen anything like it. She puts you down. She's got her sleeves up. The pan's on, and the good cloth; there's a shirt airing, and she's sent the girl for the tub. She's crying the whole time, she takes no notice of it at all, it just runs off her chin into the soup. She pulls that chair out, by an inch. She pushes it in again. By the time you hear skis in the yard there's not a thing in that room out of place. She's sitting at the table. She's picked up a net.
+
+The door opens. He's got one hand on the frame. He's a walking snowdrift. He has come a hundred and thirty miles, over the Comb, in the dark, by himself, to stop her heart from breaking; and he's got his hat in his hand.
+
+Marit bites off a bit of twine.
+
+"You're late," she says. "Wipe your feet."
+
+He's never forgiven you. It's thirty years ago. He'll still bring it up, at weddings. "I had a *joke*," says Joren. "I'd got it all worked out! And they'd got the *soup* on!"
+
+## ending-dropped
+[art: shore-night]
+[end: An Accident of the Ice]
+You don't drop it. You'd never say that you had dropped it. You just stop holding on.
+
+It goes over the edge without a sound. It floats. You hadn't expected that. It lies there on that black water, and it's very white, with the smoke going over it; you've got time to put out your hand. You could reach it quite easily. You sit there and look. Then a corner goes down, and it slides under, as if somebody had posted it.
+
+It's done. You wait to feel lighter.
+
+You drive the last five miles with your heart going like a hammer. You go over it. *There was another one. It was the ice.* You say it to the dogs, and it sounds all right. There's the lamp. There's the gate. She's just as you'd thought that she'd be; she's wiping her hands. There's soup. You can't look at the girl.
+
+"Now, then," says Marit Osk. "What have they sent me?"
+
+"There's just the Company," you say. "It's a bill. There was..." You've got your hand in the bag, feeling for it. It's got a window in it, and it's quite big. You feel all along the bottom. There's the soft one. There's something small, and stiff.
+
+You've gone cold, from the feet up. You take it out.
+
+It's as dry as a bone. It's got a black edge to it, a quarter of an inch wide. You're holding it up, in front of all of them, in the light of that lamp.
+
+You've drowned the bill.
+
+You had been so *careful*. You'd lain awake over it. You had wrestled with your soul, out there in the fog; you'd thought that the angels were watching. And you'd had cold thumbs, and you had gone and committed the only crime in the history of the Winter Post, against a demand for eleven pounds four and six. There's a noise coming out of you. You're trying to stop it. It isn't at all the time. It's coming up through your nose.
+
+"What is it?" says Marit. "What's the *matter* with you?"
+
+You have to sit down. You tell her. You tell her all of it, the wire, and the water, and what you'd done and who you did it to. The tears are pouring down your face. She's looking at the letter; you can see it go home. And then she looks at you. Her mouth is shaking. *One letter. In error. He is.*
+
+"You were going to throw it in the *sea?*" says Marit. "For *me?*"
+
+"And I *missed*," you say.
+
+You're all three of you still howling, in a heap, you couldn't have said if you were laughing or not, when somebody bangs on the door and wants to know what's so funny.
 

@@ -80,7 +80,7 @@
       "id": "platform",
       "summary": "Platform Nought. One bench, one lamp that isn't lit, dust. Dolly's there with her bucket: she's swept it every night for thirty years, for nobody. It was she who found you. There were three things, she says: you, and the box, and an envelope under the bench, and she handed them all in. The Superintendent took the envelope. She says that a train does come; you hear it in the rails, a hum, first. It takes a fare. It takes the thing you'd least like to leave behind. The rails are humming now. Choices: back to the counter, and see to things; get on it; sit down on the bench where you were found. REVISED: Dolly says there were three things, and she handed them all in; not who has the third. She explains that the fare's taken on the step. The notice.",
       "words": 780,
-      "art": "platform-thirteen",
+      "art": "platform-nought",
       "to": [
         "sunrise",
         "ending-train",
@@ -210,7 +210,7 @@
       "id": "thirteen",
       "summary": "Platform Nought with Pim and the hatbox. The rails are quiet. You sit on the bench. He eats a bun. He asks what your name is. You show him the envelope. He says you oughtn't to open it because of him. The sun lights the lamp by itself. A hum starts in the rails; and up the stairs comes a dry rustle, and Miss Ply, who's walked, in the damp, with her book. She's quite within her rights. She sits down at the other end of the bench. She's never waited for a train before. Choices: the bell's starting; let this train go by, and the next; get on it now, and pay. REVISED: The train comes and waits with its door open. Pim won't let you pay for him. Voices up on the stairs are calling your number. Choices: go up to them, before the bell; let this one go by, and the next; get on, open the envelope on the step, and pay.",
       "words": 780,
-      "art": "platform-thirteen",
+      "art": "platform-nought",
       "to": [
         "lastbell",
         "ending-wait",
@@ -244,14 +244,14 @@
       "id": "ending-train",
       "summary": "You get on. It asks you for the thing you'd least like to leave behind, and to your surprise it isn't the hatbox. It's the smell of tea, and a slot which prints 'Sorry'. You've forgotten Halfway by the first bend. You step out on some other station with a warm box under your arm and a feeling that you've left something on. A kind person at a counter says, 'Is it yours?' Wistful. REVISED: The sad one: on another platform a small boy in a fur coat goes by, on his way home with nothing; you're both humming the same line, and neither of you knows why. The box is still under your arm.",
       "words": 430,
-      "art": "platform-thirteen",
+      "art": "platform-nought",
       "end": "The Fare"
     },
     {
       "id": "ending-bench",
       "summary": "You sit where you were found, and hum. Dolly sits down as well; nobody's ever asked her to. The two of you light the lamp. People start to come: somebody who's got the wrong platform, somebody who's nowhere to go. By the twentieth bell there are forty people on Platform Nought, and Miss Ply rules that a thing which is where it was left can't be said to be lost. You run the waiting room. REVISED: Dolly claims you as the one who found you. No ruling. Pim's one of the forty; the box goes home with him.",
       "words": 430,
-      "art": "platform-thirteen",
+      "art": "platform-nought",
       "end": "The Bench"
     },
     {
@@ -349,14 +349,14 @@
       "id": "ending-wait",
       "summary": "You let the train go by. And the next. The three of you on a bench, with a bun: a clerk, a boy, and an auditor. Miss Ply rules at last that a person who's waiting isn't lost, they're early. On the third evening one stops which has no fare on it. It's come for the lamp. It's from Small Hours: they'd built it themselves out of beds, to come and see what was keeping him. REVISED: Not a ruling. The train without a fare is the point.",
       "words": 430,
-      "art": "platform-thirteen",
+      "art": "platform-nought",
       "end": "The One After"
     },
     {
       "id": "ending-fare",
       "summary": "You get on and pay. What would you least like to leave behind? It takes your year. You step off at Small Hours with your name back, and the lamp, and it's the finest sunrise that anyone ever hung; and you've no idea who the boy is, who's holding on to your hand. He tells you all of it, on the way up the hill. He's got it by heart. A clerk who's good with umbrellas. You send a postcard to a place called Halfway, to say thank you to somebody. REVISED: You open the envelope on the step. The Griselda's roped on behind.",
       "words": 440,
-      "art": "platform-thirteen",
+      "art": "platform-nought",
       "end": "What It Took"
     },
     {

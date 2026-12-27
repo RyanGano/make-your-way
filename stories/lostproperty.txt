@@ -62,7 +62,7 @@ It's the same as every night. That's what you hadn't expected. You'd thought tha
 
 Then you notice that your back's warm.
 
-You turn round. On the nearest shelf, where all of tonight's things have been brought up ready, there's a round striped hatbox with a lid. You know that box. It was on the bench beside you. It's sat next to your blanket for a year, and nobody's opened it, for the card says it's a lamp.
+You turn round. On the nearest shelf, where all of tonight's things have been brought up ready, there's a round striped hatbox with a lid. You know that box. It was on the bench beside you. They shelved it next to you, and nobody's opened it in all this time, for the card says it's a lamp.
 
 It's humming. It's humming very quietly, on three notes, like someone who doesn't know they're doing it. And what makes all your hair stand up is that you know how the next bit goes.
 
@@ -110,7 +110,7 @@ He goes off with his tin. He's forgotten to give you the biscuit.
 
 *Clack.* The Index has something to say, and it's saying it on the smallest size of card. *The Superintendent was asked a question*, it remarks. *The question was not answered. This is merely an observation.*
 
-You're still holding on to the box. It's an odd thing. You must have dusted it three hundred times. It's been next to you every night, a foot from your pillow, giving out that bit of warmth, and you'd thought it was the pipes. All that time the two of you have been lying there like a pair of boots.
+You're still holding on to the box. It's an odd thing. You must have dusted it three hundred times. For the whole of that first winter it was next to you every night, a foot from your pillow, giving out its bit of warmth, and you'd thought it was the pipes. The two of you had been lying there like a pair of boots.
 
 They'd found you together. It must have been yours. Or you'd been carrying it for someone. Or you'd both of you just been put down on the same bench by whoever it was who didn't come back.
 
@@ -246,3 +246,398 @@ You can't very well keep the both of them waiting. One of them has a ticket. The
 
 > "May I see that, madam?" -> orsolo
 > "Excuse me one moment." Go to Miss Ply. -> auditor
+
+## shelves
+[art: unclaimed-shelves | Aisle after aisle after aisle.]
+The trolley has a handle in the middle, like a see-saw. You set the hatbox on the seat, and lean, and the wheels squeak, and the light of the counter goes away behind you.
+
+Nearest are the hats. Everyone loses hats. After those the umbrellas, asleep, hanging head down with their wings folded. Then sticks, and crutches (you've often wondered about the crutches), and a whole aisle of single shoes, all pointing the same way. You pump. The lamps are farther apart here. You go by a rowing boat with the oars shipped. You go by a rack of bottles, each with somebody's accent in it, murmuring; and a wedding cake; and a small lighthouse that no one's had the heart to switch off. Its beam comes round, and slides across the hatbox, and the hatbox hums at it.
+
+"Hush," you tell it. It drops to a mutter.
+
+After that come things you haven't a word for. The dust gets thicker. The trolley's going more quietly, and you slow down, and stop, and tie up to a post.
+
+Aisle three hundred and six. Shelf four.
+
+It's lower than you remember. Somebody's blanket is there, folded in four, the way you'd left it. A tin cup. On the upright, at the height of your eyes when you're lying down, there's a row of pencil marks, in bundles of five. You'd forgotten you did that. They go on for nineteen days, and stop. That must have been when you did the umbrellas.
+
+You put your hand on the wood. You'd like to say that something came back to you. It's just a shelf. A person lay here, on their side, with their knees drawn up, listening to the trolley go by; they hadn't an idea in the world who they were, and they weren't unhappy. They were warm.
+
+You lift down the lamp off its hook, and hold it close.
+
+A year of dust has come down on Aisle three hundred and six, as soft as flour, and it's kept the shape of everything. Here's the long smooth place where you were. Right beside it is a circle, perfectly round, a shade paler than the rest. You take the hatbox, and lower it, and it fits. It gives a small satisfied flare inside, all round the edge of the lid.
+
+And between the circle and the place where your head was there's one more mark.
+
+You nearly miss it. It's small, and it isn't round. It's oblong. It's got four sharp corners, and it's about the size of a letter.
+
+You look at your own things. The blanket's square. The cup's a ring. You get down on the floor, and look underneath, and behind; you run your hand along the crack at the back. You find a pencil stub, and a moth. Whatever it was hasn't slipped. It's been picked up. It has been picked up *straight*, by someone careful, who didn't want to smudge the dust; and there on the edge of the shelf, where they'd steadied themselves, is the print of a hand. It has three broad fingers and no thumb to speak of.
+
+You know only one person with a hand like that. You see it every night, wrapped round a sandwich.
+
+*Three* things, then. You, and a hatbox, and a letter.
+
+You stay there on your knees for a while, with your chin on the edge of the shelf. It comes to you that you could be cross. You try it, to see, and it won't catch. He'd have stood just here, in his carpet slippers, at some dreadful hour. You'd have been asleep.
+
+*Click.*
+
+You turn round.
+
+The aisle runs back the way that you came, lamp after lamp, until the lamps are dots. Nobody's in it. The lighthouse goes round. You listen, and there's the box, and there's your own breath.
+
+*Click*, says something. It's nearer than it was. It has a rusty sound, and a slow one, like someone winding a very big watch, one tooth at a time, and stopping after each to think about it. *Click.*
+
+You could go and see. You'd have to walk towards it.
+
+Or you could go on. Aisle three hundred and six comes out, if you follow it, by the goods stairs; and those go down to the old end of the station, where they've taken away the signs. You've never been back to that, either. If you'd three things with you when they found you, there was a place where they found you, and it's got a bench.
+
+*Click.*
+
+> Take the goods stairs, with the hatbox, down to Platform Nought. -> platform
+> Hold up the lamp, and go and see who's clicking. -> tin
+
+## orsolo
+[art: madam-orsolo | Madam Orsolo, collector.]
+It's a beautiful ticket. The corners are perfectly square. *One hatbox, striped*, it says, *containing my little lamp.* You take it by the edge, and a bit of the *y* in *my* comes off on your thumb.
+
+"It's wet," you say.
+
+"I've been perspiring," says Madam Orsolo. "With emotion."
+
+She's never still. She turns her head to look at you with one eye, and then turns it to look with the other, and all the necklaces talk. Under the lamps her black feathers have green in them, and blue. You've got to remind yourself that she's here three nights a week. In the time you've been at this counter she's claimed a harp, a glass eye, nine engagement rings, and a cradle, and she's always had a ticket.
+
+"Can you describe it?" you say. You have to ask.
+
+"Oh, my dear. Can I *not?*" She lays one hand on her front. "It was my mother's. It hung in the hall. When I was a tiny thing I used to run in from the snow, and I'd hold up my hands to it. It's round, and it's bright, and it has a little brass chain."
+
+"A chain?"
+
+"Two chains," says Madam Orsolo, watching your face. "No chains. Fancy my forgetting! It has no chains at all."
+
+You feel for it; it's only habit. You look at her, and you listen, and there's a gap in her, certainly. It's an old one, it's got moss on it. It goes down a very long way. But nothing on that shelf behind you is leaning towards it. The box has stopped humming. It's gone as quiet as a mouse does when there's something on the stairs.
+
+"I'll have to have the claim checked," you say.
+
+"Naturally! I'd think the less of you." She leans in. She smells of violets and silver polish. "I'll be frank with you, Clerk. You've an honest face. I'm a collector. People are so careless; they put down the loveliest things, and they can't be bothered to come back. I go round behind them, and I bother. Where's the harm? I give it all a home. I've got velvet. I've got *lighting*." The eye slides over your shoulder. "There's a place in the middle of my big chandelier that I've never been able to fill."
+
+"What happens to them after that?"
+
+"They're looked at," says Madam Orsolo.
+
+She lets it lie there a moment. Then she lowers her voice. It gets soft, and really quite kind, and you like that a good deal less.
+
+"I read the lists, you know. They pin them up. I know what tonight is. I said to myself, what a shame, such a nice clean clerk, and nothing whatever the matter with it. *I'd* have you. I would, tonight, this minute; I'd only have to print... I'd only have to look you out a ticket. I've a tall glass case that's standing empty, with a door at the side. You'd have a stool. You'd never be dusty again."
+
+You find that you've put your hand over your badge.
+
+"Thank you," you say. "I've got the queue."
+
+"You've got until the twentieth bell," says Madam Orsolo, and draws on her gloves. She isn't offended. She's bought a great many things from people who said no the first time. "And so has it. They tell me the price comes down, towards the end." She takes one step to the side, no more, and settles herself against the rail, where she can see the shelf. She shuts one eye. The other one stays open.
+
+*Clack.* The Index has something to say. *I could remark upon that ticket*, says the slip. *I have not been asked.* You'd have asked it, there and then; but the bell goes *ting*, and goes again, and you stuff the slip in your pocket with the others.
+
+"I'm sorry to press," Captain Brack is saying. He's next. He's taken hold of the rail to keep himself from shaking, and there's frost spreading along the brass from under his gloves. "I'll be as quick as I can. I don't like to leave them long."
+
+You've picked up your stamp. And you've got a feeling you're being stared at. It isn't Madam Orsolo. It's on the other side. You look round, into the corner, and there's nobody in it apart from Sergeant Tin, standing to attention among the umbrellas with his chin up and his painted eyes to the front. You've dusted him every Tuesday for a year. He's always looked at the clock.
+
+He isn't looking at the clock now. He's looking at the hatbox.
+
+*Click*, he goes.
+
+> "Just one moment, Captain." Go and have a look at the Sergeant. -> tin
+> "Who don't you like to leave, Captain?" -> brack
+
+## auditor
+[art: miss-ply | Miss Ply, on the dry chair.]
+"I should like you to confirm your entry," says Miss Ply. "It's a formality. You may sit, if you're quite dry."
+
+You feel your trousers, and sit on the edge of a crate.
+
+Close to, you can see how she's made. She must have taken somebody a long time. All of the folds are exact, right down to the ends of her fingers, and at the elbows and knees, where she's bent a good deal, the grey has worn to white. She turns the book round to show you. She has written you down in a hand like copperplate.
+
+"One person, medium," she reads. "Received, twentieth bell, a year ago yesterday. You don't dispute the date?"
+
+"No."
+
+"Has there been any enquiry?"
+
+"No."
+
+"I'm obliged to ask." She makes a tick. The pen has a very small dry voice. "Then the rule will apply, with the rest, at the twentieth bell. You'll be aware of the rule."
+
+It's over your head, in gold. You painted in the *Y*s again yourself, in the spring, when the damp had got at them.
+
+You had made up your mind that you'd be sensible about this. You've stamped the card for every other thing on that shelf. But you've got your hands between your knees, and what comes out is, "What's at the bottom?"
+
+"I beg your pardon?"
+
+"Of the Chute. When we get to the bottom. What is there?"
+
+"The form says *Disposal*," says Miss Ply.
+
+"Yes. But what is it?"
+
+"It's a word on a form." She looks at you, and there's a small crackle, somewhere about the neck. "In two hundred years," she says slowly, "I have sent down some nine million articles. They were all correctly entered."
+
+"Didn't you ever look?"
+
+You hadn't meant it rudely. She doesn't answer. You see her turn her head, all in one piece, towards the round brass door in the wall; and it stays there. You've an idea that no one's asked her a question before that she didn't have the page for.
+
+Somebody goes by behind you with a tray. A cup tips. One brown drop jumps out over the edge, turns over in the light, and comes down on Miss Ply's left cuff.
+
+She doesn't cry out. She goes perfectly rigid. A dark spot opens on the grey, and it's spreading, and the crease beside it has started to go soft.
+
+You've got the blotter off the counter before you've thought. You lay it on, and press, and count to ten, and lift it. You do it again with a clean corner. You learnt that on a box of love letters. When you take it away she's still got a cuff. There's a mark on it like a small pale brown moon.
+
+"It'll dry flat if you don't bend it," you tell her.
+
+Miss Ply looks at the moon for a good while.
+
+"That was not required of you," she says.
+
+"No."
+
+"I can't alter the rule." It isn't said coldly. She says it like someone who's gone round and tried all the doors. "People suppose that I must enjoy it. I don't make it. I only see that it's the same for everybody, and I've found that's the most one can do for anyone. If I were to leave out one line because I had been... because of a cuff, then what should I say to the others?"
+
+"I know," you say. You do, too. You'd never have trusted her otherwise.
+
+"However." She squares the book on her knee. She's turned a little away, and she might be talking to the hat stand. "A person might read it. One finds that they don't. They read *a year and a day*, and *the Chute*, since those are done in the larger letters. A thing is claimed when somebody comes, and says that it is theirs, and can show that they know it. That's all a claim is. As to who that somebody has got to be," says Miss Ply, "I've never found that the rule says anything whatever."
+
+She closes the book. It makes the sound of a door being shut by someone who's trying not to wake you.
+
+You get up. You're not sure what you've just been given. *Somebody comes.* Well, no one has. If there was anyone, then they'd have to have come from wherever you did; and all that you know about that is one bench, on a platform with the signs taken down. You've never gone back. You've always had something to do.
+
+Behind the counter the hatbox hums its three notes, and waits, and hums them again.
+
+*Ting*, goes the bell. *Ting, ting.* It's got a shiver in it. Captain Brack's hand is so cold that he can't let go.
+
+> Fetch the hatbox, and go down to Platform Nought. -> platform
+> The bell. The Captain's turning blue. -> brack
+
+## platform
+[art: platform-nought | Platform Nought. No trains are advertised.]
+You go down by the goods stairs, with the hatbox on your hip. It lights the steps for you, through the crack.
+
+They've taken away the signs on this side of the station. The paint's come off the walls in maps. At the bottom there's an arch, and then a long low platform, and dust, and a cold air that smells of somewhere else. You see one lamp on a bracket, not lit. You see one bench. The rails come out of the dark on the left-hand side, run past in front of you, very clean, and go into the dark on the right.
+
+*Very clean.* You notice that. You've noticed it before you've noticed Dolly.
+
+She's sweeping. She has her back to you, and her bucket beside her, and she's singing something through her whiskers. She gets to the end of the platform, taps the broom, turns round, and drops it.
+
+"Oh, you did give me a turn!" says Dolly. "I thought it was that night all over again." She comes trotting up, wiping her paws, and looks at your face, and she doesn't say what she'd been going to. She dusts the end of the bench for you with her apron. "Sit down, my lamb. It's a good bench."
+
+You sit on it. It's hard, and a bit too low. The box hums on your knee.
+
+"Do you do this every night?" you say. "Nobody comes here."
+
+"Thirty years," says Dolly. "Somebody might." She hoists herself up at the other end. Her feet don't reach. "I do the big platforms for the money. I do this one for company. It's quiet, and you can hear yourself. And I came down with my bucket, a year ago yesterday, and there you were. You'd got your hands under your cheek. I stood and looked at you for ever so long before I liked to say anything."
+
+"What did I say? When I woke up?"
+
+"You said, 'Is this Halfway?' And I said, 'Halfway to where?', for that's what everyone says. And you thought about it, and I could see it wasn't there." She pats the bench. "I went and handed you all in. I wouldn't have, you know, not if I'd thought. I'd not heard about the year and a day. Nobody tells you things, when you've got a bucket."
+
+"All?" you say. "All of us?"
+
+"There were three. There was you, and there was that box. And there was a third thing, under the bench; it had gone right to the back, and I'd to get it out with the broom. I gave the lot in at the counter." She doesn't look at you. She's shy about it, suddenly. "It wasn't for me to say what it was. I can't read much. You'd better ask them that wrote the card."
+
+She's got her head on one side. One of her ears is turning.
+
+"What does come here?" you ask her. "Dolly, those rails are shiny."
+
+"Ah," says Dolly.
+
+She points up. You'd taken it for a patch of damp, on the wall over the bench. It's a notice, nearly gone, in letters as thin as hairs.
+
+*THE NOUGHT LINE. ALL PLACES NOT SERVED BY OTHER LINES. FARES ARE TAKEN ON THE STEP. CHILDREN AND LAMPS FREE.*
+
+"It's not in the timetable," she says. "It comes when it likes. Two or three times in a year. I've never been on it. I couldn't pay." She's dropped her voice. "It's not *money*, see. I've watched them. You put your foot up on the step, and it takes the thing that you'd least like to leave behind. It's quite fair. It tells you so. There was a gentleman once who got on, and he'd a gold watch, and a case of diamonds, and it left him all that. He sat down in the window. And I could see he'd forgotten how to whistle."
+
+You look along the platform. You look at the edge of it, worn smooth in one place, just where a step would come.
+
+"And if you paid it," you say slowly, "and the thing it took was what you were going *for*..."
+
+"Then I suppose you'd stand there, and wonder," says Dolly. "And it wouldn't wait for you. They don't."
+
+Neither of you says anything after that.
+
+It's the box that hears it first. It's stopped humming. Then you get it too, in the soles of your feet: a note so low that it's hardly a sound. The dust along the edge of the platform has begun to creep. Down to the left, very far off, there's something in the dark that's a slightly different colour.
+
+"Well, I never," breathes Dolly. "It's *early*."
+
+A light. It swings a bit from side to side. It's coming on without any hurry. You're standing up, and you don't remember doing it, and you've got the hatbox in both of your arms.
+
+All places not served by other lines. You must have been going to one of those. If you were to get on, then you'd go there. You might even know it when you saw it. And you've such a small life to leave behind you: a stamp, and a stool, and a biscuit tin.
+
+The rails sing. High overhead, through a mile of iron, you can just hear a different note. *Bong*, it's going, *bong*. That's the bell. They'll all be wondering where you've got to.
+
+> Go back up to the counter. You've got a queue. -> sunrise
+> Put your foot on the step. -> ending-train
+> Sit down again beside Dolly, and let it go. This is where you were left. -> ending-bench
+
+## tin
+[art: sergeant-tin | Sergeant Tin, three hundred years at attention.]
+He's taller than you are. Someone made him very carefully, out of tinplate and brass, and gave him a red coat, and then somebody else left him on a train. Most of the red's gone. He's got a moustache that's painted on, and a real key in the middle of his back, as big as a door knocker. His chin is up. He's looking straight in front of him.
+
+You walk round him, slowly, with a lamp. Nobody has ever thought of doing it. For three hundred years there have been audits, and lists, and people going by with ladders, and each of them's taken him for part of the furniture.
+
+"Sergeant," you say, "did you *move?*"
+
+*Click.*
+
+It comes from deep inside. A voice comes after it, a long way behind, like an echo that's lost its way.
+
+"Per... mission... to..."
+
+It stops. You wait. That seems to have been all of it.
+
+So you take hold of the key. It's stiff. You have to get both hands to it, and put your foot against his boot. It gives, all at once, with a shriek, and you go round, and round. Something in his chest starts to tick. You feel it through the tin, uneven at first and then steady, and at the twentieth turn he blinks.
+
+It's a painted eye, but he does it.
+
+"Permission to speak!" says Sergeant Tin.
+
+"Yes," you say. "Please."
+
+"Thank you! Been saving that up!" He's got a voice like a biscuit tin falling downstairs. He doesn't look at you; he addresses a spot a yard above your head. "Tin, Sergeant, Third Foot! All present and correct! Awaiting orders! Had four ticks left, and was keeping them by for an emergency. Used three. Heard the *tune!*"
+
+"What tune?"
+
+"That one!" says the Sergeant. His arm comes up with a squeal, and one stiff finger points at the hatbox. "Regimental march! *Tum*, tum-tum. We went out to it. Lovely morning. Told to hold the position until relieved." He considers. "May not be the same tune. May be another one. It's been some time."
+
+"Three hundred years," you say.
+
+"As long as that?" The ticking misses a beat. "Expect they've been held up," says Sergeant Tin.
+
+You know about his war. It's on his card. They fought it over a moon, and it was finished, and the moon had been given away again, before ever the first pillar of Halfway was put up. You've stood and looked at that card while you were dusting him. It hadn't seemed to matter who knew.
+
+"Do you see everything, Sergeant?" you say. "From over there in the corner?"
+
+"Eyes front, day and night!"
+
+"You'll have seen when they brought me in."
+
+"Saw you *carried* in! Slept like a recruit. Put you down over there. Hatbox alongside." *Tick, tick, tick.* The voice drops. It's still loud enough to rattle a cup, though you can see he means it for a whisper. "Not one to tell tales on an officer. But I've turned it over, sir or madam, and I've had time to. Same night, later on. Lamps out. Old gentleman comes back down in his slippers. Goes to the hatbox. Has a label on it, on a string. Not the ticket. *Travelling* label. He reads it. Reads it again. And he gets out his little scissors, and snips it off, and puts it in his waistcoat; and then he sits down on the stepladder there, and takes off his spectacles."
+
+*Tick. Tick.*
+
+"Cried," says Sergeant Tin. "Never seen an officer do it before. Didn't know where to look. Looked at the clock."
+
+You don't know where to look yourself. You look at the hatbox. There's a bit of string round the handle, sure enough, with a neat cut end. You must have tied and untied the ticket a dozen times. You've never once wondered why there were two strings.
+
+*It had somewhere to go.* It was on its way to someone. It had a label on.
+
+"Thank you, Sergeant," you say.
+
+"Only doing my duty!" says the Sergeant. He clicks his heels, and a flake of red falls off him, and the two of you watch it drift to the floor. He clears his throat; it sounds like a drawer of spoons. "If I might ask. Now that I've got somebody. You'd be the officer on watch."
+
+"I'm the junior clerk."
+
+"You wound me up," says Sergeant Tin simply. "Requesting orders."
+
+He's trembling. It might be just the spring. He's got his thumbs to the seams of his trousers, and his painted eyes on that spot above your head; and he's been waiting such a long time, and it's you he's got. You could have him fall in. The way that this evening's going, you could do with somebody like that behind you, and it'd please him.
+
+But that isn't the one he's been waiting for. You know which one it is. You can feel it, just as you do with hats. It fits exactly.
+
+From the counter comes the voice of the bell, out over the Concourse: *bong*, and *bong*. Fifteen; no. *Sixteen.*
+
+> "Fall in, Sergeant! You're with me." Back to the counter, at the double. -> sunrise
+> Stand up very straight, and give him the order he's been waiting for. -> ending-orders
+
+## brack
+[art: captain-brack | The Patient Griselda, from the great window.]
+He won't say it at the counter. He takes you over to the big window at the side of the Concourse, a hundred yards of glass, where people go to look at the ships.
+
+"There she is," says Captain Brack.
+
+They've put her at the far end, by the coal wharf, where the berths are cheap. She must have been handsome once. She's got a round stern with galleries, like a town hall. And she's white. You think that it's paint; then you see it's growing. It's hung in long feathers from every rail, and all the windows have ferns on them. Away down at the bottom of the hull there's just the one row of portholes with a light behind, very yellow and small.
+
+"The *Patient Griselda*," he says. "She's eighty years old. I've had her for thirty of them. I've three hundred and four people aboard. They're for the Tamarind Moons, they've sold up everything, there's farmers, there's a school. We put in here for one night to take on water." He breathes on the glass, and rubs it with his sleeve. "And the engine went out."
+
+"Can't they light it again?"
+
+"It isn't a fire. It's a heart, more like. It's got to be started, and it wants one good hot thing to start it, held up close for a day and a night. That's all. I've tried stoves. I had forty stoves in there. I might as well have breathed on it." His moustache drips. "I've been to the harbour office. I've been to the bank. I sold my watch on Monday, and I sold the ship's bell. You're not a bank. I know that. I only thought, a place like yours. People leave behind the most extraordinary things."
+
+You're looking at the row of yellow portholes. You think you can see somebody's hand, small, on the inside, wiping a hole in the ferns.
+
+"What do they do?" you say. "All day?"
+
+"They've got a choir," says Captain Brack. "It's surprising how it warms you. They were never a choir before. We'd two that could sing. They've done all the hymns, so now they're singing the seed catalogue." He tries to smile. It isn't much of a success. "They haven't complained. If they'd only complain! They keep on asking me if *I'm* all right."
+
+He'd counted them. You notice that. *Three hundred and four.* He hadn't said *about.*
+
+You don't say anything, and nor does he. There's nothing leaning. You'd have thought there'd be a gap in him you could walk about in. But he's right, he hasn't lost anything. He's still got hold of all of it, with both arms, and it's getting heavier.
+
+"I'd not take a thing that was somebody else's," says the Captain, to the window. "I want you to know that. I've had it offered. There was a man on the wharf with a boiler that he'd got off a hospital. I'm not so far gone. If there was something, and it was nobody's, and nobody wanted it, then I'd ask. I'd only ask."
+
+The back of your neck's warm.
+
+It's been warm for some time. You've got your back to the whole of the Concourse, and it's a cold place at the best of times, with all those doors. You turn round. Right across the hall, over ten thousand hats, you can see the lit counter, and the shelf behind it. The air above that shelf's got a wobble in it. As you look, the edge of a bundle of old letters turns quietly brown.
+
+*One lamp, warm*, says the card. It's never been a *bit* warm. You had it by your bed all that first winter, when the boiler went. You slept with your feet against it.
+
+*One good hot thing.*
+
+He hasn't seen. He's gone back to rubbing at the glass. He's a big man, but his coat's hanging off him. He'll have given away his dinner.
+
+Nobody's come for it, not in a year. In four bells and a bit they're going to open that brass door, and in it goes, along with you. You wouldn't be stealing it. You don't know what you'd call it. You'd have to go behind the counter, and lift it down, and walk out through the side gate with it as if you'd every right. It would take about a minute. They'd see you, but they'd see the badge.
+
+*Bong*, says the station. *Bong.*
+
+> Go back to the counter. Whatever it is, it ought to be done properly. -> sunrise
+> Fetch the hatbox. "Captain, which way's your ship?" -> ending-griselda
+
+## sunrise
+[art: little-sun | Sixteenth bell.]
+On the last stroke of sixteen the lid comes off.
+
+You weren't touching it. You'd only that moment come up to the counter. You had put the hatbox down in front of you, on the good oak, between the bell and the stamp, and you'd got your mouth open to say, "Next, please." The lid lifts at one side. It tips. It rolls away along the counter on its edge, in a wide curve, and falls over; and up out of the tissue paper, yawning, comes a sun.
+
+It's as big as an orange. It stretches. It has short, bright, sleepy rays, sticking out in all directions like hair in the morning. It goes up about as high as your chin, and wobbles there, and looks at things.
+
+And it's day.
+
+You've never seen that. Nor has the station. The light goes out from it across the Concourse in one long gold sheet, over the hats, up all the pillars, into corners where nobody had ever known what colour the tiles were. They're green. Ten thousand people had been hurrying to get to somewhere else. They stop. You hear it, the feet, dying away right back to the doors. Then you hear another sound, soft, and you can't think what it could be; it's people taking off their hats.
+
+"Oh," says somebody, very quietly. You think that it was everyone.
+
+Something behind you goes *clash*. In his corner, among the umbrellas, Sergeant Tin has brought his heels together. His arm comes up, screaming with rust; he holds the salute, and trembles, and goes on holding it.
+
+"*Mine!*" cries Madam Orsolo.
+
+She's quick. You'll give her that. She's on the counter, with her necklaces swinging, and that ticket's in the air. "My little lamp! My own mother's! I have a claim, I have it here, I've had it in since the thirteenth bell..."
+
+"Is it *hot?*" says Captain Brack.
+
+He's come up from the end of the line. He isn't shouting. He has his cap in his hands, and he's gazing at it with his whole face, like a man looking into a lit window. The ice is running out of his moustache. "I've got no ticket," says the Captain. "I'll not say that I have. But if it should be nobody's. I've three hundred people out there, and it'd only take a day."
+
+They're all talking now. They're pushing up from behind. You put out a hand to hold the box still; and it's then, between two coats, that you see the boy.
+
+He's come out of his place. He's just one step out of it. He's got his arm up over his eyes, against the light, as if it hurt them, and the other hand's holding a sheet of paper flat to his chest. Someone's been drawing on it, in yellow chalk: a circle, with lines. A luggage label's sewn on to the front of that great fur coat, and in the new daylight you can read what it says, right from here.
+
+*SMALL HOURS.*
+
+His mouth's open. He's going to speak. He looks at the lady with her ticket, and the big sad man, and up at the board, where it says six hundred and fifty-one. He looks at his own number. And he shuts his mouth, and takes one step back, into the line.
+
+"Silence, if you please," says Miss Ply.
+
+She has stood up. You didn't know that she was so tall. The light goes through her a little, and shows up all her folds. She's opened the book on the counter, on the driest part, and uncapped her pen.
+
+"Item 418," she says, "has been incorrectly described. That is noted. It has also been claimed. Claims on item 418 will be heard by me, at this counter, at the nineteenth bell. Any person who believes that it's theirs may say so then. They'll be asked to show that they know it." *Scratch*, goes the pen. "If it's nobody's, then the rule applies, at the twentieth. The rule applies to everything on the list." She doesn't look up. "To item 417 as well," says Miss Ply. "Until then it's in the care of the clerk."
+
+"You can't put a *sun* down there!" says a voice from the crowd.
+
+"I can't put it anywhere else," Miss Ply says, "unless somebody tells me where it goes."
+
+It's drifted back to you, in all this. It's come down by your ear. It's making a small noise like a kettle some way off the boil, and your hair's getting warm. You hold up the box, and hum. You don't decide to: three notes, and then the next two. It thinks about it. It turns round, once, and settles down into the tissue with its rays tucked in, and you put on the lid.
+
+The evening comes back, all in one piece, like a curtain falling. Everyone groans.
+
+You find a luggage strap under the counter. You buckle it on, and put it over your shoulder, and the box knocks against your hip, as warm as a teapot. *In the care of the clerk.* It's a funny thing to be told when you've three bells left.
+
+"I'll mind the counter," says Superintendent Thrip. He's holding on to the edge of it. He's staring at the hatbox. He looks a hundred years older. "I thought it was a *lamp*," he says; he isn't saying it to you. "I thought it was only a lamp. Go on, Clerk. Go and find out."
+
+Madam Orsolo has begun telling her story to a circle of people with notebooks. She'll be at it for some time, and she's got rooms at the Terminus Hotel, just over the way. Captain Brack has put on his cap again. He's going back, to tell them that there might be something. And in the gap between two overcoats a small person with a very large number is doing up his top button, and moving his lips.
+
+> Go down the line to number eight hundred and twelve. -> pim
+> Have a look at Madam Orsolo's rooms, while she's busy. -> gallery
+> Go with the Captain, and see for yourself. -> engine

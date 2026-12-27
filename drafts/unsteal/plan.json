@@ -1,0 +1,434 @@
+{
+  "title": "How to Unsteal a Painting",
+  "genre": "Caper · Riviera",
+  "blurb": "The most famous painting in town has just turned up behind your late great-aunt's wardrobe. The one in the museum is a fake, and an expert arrives to X-ray it at nine tomorrow. You have one night, three elderly burglars and an ice-cream van to put her back.",
+  "cover": "unsteal-cover",
+  "start": "wardrobe",
+  "passages": [
+    {
+      "id": "wardrobe",
+      "summary": "Saturday, three in the afternoon, Zita's flat above the Via dei Limoni. The back of the wardrobe comes off and there's the Girl with the Lemon. A knock: Fausto, Lalla and Nando, in their funeral clothes, come for the card table she left them. They see her. They thought she was in the harbour; Zita told them so in 1931. So the one in the museum's a copy. Tonight the gala, tomorrow at nine the X-ray, and Beniamino Costa, forty years the night guard, will be blamed. You're going to put her back. Everyone's agreed on that and on nothing else. Choices: take her down to the workshop and look at her properly first; go and see what's hanging in the museum; sit down and hear the plan.",
+      "words": 1150,
+      "art": "unsteal-wardrobe",
+      "to": [
+        "bench",
+        "museum",
+        "plan"
+      ]
+    },
+    {
+      "id": "bench",
+      "summary": "The framer's workshop, shutters closed, just you and the Girl. You read her as a framer: hand-cut nails, one replaced; the canvas; the bite in the lemon. She's right; every inch is right. The back of the frame has been opened and closed many more times than it should have been: worn screw holes, a groove polished by a thumb. For a picture that's been behind a wardrobe for thirty-one years that's peculiar. There's no dust on her. You wrap her in a tablecloth to carry to the others, meeting at the dance school. Choices: walk through the square, like an honest person; go over the back walls, like Lalla said.",
+      "words": 850,
+      "art": "lemon-girl",
+      "to": [
+        "tombolo",
+        "rehearsal"
+      ]
+    },
+    {
+      "id": "museum",
+      "summary": "The Museo Malvezzi, last hour of the afternoon, tables being laid for the gala. The queue. The Girl on the wall, in a dim light behind a new rope, eight feet off. She's bad. The lemon's the wrong yellow. People file by and look disappointed and blame themselves. An old guard watches you look. The orange cat. A door marked Private is ajar, and behind it the Count's voice on the telephone, saying 'After nine o'clock tomorrow there won't be any difficulty.' Choices: the old guard; the door.",
+      "words": 850,
+      "art": "museum-rope",
+      "to": [
+        "beniamino",
+        "office"
+      ]
+    },
+    {
+      "id": "plan",
+      "summary": "The plan, on Zita's kitchen table, in sugar lumps. It's a beautiful plan. It was made in 1931. There's a wall now where Fausto has a door. Lalla eats the west wing. Zita's rules, numbered differently by each. Nando would like to know if he waits in the car again. What they each did. What it did to them, that they never worked again. It's agreed: the Girl goes in under a cake dome, at the gala. Somebody has to walk through town with her first. Choices: you take her, by the square; let Lalla teach you how to go by the roofs.",
+      "words": 850,
+      "art": "sugar-plan",
+      "to": [
+        "tombolo",
+        "rehearsal"
+      ]
+    },
+    {
+      "id": "tombolo",
+      "summary": "The square, five o'clock, with the most famous painting in the province under your arm in a tablecloth. Maresciallo Tombolo calls you over to his table. He's retiring on Monday. He never made an arrest. He offers to carry your tray. He tells you about the Wednesdays, as a sort of a fairy tale, looking at the parcel. He says that he'd know what to do if a thing were stolen, but nobody ever taught him what to do about a thing that came back. He lets you go. You put the Girl in the van, in the broken ice-cream chest. Choices: ride with Nando; go home, change, and walk in by the front door.",
+      "words": 850,
+      "art": "cafe-tombolo",
+      "to": [
+        "van",
+        "gala"
+      ]
+    },
+    {
+      "id": "rehearsal",
+      "summary": "Lalla's dance school, top floor, and then the roof. She teaches you how to fall, how to be looked at, and how to walk as though you're meant to be there. You cross from one roof to the next with the Girl strapped to your back in a tablecloth. She tells you about Zita: twenty years on two trapezes, and then a lie about a harbour. She'd have liked to be told. She doesn't cry; it's the aniseed. The Girl goes into Nando's van, in the broken ice-cream chest. Choices: ride with Nando; dress up, and walk in at the front.",
+      "words": 850,
+      "art": "roof-lesson",
+      "to": [
+        "van",
+        "gala"
+      ]
+    },
+    {
+      "id": "beniamino",
+      "summary": "Beniamino Costa, a folding chair, a flask. He says that he isn't supposed to discuss the pictures. He asks if you're any relation to the Signora Zita who had the flat over the Via dei Limoni; you've got her hands. He read about it in the newspaper. He's been here for forty years, in the night. He says the third window along sticks, and hasn't been latched since 1931, and he can't think why he's telling you. He looks at the picture, and then at the ceiling. The Count would like him to retire. You go back and see the Girl safely into Nando's van, in the broken ice-cream chest. Choices: the van; the front door.",
+      "words": 850,
+      "art": "guard-chair",
+      "to": [
+        "van",
+        "gala"
+      ]
+    },
+    {
+      "id": "office",
+      "summary": "The Count's outer office. You're caught there, and he takes you for the man, or woman, from the frame-maker's; you are. He's peevish; he has a temperature; he shows you his pulse. He wants a cheap frame, by Monday, for the empty place, and then says that he meant any empty place. On the desk a bill of lading: the Cling Peach, 'one personal effect, small, January'. Sugared almonds. He looks up at his father's portrait. You get out. You see the Girl into Nando's van, in the broken ice-cream chest. Choices: go and take a look at a yacht called Cling Peach; put on something clean, and go to the gala.",
+      "words": 850,
+      "art": "count-almonds",
+      "to": [
+        "yacht",
+        "gala"
+      ]
+    },
+    {
+      "id": "van",
+      "summary": "Gina, the pink van, with the Girl in the chest. Seven in the evening and the whole town's in the road, for the procession of the lemon: the band, the bishop, the children in yellow. You can't move. You have to sell ice cream, or somebody will wonder. Forty people in a queue, and you've the lid of the chest open, and the Girl in there under the tablecloth, looking up. Nando on thirty-one years of waiting in the car. A police whistle. Choices: in through the kitchen yard with the cake; he's to take her in, while you go out to the American yacht, since Nando's heard something odd about it from the man who sells it ice; 'What if we just kept driving?' he says.",
+      "words": 850,
+      "art": "icecream-van",
+      "to": [
+        "kitchen",
+        "yacht",
+        "ending-pistachio"
+      ]
+    },
+    {
+      "id": "gala",
+      "summary": "Eight o'clock, the front door, in Zita's late husband's dinner jacket, or Zita's green evening wrap; whichever, it smells of camphor. Lanterns, the band with its three tunes. The Count makes a speech, badly. Dr Halvorsen, very tall, is eating olives and photographing the wall. A large American lady is laughing at something. Two silver domes go by on a trolley, pushed by Fausto, in a waiter's coat, whispering loudly. The Girl's rope has a velvet curtain across it now: no one's to see her till the morning. Choices: the Count's asking for someone from the framer's; the American lady wants a partner; Fausto needs help with that trolley.",
+      "words": 850,
+      "art": "gala-dance",
+      "to": [
+        "count",
+        "pruitt",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "yacht",
+      "summary": "The Cling Peach, at dusk, all lit up, and hardly anyone aboard. You go out in the ice man's boat. In the saloon, over a white piano, hangs The Girl with the Lemon. You sit down. It isn't the bad one from the museum, and it isn't the one in the van. It's wonderful. The lemon has the bite on the other side: whoever painted it left herself a way of telling. You know whose hand that is. You did your sums on the backs of her sketches when you were six. Someone's coming along the deck. Choices: stand still and introduce yourself to the owner; slip over the side, into the boat, and back to the museum by the water stairs; under the piano, till they've gone, and then find that the engine has started.",
+      "words": 850,
+      "art": "yacht-peach",
+      "to": [
+        "pruitt",
+        "launch",
+        "ending-sail"
+      ]
+    },
+    {
+      "id": "launch",
+      "summary": "In by the water stairs, under the museum: green light, boats, a rusty grating, and Nando, up to his knees in the harbour, stuck. He'd got tired of waiting in the car. He has come in, at last, by the only way that he could find. You've got to get him out. He's sure there's something you're not saying. You tell him about the picture on the yacht, and he works out, slowly, that Zita can't have dropped the Girl in this harbour, for he's just been in it, and it's only four feet deep. Choices: up the service stair to the kitchens; up the old spiral that comes out behind the tapestry in the Long Gallery.",
+      "words": 800,
+      "art": "water-stairs",
+      "to": [
+        "kitchen",
+        "gallery"
+      ]
+    },
+    {
+      "id": "kitchen",
+      "summary": "The kitchens, at full boil. Two identical domes: under one is a lemon cake, under the other is the Girl. Fausto's got them the right way round. He's nearly certain. The chef takes you for the extra hand he sent for, and you've to pipe four hundred rosettes. You find you're rather good. The dome goes off up the stairs in the hands of a real waiter, and it's the wrong one, or it's the right one. Choices: into the dumbwaiter, with Lalla, and get there first; up the back stairs after it, with a napkin over your arm; 'You,' says the chef, 'have you ever thought of doing this for a living?'",
+      "words": 850,
+      "art": "two-domes",
+      "to": [
+        "dumbwaiter",
+        "gallery",
+        "ending-staff"
+      ]
+    },
+    {
+      "id": "count",
+      "summary": "The Count wants a frame seen to, and gives you a tour, against his doctor's advice. Every picture has a story and in every one a Malvezzi comes off badly. He used to be brought here on Sundays, by his father, to see the Girl. He says it in a different voice. He says that it'll be a great shock to the town tomorrow; he means, a great pleasure. He's got the key of his study on his watch chain, and he's left the door open. Someone behind you asks if you're from the newspaper. Choices: slip into the study; slip away to the Long Gallery; say yes, you're from the newspaper.",
+      "words": 850,
+      "art": "count-tour",
+      "to": [
+        "study",
+        "gallery",
+        "ending-critic"
+      ]
+    },
+    {
+      "id": "pruitt",
+      "summary": "Mrs Honoria Pruitt, of Pruitt's Cling Peaches, and she leads. (Works from the gala or the yacht; if she's found you on her yacht she's more amused than cross, and brings you over in her launch.) She's got a secret, and she's dying to tell someone. She bought a picture in January, from a gentleman with a title. She's not supposed to say. She came to see the party for it; she can't make out why they're giving a birthday party for something that's hanging over her piano. She watches your face. She didn't make forty million dollars out of peaches by not watching faces. 'Honey,' she says, 'what did I buy?' Choices: find the paper with the Count's signature, in his study; get to the Long Gallery and see it done; tell her the truth, all of it, here on the dance floor.",
+      "words": 850,
+      "art": "pruitt-dance",
+      "to": [
+        "study",
+        "gallery",
+        "ending-wall"
+      ]
+    },
+    {
+      "id": "dumbwaiter",
+      "summary": "In the dumbwaiter, between floors, in the dark, with Lalla, folded up like a deckchair. It sticks. She isn't worried; she once spent a weekend in a cello. She tells you about the night in 1931: the skylight, the wire, Zita coming up out of the dark with the picture on her back, laughing. And then the lie. Then the lift moves, and it's going the wrong way: up. It passes the gallery floor. You can get a door open for just about a second. Choices: roll out at the gallery; stay in, to the top, and come down on it from above, the way she used to.",
+      "words": 800,
+      "art": "dumbwaiter",
+      "to": [
+        "gallery",
+        "skylight"
+      ]
+    },
+    {
+      "id": "study",
+      "summary": "The Count's study, and Fausto's already there, with his ear against the safe, the wrong ear. His hands stop shaking when he touches the dial. Inside: no money at all. There's an insurance policy on the Girl, taken out in January, for three hundred million lire; a letter dismissing Beniamino Costa, dated tomorrow; and a very old letter, signed V, that Fausto reads twice. The client, in 1931, was the Count. Footsteps, and the key on the outside of the door. Choices: down the passage to the gallery with the papers in your shirt; out of the window, where there's a ladder to the roof; into the safe, both of you; it's a big one.",
+      "words": 850,
+      "art": "count-safe",
+      "to": [
+        "gallery",
+        "skylight",
+        "ending-inside"
+      ]
+    },
+    {
+      "id": "skylight",
+      "summary": "Midnight on the museum roof. All of Calavento, the lanterns going out one by one, a warm wind. The skylight over the Long Gallery. Lalla's here with the old rope, in her dancing shoes (she's been up here waiting, or she's come up with you). She's seventy-three. She looks across at the bell tower. The old wire's still up; they'd strung it in 1931 and nobody ever took it down. Down there under the glass is a small light, and a man in a chair. Choices: down the rope, into the gallery; let her walk it, just the once, and be her catcher.",
+      "words": 800,
+      "art": "skylight-night",
+      "to": [
+        "gallery",
+        "ending-wire"
+      ]
+    },
+    {
+      "id": "gallery",
+      "summary": "One in the morning, the Long Gallery. Everyone has got there: Fausto, Lalla, and a silver dome with the Girl under it, safe. And in a folding chair with a lamp beside him sits Beniamino Costa, with the cat on his knee. He looks at his watch. 'You're late,' he says. 'She's generally back by Easter.' He tells you: he caught Zita in 1931 on her way *in*. She'd come to put it back. Every winter since then she's taken the Girl home, and left a copy, because of what the Count does with pictures when the museum's shut; every spring she's brought her back. He shows you the library card, in the frame: OUT, IN, OUT, IN. He didn't know what to do, after March. Lalla sits down on the floor. And he takes the curtain off the wall. 'I don't know what that is,' says Beniamino. 'But that's not Zita's.' It's been there since January. Choices: put the Girl back where she belongs, now; wait, and work out who made this, and where Zita's copy has got to; it's nobody else's business: take her home, as Zita would, and bring her back when it's safe.",
+      "words": 950,
+      "art": "long-gallery",
+      "to": [
+        "swap",
+        "three",
+        "ending-overdue"
+      ]
+    },
+    {
+      "id": "swap",
+      "summary": "You take the bad one down. There's a wire behind it that wasn't there in Zita's time: the Count has had an electric alarm put in, with a pressure switch, and the hook's live as long as nothing's on it for more than a minute. Fausto counts. The Girl won't go on: the museum's frame has been cut down for the bad copy, and she's half an inch too big. It's what you do for a living. Then the lamp goes out. Two Girls, in the dark, face down on a table, and the cat's just walked over them. Choices: do it properly, by feel, and cut the frame to fit; there isn't time: hang something on that hook, now; pick one, and trust your hands.",
+      "words": 800,
+      "art": "frame-hands",
+      "to": [
+        "frame",
+        "alarm",
+        "ending-wrong"
+      ]
+    },
+    {
+      "id": "three",
+      "summary": "You sit on the floor in a ring, with a lamp, and work it out. There's the Girl. There's this horror. So there's a third: Zita's own copy, the good one. It hung here last winter. Who took it down? Beniamino had flu in January, for a week; the Count very kindly sat up himself. And there's an American, on a yacht, who tells everyone that she can't tell anyone (say it afresh for those who haven't met her). Zita's copy is out there, sold as the real thing. Nobody's stolen anything but the Count. It'd be proof. Choices: get the real one into her frame and up, first; go out and borrow Zita's copy, for one night, it's a tradition; hang whatever there is, side by side, and let them choose.",
+      "words": 800,
+      "art": "three-girls",
+      "to": [
+        "frame",
+        "rowing",
+        "ending-row"
+      ]
+    },
+    {
+      "id": "frame",
+      "summary": "The back of the frame, by lamplight, with a borrowed chisel. This is the thing that you can do and none of them can. They hold the lamp, and for once nobody gives you a rule. Under the old backing there's an envelope that crackles. It's addressed, in Zita's hand, to 'Whoever is doing this now'. The Girl goes up on the hook, and she looks over her shoulder at all of you. She's home. It's five in the morning. Choices: put the letter in your pocket, there isn't time, and go and find the others some breakfast; sit down on the floor and read it.",
+      "words": 800,
+      "art": "letter-frame",
+      "to": [
+        "dawn",
+        "ending-letter"
+      ]
+    },
+    {
+      "id": "rowing",
+      "summary": "The harbour, three in the morning, in the ice man's rowing boat, with Nando at the oars. He's been let in. Mrs Pruitt's saloon by torchlight, and Zita's Girl over the white piano; the bite's on the other side of the lemon. You leave a note, and a library card, stamped OUT. (The others have hung the real Girl while you were gone; Beniamino had a key to the new frame all along.) The boat's making water. Nando says that it's always done that. Choices: row for the steps, and bail; stand up, to pass him the picture.",
+      "words": 800,
+      "art": "rowing-night",
+      "to": [
+        "dawn",
+        "ending-harbour"
+      ]
+    },
+    {
+      "id": "alarm",
+      "summary": "Every bell in the museum. Lights on in the square. You've got ninety seconds. Fausto's never met an electric one. The Girl goes up on the hook, frame or no frame, held by your handkerchief and two nails. Maresciallo Tombolo arrives in pyjamas and his cap, with his notebook. He looks at the wall. He looks at four people over seventy and at you. He retires on Monday. He says that he has to put something down. Choices: tell him that it was the cat; hold out your wrists: he's waited thirty-one years; help him to write a report on a break-in where nothing's missing.",
+      "words": 800,
+      "art": "alarm-pyjamas",
+      "to": [
+        "dawn",
+        "ending-arrest",
+        "ending-false"
+      ]
+    },
+    {
+      "id": "dawn",
+      "summary": "Six o'clock, the café, chairs still on the tables. All the Wednesdays, and Beniamino with his cap off, at the same table for the first time. The real Girl's on the wall. You put it all together for every reader: Zita's copy was sold in January by the Count to Mrs Pruitt, as the real one; the horror was put up in its place, to be found out; at nine there was to be a scandal, the insurance, and Beniamino with a policeman on each side. Now there won't be. Unless the Count goes up there and looks. And there he is, by himself, on the museum terrace, in yesterday's suit. Choices: go up and talk to him before anyone else does; be there at nine, and stand by Beniamino; do nothing at all: she's home; order the coffee.",
+      "words": 850,
+      "art": "dawn-cafe",
+      "to": [
+        "terrace",
+        "exam",
+        "ending-breakfast"
+      ]
+    },
+    {
+      "id": "terrace",
+      "summary": "The Count, on the terrace, with a paper bag. He's been in to look. He knows that she's there. He thought that he'd sold her. He'd sold her, in January, and hated it, and here she is. He tells you about Sundays. He has nothing: he's been living on the almonds; they're left over from other people's weddings. He'd have let Beniamino take the blame, and he says so, and he can't look at you. He offers you one. Choices: 'Then come and say so, at nine o'clock'; ask him what he'd do if he could put one thing back; take his word that he'll put it right, and leave it to him.",
+      "words": 850,
+      "art": "count-terrace",
+      "to": [
+        "exam",
+        "ending-almonds",
+        "ending-word"
+      ]
+    },
+    {
+      "id": "exam",
+      "summary": "Nine o'clock on Sunday, the Long Gallery, everyone. Dr Halvorsen and Olaf. The hum. She's slow; she's gone pink. The plate comes up in its bath: the Girl, and under the Girl, another. Vanni had painted her face-on first, laughing outright, and then turned her away. 'It is genuine,' says Dr Halvorsen. 'But I've a question. Somebody has had this picture out of its frame sixty-one times.' She's looking round the room. Mrs Pruitt, at the back, has stood up. She'd like to ask something too. Choices: tell them, all of it, starting with Zita; say nothing, look at the ceiling; hold up the library card.",
+      "words": 900,
+      "art": "xray-olaf",
+      "to": [
+        "ending-attribution",
+        "ending-genuine",
+        "ending-loan"
+      ]
+    },
+    {
+      "id": "ending-pistachio",
+      "summary": "You keep driving. It's only to get out of the procession. The coast road, the windows down, the Girl on the seat between you. You mean to turn round at each village. You sell ice cream in eleven towns; in every one she's propped on the counter and nobody ever guesses, they say it's a good likeness. You take her back in October, by post, to Beniamino, too late for Sunday. He'd told them that it was the cat's fault. A wry, sunny, slightly guilty ending.",
+      "words": 430,
+      "art": "icecream-van",
+      "end": "Pistachio"
+    },
+    {
+      "id": "ending-sail",
+      "summary": "You stay under the piano and the yacht sails for Naples with you, one captain and Zita's Girl. Mrs Pruitt has missed her own boat. By the time you've been found you've had to be useful: you mend a frame, then another. You send a telegram: LEMON FRESH STOP PUT HER BACK WITHOUT ME STOP. They do. You get a postcard with four signatures and a paw. You're in Naples with a white piano and no shoes.",
+      "words": 430,
+      "art": "yacht-peach",
+      "end": "Cling Peach"
+    },
+    {
+      "id": "ending-staff",
+      "summary": "You pipe the last rosette. The chef weeps. They cut the wrong cake: the knife goes down on the dome, in front of two hundred guests, and it's the Girl. There's a silence, and you say, 'It's marzipan.' You carry her out, to applause. They all want to know the recipe. You've got a restaurant now; there's a framed marzipan lemon over the till that nobody's allowed to touch.",
+      "words": 430,
+      "art": "two-domes",
+      "end": "Permanent Staff"
+    },
+    {
+      "id": "ending-critic",
+      "summary": "You say you're from the newspaper. You have to write something, so you say what you see. You write that the picture on the wall has no more life in it than a dish cloth. It's printed on Sunday morning, before nine. It's a sensation: the whole town turns out to argue, Dr Halvorsen has a queue of people telling her what they always thought. The Count has to pretend to be insulted. In the row, nobody notices Lalla walk in with a tablecloth. You've got a column.",
+      "words": 430,
+      "art": "count-tour",
+      "end": "The Critic"
+    },
+    {
+      "id": "ending-wall",
+      "summary": "You tell Mrs Pruitt the truth, dancing. She laughs until the band stops. Then she's quiet. She's been had. She doesn't call the police: she calls in her loan; she buys the museum's roof, its debts and its mortgage from the bank, by telegram, before breakfast, and gives the lot to the town, on condition that the Count's paid a pension to go and be a Count somewhere else. She keeps Zita's Girl. She likes hers better. 'Mine's got the bite on the right side.'",
+      "words": 440,
+      "art": "pruitt-dance",
+      "end": "The Other Wall"
+    },
+    {
+      "id": "ending-inside",
+      "summary": "You and Fausto in the safe, and the door swings to. It can't be opened from the inside. He's always wondered. He opens it from the inside. It takes him until Sunday noon, in the dark, and he explains each click. You've missed it all. When the door swings out there's Dr Halvorsen, the Count, the maresciallo and forty spectators, and in your shirt you've got every paper that he'd ever locked up. 'Good morning,' says Fausto. 'I believe that these are yours.'",
+      "words": 430,
+      "art": "count-safe",
+      "end": "Inside Job"
+    },
+    {
+      "id": "ending-wire",
+      "summary": "Lalla walks the wire, to the bell tower and back, at midnight, seventy-three years old, with a parasol from the gala. The band sees her first. Nobody in the town is looking at the museum: they're all looking up. You're the catcher. You're not needed. By the time she's down, Beniamino has quietly hung up the Girl himself. It's all anyone talks of. Nobody remembers that there was an X-ray.",
+      "words": 430,
+      "art": "skylight-night",
+      "end": "The Wire"
+    },
+    {
+      "id": "ending-overdue",
+      "summary": "You take her home. It's what Zita did. At nine they X-ray the horror, and there's an uproar, and Beniamino is arrested; he looks at the ceiling. You've done it wrong: Zita always brought her back. You go in on Monday by the front door, with the Girl in your arms and the library card, and you put them on Tombolo's desk. He's got one hour left before he retires. 'There's a fine,' he says. A rueful ending in which you own up, and pay it.",
+      "words": 430,
+      "art": "library-card",
+      "end": "Overdue"
+    },
+    {
+      "id": "ending-wrong",
+      "summary": "You choose by touch. You're almost sure. Dr Halvorsen X-rays her, and says that it's genuine, and everyone cheers. At home there's the other one, in the wardrobe. You look at it. It's got a bite on the... it's laughing at you. You take it to the window. You'd got it right, hadn't you? You're nearly sure. You go to the museum every Sunday to look. An ambiguous, funny, haunting ending.",
+      "words": 420,
+      "art": "frame-hands",
+      "end": "The Wrong Girl"
+    },
+    {
+      "id": "ending-row",
+      "summary": "You hang both of them, the Girl and the horror, side by side, with a ballot box. The town votes. Children do it in a second: 'That one, because she likes me.' The horror gets eleven votes, all from Malvezzis. Dr Halvorsen doesn't unpack Olaf. She says that she's never in her career been so redundant. The horror's hanging in the café now; people have got fond of her.",
+      "words": 430,
+      "art": "three-girls",
+      "end": "Side by Side"
+    },
+    {
+      "id": "ending-letter",
+      "summary": "You read it aloud. Zita: how she'd wanted to tell them, every Wednesday for thirty-one years, and it had always been somebody's deal. An apology to Lalla. A recipe. An instruction to look after Beniamino. It's quite practical and very funny and by the end of it nobody can see. You miss the X-ray altogether; it goes perfectly well. You all go to the flat, and the four of them play cards, five, with Beniamino, and there's an extra chair.",
+      "words": 450,
+      "art": "letter-frame",
+      "end": "To Whoever Is Doing This Now"
+    },
+    {
+      "id": "ending-harbour",
+      "summary": "You stand up. The boat turns over. So a Girl with a Lemon does end up in the harbour, after thirty-one years, just as Zita said. It's four feet deep. You're standing in it, holding her over your head; she's fine; varnish. The maresciallo watches from the quay with his coffee. 'I've been told,' he says, 'to look for that there. In 1931.' He writes down: Found.",
+      "words": 420,
+      "art": "rowing-night",
+      "end": "Four Feet Deep"
+    },
+    {
+      "id": "ending-arrest",
+      "summary": "You hold out your wrists. He's so moved that he can't find the key to the handcuffs. All four of the others hold out theirs, and there's a row about who gets to be arrested. It's you. You're in the cell for a night, the first guest it's had; his wife sends lasagne. There's a brass plaque on it now. On the Monday he loses the paperwork. He sleeps very well.",
+      "words": 430,
+      "art": "alarm-pyjamas",
+      "end": "One Arrest"
+    },
+    {
+      "id": "ending-false",
+      "summary": "You help him to write the report. It's a work of art. Persons unknown have broken in and left a masterpiece. Rome sends a man. Rome sends two. There's no law against it. It becomes a craze: things start turning up in museums all over Italy: a Roman foot, a bishop's ring, some spoons. You're quite sure that you know nothing about it. You've got an extra key cut.",
+      "words": 430,
+      "art": "alarm-pyjamas",
+      "end": "Nothing Missing"
+    },
+    {
+      "id": "ending-breakfast",
+      "summary": "You order the coffee. At nine o'clock an expert says that a painting is a painting. It's in the paper on page six. The Count gets no insurance and can't say why. Nobody in Calavento ever knows that there was a crime, or two, or thirty-one. A perfect job, says Fausto, is one that nobody can thank you for. You find it's quite hard. Nando pushes the plate of pastries over to you. He got to come in.",
+      "words": 430,
+      "art": "dawn-cafe",
+      "end": "Nobody Noticed"
+    },
+    {
+      "id": "ending-almonds",
+      "summary": "What would he put back? He thinks. He goes in at nine, and says it himself, in front of everyone, in his darned suit: what he sold, and to whom, and who he'd meant to blame. It's the first thing that he's done well. It's very quiet. Beniamino gets up, and gives him the folding chair. He keeps the museum's door now. He offers everyone an almond. He takes the Sunday children to see her.",
+      "words": 440,
+      "art": "count-terrace",
+      "end": "Sugared Almonds"
+    },
+    {
+      "id": "ending-word",
+      "summary": "You take his word. He's a gentleman; he gives it with his hand on his heart. By nine o'clock he's put the horror back up, and the Girl's gone, and so has he, on the early train, with a flat parcel. Beniamino's sitting between two policemen. It takes you two years, eleven towns and a night in a linen cupboard to find her again. You're good at it by then. It's how the Wednesdays got started again.",
+      "words": 420,
+      "art": "count-terrace",
+      "end": "A Malvezzi's Word"
+    },
+    {
+      "id": "ending-attribution",
+      "summary": "You tell them all of it. It takes until noon. The Count gets up to leave, and finds Mrs Pruitt's got hold of his sleeve. She sends to the yacht. They hang Zita's Girl beside Vanni's: 'Zita Orlandi, 1931. After Vanni.' Dr Halvorsen looks at it for an hour. 'I would have been fooled,' she says, which nobody's ever heard her say. People queue for both. Lalla goes on Wednesdays. She stands there and tells her the news. The fullest ending.",
+      "words": 480,
+      "art": "two-girls",
+      "end": "Attribution"
+    },
+    {
+      "id": "ending-genuine",
+      "summary": "Nobody says a word. Dr Halvorsen looks round: you, Fausto, Lalla, Nando, Beniamino and the maresciallo are all studying the ceiling. It's a nice ceiling. She closes her notebook. 'Sixty-one times,' she says, 'and never a scratch. I should like to meet the person who did it.' On her way out she gives you her card; she's written on the back the name of a museum with a dreadful director. The Wednesdays are in business, unstealing.",
+      "words": 440,
+      "art": "xray-olaf",
+      "end": "The Ceiling"
+    },
+    {
+      "id": "ending-loan",
+      "summary": "You hold up the card. OUT, IN, sixty-one stamps, and one missing. Beniamino gets up, with the date stamp, that he's had in his pocket since March; he stamps it, in front of everybody: IN, 26 August 1962. It's the only time that he tells anybody about Zita. The town votes that the Girl shall go on as before: every winter she goes home with somebody. There's a list. She's been to the baker's, and the school, and for one whole February to Beniamino's, by the stove.",
+      "words": 460,
+      "art": "library-card",
+      "end": "On Loan"
+    }
+  ]
+}

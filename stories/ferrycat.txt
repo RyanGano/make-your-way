@@ -1032,3 +1032,161 @@ He's getting up to wind the clocks. He's got his back to the desk. The stamp's s
 > Take the ferry, and go up to the hospital, and see to it yourself. -> nightward
 > Take the ferry, and wait on the landing. That nurse said she'd *see*. -> landing
 > The stamp. It's right on the edge. You're only a cat. -> ending-stamp
+
+## nightward
+[art: cemal-bed | The third floor, getting on for nine.]
+The hill's got eleven streets in it, all of them steep, and every one has a dog. You do it in the dark, on walls. By the time you're at the top your feet are on fire, and there's a long pale building with its lamps turned low, and a door marked with something you can't read and don't propose to obey.
+
+It smells of nothing at all. It's as though someone had wiped the whole place with a cloth. You've gone about three yards down a shining floor when a voice says, "We're closed."
+
+It's a cat, a white one, extremely clean. She's sitting in the exact middle of the passage, under the clock.
+
+"I am Hemşire," she says. "I am in charge of nights. We do not admit ferry cats. Wipe your feet."
+
+You're too tired to be proud. You wipe them. "There's a man," you say. "He fell on the steps. I've come over the water for him, and I've been in a harbour office, and there's a dog in every street. He'll be wanting to know the time."
+
+Something happens to the ends of her whiskers.
+
+"What," says Hemşire slowly, "does he call you?"
+
+It's a thing you've never told anyone. "Arkadaş," you say.
+
+"Third floor," says the white cat. She's already moving. "By the window. We've been looking for you since last night, in the *telephone book*."
+
+He's lying in the last bed, in the blue light, with his leg slung up in the air on a string. He's very small. They've taken off his boots and his coat and his voice, and put him in a white thing that ties at the back. His eyes are open. He's looking down through the glass at the strait, where a row of lit windows is going slowly over from one side to the other.
+
+"There she goes," he says, to nobody. "Two more."
+
+You'd intended to stroll in. You'd planned it, on the stairs. But your legs have got no manners left, and you're up, and on him, and your face is under his chin, and there's a noise coming out of you that must be waking the whole ward.
+
+"Arkadaş," says Cemal.
+
+And that's all, for a while. He's got his hand behind your torn ear. They've washed it, but they haven't got down as far as the rope.
+
+"I had your fish," he tells you. "I'd got it as far as the top of the steps, very nearly. I am sorry. Did you have any breakfast?" And then he says, into your fur, "She thinks that I've stayed away. Doesn't she? She'll be up there now with that pencil."
+
+You don't say anything.
+
+"There's worse," says Cemal. He tells it to you very low, on account of the other beds. He'd written to the ministry. It had taken him a year. They'd sent him an answer, with a ribbon on it; and it was *yes*, they'd keep her, for a museum, for always; only it had to be signed by the boat's senior hand, and given to Nurettin Bey with his three clocks before midnight on the last day. "I wanted to do it in front of her. I wanted to see her face. So I didn't tell a soul. I put it in the tin, Arkadaş, for the one night, and I went and fell down the stairs."
+
+He lifts his head up. "Where's the tin?" he says.
+
+You look at him. You do it with your eyes, slowly, shut and open. It's in the dark down the back of his locker, where nobody in the world can get at it but you.
+
+"You've *got* it," says Cemal. "Of course you have." He starts to laugh, without any noise, so that the bed shakes. Then he looks at the window and he stops. "What's the use?" he says. "It's got to be me that signs. And look at me! They've had my trousers."
+
+There's a rattle, out in the passage.
+
+A nurse has come round the corner. She's young, and she's got a crease between her eyes, and she's pushing a wheeled chair in front of her. She puts it against the wall, just by the door. She doesn't look into the ward. She looks up at the clock.
+
+"I've had the harbour-master on the telephone," she says, to the clock. "At his age! I told him it was out of the question. A man with a broken leg, at night, down that hill? I'd lose my cap." She takes a folded blanket from under her arm, and puts it on the seat of the chair. "I'm going to have my tea now," says the nurse. "I shall be quite a long time. I generally have two cups." And she goes. You hear her shoes, all the way down the stairs, making as much noise as rubber can.
+
+It's very quiet. Hemşire has turned her back, and is looking at a skirting board.
+
+Cemal's got up on his elbows. He's looking at that chair as you'd look at a fish with nobody near it. You can feel his heart through the sheet. It goes, and it skips, and it goes; and for all that he's grinning, he's sixty-eight, and there's sweat on his lip. It's warm here. He's stopped asking what time it is, ever since you came.
+
+> Get him into it. Somebody'll have to see to the string. -> escape
+> Lie down where you are, put your whole weight on him, and purr. -> ending-ward
+
+## landing
+[art: tea-garden-lamps | The Üsküdar landing, ten at night.]
+You sit on the fourth step. It tips a little when you move, and it still smells of him.
+
+You've been here for a long time. The nine o'clock's been, and the half past. A lot of boots have gone by. Up behind you in the tea garden they've lit all the lanterns in the plane tree, and there are far more people than there ought to be on a cold night, with their coats on, talking low. They've come to watch her go past, you suppose. A waiter put down a saucer for you. You haven't touched it. You're on duty.
+
+It's quite possible to be wrong about people. She only said that she'd *see*. It might be a thing they say, like *in a minute*.
+
+And if nobody comes? You've thought about that. There's a paper down the back of a locker, and a hand that ought to sign it at the top of a hill, and a stamp on the other side of the water, going *tick*, and *tock*, and, somewhat later, *tack*. You're the only one who's been to all the ends of it. If you could *talk*, just for one minute, you'd never ask for it again. You'd waste most of it on rude words.
+
+Up in the dark there's a dog barking. It's the one in the eleventh street. You sit up.
+
+Then the tenth's begun. Then the ninth, a small one, shrill. It's coming down. Something's coming down that hill, one street at a time, waking up the dogs as it passes; and now you can hear it as well, a rattle and a squeak, a rattle and a squeak. And there's a woman's voice, out of breath.
+
+"Not so *fast!* Will you stop pushing on the wheels? I said that I'd bring you to look. I'll lose my cap. You're to look at the boat, and wave, and then you're going straight back up..."
+
+"What time is it, my dear?" says somebody.
+
+You don't remember the steps. You must have gone up them. You remember a lantern, and two wheels, and a blanket with a big white leg sticking out in front of it; and then you hit him in the chest like a sack of coal.
+
+"*Arkadaş*," says Cemal.
+
+He can't say any more than that, and neither can you, although you're making a noise. He's got both his arms round you. He smells of soap, and nothing, and hospital, and then underneath, when you push your nose in, it's rope, and oil, and tea, and bread. He's shaking. Or you are.
+
+The nurse has turned away to look at the plane tree. She seems to have something in her eye.
+
+"I had your fish," he's saying into your neck. "I'd got it as far as *there*. I'm sorry. They've been so good to me, they wouldn't tell me a thing." He holds you off to look at you. "Listen. Listen, Arkadaş. I had a letter. I never told you. It's from the ministry, and they're going to *keep* her, they're going to make a museum of her; only I've got to sign it, me, the senior hand, and Nurettin's got to have it before midnight. And I'd put it in the tin."
+
+His eyes are going from one of yours to the other.
+
+"You were *sitting* on the tin," says Cemal.
+
+You look back at him. You shut your eyes, slowly, and slowly you open them. It's where nobody else can get it. It's down behind his own locker, on the boat, in the dark; and the boat, now he's looking over your head, and you turn round too, the boat's coming in.
+
+She's got every lamp lit. You've never seen her from the shore at night. She comes up out of the black water like a street with a party in it, and the smoke's lying back from her funnel with sparks in it, and she whistles. It's got a crack in the middle. All the people under the plane tree stop talking at once.
+
+"Oh, my beauty," says Cemal.
+
+He takes hold of his wheels. Then he looks down at himself, at the blanket, and the white thing under it which ties at the back, and his bare foot. "She's not to know," he says. "The captain. Not that I'm here in *this*. Eleven years, and she's never once seen me without a tie." He pulls the blanket up to his chin.
+
+"To *look* at," says the nurse, weakly. "I said, to look at."
+
+"I'm only going to look at it from a bit nearer," Cemal says.
+
+They've let down the gangway. It's thick with people already, going up. In the garden behind you one of the lanterns has started to move; somebody's lifted it down, to see who that is, out there on the landing, in a chair.
+
+> Straight aboard, in among the crowd, before anybody can stop him. -> crossing
+> Over to the lanterns. He's told a cat. He'd better tell some people. -> lamps
+
+## escape
+[art: wheelchair-hill | Eleven streets, all of them downhill.]
+There's a linen room at the end of the passage. The two of you spend a good deal of the evening in it, in the dark, chair and all, with a pile of towels on top.
+
+It's Hemşire who put you there. She didn't say anything. She just walked in, and looked at it, and walked out. Cemal had got the string off his leg by himself, with his teeth, and he'd done the rest by hopping, and by using some words that he generally keeps for the anchor. Now he's sitting there with a blanket round him, and you on his good knee, and every so often people go by outside, calling out to each other that he can't have gone far.
+
+"What time is it?" he breathes into your ear.
+
+You've no idea. You purr, very low, to keep him from fidgeting.
+
+At long last the lights go down. The shoes stop. The door opens by the width of one white paw.
+
+"Now," says Hemşire. "I am about to have an accident."
+
+She walks along the passage to the desk. There's a tray there, full of thin glass sticks, all standing up in a pot. She looks at it. You can see what it costs her. She's never broken a thing in her life. She lifts up one clean foot, and she shuts her eyes, and *pushes*.
+
+It makes a wonderful noise. It goes on and on. Everybody who's awake in the whole building runs towards it; and in the opposite direction, quite quietly but for one squeaking wheel, goes an old man in a blanket, rowing himself along with his hands.
+
+"Thank that lady for me," says Cemal.
+
+You look back, at the corner. She's sitting in the ruins, perfectly upright, washing. You think that she might be smiling. It's hard to tell, with the starch.
+
+Then there's a ramp, and a door, and the night. It's cold, and it smells of *everything*. Cemal opens his mouth and drinks it in. All of Üsküdar's lying there below you with its lamps on, roof under roof, and at the bottom's the strait, as black as a stove, and the lights of the other side shaking in it. He puts on the brake at the gate, so that he can look.
+
+"There," he says. "It can't be ten yet, she's still over there. We've only got to go down nice and..."
+
+The brake says *tunk*.
+
+It's quite a small noise. You both look at it. There's a bit of iron lying in the road.
+
+"Ah," says Cemal.
+
+The chair's begun to move. It does it in a thoughtful sort of way at first, as though it were thinking of going for a walk. You go by a lamp-post, and a cat on a dustbin, who stares. Then the road tips up. You put your claws in, all eighteen, and they go through the blanket, and he says one of the words about the anchor.
+
+The eleventh street goes by. That's all that you can say of it.
+
+There's a dog in the tenth. He comes out roaring; he sees what's coming; he goes back in. In the ninth there's a hot smell of bread, and gone. Cemal's got hold of both of the wheels, and there's smoke coming off his palms. "Left!" he shouts. "Lean *left!*" and you lean, you hang right out over the wheel with your ears inside out, and the corner comes round like the end of a whip. There's washing. For the whole of the seventh street you're travelling inside somebody's nightshirt. When it comes off he's laughing. He's roaring with it. The plaster leg's sticking straight out in front, like a bowsprit; and people are putting their heads out of windows, all down the hill, a moment too late.
+
+"Haven't done this," yells Cemal, "since I was *nine!*"
+
+Steps. You go down the steps. You'd prefer not to discuss that.
+
+And then you can see the bottom, coming up at you between the houses. There's the tea garden, with lanterns in its plane tree, and a crowd of people under it, all with their backs to you. There's the flat bit, and the landing, and there, just sliding in, with all her lamps alight from one end to the other, there's *her*. She whistles. It's long and deep and rusty, and it's got a crack in the middle.
+
+He's stopped laughing. "Oh, there you are," Cemal says to her, quite quietly, at what must be thirty miles an hour.
+
+There's one street left. He's got one good foot, and it's bare, and he's put it out in front like a man who's trying the water. You've got a tail to steer with. If you both leaned now, hard, he could run it round behind the tea garden, and come in by the gangway with the crowd. If you went the other way you'd go in among the chairs, under the lanterns, and that would certainly stop you; but then there'd be no hiding it from anyone.
+
+There's also straight on.
+
+> Lean left: round the back, and up the gangway with everybody else. -> crossing
+> Lean right: in among the lanterns, and all those people. -> lamps
+> Hold on. -> ending-downhill

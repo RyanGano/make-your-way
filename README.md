@@ -19,6 +19,8 @@ Reading times assume 230 words per minute and depend on which path you take.
 
 It's a static site with no build step: `index.html`, `style.css`, `app.js` and `story-parser.js`. GitHub Pages serves it as is.
 
+Pages have real addresses: `/read/<story>` and `/map/<story>`. GitHub Pages has no files there, so it answers with `404.html`, which is a copy of `index.html`. After changing `index.html`, copy it over: `cp index.html 404.html`.
+
 - Progress and the endings you've found are saved in your browser's local storage, so you can close the tab and pick up where you left off.
 - **Back a step** undoes your last choice, and **Start over** goes back to the beginning.
 - **Map** draws your readings as a storybook trail. Each place you've been is a round picture cut from its illustration, joined by inked trails, with the current reading in red. Places one step beyond where you've been are hidden under clouds, each a different piece of one cloud drawing (`art/clouds.webp`). Tap a picture to go back there and choose differently. The map is drawn by `route-map.js`.
@@ -125,7 +127,7 @@ The images are drawn black on white. The site multiplies them onto the paper col
 The site loads stories with `fetch`, so you need a local server rather than opening the file directly:
 
 ```bash
-python -m http.server 8123
+node tools/serve.mjs
 ```
 
 Then open http://localhost:8123.

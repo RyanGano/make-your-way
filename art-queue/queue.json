@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2026-12-29": 10
+    "2026-12-29": 20
   },
   "sets": {
     "winter-post": {
@@ -85,54 +85,74 @@
           "tries": 1
         },
         "sea-ice": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A wide sheet of sea ice under the moon, split by a long black crack of open water. A dog sled tips backward into the crack, two dogs swimming, while on the far side the lead dogs lie flat on the ice, hauling with all their strength. The driver clings to the sled.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "the-comb": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A narrow mountain pass at night between two jagged spines of rock like the teeth of a comb, snow streaming sideways. A person bent double pushes a dog sled past a leaning telegraph pole. Far below on the slope behind, one tiny light.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "pole-wire": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A person in furs kneels in deep snow beside a fallen telegraph pole, holding two ends of broken wire together with bare hands, sparks flying, ear bent to a tiny brass instrument. Curtains of northern lights pour down the sky and run along the wire.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "shore-night": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night on a frozen shore. A dog sled runs along a narrow strip of ice beside smoking black open water. Far ahead across a bay one single lamp shines low in the window of a small house.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "man-on-skis": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In a circle of lantern light on a snowy pass an exhausted bearded young man, covered with ice, on two skis of different lengths, a sack over his shoulders, kneels with his arms round a gray one-eared sled dog that rests its forehead on his chest.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "kettle-hut": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A long low hospital hut at night with two rows of small beds full of children under blankets, a big iron stove in the middle with a steaming pan. A tired woman doctor in an apron bends over one bed; a person in a fur coat sits holding a small boy upright and a lamp.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "two-envelopes": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Close view: under a lamp two envelopes lie side by side on a table, one small with a thick black edge, one battered with a smudged stamp. A woman's hand holds a round magnifying lens over them.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "overturned-sled": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In a snowy gully at blue noon a long fine sled lies on its side with a broken runner, nine dogs tangled in a heap, and a dignified man in a fur coat stands stuck in snow up to his thighs holding a pocket watch. A person in furs climbs down to him. Far off a lighthouse beam.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "cape-light": {
-          "status": "needed",
+          "status": "received",
           "prompt": "The lamp room at the top of a lighthouse at night: a huge many-faceted glass lens blazing with light, and a tiny bandy-legged old keeper in a brass-buttoned coat polishing a rail with a rag. Beyond the windows black sky, white breakers and rocks like broken teeth.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "dark-light": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night. A tall lighthouse stands dark and unlit on a cliff. Below it on a ledge of rock people swing many lanterns beside a crowd of dogs, waves breaking over them, while a two-masted ship covered with ice comes dangerously close to the rocks.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "nettle-kitchen": {
           "status": "needed",

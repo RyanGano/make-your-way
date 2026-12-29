@@ -4,8 +4,8 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 
 | Story | Stage | Needed | Received | Approved |
 | --- | --- | --- | --- | --- |
-| The Winter Post (`winter-post`) | being drawn | 3 | 20 | 0 |
-| The Last Train to Marrowby (`marrowby`) | being drawn | 24 | 0 | 0 |
+| The Winter Post (`winter-post`) | READY TO REVIEW | 0 | 23 | 0 |
+| The Last Train to Marrowby (`marrowby`) | being drawn | 17 | 7 | 0 |
 | The Understudy (`understudy`) | being drawn | 24 | 0 | 0 |
 | A Small Matter of Dragons (`dragons`) | being drawn | 25 | 0 | 0 |
 | Seven Bells at Saltpan (`saltpan`) | being drawn | 26 | 0 | 0 |
@@ -43,9 +43,9 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 - [x] **overturned-sled** (received, try 1): In a snowy gully at blue noon a long fine sled lies on its side with a broken runner, nine dogs tangled in a heap, and a dignified man in a fur coat stands stuck in snow up to his thighs holding a pocket watch. A person in furs climbs down to him. Far off a lighthouse beam.
 - [x] **cape-light** (received, try 1): The lamp room at the top of a lighthouse at night: a huge many-faceted glass lens blazing with light, and a tiny bandy-legged old keeper in a brass-buttoned coat polishing a rail with a rag. Beyond the windows black sky, white breakers and rocks like broken teeth.
 - [x] **dark-light** (received, try 1): Night. A tall lighthouse stands dark and unlit on a cliff. Below it on a ledge of rock people swing many lanterns beside a crowd of dogs, waves breaking over them, while a two-masted ship covered with ice comes dangerously close to the rocks.
-- [ ] **nettle-kitchen** (needed): A warm crowded kitchen hung from wall to wall with fishing nets. A big, strong, cheerful woman with a long thick plait wipes her hands on her apron. A thin girl of sixteen sits on a wood box with a knife. A brass ship's lamp shines in the window; one empty chair stands pulled out from the table.
-- [ ] **net-shed** (needed): A long dark shed full of nets, corks and barrels, lit by one hanging lantern. A thin fierce girl of sixteen with folded arms faces a tired person in furs, seen from behind, sitting on a heap of nets with a mail bag on the knees.
-- [ ] **lamp-window** (needed): Night, deep snow. A small wooden house beside a frozen bay, one window glowing with a brass lamp turned up high. In the open doorway a big woman with a long plait throws up her hands at a snow-covered young man on skis. A dog sled waits in the yard.
+- [x] **nettle-kitchen** (received, try 1): A warm crowded kitchen hung from wall to wall with fishing nets. A big, strong, cheerful woman with a long thick plait wipes her hands on her apron. A thin girl of sixteen sits on a wood box with a knife. A brass ship's lamp shines in the window; one empty chair stands pulled out from the table.
+- [x] **net-shed** (received, try 1): A long dark shed full of nets, corks and barrels, lit by one hanging lantern. A thin fierce girl of sixteen with folded arms faces a tired person in furs, seen from behind, sitting on a heap of nets with a mail bag on the knees.
+- [x] **lamp-window** (received, try 1): Night, deep snow. A small wooden house beside a frozen bay, one window glowing with a brass lamp turned up high. In the open doorway a big woman with a long plait throws up her hands at a snow-covered young man on skis. A dog sled waits in the yard.
 
 ## The Last Train to Marrowby (`marrowby`)
 
@@ -53,13 +53,13 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 
 **Model:** flux
 
-- [ ] **marrowby-cover** (needed): Night fog. An old black steam locomotive of the 1890s with a tall chimney and a single bright headlamp comes slowly out of the fog toward the viewer, steam drifting around it. On the empty platform beside the track one small person in a long coat and hat, seen from behind, stands waiting with a bag. One lamp post.
-- [ ] **thornley-platform** (needed): A long empty railway platform at night in thick fog. One glowing lamp on a post, one wooden bench. At the edge of the platform a solitary person in a long coat, hat and scarf, seen from behind, a bag between the feet, looks down the rails to a faint smear of light in the distance.
-- [ ] **sock-knitter** (needed): Inside an old railway compartment at night, a small neat old woman in a black straw hat decorated with cherries sits in the corner by the dark window, holding four knitting needles with a half-finished sock on them. A gas lamp overhead.
-- [ ] **chairman-watch** (needed): A large, handsome, elderly Victorian gentleman in an overcoat with a thick fur collar, a flower in his buttonhole, stands in a luxurious old railway compartment with buttoned plush seats and a fringed gas lamp, staring at an open pocket watch in his hand. Black night in the window.
-- [ ] **luggage-van** (needed): The dark inside of an old wooden railway luggage van stacked to the roof with trunks, hatboxes, a birdcage with its door open, a violin, half a rowing boat, and in the middle an unfinished carved wooden rocking-horse without a mane. One small barred window lets in pale light. No people.
-- [ ] **ticket-guard** (needed): A big, sad, grey-whiskered railway guard in a peaked cap and a long dark buttoned coat, a lantern on his arm, stands in the narrow corridor of an old train and holds out one small blank card to the viewer. Small gas flames along the wall, night in the windows.
-- [ ] **candle-clock** (needed): A tiny wooden country railway platform at night with a hedge behind it. Under a lamp post with a large round clock stands a shy young Victorian man in a hat too big for him, holding a small paper bag, waiting. A little mist. Nobody else.
+- [x] **marrowby-cover** (received, try 1): Night fog. An old black steam locomotive of the 1890s with a tall chimney and a single bright headlamp comes slowly out of the fog toward the viewer, steam drifting around it. On the empty platform beside the track one small person in a long coat and hat, seen from behind, stands waiting with a bag. One lamp post.
+- [x] **thornley-platform** (received, try 1): A long empty railway platform at night in thick fog. One glowing lamp on a post, one wooden bench. At the edge of the platform a solitary person in a long coat, hat and scarf, seen from behind, a bag between the feet, looks down the rails to a faint smear of light in the distance.
+- [x] **sock-knitter** (received, try 1): Inside an old railway compartment at night, a small neat old woman in a black straw hat decorated with cherries sits in the corner by the dark window, holding four knitting needles with a half-finished sock on them. A gas lamp overhead.
+- [x] **chairman-watch** (received, try 1): A large, handsome, elderly Victorian gentleman in an overcoat with a thick fur collar, a flower in his buttonhole, stands in a luxurious old railway compartment with buttoned plush seats and a fringed gas lamp, staring at an open pocket watch in his hand. Black night in the window.
+- [x] **luggage-van** (received, try 1): The dark inside of an old wooden railway luggage van stacked to the roof with trunks, hatboxes, a birdcage with its door open, a violin, half a rowing boat, and in the middle an unfinished carved wooden rocking-horse without a mane. One small barred window lets in pale light. No people.
+- [x] **ticket-guard** (received, try 1): A big, sad, grey-whiskered railway guard in a peaked cap and a long dark buttoned coat, a lantern on his arm, stands in the narrow corridor of an old train and holds out one small blank card to the viewer. Small gas flames along the wall, night in the windows.
+- [x] **candle-clock** (received, try 1): A tiny wooden country railway platform at night with a hedge behind it. Under a lamp post with a large round clock stands a shy young Victorian man in a hat too big for him, holding a small paper bag, waiting. A little mist. Nobody else.
 - [ ] **card-table** (needed): In an old railway dining car at night, a thin man of fifty with a spotted bow tie and long elegant hands sits at a table and lets playing cards fly in an arch from one hand to the other. A lamp with a fringed shade on the white tablecloth, a ham on a plate. Empty tables behind him.
 - [ ] **lowmoor-soldiers** (needed): Night. British soldiers of the First World War in caps and greatcoats sit on kitbags around a glowing brazier on a wooden platform, singing, holding steaming tin mugs. Rows of huts with lit windows behind them, lanterns hanging. A steam train stands at one side.
 - [ ] **guards-van** (needed): The inside of an old railway guard's van at night: a small iron stove with a kettle on top, a wooden stool, a tall brass brake wheel on a pillar, a peaked cap hanging on a nail, and a long shelf with a row of identical thick black books. A lantern lights it. No people.

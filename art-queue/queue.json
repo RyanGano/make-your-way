@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2026-12-29": 20
+    "2026-12-29": 30
   },
   "sets": {
     "winter-post": {
@@ -155,19 +155,25 @@
           "tries": 1
         },
         "nettle-kitchen": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A warm crowded kitchen hung from wall to wall with fishing nets. A big, strong, cheerful woman with a long thick plait wipes her hands on her apron. A thin girl of sixteen sits on a wood box with a knife. A brass ship's lamp shines in the window; one empty chair stands pulled out from the table.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "net-shed": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A long dark shed full of nets, corks and barrels, lit by one hanging lantern. A thin fierce girl of sixteen with folded arms faces a tired person in furs, seen from behind, sitting on a heap of nets with a mail bag on the knees.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "lamp-window": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night, deep snow. A small wooden house beside a frozen bay, one window glowing with a brass lamp turned up high. In the open doorway a big woman with a long plait throws up her hands at a snow-covered young man on skis. A dog sled waits in the yard.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         }
       }
     },
@@ -177,39 +183,53 @@
       "model": "flux",
       "pictures": {
         "marrowby-cover": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night fog. An old black steam locomotive of the 1890s with a tall chimney and a single bright headlamp comes slowly out of the fog toward the viewer, steam drifting around it. On the empty platform beside the track one small person in a long coat and hat, seen from behind, stands waiting with a bag. One lamp post.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "thornley-platform": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A long empty railway platform at night in thick fog. One glowing lamp on a post, one wooden bench. At the edge of the platform a solitary person in a long coat, hat and scarf, seen from behind, a bag between the feet, looks down the rails to a faint smear of light in the distance.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "sock-knitter": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Inside an old railway compartment at night, a small neat old woman in a black straw hat decorated with cherries sits in the corner by the dark window, holding four knitting needles with a half-finished sock on them. A gas lamp overhead.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "chairman-watch": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A large, handsome, elderly Victorian gentleman in an overcoat with a thick fur collar, a flower in his buttonhole, stands in a luxurious old railway compartment with buttoned plush seats and a fringed gas lamp, staring at an open pocket watch in his hand. Black night in the window.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "luggage-van": {
-          "status": "needed",
+          "status": "received",
           "prompt": "The dark inside of an old wooden railway luggage van stacked to the roof with trunks, hatboxes, a birdcage with its door open, a violin, half a rowing boat, and in the middle an unfinished carved wooden rocking-horse without a mane. One small barred window lets in pale light. No people.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "ticket-guard": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A big, sad, grey-whiskered railway guard in a peaked cap and a long dark buttoned coat, a lantern on his arm, stands in the narrow corridor of an old train and holds out one small blank card to the viewer. Small gas flames along the wall, night in the windows.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "candle-clock": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A tiny wooden country railway platform at night with a hedge behind it. Under a lamp post with a large round clock stands a shy young Victorian man in a hat too big for him, holding a small paper bag, waiting. A little mist. Nobody else.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "card-table": {
           "status": "needed",

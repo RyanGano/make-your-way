@@ -1,5 +1,7 @@
 {
-  "drawn": {},
+  "drawn": {
+    "2026-12-29": 10
+  },
   "sets": {
     "winter-post": {
       "title": "The Winter Post",
@@ -7,54 +9,80 @@
       "model": "flux",
       "pictures": {
         "winter-post-cover": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A small dog sled with seven dogs, one gray dog alone in the lead, and a driver muffled in furs with a bag on the back runs across a vast white plain of snow. Above it a huge black night sky full of rippling curtains of northern lights and stars.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "skarra-hut": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Inside a small wooden hut at night a tough old woman of sixty-six lies propped on a table, one leg bound between two wooden splints, holding out a leather mail bag. On a desk under the window a brass telegraph key. Through the window a line of telegraph poles and northern lights.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "seven-letters": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Close view from above of a wooden desk under an oil lamp: seven very different envelopes laid out in a row, one long and pale, one small with a thick black edge, one square corded parcel with wax seals, one battered and crossed with scribbles, one old and creased. A mittened hand rests at the edge.",
-          "notes": []
+          "notes": [
+            {
+              "date": "2026-12-29",
+              "try": 1,
+              "text": "came out in colour or on tinted paper; made black and white"
+            }
+          ],
+          "current": 1,
+          "tries": 1
         },
         "aud-chair": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A fierce old woman in a big armchair by an iron stove, one leg in wooden splints resting on a barrel, a broken pipe in her hand, holds out a pair of long wolfskin mittens to a person in a fur hood, seen from behind.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "shore-ice": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night. A dog has broken through smooth thin ice up to its chest, front paws on the edge. A person in furs lies flat on the ice holding its harness with both hands. Behind them the other sled dogs sit back, holding the line tight. Dark cliffs and northern lights.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "halfway-house": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A tiny snug turf hut with one room: an iron stove, a shelf with four good cups, loaves of bread on a table. A thin, tidy man of forty-five with flour on his arms stands by a lamp, one hand on the table, staring at an envelope with wonder.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "hask-sled": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night on the shore ice. A stiff, clean-shaven man in a splendid fur coat stands beside a long low racing sled with a lamp at its prow, holding a pocket watch up to the light. Nine perfectly matched dogs sit in a neat double row. Cliffs behind.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "snow-camp": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Cutaway view of a snow cave in a deep drift at night: inside, by one candle, a person in furs sits among seven sleeping dogs with a mail bag on the knees. Above, on top of the drift, a lantern hangs from a pole under a sky of stars.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "aud-letter": {
-          "status": "needed",
+          "status": "received",
           "prompt": "By the light of a hanging lantern in a dark stable, two hands hold open an old, much-folded sheet of paper covered in faint wavy lines. A one-eared gray sled dog lies watching across the doorway, snow blowing in behind.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "the-fork": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night and blowing snow. Two tall stone cairns stand side by side at a parting of trails; to the right a flat frozen sea, to the left a steep mountain pass with a line of telegraph poles, one of them fallen. A dog sled and a small driver stand between the cairns.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "sea-ice": {
           "status": "needed",

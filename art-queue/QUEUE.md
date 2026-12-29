@@ -4,7 +4,7 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 
 | Story | Stage | Needed | Received | Approved |
 | --- | --- | --- | --- | --- |
-| The Winter Post (`winter-post`) | being drawn | 23 | 0 | 0 |
+| The Winter Post (`winter-post`) | being drawn | 13 | 10 | 0 |
 | The Last Train to Marrowby (`marrowby`) | being drawn | 24 | 0 | 0 |
 | The Understudy (`understudy`) | being drawn | 24 | 0 | 0 |
 | A Small Matter of Dragons (`dragons`) | being drawn | 25 | 0 | 0 |
@@ -22,16 +22,17 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 
 **Model:** flux
 
-- [ ] **winter-post-cover** (needed): A small dog sled with seven dogs, one gray dog alone in the lead, and a driver muffled in furs with a bag on the back runs across a vast white plain of snow. Above it a huge black night sky full of rippling curtains of northern lights and stars.
-- [ ] **skarra-hut** (needed): Inside a small wooden hut at night a tough old woman of sixty-six lies propped on a table, one leg bound between two wooden splints, holding out a leather mail bag. On a desk under the window a brass telegraph key. Through the window a line of telegraph poles and northern lights.
-- [ ] **seven-letters** (needed): Close view from above of a wooden desk under an oil lamp: seven very different envelopes laid out in a row, one long and pale, one small with a thick black edge, one square corded parcel with wax seals, one battered and crossed with scribbles, one old and creased. A mittened hand rests at the edge.
-- [ ] **aud-chair** (needed): A fierce old woman in a big armchair by an iron stove, one leg in wooden splints resting on a barrel, a broken pipe in her hand, holds out a pair of long wolfskin mittens to a person in a fur hood, seen from behind.
-- [ ] **shore-ice** (needed): Night. A dog has broken through smooth thin ice up to its chest, front paws on the edge. A person in furs lies flat on the ice holding its harness with both hands. Behind them the other sled dogs sit back, holding the line tight. Dark cliffs and northern lights.
-- [ ] **halfway-house** (needed): A tiny snug turf hut with one room: an iron stove, a shelf with four good cups, loaves of bread on a table. A thin, tidy man of forty-five with flour on his arms stands by a lamp, one hand on the table, staring at an envelope with wonder.
-- [ ] **hask-sled** (needed): Night on the shore ice. A stiff, clean-shaven man in a splendid fur coat stands beside a long low racing sled with a lamp at its prow, holding a pocket watch up to the light. Nine perfectly matched dogs sit in a neat double row. Cliffs behind.
-- [ ] **snow-camp** (needed): Cutaway view of a snow cave in a deep drift at night: inside, by one candle, a person in furs sits among seven sleeping dogs with a mail bag on the knees. Above, on top of the drift, a lantern hangs from a pole under a sky of stars.
-- [ ] **aud-letter** (needed): By the light of a hanging lantern in a dark stable, two hands hold open an old, much-folded sheet of paper covered in faint wavy lines. A one-eared gray sled dog lies watching across the doorway, snow blowing in behind.
-- [ ] **the-fork** (needed): Night and blowing snow. Two tall stone cairns stand side by side at a parting of trails; to the right a flat frozen sea, to the left a steep mountain pass with a line of telegraph poles, one of them fallen. A dog sled and a small driver stand between the cairns.
+- [x] **winter-post-cover** (received, try 1): A small dog sled with seven dogs, one gray dog alone in the lead, and a driver muffled in furs with a bag on the back runs across a vast white plain of snow. Above it a huge black night sky full of rippling curtains of northern lights and stars.
+- [x] **skarra-hut** (received, try 1): Inside a small wooden hut at night a tough old woman of sixty-six lies propped on a table, one leg bound between two wooden splints, holding out a leather mail bag. On a desk under the window a brass telegraph key. Through the window a line of telegraph poles and northern lights.
+- [x] **seven-letters** (received, try 1): Close view from above of a wooden desk under an oil lamp: seven very different envelopes laid out in a row, one long and pale, one small with a thick black edge, one square corded parcel with wax seals, one battered and crossed with scribbles, one old and creased. A mittened hand rests at the edge.
+  - 2026-12-29, try 1: came out in colour or on tinted paper; made black and white
+- [x] **aud-chair** (received, try 1): A fierce old woman in a big armchair by an iron stove, one leg in wooden splints resting on a barrel, a broken pipe in her hand, holds out a pair of long wolfskin mittens to a person in a fur hood, seen from behind.
+- [x] **shore-ice** (received, try 1): Night. A dog has broken through smooth thin ice up to its chest, front paws on the edge. A person in furs lies flat on the ice holding its harness with both hands. Behind them the other sled dogs sit back, holding the line tight. Dark cliffs and northern lights.
+- [x] **halfway-house** (received, try 1): A tiny snug turf hut with one room: an iron stove, a shelf with four good cups, loaves of bread on a table. A thin, tidy man of forty-five with flour on his arms stands by a lamp, one hand on the table, staring at an envelope with wonder.
+- [x] **hask-sled** (received, try 1): Night on the shore ice. A stiff, clean-shaven man in a splendid fur coat stands beside a long low racing sled with a lamp at its prow, holding a pocket watch up to the light. Nine perfectly matched dogs sit in a neat double row. Cliffs behind.
+- [x] **snow-camp** (received, try 1): Cutaway view of a snow cave in a deep drift at night: inside, by one candle, a person in furs sits among seven sleeping dogs with a mail bag on the knees. Above, on top of the drift, a lantern hangs from a pole under a sky of stars.
+- [x] **aud-letter** (received, try 1): By the light of a hanging lantern in a dark stable, two hands hold open an old, much-folded sheet of paper covered in faint wavy lines. A one-eared gray sled dog lies watching across the doorway, snow blowing in behind.
+- [x] **the-fork** (received, try 1): Night and blowing snow. Two tall stone cairns stand side by side at a parting of trails; to the right a flat frozen sea, to the left a steep mountain pass with a line of telegraph poles, one of them fallen. A dog sled and a small driver stand between the cairns.
 - [ ] **sea-ice** (needed): A wide sheet of sea ice under the moon, split by a long black crack of open water. A dog sled tips backward into the crack, two dogs swimming, while on the far side the lead dogs lie flat on the ice, hauling with all their strength. The driver clings to the sled.
 - [ ] **the-comb** (needed): A narrow mountain pass at night between two jagged spines of rock like the teeth of a comb, snow streaming sideways. A person bent double pushes a dog sled past a leaning telegraph pole. Far below on the slope behind, one tiny light.
 - [ ] **pole-wire** (needed): A person in furs kneels in deep snow beside a fallen telegraph pole, holding two ends of broken wire together with bare hands, sparks flying, ear bent to a tiny brass instrument. Curtains of northern lights pour down the sky and run along the wire.

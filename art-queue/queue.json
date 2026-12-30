@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2026-12-30": 10
+    "2026-12-30": 19
   },
   "sets": {
     "winter-post": {
@@ -320,39 +320,59 @@
           "tries": 1
         },
         "lamp-walk": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A long, high railway bridge at night seen from the side. A small person in a long coat walks along it holding a bright lantern out in front, and close behind them an old steam train with glowing windows follows slowly. Under part of the bridge there is nothing but air and stars. River far below.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "halt-dawn": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Early morning in the country. A ruined, overgrown railway platform, only a few broken bricks and posts, thistles and long grass. On an old bench sits one person in a long coat and hat, seen from behind, alone, a thermos flask beside them. Pale sunrise behind a hedge.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "two-socks": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Close view of a young soldier's two feet stretched out in thick hand-knitted socks, an old woman's hands pulling one of the socks up smooth at the ankle. A ball of wool and knitting needles on the wooden floor, a pair of army boots beside them.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "cord-meadow": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A moonlit meadow with a winding stream. An old steam train has stopped in the middle of the grass. Elegant passengers in old-fashioned clothes picnic from a big hamper, paddle in the stream with their trousers rolled up and dance, while a few astonished sheep look on.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "river-morning": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A calm clear morning on a wide river. Old broken stone bridge piers stand in the water one after another, a gull on one of them, a heron in the shallows. On the grassy bank a small old square railway lantern stands alone, still burning.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "newspaper-lamp": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A quiet country churchyard on a bright morning. On the stone edge of a simple grave a pair of hands lights the wick of an old square iron-and-brass railway lantern. The headstone behind it is plain and smooth. Long grass, a church tower far off.",
-          "notes": []
+          "notes": [
+            {
+              "date": "2026-12-30",
+              "try": 1,
+              "text": "came out in colour or on tinted paper; made black and white"
+            }
+          ],
+          "current": 1,
+          "tries": 1
         },
         "marrowby-station": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A joyful crowd in Edwardian Sunday clothes on a railway platform at first light, throwing hats in the air and embracing passengers who step down from an old steam train. In the middle a small old man in a dark suit and hat stands looking about him in wonder.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         }
       }
     },
@@ -364,17 +384,26 @@
         "understudy-cover": {
           "status": "needed",
           "prompt": "Seen from the dark wings of a theatre: a single person in a long shapeless knitted cardigan, seen from behind, stands at the edge of a brightly lit stage, one hand holding the curtain, about to step out. On the stage stands a simple kitchen table and, behind it, one closed door.",
-          "notes": []
+          "notes": [
+            {
+              "date": "2026-12-30",
+              "text": "couldn't be drawn: Workers AI 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (19db5bfe-4d98-4e10-9d7b-b35b8a110d01)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}"
+            }
+          ]
         },
         "dressing-corridor": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A shabby narrow backstage corridor. A square calm woman in black with a headset stands in the middle; around her nervous theatre people lean on the walls: a woman with pins in her mouth and a tape measure round her neck, two stagehands, a young woman in a hoodie. In front, seen from behind, a person holding the hose of an old vacuum cleaner.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "judith-mirror": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A theatre dressing table with a big mirror framed with round light bulbs, vases of roses, sticks of make-up in a row, a folded newspaper crossword with a pen, a mug, and one long curl of orange peel. An empty chair with a handbag on it. A coat on a hook. No people.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "stage-door-keeper": {
           "status": "needed",

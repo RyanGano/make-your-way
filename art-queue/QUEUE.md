@@ -5,8 +5,8 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 | Story | Stage | Needed | Received | Approved |
 | --- | --- | --- | --- | --- |
 | The Winter Post (`winter-post`) | READY TO REVIEW | 0 | 23 | 0 |
-| The Last Train to Marrowby (`marrowby`) | being drawn | 7 | 17 | 0 |
-| The Understudy (`understudy`) | being drawn | 24 | 0 | 0 |
+| The Last Train to Marrowby (`marrowby`) | READY TO REVIEW | 0 | 24 | 0 |
+| The Understudy (`understudy`) | being drawn | 22 | 2 | 0 |
 | A Small Matter of Dragons (`dragons`) | being drawn | 25 | 0 | 0 |
 | Seven Bells at Saltpan (`saltpan`) | being drawn | 26 | 0 | 0 |
 | Unclaimed (`lostproperty`) | being drawn | 24 | 0 | 0 |
@@ -73,13 +73,14 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 - [x] **red-lamp** (received, try 1): Night on a railway line. A person in a long coat, seen from behind, stands between the rails holding a shining hand-lantern high above their head. Facing them, very close, towers the round black front of a huge old steam locomotive that has just stopped, steam and sparks around its wheels.
   - 2026-12-30, try 1: came out in colour or on tinted paper; made black and white
 - [x] **stopped-train** (received, try 1): Night. An old steam train stands still on a grassy bank by a river, its windows glowing. About twenty passengers in old-fashioned hats and coats of many different years have got down and stand quietly together on the grass. In front of them a big grey-whiskered guard holds his cap to his chest, head bowed.
-- [ ] **lamp-walk** (needed): A long, high railway bridge at night seen from the side. A small person in a long coat walks along it holding a bright lantern out in front, and close behind them an old steam train with glowing windows follows slowly. Under part of the bridge there is nothing but air and stars. River far below.
-- [ ] **halt-dawn** (needed): Early morning in the country. A ruined, overgrown railway platform, only a few broken bricks and posts, thistles and long grass. On an old bench sits one person in a long coat and hat, seen from behind, alone, a thermos flask beside them. Pale sunrise behind a hedge.
-- [ ] **two-socks** (needed): Close view of a young soldier's two feet stretched out in thick hand-knitted socks, an old woman's hands pulling one of the socks up smooth at the ankle. A ball of wool and knitting needles on the wooden floor, a pair of army boots beside them.
-- [ ] **cord-meadow** (needed): A moonlit meadow with a winding stream. An old steam train has stopped in the middle of the grass. Elegant passengers in old-fashioned clothes picnic from a big hamper, paddle in the stream with their trousers rolled up and dance, while a few astonished sheep look on.
-- [ ] **river-morning** (needed): A calm clear morning on a wide river. Old broken stone bridge piers stand in the water one after another, a gull on one of them, a heron in the shallows. On the grassy bank a small old square railway lantern stands alone, still burning.
-- [ ] **newspaper-lamp** (needed): A quiet country churchyard on a bright morning. On the stone edge of a simple grave a pair of hands lights the wick of an old square iron-and-brass railway lantern. The headstone behind it is plain and smooth. Long grass, a church tower far off.
-- [ ] **marrowby-station** (needed): A joyful crowd in Edwardian Sunday clothes on a railway platform at first light, throwing hats in the air and embracing passengers who step down from an old steam train. In the middle a small old man in a dark suit and hat stands looking about him in wonder.
+- [x] **lamp-walk** (received, try 1): A long, high railway bridge at night seen from the side. A small person in a long coat walks along it holding a bright lantern out in front, and close behind them an old steam train with glowing windows follows slowly. Under part of the bridge there is nothing but air and stars. River far below.
+- [x] **halt-dawn** (received, try 1): Early morning in the country. A ruined, overgrown railway platform, only a few broken bricks and posts, thistles and long grass. On an old bench sits one person in a long coat and hat, seen from behind, alone, a thermos flask beside them. Pale sunrise behind a hedge.
+- [x] **two-socks** (received, try 1): Close view of a young soldier's two feet stretched out in thick hand-knitted socks, an old woman's hands pulling one of the socks up smooth at the ankle. A ball of wool and knitting needles on the wooden floor, a pair of army boots beside them.
+- [x] **cord-meadow** (received, try 1): A moonlit meadow with a winding stream. An old steam train has stopped in the middle of the grass. Elegant passengers in old-fashioned clothes picnic from a big hamper, paddle in the stream with their trousers rolled up and dance, while a few astonished sheep look on.
+- [x] **river-morning** (received, try 1): A calm clear morning on a wide river. Old broken stone bridge piers stand in the water one after another, a gull on one of them, a heron in the shallows. On the grassy bank a small old square railway lantern stands alone, still burning.
+- [x] **newspaper-lamp** (received, try 1): A quiet country churchyard on a bright morning. On the stone edge of a simple grave a pair of hands lights the wick of an old square iron-and-brass railway lantern. The headstone behind it is plain and smooth. Long grass, a church tower far off.
+  - 2026-12-30, try 1: came out in colour or on tinted paper; made black and white
+- [x] **marrowby-station** (received, try 1): A joyful crowd in Edwardian Sunday clothes on a railway platform at first light, throwing hats in the air and embracing passengers who step down from an old steam train. In the middle a small old man in a dark suit and hat stands looking about him in wonder.
 
 ## The Understudy (`understudy`)
 
@@ -88,8 +89,9 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 **Model:** flux
 
 - [ ] **understudy-cover** (needed): Seen from the dark wings of a theatre: a single person in a long shapeless knitted cardigan, seen from behind, stands at the edge of a brightly lit stage, one hand holding the curtain, about to step out. On the stage stands a simple kitchen table and, behind it, one closed door.
-- [ ] **dressing-corridor** (needed): A shabby narrow backstage corridor. A square calm woman in black with a headset stands in the middle; around her nervous theatre people lean on the walls: a woman with pins in her mouth and a tape measure round her neck, two stagehands, a young woman in a hoodie. In front, seen from behind, a person holding the hose of an old vacuum cleaner.
-- [ ] **judith-mirror** (needed): A theatre dressing table with a big mirror framed with round light bulbs, vases of roses, sticks of make-up in a row, a folded newspaper crossword with a pen, a mug, and one long curl of orange peel. An empty chair with a handbag on it. A coat on a hook. No people.
+  - 2026-12-30: couldn't be drawn: Workers AI 400: {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (19db5bfe-4d98-4e10-9d7b-b35b8a110d01)","code":8007}],"success":false,"result":{},"messages":[]}
+- [x] **dressing-corridor** (received, try 1): A shabby narrow backstage corridor. A square calm woman in black with a headset stands in the middle; around her nervous theatre people lean on the walls: a woman with pins in her mouth and a tape measure round her neck, two stagehands, a young woman in a hoodie. In front, seen from behind, a person holding the hose of an old vacuum cleaner.
+- [x] **judith-mirror** (received, try 1): A theatre dressing table with a big mirror framed with round light bulbs, vases of roses, sticks of make-up in a row, a folded newspaper crossword with a pen, a mug, and one long curl of orange peel. An empty chair with a handbag on it. A coat on a hook. No people.
 - [ ] **stage-door-keeper** (needed): A tiny cosy cubbyhole with a hatch. A gentle old man of seventy-eight in a worn cardigan sits by a small gas fire with a kettle, a big open ledger on the ledge before him, a birdcage with a budgerigar, a board full of hanging keys. On the wall a framed photograph of a laughing old woman.
 - [ ] **prompt-desk** (needed): In the dark wings of a theatre a square woman of fifty in black with a headset sits at a glowing desk covered in switches and small screens, a thick ring binder open in front of her, a pencil behind each ear. She moves two mugs and a stapler about on the desk. Behind her ropes and the raw wooden back of a stage set.
 - [ ] **grey-cardigan** (needed): In a cluttered theatre wardrobe room full of costume rails, a plump woman with pins in her mouth kneels to pin the hem of a very long, much-darned knitted cardigan worn by a person seen from behind, arms held out, in front of a tall mirror. An electric torch hangs on a hook by the door.

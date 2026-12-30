@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2026-12-30": 19
+    "2026-12-30": 29
   },
   "sets": {
     "winter-post": {
@@ -382,14 +382,16 @@
       "model": "flux",
       "pictures": {
         "understudy-cover": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Seen from the dark wings of a theatre: a single person in a long shapeless knitted cardigan, seen from behind, stands at the edge of a brightly lit stage, one hand holding the curtain, about to step out. On the stage stands a simple kitchen table and, behind it, one closed door.",
           "notes": [
             {
               "date": "2026-12-30",
               "text": "couldn't be drawn: Workers AI 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (19db5bfe-4d98-4e10-9d7b-b35b8a110d01)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}"
             }
-          ]
+          ],
+          "current": 1,
+          "tries": 1
         },
         "dressing-corridor": {
           "status": "received",
@@ -406,49 +408,67 @@
           "tries": 1
         },
         "stage-door-keeper": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A tiny cosy cubbyhole with a hatch. A gentle old man of seventy-eight in a worn cardigan sits by a small gas fire with a kettle, a big open ledger on the ledge before him, a birdcage with a budgerigar, a board full of hanging keys. On the wall a framed photograph of a laughing old woman.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "prompt-desk": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In the dark wings of a theatre a square woman of fifty in black with a headset sits at a glowing desk covered in switches and small screens, a thick ring binder open in front of her, a pencil behind each ear. She moves two mugs and a stapler about on the desk. Behind her ropes and the raw wooden back of a stage set.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "grey-cardigan": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In a cluttered theatre wardrobe room full of costume rails, a plump woman with pins in her mouth kneels to pin the hem of a very long, much-darned knitted cardigan worn by a person seen from behind, arms held out, in front of a tall mirror. An electric torch hangs on a hook by the door.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "satsuma-director": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A brilliant, exhausted woman of forty with wild hair and two odd shoes sits on the floor of a tiny attic office, back against a filing cabinet, laptop on her knees, waving half a peeled satsuma. Orange peel all around her on the floor, a printer with a sheet of paper in it.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "gideon-sandwich": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A huge, splendid old actor of seventy in a waistcoat with a tea towel tucked in his collar sits in a small dressing room before a mirror with light bulbs, one arm flung out dramatically, a large half-eaten sandwich in his other hand.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "foyer-chair": {
-          "status": "needed",
+          "status": "received",
           "prompt": "The faded grand bar of an old theatre. A polite, worried man of fifty-five in a very good suit stands with a small glass beside a mantelpiece. Above him hangs an oil portrait of a sad man with a big moustache and the same nose. A bucket on the carpet catches a drip from the ceiling. A glass case holds a claw hammer.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "back-wall": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In the dark behind a theatre set, a person seen from behind kneels with an electric torch in the narrow gap behind a tall stack of leaning canvas scenery flats painted with trees and palaces. The torch beam shows a strip of peeled black paint and the edge and letterbox of an old house door in a brick wall.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "green-door": {
-          "status": "needed",
+          "status": "received",
           "prompt": "An ordinary old panelled house front door, half open, set in a black brick wall at the back of a theatre stage. In the doorway, in a space like a cupboard, an elegant woman of sixty with cobwebs in her hair, in a long knitted cardigan, sits on an upturned bucket holding a torch, smiling wryly. Stagehands peer in.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "wings-dark": {
-          "status": "needed",
+          "status": "received",
           "prompt": "The dark crowded wings of a theatre just before the show. In the middle, seen from behind, a person in a long cardigan holds a glass of water and a banana, facing the glowing edge of a closed curtain. On either side stagehands stand like people in a bus queue. A woman at a glowing desk raises one finger.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "first-entrance": {
           "status": "needed",

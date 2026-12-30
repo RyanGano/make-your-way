@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2026-12-29": 30
+    "2026-12-30": 10
   },
   "sets": {
     "winter-post": {
@@ -232,54 +232,92 @@
           "tries": 1
         },
         "card-table": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In an old railway dining car at night, a thin man of fifty with a spotted bow tie and long elegant hands sits at a table and lets playing cards fly in an arch from one hand to the other. A lamp with a fringed shade on the white tablecloth, a ham on a plate. Empty tables behind him.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "lowmoor-soldiers": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night. British soldiers of the First World War in caps and greatcoats sit on kitbags around a glowing brazier on a wooden platform, singing, holding steaming tin mugs. Rows of huts with lit windows behind them, lanterns hanging. A steam train stands at one side.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "guards-van": {
-          "status": "needed",
+          "status": "received",
           "prompt": "The inside of an old railway guard's van at night: a small iron stove with a kettle on top, a wooden stool, a tall brass brake wheel on a pillar, a peaked cap hanging on a nail, and a long shelf with a row of identical thick black books. A lantern lights it. No people.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "hiding-girl": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A little Edwardian girl of eight in a pinafore, one plait come undone, straw in her hair, crouches hiding behind a big old trunk with her knees up to her chin and both hands over her mouth, eyes shining with laughter. Straw on the floor.",
-          "notes": []
+          "notes": [
+            {
+              "date": "2026-12-30",
+              "try": 1,
+              "text": "came out in colour or on tinted paper; made black and white"
+            }
+          ],
+          "current": 1,
+          "tries": 1
         },
         "footplate-fire": {
-          "status": "needed",
+          "status": "received",
           "prompt": "On the open cab of an old steam locomotive at night, a cheerful teenage boy black with soot swings a shovel of coal into the blazing white firebox. On the other side the driver, an old man in a greasy cap and muffler, seen from behind, looks ahead through a round window. Sparks fly past.",
-          "notes": []
+          "notes": [
+            {
+              "date": "2026-12-30",
+              "try": 1,
+              "text": "came out in colour or on tinted paper; made black and white"
+            }
+          ],
+          "current": 1,
+          "tries": 1
         },
         "drawn-blinds": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In a dim old railway compartment with the window blinds pulled down, a small gentle old man with white hair, in a dark suit and knitted gloves, sits in the corner with his hat on his knees, looking up with a shy smile. One low lamp.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "arle-box": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night. An old railway signal box, a small wooden house with many windows raised on brick legs, a long steep outside staircase, stands lit by the moon beside a single railway track. Behind it the start of an iron bridge over a wide river. Racing clouds.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "broken-bridge": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Moonlit night. A long high iron railway bridge on tall thin columns goes out over a wide dark river from the left, and stops, broken off, in mid-air. Far away on the right the other half begins again. A great empty gap between the two halves with stars in it. Rough water below.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "red-lamp": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night on a railway line. A person in a long coat, seen from behind, stands between the rails holding a shining hand-lantern high above their head. Facing them, very close, towers the round black front of a huge old steam locomotive that has just stopped, steam and sparks around its wheels.",
-          "notes": []
+          "notes": [
+            {
+              "date": "2026-12-30",
+              "try": 1,
+              "text": "came out in colour or on tinted paper; made black and white"
+            }
+          ],
+          "current": 1,
+          "tries": 1
         },
         "stopped-train": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night. An old steam train stands still on a grassy bank by a river, its windows glowing. About twenty passengers in old-fashioned hats and coats of many different years have got down and stand quietly together on the grass. In front of them a big grey-whiskered guard holds his cap to his chest, head bowed.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "lamp-walk": {
           "status": "needed",

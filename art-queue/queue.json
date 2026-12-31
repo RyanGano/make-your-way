@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2026-12-31": 10
+    "2026-12-31": 20
   },
   "sets": {
     "winter-post": {
@@ -541,14 +541,18 @@
           "tries": 1
         },
         "crew-ropes": {
-          "status": "needed",
+          "status": "received",
           "prompt": "The whole wall of a stage kitchen, with its window and door, rises on ropes into the dark above a theatre stage. Underneath it, caught by the bright light, a dozen surprised stagehands and helpers stand in their socks in a row, one holding a painted tree. An actress in a long cardigan stares at them.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "paradise-row": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night, heavy rain. A big crowd of theatre-goers with coats over their heads stands in a narrow back street under a street lamp, facing the plain brick back of a theatre. A steel door stands open in the wall, bright light streaming out, and an elegant woman in a long cardigan with a raised fist stands on the sill.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         }
       }
     },
@@ -827,44 +831,72 @@
       "model": "flux",
       "pictures": {
         "unclaimed-cover": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, stands at the end of an immensely long aisle of towering shelves crammed with lost hats, umbrellas, trunks and clocks, holding a round striped hatbox with bright light shining out from under its lid. The light from the box streams along the dark shelves.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "unclaimed-counter": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A long wooden counter with a brass rail under a vast iron and glass railway station roof. Behind it a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, and shelves full of lost things reaching up out of sight. In front a long queue of odd travellers in coats, at the head a gentleman hugging an umbrella.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "unclaimed-hatbox": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, bends over a round striped hatbox with bright light shining out from under its lid, lifting the lid by one finger. The strong light falls on hands and face. A big tea urn and shelves in the shadows around.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "index-drawers": {
-          "status": "needed",
+          "status": "received",
           "prompt": "An enormous old cabinet of hundreds of tiny drawers with brass handles, several drawers sliding open by themselves, and a small slot from which a strip of blank cards pours out in a curl on to the floor. a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, reaches up to one drawer.",
-          "notes": []
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "came out in colour or on tinted paper; made black and white"
+            }
+          ],
+          "current": 1,
+          "tries": 1
         },
         "unclaimed-queue": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A long curling queue of peculiar travellers in a huge station hall: identical twins, a lady in a hat with one glove, a tall giraffe-necked gentleman. At the very end, far away and tiny, waits a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs, holding a small card in both hands.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "unclaimed-shelves": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A little hand-pumped rail trolley with a see-saw handle runs down a narrow dark aisle between towering shelves of umbrellas, boots, a rowing boat and a small lit lighthouse. On it a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, pumping, and a round striped hatbox with bright light shining out from under its lid.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "madam-orsolo": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A glossy upright magpie lady in a long evening coat and a great many necklaces, leans her elbows on a wooden counter, head on one side, one bright round eye fixed greedily on a striped hatbox on a shelf. She holds out a small blank card.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "miss-ply": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A tall thin stern lady made entirely of folded grey origami paper, wearing a folded paper hat and holding a big black book, sits very upright on a plain chair. a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, kneels beside her and carefully presses a blotter to her paper cuff.",
-          "notes": []
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "came out in colour or on tinted paper; made black and white"
+            }
+          ],
+          "current": 1,
+          "tries": 1
         },
         "platform-nought": {
           "status": "needed",

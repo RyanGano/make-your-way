@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2026-12-30": 29
+    "2026-12-31": 10
   },
   "sets": {
     "winter-post": {
@@ -471,54 +471,74 @@
           "tries": 1
         },
         "first-entrance": {
-          "status": "needed",
+          "status": "received",
           "prompt": "On a bright stage set of a simple old kitchen, seen from the back of the stage, a person in a long cardigan stands at the table holding a bread knife in the air over a loaf, frozen, listening. In front of them the blazing footlights and a great dark theatre full of faces. An old man in a waistcoat leans in at the kitchen window.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "act-two-table": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A dim stage set of a kitchen lit by one small lamp on a table. A lonely figure in a long cardigan, seen from behind, stands at a plain closed door, one hand just touching the latch. Everything else is deep black shadow.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "last-page": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Close view: an old man's trembling hands hold out one sheet of paper, softened and creased in four, with only four short faint lines of scribble in the middle of the empty page. Below it an open tin of birdseed with seeds spilling, and a budgerigar perched on the edge.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "act-three-latch": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Close view from the side: a hand from a knitted sleeve rests on the simple metal latch of a wooden door on a stage set. The back of the door is seen to be only canvas and thin wood held up by a brace and a weight. Beyond the lamp-light, rows of tense faces in the dark.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "green-door-stage": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A huge bare theatre stage stripped of all scenery, seen from the auditorium: ropes, ladders, a black brick back wall, and in the very middle of the wall one ordinary house front door with a step and a letterbox, lit by a single spotlight. Far in front of it one small figure in a long cardigan beside a chair and a lamp.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "wings-watching": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In the dark side of a stage a person in a long cardigan sits on an upturned bucket, seen from behind, a sheet of paper on the knee, watching. Beyond them in bright light an elegant woman of sixty in the same long cardigan stands at a kitchen table, both hands pressed flat on it, acting with her whole heart.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "two-harrows": {
-          "status": "needed",
+          "status": "received",
           "prompt": "On a dim stage kitchen set two people in identical long shapeless knitted cardigans: one an elegant woman of sixty cutting bread at the table, the other seen from behind by the stove, listening toward a closed door. One lamp. An astonished old man in a nightshirt looks in at the window.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "house-lights": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A frightened, brave woman of forty with wild hair and odd shoes stands alone in front of a huge closed theatre curtain, a half-peeled satsuma in her hand, facing rows of theatre seats full of people who look up at her, chandeliers blazing.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "soaked-rider": {
-          "status": "needed",
+          "status": "received",
           "prompt": "On a bare theatre stage by a single lamp, a dripping wet young delivery rider in a motorcycle helmet, wrapped in a long knitted cardigan, sits on a kitchen chair holding a mug in both hands and gazes out in wonder. An old actor in a nightshirt stands smiling beside him. A flat pizza box on the floor.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "winslow-latch": {
-          "status": "needed",
+          "status": "received",
           "prompt": "An old man of seventy-eight in a wet cardigan holds open an ordinary house door in a black brick wall, his free hand stretched out, palm up, into the rain. Beyond the door a quiet night street with a street lamp, a hedge and a parked van. Warm stage light behind him.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "crew-ropes": {
           "status": "needed",

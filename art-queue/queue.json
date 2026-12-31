@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2026-12-31": 20
+    "2026-12-31": 30
   },
   "sets": {
     "winter-post": {
@@ -899,54 +899,74 @@
           "tries": 1
         },
         "platform-nought": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A long low deserted railway platform in a dark tunnel, with one bench and one lit lamp on a bracket. An old black and brass steam train with one lamp in front glides in. On the bench sit a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, with a striped hatbox, and beside it a small figure.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "sergeant-tin": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A life-size clockwork tin soldier with a painted moustache and a big key in his back, stands stiffly to attention among hanging umbrellas in a dusty corner. a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, turns the big key in the middle of his back with both hands.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "captain-brack": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A big sad upright walrus in a sea captain's coat, with icicles in his moustache, cap in hand, stands with a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, at a gigantic window. Outside against black space and stars lies an old round-sterned ship with galleries and rows of windows, completely covered in frost and icicles.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "little-sun": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In a huge dark station hall a tiny round sun with short bright rays rises out of an open striped hatbox on a counter. Hundreds of travellers in the crowd take off their hats and gaze up with lit faces. Long shadows.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "pim-queue": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs, sits on the station floor beside a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, holding up a sheet of paper on which is drawn a simple circle with rays. Between them stands a round striped hatbox with bright light shining out from under its lid. Legs of the crowd all around.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "orsolo-gallery": {
-          "status": "needed",
+          "status": "received",
           "prompt": "An elegant dark room lined with tall glass cases of spotlit lost things: a harp, a cradle, a wooden leg, rows of rings. In the middle hangs a huge chandelier with an empty cage at its centre. Below it stands an empty glass case with a stool inside. a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, stands small in the doorway.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "griselda-engine": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In the bottom of a ship a gigantic folded organ-like engine shaped like a heart hangs in a cradle of iron ribs, thick with frost. a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, holds up a round striped hatbox with bright light shining out from under its lid, and ice melts. Crowds wrapped in curtains and hearthrugs watch from the galleries above.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "concourse-tea": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A little round tea stall with a striped awning and a big urn glows in the middle of a huge dark station hall while indoor rain falls. A very tall long-necked woman in an apron pours a cup for a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind. A striped hatbox on the counter. A lady with a single glove sits at a table.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "dolly-stairs": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Behind the walls: a narrow secret passage full of fat pipes, ladders and the backs of big clocks. a small whiskery rat in an apron and headscarf with a bucket and broom, with a candle stuck on her headscarf, shows a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, a row of polished buttons and a marble set out along a pipe.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "great-roof": {
-          "status": "needed",
+          "status": "received",
           "prompt": "High up under a gigantic arched iron and glass station roof a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, stands on a narrow walkway with both arms raised, hands cupped, calling down a blazing little sun. Far below the tiny crowd looks up. Sunbeams, a cloud, pigeons.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "thrip-envelope": {
           "status": "needed",

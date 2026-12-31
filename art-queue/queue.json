@@ -5,177 +5,315 @@
   "sets": {
     "winter-post": {
       "title": "The Winter Post",
-      "style": "Wordless bold black and white woodcut, like a block print from an old book of polar exploration. Large areas of solid black night sky with white strokes for northern lights, bare white paper for snow, strong carved lines. One simple clear scene, the main subject complete in the middle of the picture with empty space above and below it. Strictly black and white, no colour, no cream or tinted paper, no gray wash, no border. Nothing has writing on it.",
+      "style": "Wordless bold black and white woodcut, like a block print from an old book of travellers' tales. Strong carved lines, large areas of solid black, bare white paper for light and snow, no fine detail. One simple clear scene, the main subject complete in the middle of the picture with empty space above and below it. Strictly black and white, no colour, no cream or tinted paper, no gray wash, no border. Nothing has writing on it.",
       "model": "flux",
       "pictures": {
         "winter-post-cover": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A small dog sled with seven dogs, one gray dog alone in the lead, and a driver muffled in furs with a bag on the back runs across a vast white plain of snow. Above it a huge black night sky full of rippling curtains of northern lights and stars.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "had small spots of colour; made black and white while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "skarra-hut": {
-          "status": "received",
-          "prompt": "Inside a small wooden hut at night a tough old woman of sixty-six lies propped on a table, one leg bound between two wooden splints, holding out a leather mail bag. On a desk under the window a brass telegraph key. Through the window a line of telegraph poles and northern lights.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A tough, lean old woman with a weathered face and grey hair in a knot lies on her back on a long table under a blanket, propped on one elbow, holding out a plump leather mail bag by its strap. An oil lamp hangs over her. A small window shows black night.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the woman has three legs, and the room has no walls"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "seven-letters": {
-          "status": "received",
-          "prompt": "Close view from above of a wooden desk under an oil lamp: seven very different envelopes laid out in a row, one long and pale, one small with a thick black edge, one square corded parcel with wax seals, one battered and crossed with scribbles, one old and creased. A mittened hand rests at the edge.",
+          "status": "needed",
+          "prompt": "Close view from above of a dark wooden desk in lamplight. Seven sealed envelopes lie face down in one neat row, showing only their pointed flaps and round wax seals, all different sizes; one has a thick black edge. An oil lamp stands at the side.",
           "notes": [
             {
               "date": "2026-12-29",
               "try": 1,
               "text": "came out in colour or on tinted paper; made black and white"
+            },
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: lettering, and not seven letters"
             }
           ],
           "current": 1,
           "tries": 1
         },
         "aud-chair": {
-          "status": "received",
-          "prompt": "A fierce old woman in a big armchair by an iron stove, one leg in wooden splints resting on a barrel, a broken pipe in her hand, holds out a pair of long wolfskin mittens to a person in a fur hood, seen from behind.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A tough, lean old woman with a weathered face and grey hair in a knot sits in a big armchair beside an iron stove, one bandaged leg stretched out on a small barrel, holding a glass in both hands and looking hard at us. Firelight and deep black shadows.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: it shows a bearded man, sitting outdoors in the snow"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "shore-ice": {
-          "status": "received",
-          "prompt": "Night. A dog has broken through smooth thin ice up to its chest, front paws on the edge. A person in furs lies flat on the ice holding its harness with both hands. Behind them the other sled dogs sit back, holding the line tight. Dark cliffs and northern lights.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Night. A sled dog has fallen through the ice: only its head and front paws show above a round hole of black water. In front of it a person in a hooded fur coat lies flat on the white ice and grips its collar with both hands. Dark cliffs behind.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the dog lies on the hole looking pleased, and nobody is holding it"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "halfway-house": {
-          "status": "received",
-          "prompt": "A tiny snug turf hut with one room: an iron stove, a shelf with four good cups, loaves of bread on a table. A thin, tidy man of forty-five with flour on his arms stands by a lamp, one hand on the table, staring at an envelope with wonder.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A thin, tidy man of forty-five in an apron, with floury forearms, stands close to a lamp holding a sheet of plain paper by its edges, wonder on his face. Behind him an iron stove, two loaves of bread, and a shelf with four cups.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: nearly right, but there is lettering on the towel, and stars on the ceiling"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "hask-sled": {
-          "status": "received",
-          "prompt": "Night on the shore ice. A stiff, clean-shaven man in a splendid fur coat stands beside a long low racing sled with a lamp at its prow, holding a pocket watch up to the light. Nine perfectly matched dogs sit in a neat double row. Cliffs behind.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Night on wide white ice, plain black sky. A stiff, upright, clean-shaven man of fifty in a splendid long fur coat and fur hat stands and looks at a round pocket watch in his palm. Beside him nine identical dogs sit in two neat straight rows in front of a long low sled.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: a ship with lettering in the sky, and he has a beard and a light bulb"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "snow-camp": {
-          "status": "received",
-          "prompt": "Cutaway view of a snow cave in a deep drift at night: inside, by one candle, a person in furs sits among seven sleeping dogs with a mail bag on the knees. Above, on top of the drift, a lantern hangs from a pole under a sky of stars.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Inside a small round cave dug in the snow, lit by one candle: a person in a hooded fur coat sits asleep against the curved white wall, half buried under a heap of sleeping sled dogs curled round each other. A leather satchel hangs beside them. Black shadows.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the mail bag looks like a pig, and the lantern hangs from nothing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "aud-letter": {
-          "status": "received",
-          "prompt": "By the light of a hanging lantern in a dark stable, two hands hold open an old, much-folded sheet of paper covered in faint wavy lines. A one-eared gray sled dog lies watching across the doorway, snow blowing in behind.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A person in a fur coat, seen from behind, sits on a bale of straw in a dark stable under a hanging lantern, head bent over an old, much-folded sheet of paper. Beside them lies a grey sled dog with only one ear, watching.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the page is covered with lettering"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "the-fork": {
-          "status": "received",
-          "prompt": "Night and blowing snow. Two tall stone cairns stand side by side at a parting of trails; to the right a flat frozen sea, to the left a steep mountain pass with a line of telegraph poles, one of them fallen. A dog sled and a small driver stand between the cairns.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Night, blowing snow. Two tall cairns of piled stones stand side by side like gateposts in the middle of a white plain. Between them, small, a dog sled has stopped. On the right the land is perfectly flat; on the left rise steep jagged mountains.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: only one cairn, and the two ways cannot be told apart"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "sea-ice": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A wide sheet of sea ice under the moon, split by a long black crack of open water. A dog sled tips backward into the crack, two dogs swimming, while on the far side the lead dogs lie flat on the ice, hauling with all their strength. The driver clings to the sled.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "had small spots of colour; made black and white while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "the-comb": {
-          "status": "received",
-          "prompt": "A narrow mountain pass at night between two jagged spines of rock like the teeth of a comb, snow streaming sideways. A person bent double pushes a dog sled past a leaning telegraph pole. Far below on the slope behind, one tiny light.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "A blizzard at night in a steep mountain pass between jagged black rocks. A person in a hooded fur coat, bent double against the wind, clings with one arm to a leaning telegraph pole. Snow streams sideways in long white lines across the black sky. Far off, the next pole.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: two people, and the dogs are not pulling the sled"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "pole-wire": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A person in furs kneels in deep snow beside a fallen telegraph pole, holding two ends of broken wire together with bare hands, sparks flying, ear bent to a tiny brass instrument. Curtains of northern lights pour down the sky and run along the wire.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "shore-night": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Night on a frozen shore. A dog sled runs along a narrow strip of ice beside smoking black open water. Far ahead across a bay one single lamp shines low in the window of a small house.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "man-on-skis": {
-          "status": "received",
-          "prompt": "In a circle of lantern light on a snowy pass an exhausted bearded young man, covered with ice, on two skis of different lengths, a sack over his shoulders, kneels with his arms round a gray one-eared sled dog that rests its forehead on his chest.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Night, snow. A tired young man with a thick beard full of ice kneels on his skis and hugs a grey sled dog with only one ear, his face pressed into its neck, eyes shut. On the side of the dog's head facing us there is no ear, only smooth fur. Plain black sky with stars.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: strong picture, but the dog must have one ear, like Magistrate; if no new one is better, go back to try 1"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "kettle-hut": {
-          "status": "received",
-          "prompt": "A long low hospital hut at night with two rows of small beds full of children under blankets, a big iron stove in the middle with a steaming pan. A tired woman doctor in an apron bends over one bed; a person in a fur coat sits holding a small boy upright and a lamp.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A long room with a row of small beds, a sleeping child in each. In front a tired young woman doctor in an apron, her hair scraped back, sits on the edge of a bed and lays her hand on a small boy's forehead. One lamp, deep black shadows.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: a black grinning face in a hood, moons indoors, and an open fire in a tub"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "two-envelopes": {
-          "status": "received",
-          "prompt": "Close view: under a lamp two envelopes lie side by side on a table, one small with a thick black edge, one battered with a smudged stamp. A woman's hand holds a round magnifying lens over them.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Close view of a dark table top in lamplight. Two sealed envelopes lie side by side, face down: a small one with a thick black edge and a bigger, crumpled, dirty one. A round magnifying glass with a wooden handle lies on top of them. Small medicine bottles at the back. No people.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: outdoors, one envelope, too many fingers"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "overturned-sled": {
-          "status": "received",
-          "prompt": "In a snowy gully at blue noon a long fine sled lies on its side with a broken runner, nine dogs tangled in a heap, and a dignified man in a fur coat stands stuck in snow up to his thighs holding a pocket watch. A person in furs climbs down to him. Far off a lighthouse beam.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "A deep snowy gully with a pale sky. A clean-shaven man of fifty in a splendid long fur coat and fur hat stands buried up to his waist in the snow, very dignified, looking at a round pocket watch. Beside him a long wooden sled lies tipped on its side. A few dogs lie curled in the snow round him.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the sled is a machine, and he is not stuck in the snow"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "cape-light": {
-          "status": "received",
-          "prompt": "The lamp room at the top of a lighthouse at night: a huge many-faceted glass lens blazing with light, and a tiny bandy-legged old keeper in a brass-buttoned coat polishing a rail with a rag. Beyond the windows black sky, white breakers and rocks like broken teeth.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Inside the round glass room at the top of a lighthouse at night. In the middle stands an enormous glass lens, taller than a man, made of many rings, blazing with white rays. Beside it a tiny bow-legged old man in a coat with brass buttons polishes a rail with a rag. Black night outside the windows.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: he stands outside on a balcony with a small lamp; it should be the great lens room"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "dark-light": {
-          "status": "received",
-          "prompt": "Night. A tall lighthouse stands dark and unlit on a cliff. Below it on a ledge of rock people swing many lanterns beside a crowd of dogs, waves breaking over them, while a two-masted ship covered with ice comes dangerously close to the rocks.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "A black night and a rough sea. On a cliff the tall black shape of a lighthouse with no light in it. Close under the cliff a two-masted sailing ship leans over in the waves. On the rocks in front, small, three people hold up shining lanterns.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the lighthouse stands on a ship, and somebody rides a dog"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "nettle-kitchen": {
-          "status": "received",
-          "prompt": "A warm crowded kitchen hung from wall to wall with fishing nets. A big, strong, cheerful woman with a long thick plait wipes her hands on her apron. A thin girl of sixteen sits on a wood box with a knife. A brass ship's lamp shines in the window; one empty chair stands pulled out from the table.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A big, broad, cheerful woman of fifty-five with one long thick plait over her shoulder stands wiping her hands on her apron. Fishing nets hang all round her like curtains. A brass ship's lamp shines in the window behind her, and beside her stands one empty wooden chair.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: Tove is a small child, Marit has no plait, and there is sky on the ceiling"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "net-shed": {
-          "status": "received",
-          "prompt": "A long dark shed full of nets, corks and barrels, lit by one hanging lantern. A thin fierce girl of sixteen with folded arms faces a tired person in furs, seen from behind, sitting on a heap of nets with a mail bag on the knees.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A thin, fierce girl of sixteen in a heavy coat, her hair pinned up, stands with folded arms and chin stuck out, glaring at us. Behind her, piles of fishing nets, corks and barrels, and one lantern on a hook. Deep black shadows.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the Post looks like an ape"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "lamp-window": {
-          "status": "received",
-          "prompt": "Night, deep snow. A small wooden house beside a frozen bay, one window glowing with a brass lamp turned up high. In the open doorway a big woman with a long plait throws up her hands at a snow-covered young man on skis. A dog sled waits in the yard.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Deep snow at night, plain black sky. A small wooden house with a big bright lamp in its one window, throwing a long beam of white light over the snow. In the open doorway a big woman with a long plait holds a snow-covered young man tight in her arms. Two skis lie dropped in the snow.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the woman is on skis, the lamp in the window is missing, and the son too"
+            }
+          ],
           "current": 1,
           "tries": 1
         }
-      }
+      },
+      "history": [
+        {
+          "date": "2026-12-31",
+          "why": "Only 4 of 23 worked. The style asked for black night sky and northern lights in every picture, so indoor scenes came out open to the stars; and the scenes held too many people and things. New style without the sky, indoor scenes say so, and each scene has one or two figures. Pictures kept from the first round stay approved.",
+          "style": "Wordless bold black and white woodcut, like a block print from an old book of polar exploration. Large areas of solid black night sky with white strokes for northern lights, bare white paper for snow, strong carved lines. One simple clear scene, the main subject complete in the middle of the picture with empty space above and below it. Strictly black and white, no colour, no cream or tinted paper, no gray wash, no border. Nothing has writing on it.",
+          "model": "flux"
+        }
+      ],
+      "trial": [
+        "winter-post-cover",
+        "skarra-hut",
+        "seven-letters"
+      ]
     },
     "marrowby": {
       "title": "The Last Train to Marrowby",
@@ -183,194 +321,292 @@
       "model": "flux",
       "pictures": {
         "marrowby-cover": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Night fog. An old black steam locomotive of the 1890s with a tall chimney and a single bright headlamp comes slowly out of the fog toward the viewer, steam drifting around it. On the empty platform beside the track one small person in a long coat and hat, seen from behind, stands waiting with a bag. One lamp post.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "thornley-platform": {
-          "status": "received",
-          "prompt": "A long empty railway platform at night in thick fog. One glowing lamp on a post, one wooden bench. At the edge of the platform a solitary person in a long coat, hat and scarf, seen from behind, a bag between the feet, looks down the rails to a faint smear of light in the distance.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Solid black night sky fills the whole background. An empty railway platform seen from one end: one old lamp post shining, one empty wooden bench under it, thick white fog hiding the rails. At the platform edge a person in a long dark coat and a brimmed hat, seen from behind, alone, a bag beside the feet.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: a stray seated figure floats in the fog, and it reads as daylight"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "sock-knitter": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Inside an old railway compartment at night, a small neat old woman in a black straw hat decorated with cherries sits in the corner by the dark window, holding four knitting needles with a half-finished sock on them. A gas lamp overhead.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "chairman-watch": {
-          "status": "received",
-          "prompt": "A large, handsome, elderly Victorian gentleman in an overcoat with a thick fur collar, a flower in his buttonhole, stands in a luxurious old railway compartment with buttoned plush seats and a fringed gas lamp, staring at an open pocket watch in his hand. Black night in the window.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "A large, handsome, white-haired Victorian gentleman in a heavy overcoat with a thick fur collar, a white flower in his buttonhole, stands holding up a big round pocket watch on a long chain. Behind him a buttoned plush seat and a black train window.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: he holds something like a mobile phone, not a watch"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "luggage-van": {
-          "status": "received",
+          "status": "ok",
           "prompt": "The dark inside of an old wooden railway luggage van stacked to the roof with trunks, hatboxes, a birdcage with its door open, a violin, half a rowing boat, and in the middle an unfinished carved wooden rocking-horse without a mane. One small barred window lets in pale light. No people.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "ticket-guard": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A big, sad, grey-whiskered railway guard in a peaked cap and a long dark buttoned coat, a lantern on his arm, stands in the narrow corridor of an old train and holds out one small blank card to the viewer. Small gas flames along the wall, night in the windows.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "candle-clock": {
-          "status": "received",
-          "prompt": "A tiny wooden country railway platform at night with a hedge behind it. Under a lamp post with a large round clock stands a shy young Victorian man in a hat too big for him, holding a small paper bag, waiting. A little mist. Nobody else.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Solid black night sky fills the whole background. A small wooden country platform with a hedge behind. Under one shining lamp post a shy young Victorian man, in a bowler hat much too big for him, his collar turned up, holds a small plain paper cone of roasted chestnuts and waits. Nobody else.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: lettering on the bag, and the clock hands are wrong (it stands at two minutes to twelve)"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "card-table": {
-          "status": "received",
+          "status": "ok",
           "prompt": "In an old railway dining car at night, a thin man of fifty with a spotted bow tie and long elegant hands sits at a table and lets playing cards fly in an arch from one hand to the other. A lamp with a fringed shade on the white tablecloth, a ham on a plate. Empty tables behind him.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "lowmoor-soldiers": {
-          "status": "received",
-          "prompt": "Night. British soldiers of the First World War in caps and greatcoats sit on kitbags around a glowing brazier on a wooden platform, singing, holding steaming tin mugs. Rows of huts with lit windows behind them, lanterns hanging. A steam train stands at one side.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Solid black night sky fills the whole background. Four young British soldiers of the First World War in caps and long greatcoats sit close together on their kitbags round an iron brazier full of glowing coals, singing, with steaming tin mugs. Behind them a row of wooden huts with lit windows.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: a good scene, but with a signature in the corner"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "guards-van": {
-          "status": "received",
+          "status": "ok",
           "prompt": "The inside of an old railway guard's van at night: a small iron stove with a kettle on top, a wooden stool, a tall brass brake wheel on a pillar, a peaked cap hanging on a nail, and a long shelf with a row of identical thick black books. A lantern lights it. No people.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "hiding-girl": {
-          "status": "received",
-          "prompt": "A little Edwardian girl of eight in a pinafore, one plait come undone, straw in her hair, crouches hiding behind a big old trunk with her knees up to her chin and both hands over her mouth, eyes shining with laughter. Straw on the floor.",
+          "status": "needed",
+          "prompt": "A little Edwardian girl of eight in a white pinafore, one plait come undone, squeezed into the dark narrow gap between a big old trunk and a wooden wall, knees up to her chin, both hands clapped over her mouth to stop herself laughing, eyes bright and merry. Loose straw all round her. Solid black shadow behind.",
           "notes": [
             {
               "date": "2026-12-30",
               "try": 1,
               "text": "came out in colour or on tinted paper; made black and white"
+            },
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: she looks sad, and sits out in the open; she should be hiding and trying not to laugh"
             }
           ],
           "current": 1,
           "tries": 1
         },
         "footplate-fire": {
-          "status": "received",
-          "prompt": "On the open cab of an old steam locomotive at night, a cheerful teenage boy black with soot swings a shovel of coal into the blazing white firebox. On the other side the driver, an old man in a greasy cap and muffler, seen from behind, looks ahead through a round window. Sparks fly past.",
+          "status": "needed",
+          "prompt": "Inside the cab of an old steam locomotive at night. A cheerful teenage boy with a sooty face and rolled sleeves swings a shovel of coal towards the open round door of the firebox, which blazes pure white and lights him up. Black shadows, brass pipes, flying sparks.",
           "notes": [
             {
               "date": "2026-12-30",
               "try": 1,
               "text": "came out in colour or on tinted paper; made black and white"
+            },
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: wrong scene (outside the engine) and lettering"
             }
           ],
           "current": 1,
           "tries": 1
         },
         "drawn-blinds": {
-          "status": "received",
-          "prompt": "In a dim old railway compartment with the window blinds pulled down, a small gentle old man with white hair, in a dark suit and knitted gloves, sits in the corner with his hat on his knees, looking up with a shy smile. One low lamp.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "In the corner seat of a dim old railway compartment sits a small, gentle, white-haired old man in a dark suit and knitted gloves, holding his hat on his knees with both hands, bareheaded, smiling shyly. Next to him the window is covered by a plain dark blind pulled right down. One small lamp above. Deep black shadows.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: most of the picture is empty, there is no compartment, and the hat should be on his knees"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "arle-box": {
-          "status": "received",
-          "prompt": "Night. An old railway signal box, a small wooden house with many windows raised on brick legs, a long steep outside staircase, stands lit by the moon beside a single railway track. Behind it the start of an iron bridge over a wide river. Racing clouds.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Solid black night sky fills the whole background. A full moon. An old railway signal box, a small wooden house full of shining windows, stands high on brick legs beside a single track, with a long steep outside staircase. Behind it, black against the moonlight, an iron bridge begins over a wide river.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: reads as daylight, and has a sign with letters"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "broken-bridge": {
-          "status": "received",
-          "prompt": "Moonlit night. A long high iron railway bridge on tall thin columns goes out over a wide dark river from the left, and stops, broken off, in mid-air. Far away on the right the other half begins again. A great empty gap between the two halves with stars in it. Rough water below.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Solid black night sky fills the whole background. A wide moonlit river. From the left bank half an iron railway bridge on tall thin legs sticks out over the water and ends suddenly in jagged broken girders. Far away on the right bank stands the other broken half. Between them nothing but stars and open sky.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the bridge is whole; the missing middle is the point"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "red-lamp": {
-          "status": "received",
-          "prompt": "Night on a railway line. A person in a long coat, seen from behind, stands between the rails holding a shining hand-lantern high above their head. Facing them, very close, towers the round black front of a huge old steam locomotive that has just stopped, steam and sparks around its wheels.",
+          "status": "needed",
+          "prompt": "Solid black night sky fills the whole background. A person in a long dark coat and a brimmed hat, seen from behind, stands between the rails holding a small square lantern high above the head. Straight ahead the huge plain black round front of an old steam locomotive towers over them, wrapped in white steam, sparks flying from its wheels.",
           "notes": [
             {
               "date": "2026-12-30",
               "try": 1,
               "text": "came out in colour or on tinted paper; made black and white"
+            },
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: numbers on the engine, and a white sky"
             }
           ],
           "current": 1,
           "tries": 1
         },
         "stopped-train": {
-          "status": "received",
-          "prompt": "Night. An old steam train stands still on a grassy bank by a river, its windows glowing. About twenty passengers in old-fashioned hats and coats of many different years have got down and stand quietly together on the grass. In front of them a big grey-whiskered guard holds his cap to his chest, head bowed.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Solid black night sky fills the whole background. In front, large, a big grey-whiskered railway guard in a long buttoned coat stands with bowed bare head, holding his peaked cap against his chest. Behind him, small, a quiet crowd of people in old-fashioned hats stands on the grass before the lit windows of a train.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: Thring should be the focus, with his whiskers and his cap in his hands; letters on the engine"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "lamp-walk": {
-          "status": "received",
-          "prompt": "A long, high railway bridge at night seen from the side. A small person in a long coat walks along it holding a bright lantern out in front, and close behind them an old steam train with glowing windows follows slowly. Under part of the bridge there is nothing but air and stars. River far below.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Solid black night sky fills the whole background. Seen from the side: a high thin iron railway bridge over a deep river. A small person in a long coat walks along the rails holding one bright lantern out in front, and an old steam train with glowing windows creeps along close behind. Stars all round.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: reads as daylight, with a solid stone bridge and stray lamps"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "halt-dawn": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Early morning in the country. A ruined, overgrown railway platform, only a few broken bricks and posts, thistles and long grass. On an old bench sits one person in a long coat and hat, seen from behind, alone, a thermos flask beside them. Pale sunrise behind a hedge.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "two-socks": {
-          "status": "received",
-          "prompt": "Close view of a young soldier's two feet stretched out in thick hand-knitted socks, an old woman's hands pulling one of the socks up smooth at the ankle. A ball of wool and knitting needles on the wooden floor, a pair of army boots beside them.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "A pair of thick grey hand-knitted socks, just finished, lying side by side on a wooden bench, one a little paler at the heel. Next to them a ball of wool, four knitting needles, a small mouth-organ and a black straw hat decorated with cherries. No people.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the sock and foot are mangled"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "cord-meadow": {
-          "status": "received",
-          "prompt": "A moonlit meadow with a winding stream. An old steam train has stopped in the middle of the grass. Elegant passengers in old-fashioned clothes picnic from a big hamper, paddle in the stream with their trousers rolled up and dance, while a few astonished sheep look on.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Solid black night sky fills the whole background. A full moon over a meadow with a winding stream. Victorian gentlemen with rolled-up trousers and ladies holding up their long skirts paddle in the stream, laughing. Two astonished sheep watch. Behind them a line of railway carriages with lit windows stands in the grass.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: a number on the engine, and none of the passengers"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "river-morning": {
-          "status": "received",
-          "prompt": "A calm clear morning on a wide river. Old broken stone bridge piers stand in the water one after another, a gull on one of them, a heron in the shallows. On the grassy bank a small old square railway lantern stands alone, still burning.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "In front, large, a small old square railway hand-lantern with a round lens and a wire handle stands in the wet grass on a river bank, its flame still burning. Behind it a wide calm river in the early morning, a row of old broken stone piers standing in the water with a gull on each, and one heron.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: a street lamp instead of the hand-lamp, which is the point of the scene"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "newspaper-lamp": {
-          "status": "received",
-          "prompt": "A quiet country churchyard on a bright morning. On the stone edge of a simple grave a pair of hands lights the wick of an old square iron-and-brass railway lantern. The headstone behind it is plain and smooth. Long grass, a church tower far off.",
+          "status": "needed",
+          "prompt": "In front, large, a small old square railway hand-lantern with a round lens and a wire handle stands burning on the stone kerb of a simple grave. Behind it a smooth plain headstone, long grass, dark yew trees and a church tower. Dense careful pen hatching. No people.",
           "notes": [
             {
               "date": "2026-12-30",
               "try": 1,
               "text": "came out in colour or on tinted paper; made black and white"
+            },
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: a hand without an arm, thin and unfinished beside the rest of the set"
             }
           ],
           "current": 1,
           "tries": 1
         },
         "marrowby-station": {
-          "status": "received",
-          "prompt": "A joyful crowd in Edwardian Sunday clothes on a railway platform at first light, throwing hats in the air and embracing passengers who step down from an old steam train. In the middle a small old man in a dark suit and hat stands looking about him in wonder.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Early morning on a small country railway station. A joyful crowd in Edwardian best clothes embraces the passengers getting down from an old wooden railway carriage; flat caps and straw hats fly in the air. In the middle, larger, a small white-haired old man in a dark suit holds his hat in his hand and looks about him in wonder.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: a modern train, with a man sitting on its roof"
+            }
+          ],
           "current": 1,
           "tries": 1
         }
@@ -382,7 +618,7 @@
       "model": "flux",
       "pictures": {
         "understudy-cover": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Seen from the dark wings of a theatre: a single person in a long shapeless knitted cardigan, seen from behind, stands at the edge of a brightly lit stage, one hand holding the curtain, about to step out. On the stage stands a simple kitchen table and, behind it, one closed door.",
           "notes": [
             {
@@ -394,161 +630,257 @@
           "tries": 1
         },
         "dressing-corridor": {
-          "status": "received",
-          "prompt": "A shabby narrow backstage corridor. A square calm woman in black with a headset stands in the middle; around her nervous theatre people lean on the walls: a woman with pins in her mouth and a tape measure round her neck, two stagehands, a young woman in a hoodie. In front, seen from behind, a person holding the hose of an old vacuum cleaner.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "A narrow shabby backstage corridor with a row of dressing-room doors. A plump woman with a tape measure round her neck, two young stagehands in black and a young woman in a hoodie lean against the walls, all pretending to be calm and all looking the same way, at one half-open door. An old upright vacuum cleaner stands in front.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the headset microphone looks like a cigar in her mouth"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "judith-mirror": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A theatre dressing table with a big mirror framed with round light bulbs, vases of roses, sticks of make-up in a row, a folded newspaper crossword with a pen, a mug, and one long curl of orange peel. An empty chair with a handbag on it. A coat on a hook. No people.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "had small spots of colour; made black and white while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "stage-door-keeper": {
-          "status": "received",
-          "prompt": "A tiny cosy cubbyhole with a hatch. A gentle old man of seventy-eight in a worn cardigan sits by a small gas fire with a kettle, a big open ledger on the ledge before him, a birdcage with a budgerigar, a board full of hanging keys. On the wall a framed photograph of a laughing old woman.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "A tiny cosy cubbyhole. A gentle old man of seventy-eight in a worn knitted cardigan sits holding a mug of tea beside a small glowing gas fire. By him a birdcage with a budgerigar and a steaming kettle. The wall behind him is covered with rows of keys on hooks.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: two signs full of lettering, and no fire"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "prompt-desk": {
-          "status": "received",
+          "status": "ok",
           "prompt": "In the dark wings of a theatre a square woman of fifty in black with a headset sits at a glowing desk covered in switches and small screens, a thick ring binder open in front of her, a pencil behind each ear. She moves two mugs and a stapler about on the desk. Behind her ropes and the raw wooden back of a stage set.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "grey-cardigan": {
-          "status": "received",
-          "prompt": "In a cluttered theatre wardrobe room full of costume rails, a plump woman with pins in her mouth kneels to pin the hem of a very long, much-darned knitted cardigan worn by a person seen from behind, arms held out, in front of a tall mirror. An electric torch hangs on a hook by the door.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "In a theatre wardrobe room a person seen from behind stands with both arms held straight out sideways, wearing a long shapeless knitted cardigan that comes to the knees, full of darns. A plump woman with pins between her lips kneels on the floor beside them, pinning up the hem. Rails of costumes behind.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the arms of the two people run into each other"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "satsuma-director": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A brilliant, exhausted woman of forty with wild hair and two odd shoes sits on the floor of a tiny attic office, back against a filing cabinet, laptop on her knees, waving half a peeled satsuma. Orange peel all around her on the floor, a printer with a sheet of paper in it.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "had small spots of colour; made black and white while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "gideon-sandwich": {
-          "status": "received",
-          "prompt": "A huge, splendid old actor of seventy in a waistcoat with a tea towel tucked in his collar sits in a small dressing room before a mirror with light bulbs, one arm flung out dramatically, a large half-eaten sandwich in his other hand.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "A huge splendid old actor of seventy in a waistcoat, a tea towel tucked into his collar like a bib, sits in front of a mirror framed with round light bulbs. In one hand he holds up a very big half-eaten sandwich; the other arm is flung out grandly.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: a sign with lettering, and no sandwich"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "foyer-chair": {
-          "status": "received",
+          "status": "ok",
           "prompt": "The faded grand bar of an old theatre. A polite, worried man of fifty-five in a very good suit stands with a small glass beside a mantelpiece. Above him hangs an oil portrait of a sad man with a big moustache and the same nose. A bucket on the carpet catches a drip from the ceiling. A glass case holds a claw hammer.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "had small spots of colour; made black and white while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "back-wall": {
-          "status": "received",
-          "prompt": "In the dark behind a theatre set, a person seen from behind kneels with an electric torch in the narrow gap behind a tall stack of leaning canvas scenery flats painted with trees and palaces. The torch beam shows a strip of peeled black paint and the edge and letterbox of an old house door in a brick wall.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Darkness. A person seen from behind kneels on the floor and shines a flashlight on a black-painted brick wall. The round beam lights up the lower half of an old closed panelled house door with a letterbox, set in the wall. Tall leaning canvas scenery painted with trees looms on both sides.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the hidden door, the point of the scene, is missing; it shows an open doorway"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "green-door": {
-          "status": "received",
-          "prompt": "An ordinary old panelled house front door, half open, set in a black brick wall at the back of a theatre stage. In the doorway, in a space like a cupboard, an elegant woman of sixty with cobwebs in her hair, in a long knitted cardigan, sits on an upturned bucket holding a torch, smiling wryly. Stagehands peer in.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "A single old panelled house front door stands wide open in a black brick wall. Inside, in a bare dark cupboard, an elegant woman of sixty with cobwebs in her short hair, in a long shapeless knitted cardigan that comes to the knees, sits on an upturned bucket with a switched-off flashlight in her lap, smiling wryly.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: she holds a burning torch, in glasses, between double doors"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "wings-dark": {
-          "status": "received",
+          "status": "ok",
           "prompt": "The dark crowded wings of a theatre just before the show. In the middle, seen from behind, a person in a long cardigan holds a glass of water and a banana, facing the glowing edge of a closed curtain. On either side stagehands stand like people in a bus queue. A woman at a glowing desk raises one finger.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "had small spots of colour; made black and white while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "first-entrance": {
-          "status": "received",
-          "prompt": "On a bright stage set of a simple old kitchen, seen from the back of the stage, a person in a long cardigan stands at the table holding a bread knife in the air over a loaf, frozen, listening. In front of them the blazing footlights and a great dark theatre full of faces. An old man in a waistcoat leans in at the kitchen window.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "A bright stage set of a simple old kitchen: one table with a loaf of bread, one window, one closed door. A person in a long shapeless knitted cardigan that comes to the knees, seen from behind, stands at the table with a bread knife stopped in mid-air, listening. At the open window an old man in a waistcoat leans in. All round the set, solid black darkness.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: the audience is sitting in the kitchen"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "act-two-table": {
-          "status": "received",
-          "prompt": "A dim stage set of a kitchen lit by one small lamp on a table. A lonely figure in a long cardigan, seen from behind, stands at a plain closed door, one hand just touching the latch. Everything else is deep black shadow.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "One small lamp on a bare wooden table makes a pool of light. A lonely figure in a long shapeless knitted cardigan that comes to the knees, seen from behind, stands at a plain closed wooden door, one hand resting on its latch. Everything else is solid black shadow.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: lettering on the wall"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "last-page": {
-          "status": "received",
-          "prompt": "Close view: an old man's trembling hands hold out one sheet of paper, softened and creased in four, with only four short faint lines of scribble in the middle of the empty page. Below it an open tin of birdseed with seeds spilling, and a budgerigar perched on the edge.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Close view of a small table in lamplight: an old open tin full of birdseed, spilled seeds all round it, and a plain sheet of paper folded in four, soft and worn at the folds, half pulled out of the tin by an old man's wrinkled hand. A small budgerigar stands on the rim of the tin, watching.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: lettering on the page, and the budgerigar is in a tin"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "act-three-latch": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Close view from the side: a hand from a knitted sleeve rests on the simple metal latch of a wooden door on a stage set. The back of the door is seen to be only canvas and thin wood held up by a brace and a weight. Beyond the lamp-light, rows of tense faces in the dark.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "green-door-stage": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A huge bare theatre stage stripped of all scenery, seen from the auditorium: ropes, ladders, a black brick back wall, and in the very middle of the wall one ordinary house front door with a step and a letterbox, lit by a single spotlight. Far in front of it one small figure in a long cardigan beside a chair and a lamp.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "wings-watching": {
-          "status": "received",
+          "status": "ok",
           "prompt": "In the dark side of a stage a person in a long cardigan sits on an upturned bucket, seen from behind, a sheet of paper on the knee, watching. Beyond them in bright light an elegant woman of sixty in the same long cardigan stands at a kitchen table, both hands pressed flat on it, acting with her whole heart.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "two-harrows": {
-          "status": "received",
+          "status": "ok",
           "prompt": "On a dim stage kitchen set two people in identical long shapeless knitted cardigans: one an elegant woman of sixty cutting bread at the table, the other seen from behind by the stove, listening toward a closed door. One lamp. An astonished old man in a nightshirt looks in at the window.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "house-lights": {
-          "status": "received",
-          "prompt": "A frightened, brave woman of forty with wild hair and odd shoes stands alone in front of a huge closed theatre curtain, a half-peeled satsuma in her hand, facing rows of theatre seats full of people who look up at her, chandeliers blazing.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Seen from the front: a tired, brave woman of forty with wild hair and two odd shoes stands alone on the edge of a stage, small in front of an enormous closed theatre curtain with deep folds, facing us, holding a half-peeled satsuma. In front of her the dark backs of the heads of the audience. Blazing chandeliers above.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: she looks like a child, and she faces the stage from among the audience"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "soaked-rider": {
-          "status": "received",
-          "prompt": "On a bare theatre stage by a single lamp, a dripping wet young delivery rider in a motorcycle helmet, wrapped in a long knitted cardigan, sits on a kitchen chair holding a mug in both hands and gazes out in wonder. An old actor in a nightshirt stands smiling beside him. A flat pizza box on the floor.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "A bare dark theatre stage with one lamp on a stand. In its light a soaking wet young man in a motorcycle helmet, with a long knitted cardigan round his shoulders, sits on a kitchen chair holding a mug in both hands and gazes out in wonder. A puddle and a flat square box at his feet. Solid black behind him.",
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "redraw: question marks over his head, and the bare stage and dark theatre are missing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "winslow-latch": {
-          "status": "received",
+          "status": "ok",
           "prompt": "An old man of seventy-eight in a wet cardigan holds open an ordinary house door in a black brick wall, his free hand stretched out, palm up, into the rain. Beyond the door a quiet night street with a street lamp, a hedge and a parked van. Warm stage light behind him.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2026-12-31",
+              "try": 1,
+              "text": "had small spots of colour; made black and white while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "crew-ropes": {
-          "status": "received",
+          "status": "ok",
           "prompt": "The whole wall of a stage kitchen, with its window and door, rises on ropes into the dark above a theatre stage. Underneath it, caught by the bright light, a dozen surprised stagehands and helpers stand in their socks in a row, one holding a painted tree. An actress in a long cardigan stares at them.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "paradise-row": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Night, heavy rain. A big crowd of theatre-goers with coats over their heads stands in a narrow back street under a street lamp, facing the plain brick back of a theatre. A steel door stands open in the wall, bright light streaming out, and an elegant woman in a long cardigan with a raised fist stands on the sill.",
           "notes": [],
           "current": 1,

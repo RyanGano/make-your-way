@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2026-12-31": 30
+    "2027-01-01": 10
   },
   "sets": {
     "winter-post": {
@@ -22,7 +22,7 @@
           "tries": 1
         },
         "skarra-hut": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A tough, lean old woman with a weathered face and grey hair in a knot lies on her back on a long table under a blanket, propped on one elbow, holding out a plump leather mail bag by its strap. An oil lamp hangs over her. A small window shows black night.",
           "notes": [
             {
@@ -31,11 +31,11 @@
               "text": "redraw: the woman has three legs, and the room has no walls"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "seven-letters": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Close view from above of a dark wooden desk in lamplight. Seven sealed envelopes lie face down in one neat row, showing only their pointed flaps and round wax seals, all different sizes; one has a thick black edge. An oil lamp stands at the side.",
           "notes": [
             {
@@ -49,8 +49,8 @@
               "text": "redraw: lettering, and not seven letters"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "aud-chair": {
           "status": "needed",
@@ -630,7 +630,7 @@
           "tries": 1
         },
         "dressing-corridor": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A narrow shabby backstage corridor with a row of dressing-room doors. A plump woman with a tape measure round her neck, two young stagehands in black and a young woman in a hoodie lean against the walls, all pretending to be calm and all looking the same way, at one half-open door. An old upright vacuum cleaner stands in front.",
           "notes": [
             {
@@ -639,8 +639,8 @@
               "text": "redraw: the headset microphone looks like a cigar in her mouth"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "judith-mirror": {
           "status": "ok",
@@ -656,7 +656,7 @@
           "tries": 1
         },
         "stage-door-keeper": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A tiny cosy cubbyhole. A gentle old man of seventy-eight in a worn knitted cardigan sits holding a mug of tea beside a small glowing gas fire. By him a birdcage with a budgerigar and a steaming kettle. The wall behind him is covered with rows of keys on hooks.",
           "notes": [
             {
@@ -665,8 +665,8 @@
               "text": "redraw: two signs full of lettering, and no fire"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "prompt-desk": {
           "status": "ok",
@@ -1341,59 +1341,71 @@
           "tries": 1
         },
         "thrip-envelope": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A small cosy office with a gas fire. A very old upright tortoise in a waistcoat, cardigan and spectacles, a tear on his cheek, holds out one small plain envelope in both hands across a desk.",
           "notes": [
             {
               "date": "2026-12-31",
               "text": "prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets"
             }
-          ]
+          ],
+          "current": 1,
+          "tries": 1
         },
         "unclaimed-hearing": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A life-size clockwork tin soldier with a painted moustache and a big key in his back kneels on one knee, and on his knee stands a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs, holding on to the edge of a high wooden counter and looking up over it. Deep shadows behind.",
           "notes": [
             {
               "date": "2026-12-31",
               "text": "prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets"
             }
-          ]
+          ],
+          "current": 1,
+          "tries": 1
         },
         "brass-chute": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A great round brass door like a bank vault stands open in a wall, showing a smooth dark slide going down. A slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, lies flat on the floor looking down into it, and a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs sits on the clerk's legs to hold them.",
           "notes": [
             {
               "date": "2026-12-31",
               "text": "prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets"
             }
-          ]
+          ],
+          "current": 1,
+          "tries": 1
         },
         "twentieth-bell": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Under a colossal hanging bell in a great dark station hall stand a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, and a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs, hand in hand. At their feet a round striped hatbox, bright light shining out from under its lid.",
           "notes": [
             {
               "date": "2026-12-31",
               "text": "prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets"
             }
-          ]
+          ],
+          "current": 1,
+          "tries": 1
         },
         "the-heath": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A great grassy hill at dusk under a small cracked moon, scattered with lost things: a piano with hens in it, a hedge of blossoming open umbrellas, houses built out of trunks. Cheerful people in odd hats eat supper at one long table, waving.",
-          "notes": []
+          "notes": [],
+          "current": 1,
+          "tries": 1
         },
         "small-hours-dawn": {
-          "status": "needed",
+          "status": "received",
           "prompt": "On top of a dark hill a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, stands high on a ladder with arms raised, letting go of a small bright sun whose first long rays spread over the roofs of a little town far below.",
           "notes": [
             {
               "date": "2026-12-31",
               "text": "prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets"
             }
-          ]
+          ],
+          "current": 1,
+          "tries": 1
         }
       }
     },

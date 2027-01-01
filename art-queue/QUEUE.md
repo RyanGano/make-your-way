@@ -4,12 +4,12 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 
 | Story | Stage | Needed | Received | Approved |
 | --- | --- | --- | --- | --- |
-| The Winter Post (`winter-post`) | trial being drawn | 19 | 0 | 4 |
+| The Winter Post (`winter-post`) | TRIAL READY TO REVIEW | 17 | 2 | 4 |
 | The Last Train to Marrowby (`marrowby`) | being drawn | 17 | 0 | 7 |
-| The Understudy (`understudy`) | being drawn | 11 | 0 | 13 |
+| The Understudy (`understudy`) | being drawn | 9 | 2 | 13 |
 | A Small Matter of Dragons (`dragons`) | being drawn | 25 | 0 | 0 |
 | Seven Bells at Saltpan (`saltpan`) | being drawn | 26 | 0 | 0 |
-| Unclaimed (`lostproperty`) | being drawn | 6 | 18 | 0 |
+| Unclaimed (`lostproperty`) | READY TO REVIEW | 0 | 24 | 0 |
 | Telling the Bees (`beeward`) | being drawn | 24 | 0 | 0 |
 | The Ferry Cat (`ferrycat`) | being drawn | 27 | 0 | 0 |
 | Number, Please (`exchange`) | being drawn | 27 | 0 | 0 |
@@ -26,9 +26,9 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 
 - [x] **winter-post-cover** (ok, try 1): A small dog sled with seven dogs, one gray dog alone in the lead, and a driver muffled in furs with a bag on the back runs across a vast white plain of snow. Above it a huge black night sky full of rippling curtains of northern lights and stars.
   - 2026-12-31, try 1: had small spots of colour; made black and white while reviewing
-- [ ] **skarra-hut** (needed, try 1): Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A tough, lean old woman with a weathered face and grey hair in a knot lies on her back on a long table under a blanket, propped on one elbow, holding out a plump leather mail bag by its strap. An oil lamp hangs over her. A small window shows black night.
+- [x] **skarra-hut** (received, try 2): Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A tough, lean old woman with a weathered face and grey hair in a knot lies on her back on a long table under a blanket, propped on one elbow, holding out a plump leather mail bag by its strap. An oil lamp hangs over her. A small window shows black night.
   - 2026-12-31, try 1: redraw: the woman has three legs, and the room has no walls
-- [ ] **seven-letters** (needed, try 1): Close view from above of a dark wooden desk in lamplight. Seven sealed envelopes lie face down in one neat row, showing only their pointed flaps and round wax seals, all different sizes; one has a thick black edge. An oil lamp stands at the side.
+- [x] **seven-letters** (received, try 2): Close view from above of a dark wooden desk in lamplight. Seven sealed envelopes lie face down in one neat row, showing only their pointed flaps and round wax seals, all different sizes; one has a thick black edge. An oil lamp stands at the side.
   - 2026-12-29, try 1: came out in colour or on tinted paper; made black and white
   - 2026-12-31, try 1: redraw: lettering, and not seven letters
 - [ ] **aud-chair** (needed, try 1): Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A tough, lean old woman with a weathered face and grey hair in a knot sits in a big armchair beside an iron stove, one bandaged leg stretched out on a small barrel, holding a glass in both hands and looking hard at us. Firelight and deep black shadows.
@@ -130,11 +130,11 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 
 - [x] **understudy-cover** (ok, try 1): Seen from the dark wings of a theatre: a single person in a long shapeless knitted cardigan, seen from behind, stands at the edge of a brightly lit stage, one hand holding the curtain, about to step out. On the stage stands a simple kitchen table and, behind it, one closed door.
   - 2026-12-30: couldn't be drawn: Workers AI 400: {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (19db5bfe-4d98-4e10-9d7b-b35b8a110d01)","code":8007}],"success":false,"result":{},"messages":[]}
-- [ ] **dressing-corridor** (needed, try 1): A narrow shabby backstage corridor with a row of dressing-room doors. A plump woman with a tape measure round her neck, two young stagehands in black and a young woman in a hoodie lean against the walls, all pretending to be calm and all looking the same way, at one half-open door. An old upright vacuum cleaner stands in front.
+- [x] **dressing-corridor** (received, try 2): A narrow shabby backstage corridor with a row of dressing-room doors. A plump woman with a tape measure round her neck, two young stagehands in black and a young woman in a hoodie lean against the walls, all pretending to be calm and all looking the same way, at one half-open door. An old upright vacuum cleaner stands in front.
   - 2026-12-31, try 1: redraw: the headset microphone looks like a cigar in her mouth
 - [x] **judith-mirror** (ok, try 1): A theatre dressing table with a big mirror framed with round light bulbs, vases of roses, sticks of make-up in a row, a folded newspaper crossword with a pen, a mug, and one long curl of orange peel. An empty chair with a handbag on it. A coat on a hook. No people.
   - 2026-12-31, try 1: had small spots of colour; made black and white while reviewing
-- [ ] **stage-door-keeper** (needed, try 1): A tiny cosy cubbyhole. A gentle old man of seventy-eight in a worn knitted cardigan sits holding a mug of tea beside a small glowing gas fire. By him a birdcage with a budgerigar and a steaming kettle. The wall behind him is covered with rows of keys on hooks.
+- [x] **stage-door-keeper** (received, try 2): A tiny cosy cubbyhole. A gentle old man of seventy-eight in a worn knitted cardigan sits holding a mug of tea beside a small glowing gas fire. By him a birdcage with a budgerigar and a steaming kettle. The wall behind him is covered with rows of keys on hooks.
   - 2026-12-31, try 1: redraw: two signs full of lettering, and no fire
 - [x] **prompt-desk** (ok, try 1): In the dark wings of a theatre a square woman of fifty in black with a headset sits at a glowing desk covered in switches and small screens, a thick ring binder open in front of her, a pencil behind each ear. She moves two mugs and a stapler about on the desk. Behind her ropes and the raw wooden back of a stage set.
 - [ ] **grey-cardigan** (needed, try 1): In a theatre wardrobe room a person seen from behind stands with both arms held straight out sideways, wearing a long shapeless knitted cardigan that comes to the knees, full of darns. A plump woman with pins between her lips kneels on the floor beside them, pinning up the hem. Rails of costumes behind.
@@ -269,16 +269,16 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 - [x] **concourse-tea** (received, try 1): A little round tea stall with a striped awning and a big urn glows in the middle of a huge dark station hall while indoor rain falls. A very tall long-necked woman in an apron pours a cup for a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind. A striped hatbox on the counter. A lady with a single glove sits at a table.
 - [x] **dolly-stairs** (received, try 1): Behind the walls: a narrow secret passage full of fat pipes, ladders and the backs of big clocks. a small whiskery rat in an apron and headscarf with a bucket and broom, with a candle stuck on her headscarf, shows a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, a row of polished buttons and a marble set out along a pipe.
 - [x] **great-roof** (received, try 1): High up under a gigantic arched iron and glass station roof a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, stands on a narrow walkway with both arms raised, hands cupped, calling down a blazing little sun. Far below the tiny crowd looks up. Sunbeams, a cloud, pigeons.
-- [ ] **thrip-envelope** (needed): A small cosy office with a gas fire. A very old upright tortoise in a waistcoat, cardigan and spectacles, a tear on his cheek, holds out one small plain envelope in both hands across a desk.
+- [x] **thrip-envelope** (received, try 1): A small cosy office with a gas fire. A very old upright tortoise in a waistcoat, cardigan and spectacles, a tear on his cheek, holds out one small plain envelope in both hands across a desk.
   - 2026-12-31: prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets
-- [ ] **unclaimed-hearing** (needed): A life-size clockwork tin soldier with a painted moustache and a big key in his back kneels on one knee, and on his knee stands a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs, holding on to the edge of a high wooden counter and looking up over it. Deep shadows behind.
+- [x] **unclaimed-hearing** (received, try 1): A life-size clockwork tin soldier with a painted moustache and a big key in his back kneels on one knee, and on his knee stands a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs, holding on to the edge of a high wooden counter and looking up over it. Deep shadows behind.
   - 2026-12-31: prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets
-- [ ] **brass-chute** (needed): A great round brass door like a bank vault stands open in a wall, showing a smooth dark slide going down. A slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, lies flat on the floor looking down into it, and a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs sits on the clerk's legs to hold them.
+- [x] **brass-chute** (received, try 1): A great round brass door like a bank vault stands open in a wall, showing a smooth dark slide going down. A slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, lies flat on the floor looking down into it, and a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs sits on the clerk's legs to hold them.
   - 2026-12-31: prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets
-- [ ] **twentieth-bell** (needed): Under a colossal hanging bell in a great dark station hall stand a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, and a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs, hand in hand. At their feet a round striped hatbox, bright light shining out from under its lid.
+- [x] **twentieth-bell** (received, try 1): Under a colossal hanging bell in a great dark station hall stand a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, and a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs, hand in hand. At their feet a round striped hatbox, bright light shining out from under its lid.
   - 2026-12-31: prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets
-- [ ] **the-heath** (needed): A great grassy hill at dusk under a small cracked moon, scattered with lost things: a piano with hens in it, a hedge of blossoming open umbrellas, houses built out of trunks. Cheerful people in odd hats eat supper at one long table, waving.
-- [ ] **small-hours-dawn** (needed): On top of a dark hill a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, stands high on a ladder with arms raised, letting go of a small bright sun whose first long rays spread over the roofs of a little town far below.
+- [x] **the-heath** (received, try 1): A great grassy hill at dusk under a small cracked moon, scattered with lost things: a piano with hens in it, a hedge of blossoming open umbrellas, houses built out of trunks. Cheerful people in odd hats eat supper at one long table, waving.
+- [x] **small-hours-dawn** (received, try 1): On top of a dark hill a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, stands high on a ladder with arms raised, letting go of a small bright sun whose first long rays spread over the roofs of a little town far below.
   - 2026-12-31: prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets
 
 ## Telling the Bees (`beeward`)

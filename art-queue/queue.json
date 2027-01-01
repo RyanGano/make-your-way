@@ -22,21 +22,26 @@
           "tries": 1
         },
         "skarra-hut": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A tough, lean old woman with a weathered face and grey hair in a knot lies on her back on a long table under a blanket, propped on one elbow, holding out a plump leather mail bag by its strap. An oil lamp hangs over her. A small window shows black night.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: the woman has three legs, and the room has no walls"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 2,
+              "text": "a star on the floor painted out while reviewing"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "seven-letters": {
-          "status": "received",
-          "prompt": "Close view from above of a dark wooden desk in lamplight. Seven sealed envelopes lie face down in one neat row, showing only their pointed flaps and round wax seals, all different sizes; one has a thick black edge. An oil lamp stands at the side.",
+          "status": "needed",
+          "prompt": "Close view of a dark wooden table top in the light of one oil lamp. An old black leather mail bag with a buckle lies on its side with its flap open, and a loose heap of sealed envelopes slides half out of it, overlapping, face down, with round wax seals. No books, no people, nothing else on the table.",
           "notes": [
             {
               "date": "2026-12-29",
@@ -47,6 +52,11 @@
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: lettering, and not seven letters"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 2,
+              "text": "redraw: six letters, not seven, twice over, and lettering on the books; a picture that doesn't have to be counted"
             }
           ],
           "current": 2,
@@ -308,11 +318,6 @@
           "style": "Wordless bold black and white woodcut, like a block print from an old book of polar exploration. Large areas of solid black night sky with white strokes for northern lights, bare white paper for snow, strong carved lines. One simple clear scene, the main subject complete in the middle of the picture with empty space above and below it. Strictly black and white, no colour, no cream or tinted paper, no gray wash, no border. Nothing has writing on it.",
           "model": "flux"
         }
-      ],
-      "trial": [
-        "winter-post-cover",
-        "skarra-hut",
-        "seven-letters"
       ]
     },
     "marrowby": {
@@ -630,13 +635,18 @@
           "tries": 1
         },
         "dressing-corridor": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A narrow shabby backstage corridor with a row of dressing-room doors. A plump woman with a tape measure round her neck, two young stagehands in black and a young woman in a hoodie lean against the walls, all pretending to be calm and all looking the same way, at one half-open door. An old upright vacuum cleaner stands in front.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: the headset microphone looks like a cigar in her mouth"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 2,
+              "text": "small lettering painted out, and made black and white, while reviewing"
             }
           ],
           "current": 2,
@@ -656,13 +666,18 @@
           "tries": 1
         },
         "stage-door-keeper": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A tiny cosy cubbyhole. A gentle old man of seventy-eight in a worn knitted cardigan sits holding a mug of tea beside a small glowing gas fire. By him a birdcage with a budgerigar and a steaming kettle. The wall behind him is covered with rows of keys on hooks.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: two signs full of lettering, and no fire"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 2,
+              "text": "small lettering painted out, and made black and white, while reviewing"
             }
           ],
           "current": 2,
@@ -676,13 +691,18 @@
           "tries": 1
         },
         "grey-cardigan": {
-          "status": "received",
-          "prompt": "In a theatre wardrobe room a person seen from behind stands with both arms held straight out sideways, wearing a long shapeless knitted cardigan that comes to the knees, full of darns. A plump woman with pins between her lips kneels on the floor beside them, pinning up the hem. Rails of costumes behind.",
+          "status": "needed",
+          "prompt": "A theatre wardrobe room. In the middle stands a tailor's dummy on a pole, wearing a long shapeless knitted cardigan that comes down to the knees, covered with darns and patches. Beside it an ironing board with an iron, a round tin of pins and a hanging tape measure. Behind, one rail of old costumes. No people.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: the arms of the two people run into each other"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 2,
+              "text": "redraw: Bev is a different person from the corridor picture, and the wearer is a giant; the cardigan alone is the point"
             }
           ],
           "current": 2,
@@ -702,13 +722,18 @@
           "tries": 1
         },
         "gideon-sandwich": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A huge splendid old actor of seventy in a waistcoat, a tea towel tucked into his collar like a bib, sits in front of a mirror framed with round light bulbs. In one hand he holds up a very big half-eaten sandwich; the other arm is flung out grandly.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: a sign with lettering, and no sandwich"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 2,
+              "text": "had a spot of colour; made black and white while reviewing"
             }
           ],
           "current": 2,
@@ -728,20 +753,25 @@
           "tries": 1
         },
         "back-wall": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Darkness. A person seen from behind kneels on the floor and shines a flashlight on a black-painted brick wall. The round beam lights up the lower half of an old closed panelled house door with a letterbox, set in the wall. Tall leaning canvas scenery painted with trees looms on both sides.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: the hidden door, the point of the scene, is missing; it shows an open doorway"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 2,
+              "text": "had a spot of colour; made black and white while reviewing"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "green-door": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A single old panelled house front door stands wide open in a black brick wall. Inside, in a bare dark cupboard, an elegant woman of sixty with cobwebs in her short hair, in a long shapeless knitted cardigan that comes to the knees, sits on an upturned bucket with a switched-off flashlight in her lap, smiling wryly.",
           "notes": [
             {
@@ -767,20 +797,25 @@
           "tries": 1
         },
         "first-entrance": {
-          "status": "received",
-          "prompt": "A bright stage set of a simple old kitchen: one table with a loaf of bread, one window, one closed door. A person in a long shapeless knitted cardigan that comes to the knees, seen from behind, stands at the table with a bread knife stopped in mid-air, listening. At the open window an old man in a waistcoat leans in. All round the set, solid black darkness.",
+          "status": "needed",
+          "prompt": "On a brightly lit stage one person alone, in a long shapeless knitted cardigan that comes to the knees, seen from behind, stands at a plain kitchen table with one loaf of bread on it, holding up one bread knife. To the left, a single closed wooden door. Everything beyond the table is solid black darkness. Only one person in the picture.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: the audience is sitting in the kitchen"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 2,
+              "text": "redraw: the man at the window has legs hanging in the air, there are two knives, and strange black shapes stand in the room"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "act-two-table": {
-          "status": "received",
+          "status": "ok",
           "prompt": "One small lamp on a bare wooden table makes a pool of light. A lonely figure in a long shapeless knitted cardigan that comes to the knees, seen from behind, stands at a plain closed wooden door, one hand resting on its latch. Everything else is solid black shadow.",
           "notes": [
             {
@@ -793,7 +828,7 @@
           "tries": 2
         },
         "last-page": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Close view of a small table in lamplight: an old open tin full of birdseed, spilled seeds all round it, and a plain sheet of paper folded in four, soft and worn at the folds, half pulled out of the tin by an old man's wrinkled hand. A small budgerigar stands on the rim of the tin, watching.",
           "notes": [
             {
@@ -834,26 +869,36 @@
           "tries": 1
         },
         "house-lights": {
-          "status": "received",
-          "prompt": "Seen from the front: a tired, brave woman of forty with wild hair and two odd shoes stands alone on the edge of a stage, small in front of an enormous closed theatre curtain with deep folds, facing us, holding a half-peeled satsuma. In front of her the dark backs of the heads of the audience. Blazing chandeliers above.",
+          "status": "needed",
+          "prompt": "The inside of a grand old theatre seen from the stage, looking out: curved balconies and rows of seats full of people, and one huge blazing chandelier above them. The people in the front rows have turned round in their seats and are talking eagerly to one another. Nobody is on the stage.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: she looks like a child, and she faces the stage from among the audience"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 2,
+              "text": "redraw: she faces the curtain and looks like a child, twice. New scene that fits both endings: the audience with the lights on"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "soaked-rider": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A bare dark theatre stage with one lamp on a stand. In its light a soaking wet young man in a motorcycle helmet, with a long knitted cardigan round his shoulders, sits on a kitchen chair holding a mug in both hands and gazes out in wonder. A puddle and a flat square box at his feet. Solid black behind him.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: question marks over his head, and the bare stage and dark theatre are missing"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 2,
+              "text": "small lettering painted out, and made black and white, while reviewing"
             }
           ],
           "current": 2,
@@ -1203,200 +1248,314 @@
       "model": "flux",
       "pictures": {
         "unclaimed-cover": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, stands at the end of an immensely long aisle of towering shelves crammed with lost hats, umbrellas, trunks and clocks, holding a round striped hatbox with bright light shining out from under its lid. The light from the box streams along the dark shelves.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "unclaimed-counter": {
-          "status": "received",
-          "prompt": "A long wooden counter with a brass rail under a vast iron and glass railway station roof. Behind it a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, and shelves full of lost things reaching up out of sight. In front a long queue of odd travellers in coats, at the head a gentleman hugging an umbrella.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Close view across a long polished wooden counter with one small round bell on it. On the near side a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind. On the far side an old gentleman in a top hat hugs a closed umbrella tenderly in both arms like a baby. Behind him a few travellers in hats and coats wait in line. Plain dark background, no signs, no posters.",
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "redraw: signs full of lettering everywhere, and the clerk is not behind the counter"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "unclaimed-hatbox": {
-          "status": "received",
-          "prompt": "A slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, bends over a round striped hatbox with bright light shining out from under its lid, lifting the lid by one finger. The strong light falls on hands and face. A big tea urn and shelves in the shadows around.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Close view of a small round striped hatbox on a wooden counter, no bigger than a cake. Two hands lift the flat lid a little at one side, and strong white rays of light burst out of the gap into the black darkness all round. Behind it the round belly of a tea urn. Only the hands are seen, no people.",
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "redraw: the clerk seems to have no head, the box is as big as a barrel, and no light comes out"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "index-drawers": {
-          "status": "received",
-          "prompt": "An enormous old cabinet of hundreds of tiny drawers with brass handles, several drawers sliding open by themselves, and a small slot from which a strip of blank cards pours out in a curl on to the floor. a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, reaches up to one drawer.",
+          "status": "needed",
+          "prompt": "Indoors, a dark wall. One tall old wooden cabinet made of hundreds of tiny drawers fills the picture. Several drawers have slid open. From a small slot in the middle a very long blank strip of paper pours out and lies in curls on the floor. In front stands a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind, holding the end of the strip. Nobody else.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "came out in colour or on tinted paper; made black and white"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "redraw: a street with a train, children and lettering, and no cards coming out"
             }
           ],
           "current": 1,
           "tries": 1
         },
         "unclaimed-queue": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A long curling queue of peculiar travellers in a huge station hall: identical twins, a lady in a hat with one glove, a tall giraffe-necked gentleman. At the very end, far away and tiny, waits a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs, holding a small card in both hands.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "lettering on signs and labels painted out while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "unclaimed-shelves": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A little hand-pumped rail trolley with a see-saw handle runs down a narrow dark aisle between towering shelves of umbrellas, boots, a rowing boat and a small lit lighthouse. On it a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, pumping, and a round striped hatbox with bright light shining out from under its lid.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "lettering on signs and labels painted out while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "madam-orsolo": {
-          "status": "received",
-          "prompt": "A glossy upright magpie lady in a long evening coat and a great many necklaces, leans her elbows on a wooden counter, head on one side, one bright round eye fixed greedily on a striped hatbox on a shelf. She holds out a small blank card.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Indoors, a plain black background. A magpie as tall as a person, with a smooth black head, white breast, long pointed beak and one bright round eye, wears an elegant long evening coat and many strings of beads. She leans with both elbows on a wooden counter and stares greedily at a small round striped hatbox standing on it. Nobody else, no ears on the bird.",
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "redraw: a bird with ears, and robots and a headless suit behind the counter"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "miss-ply": {
-          "status": "received",
-          "prompt": "A tall thin stern lady made entirely of folded grey origami paper, wearing a folded paper hat and holding a big black book, sits very upright on a plain chair. a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, kneels beside her and carefully presses a blotter to her paper cuff.",
+          "status": "needed",
+          "prompt": "A tall thin lady folded entirely out of white paper, like an origami figure: her face, hands and long dress are all flat sharp folds and creases. On her head a folded paper boat as a hat. She sits very upright on a plain wooden chair with a big closed black book on her knees. Plain white background. Nobody else, no signs.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "came out in colour or on tinted paper; made black and white"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "redraw: a big sign with lettering, and the lady has a human face instead of a paper one"
             }
           ],
           "current": 1,
           "tries": 1
         },
         "platform-nought": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A long low deserted railway platform in a dark tunnel, with one bench and one lit lamp on a bracket. An old black and brass steam train with one lamp in front glides in. On the bench sit a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, with a striped hatbox, and beside it a small figure.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "sergeant-tin": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A life-size clockwork tin soldier with a painted moustache and a big key in his back, stands stiffly to attention among hanging umbrellas in a dusty corner. a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, turns the big key in the middle of his back with both hands.",
           "notes": [],
           "current": 1,
           "tries": 1
         },
         "captain-brack": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A big sad upright walrus in a sea captain's coat, with icicles in his moustache, cap in hand, stands with a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, at a gigantic window. Outside against black space and stars lies an old round-sterned ship with galleries and rows of windows, completely covered in frost and icicles.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "had a spot of colour; made black and white while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "little-sun": {
-          "status": "received",
+          "status": "ok",
           "prompt": "In a huge dark station hall a tiny round sun with short bright rays rises out of an open striped hatbox on a counter. Hundreds of travellers in the crowd take off their hats and gaze up with lit faces. Long shadows.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "had a spot of colour; made black and white while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "pim-queue": {
-          "status": "received",
-          "prompt": "A very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs, sits on the station floor beside a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, holding up a sheet of paper on which is drawn a simple circle with rays. Between them stands a round striped hatbox with bright light shining out from under its lid. Legs of the crowd all around.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Two figures sit side by side on a stone floor: a very small human boy with short dark hair, a round human face and big dark eyes, wrapped in a huge shaggy fur coat much too big for him, holding up a sheet of paper with a simple drawing of a sun on it, and next to him a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind. Between them a small round striped hatbox with a closed flat lid, thin rays of light coming out under the lid. Behind them only the long coats and boots of people standing. No signs.",
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "redraw: Pim came out as an animal, the clerk wears a skirt, the hatbox is an open bucket, and there is a sign"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "orsolo-gallery": {
-          "status": "received",
+          "status": "ok",
           "prompt": "An elegant dark room lined with tall glass cases of spotlit lost things: a harp, a cradle, a wooden leg, rows of rings. In the middle hangs a huge chandelier with an empty cage at its centre. Below it stands an empty glass case with a stool inside. a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, stands small in the doorway.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "lettering on signs and labels painted out while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "griselda-engine": {
-          "status": "received",
-          "prompt": "In the bottom of a ship a gigantic folded organ-like engine shaped like a heart hangs in a cradle of iron ribs, thick with frost. a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, holds up a round striped hatbox with bright light shining out from under its lid, and ice melts. Crowds wrapped in curtains and hearthrugs watch from the galleries above.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "Inside a dark iron ship. A gigantic machine shaped like a real human heart, made of folded metal and pipes, hangs from iron ribs, covered with frost and long icicles. Small in front of it stands a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind, lifting a small round striped hatbox up towards it with both hands; bright rays shine out of the box and water drips from the icicles. Nobody else.",
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "redraw: a straw hat floats in the air instead of the hatbox, and the engine is half a harp"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "concourse-tea": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A little round tea stall with a striped awning and a big urn glows in the middle of a huge dark station hall while indoor rain falls. A very tall long-necked woman in an apron pours a cup for a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind. A striped hatbox on the counter. A lady with a single glove sits at a table.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "lettering on signs and labels painted out while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "dolly-stairs": {
-          "status": "received",
-          "prompt": "Behind the walls: a narrow secret passage full of fat pipes, ladders and the backs of big clocks. a small whiskery rat in an apron and headscarf with a bucket and broom, with a candle stuck on her headscarf, shows a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, a row of polished buttons and a marble set out along a pipe.",
-          "notes": [],
+          "status": "needed",
+          "prompt": "A narrow dark passage full of fat pipes and ladders. In the middle a small brown rat, standing upright like a person, in an apron and a headscarf with a short burning candle stuck on top, proudly holds up one round button. A bucket stands at her feet, and a neat row of buttons and one marble lies along a pipe beside her. Nobody else.",
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "redraw: Dolly came out as three little girls, and the clerk as the rat"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "great-roof": {
-          "status": "received",
+          "status": "ok",
           "prompt": "High up under a gigantic arched iron and glass station roof a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, stands on a narrow walkway with both arms raised, hands cupped, calling down a blazing little sun. Far below the tiny crowd looks up. Sunbeams, a cloud, pigeons.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "lettering on signs and labels painted out while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "thrip-envelope": {
-          "status": "received",
-          "prompt": "A small cosy office with a gas fire. A very old upright tortoise in a waistcoat, cardigan and spectacles, a tear on his cheek, holds out one small plain envelope in both hands across a desk.",
+          "status": "needed",
+          "prompt": "Close view of a very old tortoise, upright like a person, in a knitted cardigan and waistcoat and round spectacles, with a big tear on his cheek. He stands before a plain dark fireplace and holds out one small plain blank envelope in both hands. Plain walls, no books, no signs, no mug, nobody else.",
           "notes": [
             {
               "date": "2026-12-31",
               "text": "prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "redraw: lettering on everything, and a small woman standing on the sideboard"
             }
           ],
           "current": 1,
           "tries": 1
         },
         "unclaimed-hearing": {
-          "status": "received",
-          "prompt": "A life-size clockwork tin soldier with a painted moustache and a big key in his back kneels on one knee, and on his knee stands a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs, holding on to the edge of a high wooden counter and looking up over it. Deep shadows behind.",
+          "status": "needed",
+          "prompt": "A clockwork tin soldier as big as a man, with a tall cylinder hat, a square metal face with a painted black moustache, and a clock in his chest, kneels on one knee. On his knee stands a very small human boy with short dark hair, a round human face and big dark eyes, wrapped in a huge shaggy fur coat much too big for him, holding on to the edge of a high wooden counter and peeping over it. Plain black background, nobody else.",
           "notes": [
             {
               "date": "2026-12-31",
               "text": "prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "redraw: Pim came out as a dog, on the counter, and the Sergeant looks different from his other picture"
             }
           ],
           "current": 1,
           "tries": 1
         },
         "brass-chute": {
-          "status": "received",
-          "prompt": "A great round brass door like a bank vault stands open in a wall, showing a smooth dark slide going down. A slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, lies flat on the floor looking down into it, and a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs sits on the clerk's legs to hold them.",
+          "status": "needed",
+          "prompt": "A great round thick metal door like a bank vault stands wide open in a plain wall. The round hole behind it is solid black, and a smooth metal slide goes down into it. On the floor in front of the hole stands a small round striped hatbox, thin rays of light coming out under its lid and falling a little way down the slide. No people, no animals.",
           "notes": [
             {
               "date": "2026-12-31",
               "text": "prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "redraw: two animals in coats grown together; the door is a square one"
             }
           ],
           "current": 1,
           "tries": 1
         },
         "twentieth-bell": {
-          "status": "received",
-          "prompt": "Under a colossal hanging bell in a great dark station hall stand a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, and a very small boy with enormous dark eyes in a huge shaggy fur coat with turned back cuffs, hand in hand. At their feet a round striped hatbox, bright light shining out from under its lid.",
+          "status": "needed",
+          "prompt": "A colossal plain smooth bell hangs high in a great dark hall, moving, with curved lines of sound round it. Far below, small, two figures stand hand in hand, seen from behind: a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind, and a much smaller boy in a huge shaggy fur coat. In the clerk's other hand a small round striped hatbox, bright rays coming out under its lid. Solid black behind them. Nothing on the bell.",
           "notes": [
             {
               "date": "2026-12-31",
               "text": "prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets"
+            },
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "redraw: lettering on the bell, three figures, and the fur coat walks without a head"
             }
           ],
           "current": 1,
           "tries": 1
         },
         "the-heath": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A great grassy hill at dusk under a small cracked moon, scattered with lost things: a piano with hens in it, a hedge of blossoming open umbrellas, houses built out of trunks. Cheerful people in odd hats eat supper at one long table, waving.",
-          "notes": [],
+          "notes": [
+            {
+              "date": "2027-01-01",
+              "try": 1,
+              "text": "a two-headed hen painted out while reviewing"
+            }
+          ],
           "current": 1,
           "tries": 1
         },
         "small-hours-dawn": {
-          "status": "received",
+          "status": "ok",
           "prompt": "On top of a dark hill a slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, stands high on a ladder with arms raised, letting go of a small bright sun whose first long rays spread over the roofs of a little town far below.",
           "notes": [
             {

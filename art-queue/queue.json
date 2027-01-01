@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2027-01-01": 10
+    "2027-01-01": 20
   },
   "sets": {
     "winter-post": {
@@ -328,7 +328,7 @@
           "tries": 1
         },
         "thornley-platform": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Solid black night sky fills the whole background. An empty railway platform seen from one end: one old lamp post shining, one empty wooden bench under it, thick white fog hiding the rails. At the platform edge a person in a long dark coat and a brimmed hat, seen from behind, alone, a bag beside the feet.",
           "notes": [
             {
@@ -337,8 +337,8 @@
               "text": "redraw: a stray seated figure floats in the fog, and it reads as daylight"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "sock-knitter": {
           "status": "ok",
@@ -676,7 +676,7 @@
           "tries": 1
         },
         "grey-cardigan": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In a theatre wardrobe room a person seen from behind stands with both arms held straight out sideways, wearing a long shapeless knitted cardigan that comes to the knees, full of darns. A plump woman with pins between her lips kneels on the floor beside them, pinning up the hem. Rails of costumes behind.",
           "notes": [
             {
@@ -685,8 +685,8 @@
               "text": "redraw: the arms of the two people run into each other"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "satsuma-director": {
           "status": "ok",
@@ -702,7 +702,7 @@
           "tries": 1
         },
         "gideon-sandwich": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A huge splendid old actor of seventy in a waistcoat, a tea towel tucked into his collar like a bib, sits in front of a mirror framed with round light bulbs. In one hand he holds up a very big half-eaten sandwich; the other arm is flung out grandly.",
           "notes": [
             {
@@ -711,8 +711,8 @@
               "text": "redraw: a sign with lettering, and no sandwich"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "foyer-chair": {
           "status": "ok",
@@ -728,7 +728,7 @@
           "tries": 1
         },
         "back-wall": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Darkness. A person seen from behind kneels on the floor and shines a flashlight on a black-painted brick wall. The round beam lights up the lower half of an old closed panelled house door with a letterbox, set in the wall. Tall leaning canvas scenery painted with trees looms on both sides.",
           "notes": [
             {
@@ -737,11 +737,11 @@
               "text": "redraw: the hidden door, the point of the scene, is missing; it shows an open doorway"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "green-door": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A single old panelled house front door stands wide open in a black brick wall. Inside, in a bare dark cupboard, an elegant woman of sixty with cobwebs in her short hair, in a long shapeless knitted cardigan that comes to the knees, sits on an upturned bucket with a switched-off flashlight in her lap, smiling wryly.",
           "notes": [
             {
@@ -750,8 +750,8 @@
               "text": "redraw: she holds a burning torch, in glasses, between double doors"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "wings-dark": {
           "status": "ok",
@@ -767,7 +767,7 @@
           "tries": 1
         },
         "first-entrance": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A bright stage set of a simple old kitchen: one table with a loaf of bread, one window, one closed door. A person in a long shapeless knitted cardigan that comes to the knees, seen from behind, stands at the table with a bread knife stopped in mid-air, listening. At the open window an old man in a waistcoat leans in. All round the set, solid black darkness.",
           "notes": [
             {
@@ -776,11 +776,11 @@
               "text": "redraw: the audience is sitting in the kitchen"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "act-two-table": {
-          "status": "needed",
+          "status": "received",
           "prompt": "One small lamp on a bare wooden table makes a pool of light. A lonely figure in a long shapeless knitted cardigan that comes to the knees, seen from behind, stands at a plain closed wooden door, one hand resting on its latch. Everything else is solid black shadow.",
           "notes": [
             {
@@ -789,11 +789,11 @@
               "text": "redraw: lettering on the wall"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "last-page": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Close view of a small table in lamplight: an old open tin full of birdseed, spilled seeds all round it, and a plain sheet of paper folded in four, soft and worn at the folds, half pulled out of the tin by an old man's wrinkled hand. A small budgerigar stands on the rim of the tin, watching.",
           "notes": [
             {
@@ -802,8 +802,8 @@
               "text": "redraw: lettering on the page, and the budgerigar is in a tin"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "act-three-latch": {
           "status": "ok",
@@ -834,7 +834,7 @@
           "tries": 1
         },
         "house-lights": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Seen from the front: a tired, brave woman of forty with wild hair and two odd shoes stands alone on the edge of a stage, small in front of an enormous closed theatre curtain with deep folds, facing us, holding a half-peeled satsuma. In front of her the dark backs of the heads of the audience. Blazing chandeliers above.",
           "notes": [
             {
@@ -843,11 +843,11 @@
               "text": "redraw: she looks like a child, and she faces the stage from among the audience"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "soaked-rider": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A bare dark theatre stage with one lamp on a stand. In its light a soaking wet young man in a motorcycle helmet, with a long knitted cardigan round his shoulders, sits on a kitchen chair holding a mug in both hands and gazes out in wonder. A puddle and a flat square box at his feet. Solid black behind him.",
           "notes": [
             {
@@ -856,8 +856,8 @@
               "text": "redraw: question marks over his head, and the bare stage and dark theatre are missing"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "winslow-latch": {
           "status": "ok",

@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2027-01-01": 20
+    "2027-01-01": 30
   },
   "sets": {
     "winter-post": {
@@ -348,7 +348,7 @@
           "tries": 1
         },
         "chairman-watch": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A large, handsome, white-haired Victorian gentleman in a heavy overcoat with a thick fur collar, a white flower in his buttonhole, stands holding up a big round pocket watch on a long chain. Behind him a buttoned plush seat and a black train window.",
           "notes": [
             {
@@ -357,8 +357,8 @@
               "text": "redraw: he holds something like a mobile phone, not a watch"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "luggage-van": {
           "status": "ok",
@@ -375,7 +375,7 @@
           "tries": 1
         },
         "candle-clock": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Solid black night sky fills the whole background. A small wooden country platform with a hedge behind. Under one shining lamp post a shy young Victorian man, in a bowler hat much too big for him, his collar turned up, holds a small plain paper cone of roasted chestnuts and waits. Nobody else.",
           "notes": [
             {
@@ -384,8 +384,8 @@
               "text": "redraw: lettering on the bag, and the clock hands are wrong (it stands at two minutes to twelve)"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "card-table": {
           "status": "ok",
@@ -395,7 +395,7 @@
           "tries": 1
         },
         "lowmoor-soldiers": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Solid black night sky fills the whole background. Four young British soldiers of the First World War in caps and long greatcoats sit close together on their kitbags round an iron brazier full of glowing coals, singing, with steaming tin mugs. Behind them a row of wooden huts with lit windows.",
           "notes": [
             {
@@ -404,8 +404,8 @@
               "text": "redraw: a good scene, but with a signature in the corner"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "guards-van": {
           "status": "ok",
@@ -415,7 +415,7 @@
           "tries": 1
         },
         "hiding-girl": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A little Edwardian girl of eight in a white pinafore, one plait come undone, squeezed into the dark narrow gap between a big old trunk and a wooden wall, knees up to her chin, both hands clapped over her mouth to stop herself laughing, eyes bright and merry. Loose straw all round her. Solid black shadow behind.",
           "notes": [
             {
@@ -429,11 +429,11 @@
               "text": "redraw: she looks sad, and sits out in the open; she should be hiding and trying not to laugh"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "footplate-fire": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Inside the cab of an old steam locomotive at night. A cheerful teenage boy with a sooty face and rolled sleeves swings a shovel of coal towards the open round door of the firebox, which blazes pure white and lights him up. Black shadows, brass pipes, flying sparks.",
           "notes": [
             {
@@ -447,11 +447,11 @@
               "text": "redraw: wrong scene (outside the engine) and lettering"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "drawn-blinds": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In the corner seat of a dim old railway compartment sits a small, gentle, white-haired old man in a dark suit and knitted gloves, holding his hat on his knees with both hands, bareheaded, smiling shyly. Next to him the window is covered by a plain dark blind pulled right down. One small lamp above. Deep black shadows.",
           "notes": [
             {
@@ -460,11 +460,11 @@
               "text": "redraw: most of the picture is empty, there is no compartment, and the hat should be on his knees"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "arle-box": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Solid black night sky fills the whole background. A full moon. An old railway signal box, a small wooden house full of shining windows, stands high on brick legs beside a single track, with a long steep outside staircase. Behind it, black against the moonlight, an iron bridge begins over a wide river.",
           "notes": [
             {
@@ -473,11 +473,11 @@
               "text": "redraw: reads as daylight, and has a sign with letters"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "broken-bridge": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Solid black night sky fills the whole background. A wide moonlit river. From the left bank half an iron railway bridge on tall thin legs sticks out over the water and ends suddenly in jagged broken girders. Far away on the right bank stands the other broken half. Between them nothing but stars and open sky.",
           "notes": [
             {
@@ -486,11 +486,11 @@
               "text": "redraw: the bridge is whole; the missing middle is the point"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "red-lamp": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Solid black night sky fills the whole background. A person in a long dark coat and a brimmed hat, seen from behind, stands between the rails holding a small square lantern high above the head. Straight ahead the huge plain black round front of an old steam locomotive towers over them, wrapped in white steam, sparks flying from its wheels.",
           "notes": [
             {
@@ -504,11 +504,11 @@
               "text": "redraw: numbers on the engine, and a white sky"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "stopped-train": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Solid black night sky fills the whole background. In front, large, a big grey-whiskered railway guard in a long buttoned coat stands with bowed bare head, holding his peaked cap against his chest. Behind him, small, a quiet crowd of people in old-fashioned hats stands on the grass before the lit windows of a train.",
           "notes": [
             {
@@ -517,8 +517,8 @@
               "text": "redraw: Thring should be the focus, with his whiskers and his cap in his hands; letters on the engine"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "lamp-walk": {
           "status": "needed",

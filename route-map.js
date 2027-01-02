@@ -190,7 +190,7 @@ function render(story, { trail, path, art = new Set() }) {
       const iw = size * (11 + r() * 7), ih = (iw * 2) / 3;
       const ix = x - iw * (0.15 + r() * 0.7), iy = y - ih * (0.15 + r() * 0.7);
       return `<g class="node fog"><title>Not explored yet</title><g mask="url(#rm-c-${key})">` +
-        `<rect class="cloud-bg" ${box}/><image class="art-img cloud-img" href="art/clouds.webp" x="${f1(ix)}" y="${f1(iy)}" width="${f1(iw)}" height="${f1(ih)}" preserveAspectRatio="none"/></g></g>`;
+        `<rect class="cloud-bg" ${box}/><image class="art-img cloud-img" href="/art/clouds.webp" x="${f1(ix)}" y="${f1(iy)}" width="${f1(iw)}" height="${f1(ih)}" preserveAspectRatio="none"/></g></g>`;
     }
 
     const rad = p.end ? R + 4 : R;
@@ -198,7 +198,7 @@ function render(story, { trail, path, art = new Set() }) {
     const name = p.end ? `Ending: ${p.end}` : (p.caption || "A place you've been");
     defs += `<clipPath id="rm-v-${key}"><circle cx="${f1(x)}" cy="${y}" r="${rad}"/></clipPath>`;
     const img = p.art && art.has(p.art)
-      ? `<image class="art-img" href="art/thumbs/${esc(p.art)}.webp" clip-path="url(#rm-v-${key})" x="${f1(x - rad * 1.6)}" y="${f1(y - rad * 1.07)}" width="${f1(rad * 3.2)}" height="${f1(rad * 2.13)}" preserveAspectRatio="xMidYMid slice"/>`
+      ? `<image class="art-img" href="/art/thumbs/${esc(p.art)}.webp" clip-path="url(#rm-v-${key})" x="${f1(x - rad * 1.6)}" y="${f1(y - rad * 1.07)}" width="${f1(rad * 3.2)}" height="${f1(rad * 2.13)}" preserveAspectRatio="xMidYMid slice"/>`
       : "";
     const vignette = `<circle class="vig-bg" cx="${f1(x)}" cy="${y}" r="${rad}"/>${img}` +
       `<circle class="ring" cx="${f1(x)}" cy="${y}" r="${rad}"/><circle class="ring-outer" cx="${f1(x)}" cy="${y}" r="${rad + 3.5}"/>`;

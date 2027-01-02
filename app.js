@@ -41,26 +41,26 @@ async function fetchText(url) {
 }
 
 async function loadLibrary() {
-  return JSON.parse(await fetchText("stories/index.json"));
+  return JSON.parse(await fetchText("/stories/index.json"));
 }
 
 async function loadStory(id) {
   if (!storyCache.has(id)) {
-    storyCache.set(id, fetchText(`stories/${id}.txt`).then((t) => StoryParser.parseStory(id, t)));
+    storyCache.set(id, fetchText(`/stories/${id}.txt`).then((t) => StoryParser.parseStory(id, t)));
   }
   return storyCache.get(id);
 }
 
 // The names of the scenes that have been drawn.
 function drawnArt() {
-  if (!artIndex) artIndex = fetchText("art/index.json").then((t) => new Set(JSON.parse(t))).catch(() => new Set());
+  if (!artIndex) artIndex = fetchText("/art/index.json").then((t) => new Set(JSON.parse(t))).catch(() => new Set());
   return artIndex;
 }
 
 // Returns an <img> for a scene that has been drawn, or "" for one still waiting on the generator.
 async function loadArt(name, alt = "") {
   if (!name || !(await drawnArt()).has(name)) return "";
-  return `<img src="art/${name}.webp" alt="${esc(alt)}" width="1200" height="800" loading="lazy" decoding="async">`;
+  return `<img src="/art/${name}.webp" alt="${esc(alt)}" width="1200" height="800" loading="lazy" decoding="async">`;
 }
 
 // ---------- the storyteller (optional AI helper in worker/) ----------
@@ -93,7 +93,7 @@ async function ask(endpoint, body) {
 
 // The people the reader can talk to in this passage.
 async function castHere(storyId, passage) {
-  if (!castList) castList = fetchText("stories/characters.json").then(JSON.parse).catch(() => ({}));
+  if (!castList) castList = fetchText("/stories/characters.json").then(JSON.parse).catch(() => ({}));
   return Object.entries((await castList)[storyId] || {}).filter(([, c]) => c.always || (c.at || []).includes(passage.id));
 }
 
@@ -135,7 +135,7 @@ async function renderHome() {
         const lo = minutes(s.range.minWords), hi = minutes(s.range.maxWords);
         const inProgress = state.path.length > 1 && !s.passages[state.path.at(-1)]?.end;
         return `
-          <a class="story-card" href="#/read/${s.id}">
+          <a class="story-card" href="/read/${s.id}">
             <div class="cover${covers[i] ? "" : " cover-blank"}">${covers[i] || `<span>${esc(s.meta.title)}</span>`}</div>
             <div class="body">
               <p class="genre">${esc(s.meta.genre || "")}</p>
@@ -187,8 +187,8 @@ async function renderPassage(storyId, action) {
   setHeader(`
     <button class="btn" id="back" ${state.path.length < 2 ? "disabled" : ""}>← Back a step</button>
     <button class="btn" id="restart">Start over</button>
-    <a class="btn" href="#/map/${storyId}">Map</a>
-    <a class="btn" href="#/">All stories</a>`);
+    <a class="btn" href="/map/${storyId}">Map</a>
+    <a class="btn" href="/">All stories</a>`);
 
   const choicesHtml = passage.choices.length
     ? `<section class="choices" aria-labelledby="choose">
@@ -212,8 +212,8 @@ async function renderPassage(storyId, action) {
          <p>You've found ${state.endings.length} of ${story.endings.length} endings. Other choices lead to other places.</p>
          <div class="actions">
            <button class="btn primary" id="again">Read it again</button>
-           <a class="btn" href="#/map/${storyId}">See your map</a>
-           <a class="btn" href="#/">Pick another story</a>
+           <a class="btn" href="/map/${storyId}">See your map</a>
+           <a class="btn" href="/">Pick another story</a>
          </div>
          <ul class="endings-list" aria-label="Endings">
            ${story.endings.map((e) => `<li class="${state.endings.includes(e.id) ? "found" : ""}">${state.endings.includes(e.id) ? esc(e.end) : "???"}</li>`).join("")}
@@ -313,8 +313,8 @@ async function renderMap(storyId) {
   if (!state.path.length) state.path = [story.start];
   document.title = `Map · ${story.meta.title} · Make Your Way`;
   setHeader(`
-    <a class="btn" href="#/read/${storyId}">← Back to the story</a>
-    <a class="btn" href="#/">All stories</a>`);
+    <a class="btn" href="/read/${storyId}">← Back to the story</a>
+    <a class="btn" href="/">All stories</a>`);
 
   const seen = new Set([story.start, ...state.trail.flatMap((t) => t.split(">"))]);
   app.innerHTML = `
@@ -327,15 +327,15 @@ async function renderMap(storyId) {
     </article>`;
 
   app.querySelectorAll(".node.seen:not(.end)").forEach((node) => {
-    const go = () => {
+    const goBack = () => {
       const path = RouteMap.routeTo(story, state.trail, node.dataset.id);
       if (!path) return;
       state.path = path;
       saveState(storyId, state);
-      location.hash = `#/read/${storyId}`;
+      go(`/read/${storyId}`);
     };
-    node.addEventListener("click", go);
-    node.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+    node.addEventListener("click", goBack);
+    node.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goBack(); } });
   });
   focusMain();
   // On a long map, start with the place you're at in view.
@@ -344,18 +344,36 @@ async function renderMap(storyId) {
 }
 
 // ---------- routing ----------
+// Pages are /, /read/<story> and /map/<story>. GitHub Pages answers the last two with 404.html,
+// a copy of index.html, so a link straight to one of them still opens it.
+
+function go(path) {
+  if (path !== location.pathname) history.pushState(null, "", path);
+  route();
+}
 
 async function route() {
-  const [, view, id] = location.hash.split("/");
+  // Links from before the site had real paths (/#/read/<story>) go to the same page.
+  const old = location.hash.match(/^#(\/(?:(?:read|map)\/[^/]+)?)/);
+  if (old) history.replaceState(null, "", old[1]);
+
+  const [, view, id] = location.pathname.split("/");
   try {
     if (view === "read" && id) await renderPassage(decodeURIComponent(id));
     else if (view === "map" && id) await renderMap(decodeURIComponent(id));
     else await renderHome();
   } catch (err) {
     console.error(err);
-    app.innerHTML = `<div class="error"><p>Something went wrong loading this page.</p><p><a href="#/">Back to all stories</a></p></div>`;
+    app.innerHTML = `<div class="error"><p>Something went wrong loading this page.</p><p><a href="/">Back to all stories</a></p></div>`;
   }
 }
 
-window.addEventListener("hashchange", route);
+document.addEventListener("click", (e) => {
+  if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const link = e.target.closest('a[href^="/"]');
+  if (!link) return;
+  e.preventDefault();
+  go(link.pathname);
+});
+window.addEventListener("popstate", route);
 route();

@@ -2,7 +2,7 @@
 
 A small branching-story website. Pick a story, read a passage, choose what happens next, and keep going until you reach one of the endings.
 
-**Live site:** https://ryangano.github.io/make-your-way/
+**Live site:** https://make-your-way.ryangano.com/
 
 ## The stories
 
@@ -18,6 +18,8 @@ Reading times assume 230 words per minute and depend on which path you take.
 ## How it works
 
 It's a static site with no build step: `index.html`, `style.css`, `app.js` and `story-parser.js`. GitHub Pages serves it as is.
+
+Pages have real addresses: `/read/<story>` and `/map/<story>`. GitHub Pages has no files there, so it answers with `404.html`, which is a copy of `index.html`. After changing `index.html`, copy it over: `cp index.html 404.html`.
 
 - Progress and the endings you've found are saved in your browser's local storage, so you can close the tab and pick up where you left off.
 - **Back a step** undoes your last choice, and **Start over** goes back to the beginning.
@@ -96,7 +98,11 @@ node tools/draft.js status <id>
 
 In weeks with plenty of credits left, it can also run on Wednesday, Thursday and Friday nights, 23:03 to 3:45. A scheduled task in the Claude desktop app, "Make Your Way credit check", reads the weekly usage a few times a day when the PC is awake, and books or cancels that night's cloud run. The limits for each night are in `tools/credit-check.js`. Every check is logged to `credit-log.csv`, which isn't in git.
 
-The agent needs a cloud environment that allows `api.cloudflare.com` and `ryangano.github.io`, and has `CF_ACCOUNT_ID` and `CF_API_TOKEN` set, for the drawings. Cloud runs can't delete branches, so a published story's branch stays until you delete it.
+The agent needs a cloud environment that allows `api.cloudflare.com` and `make-your-way.ryangano.com`, and has `CF_ACCOUNT_ID` and `CF_API_TOKEN` set, for the drawings. Cloud runs can't delete branches, so a published story's branch stays until you delete it.
+
+### The nightly art agent
+
+A second scheduled Claude session draws the pictures for stories that aren't published yet. It follows `agent/ART-AGENT.md` and gets up to 30 a night. The list of pictures, with each story's style, every prompt and any problems, is [`art-queue/QUEUE.md`](../../blob/claude/art-queue/art-queue/QUEUE.md) on the `claude/art-queue` branch. The story agent adds sets to the list, reviews each story's pictures together, and asks for redraws or takes the finished set off the list. `tools/art-queue.cjs` has the commands.
 
 ## Drawings
 
@@ -121,7 +127,7 @@ The images are drawn black on white. The site multiplies them onto the paper col
 The site loads stories with `fetch`, so you need a local server rather than opening the file directly:
 
 ```bash
-python -m http.server 8123
+node tools/serve.mjs
 ```
 
 Then open http://localhost:8123.

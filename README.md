@@ -12,6 +12,7 @@ A small branching-story website. Pick a story, read a passage, choose what happe
 | The Map That Drew Itself | Fantasy journey | 15–42 min | 22 |
 | The Long Quiet | Deep-sea science fiction | 15–43 min | 21 |
 | The Midnight Baker | Comedy, Small town | 15–35 min | 25 |
+| The Understudy | Mystery, Theatre | 15–37 min | 21 |
 
 Reading times assume 230 words per minute and depend on which path you take.
 

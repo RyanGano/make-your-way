@@ -5,11 +5,11 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 | Story | Stage | Needed | Received | Approved |
 | --- | --- | --- | --- | --- |
 | The Winter Post (`winter-post`) | being drawn | 18 | 0 | 5 |
-| The Last Train to Marrowby (`marrowby`) | being drawn | 6 | 11 | 7 |
-| The Understudy (`understudy`) | being drawn | 3 | 0 | 21 |
+| The Last Train to Marrowby (`marrowby`) | READY TO REVIEW | 0 | 17 | 7 |
+| The Understudy (`understudy`) | READY TO REVIEW | 0 | 3 | 21 |
 | A Small Matter of Dragons (`dragons`) | being drawn | 25 | 0 | 0 |
 | Seven Bells at Saltpan (`saltpan`) | being drawn | 26 | 0 | 0 |
-| Unclaimed (`lostproperty`) | being drawn | 12 | 0 | 12 |
+| Unclaimed (`lostproperty`) | being drawn | 11 | 1 | 12 |
 | Telling the Bees (`beeward`) | being drawn | 24 | 0 | 0 |
 | The Ferry Cat (`ferrycat`) | being drawn | 27 | 0 | 0 |
 | Number, Please (`exchange`) | being drawn | 27 | 0 | 0 |
@@ -109,19 +109,19 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
   - 2026-12-31, try 1: redraw: numbers on the engine, and a white sky
 - [x] **stopped-train** (received, try 2): Solid black night sky fills the whole background. In front, large, a big grey-whiskered railway guard in a long buttoned coat stands with bowed bare head, holding his peaked cap against his chest. Behind him, small, a quiet crowd of people in old-fashioned hats stands on the grass before the lit windows of a train.
   - 2026-12-31, try 1: redraw: Thring should be the focus, with his whiskers and his cap in his hands; letters on the engine
-- [ ] **lamp-walk** (needed, try 1): Solid black night sky fills the whole background. Seen from the side: a high thin iron railway bridge over a deep river. A small person in a long coat walks along the rails holding one bright lantern out in front, and an old steam train with glowing windows creeps along close behind. Stars all round.
+- [x] **lamp-walk** (received, try 2): Solid black night sky fills the whole background. Seen from the side: a high thin iron railway bridge over a deep river. A small person in a long coat walks along the rails holding one bright lantern out in front, and an old steam train with glowing windows creeps along close behind. Stars all round.
   - 2026-12-31, try 1: redraw: reads as daylight, with a solid stone bridge and stray lamps
 - [x] **halt-dawn** (ok, try 1): Early morning in the country. A ruined, overgrown railway platform, only a few broken bricks and posts, thistles and long grass. On an old bench sits one person in a long coat and hat, seen from behind, alone, a thermos flask beside them. Pale sunrise behind a hedge.
-- [ ] **two-socks** (needed, try 1): A pair of thick grey hand-knitted socks, just finished, lying side by side on a wooden bench, one a little paler at the heel. Next to them a ball of wool, four knitting needles, a small mouth-organ and a black straw hat decorated with cherries. No people.
+- [x] **two-socks** (received, try 2): A pair of thick grey hand-knitted socks, just finished, lying side by side on a wooden bench, one a little paler at the heel. Next to them a ball of wool, four knitting needles, a small mouth-organ and a black straw hat decorated with cherries. No people.
   - 2026-12-31, try 1: redraw: the sock and foot are mangled
-- [ ] **cord-meadow** (needed, try 1): Solid black night sky fills the whole background. A full moon over a meadow with a winding stream. Victorian gentlemen with rolled-up trousers and ladies holding up their long skirts paddle in the stream, laughing. Two astonished sheep watch. Behind them a line of railway carriages with lit windows stands in the grass.
+- [x] **cord-meadow** (received, try 2): Solid black night sky fills the whole background. A full moon over a meadow with a winding stream. Victorian gentlemen with rolled-up trousers and ladies holding up their long skirts paddle in the stream, laughing. Two astonished sheep watch. Behind them a line of railway carriages with lit windows stands in the grass.
   - 2026-12-31, try 1: redraw: a number on the engine, and none of the passengers
-- [ ] **river-morning** (needed, try 1): In front, large, a small old square railway hand-lantern with a round lens and a wire handle stands in the wet grass on a river bank, its flame still burning. Behind it a wide calm river in the early morning, a row of old broken stone piers standing in the water with a gull on each, and one heron.
+- [x] **river-morning** (received, try 2): In front, large, a small old square railway hand-lantern with a round lens and a wire handle stands in the wet grass on a river bank, its flame still burning. Behind it a wide calm river in the early morning, a row of old broken stone piers standing in the water with a gull on each, and one heron.
   - 2026-12-31, try 1: redraw: a street lamp instead of the hand-lamp, which is the point of the scene
-- [ ] **newspaper-lamp** (needed, try 1): In front, large, a small old square railway hand-lantern with a round lens and a wire handle stands burning on the stone kerb of a simple grave. Behind it a smooth plain headstone, long grass, dark yew trees and a church tower. Dense careful pen hatching. No people.
+- [x] **newspaper-lamp** (received, try 2): In front, large, a small old square railway hand-lantern with a round lens and a wire handle stands burning on the stone kerb of a simple grave. Behind it a smooth plain headstone, long grass, dark yew trees and a church tower. Dense careful pen hatching. No people.
   - 2026-12-30, try 1: came out in colour or on tinted paper; made black and white
   - 2026-12-31, try 1: redraw: a hand without an arm, thin and unfinished beside the rest of the set
-- [ ] **marrowby-station** (needed, try 1): Early morning on a small country railway station. A joyful crowd in Edwardian best clothes embraces the passengers getting down from an old wooden railway carriage; flat caps and straw hats fly in the air. In the middle, larger, a small white-haired old man in a dark suit holds his hat in his hand and looks about him in wonder.
+- [x] **marrowby-station** (received, try 2): Early morning on a small country railway station. A joyful crowd in Edwardian best clothes embraces the passengers getting down from an old wooden railway carriage; flat caps and straw hats fly in the air. In the middle, larger, a small white-haired old man in a dark suit holds his hat in his hand and looks about him in wonder.
   - 2026-12-31, try 1: redraw: a modern train, with a man sitting on its roof
 
 ## The Understudy (`understudy`)
@@ -141,7 +141,7 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
   - 2026-12-31, try 1: redraw: two signs full of lettering, and no fire
   - 2027-01-01, try 2: small lettering painted out, and made black and white, while reviewing
 - [x] **prompt-desk** (ok, try 1): In the dark wings of a theatre a square woman of fifty in black with a headset sits at a glowing desk covered in switches and small screens, a thick ring binder open in front of her, a pencil behind each ear. She moves two mugs and a stapler about on the desk. Behind her ropes and the raw wooden back of a stage set.
-- [ ] **grey-cardigan** (needed, try 2): A theatre wardrobe room. In the middle stands a tailor's dummy on a pole, wearing a long shapeless knitted cardigan that comes down to the knees, covered with darns and patches. Beside it an ironing board with an iron, a round tin of pins and a hanging tape measure. Behind, one rail of old costumes. No people.
+- [x] **grey-cardigan** (received, try 3): A theatre wardrobe room. In the middle stands a tailor's dummy on a pole, wearing a long shapeless knitted cardigan that comes down to the knees, covered with darns and patches. Beside it an ironing board with an iron, a round tin of pins and a hanging tape measure. Behind, one rail of old costumes. No people.
   - 2026-12-31, try 1: redraw: the arms of the two people run into each other
   - 2027-01-01, try 2: redraw: Bev is a different person from the corridor picture, and the wearer is a giant; the cardigan alone is the point
 - [x] **satsuma-director** (ok, try 1): A brilliant, exhausted woman of forty with wild hair and two odd shoes sits on the floor of a tiny attic office, back against a filing cabinet, laptop on her knees, waving half a peeled satsuma. Orange peel all around her on the floor, a printer with a sheet of paper in it.
@@ -158,7 +158,7 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
   - 2026-12-31, try 1: redraw: she holds a burning torch, in glasses, between double doors
 - [x] **wings-dark** (ok, try 1): The dark crowded wings of a theatre just before the show. In the middle, seen from behind, a person in a long cardigan holds a glass of water and a banana, facing the glowing edge of a closed curtain. On either side stagehands stand like people in a bus queue. A woman at a glowing desk raises one finger.
   - 2026-12-31, try 1: had small spots of colour; made black and white while reviewing
-- [ ] **first-entrance** (needed, try 2): On a brightly lit stage one person alone, in a long shapeless knitted cardigan that comes to the knees, seen from behind, stands at a plain kitchen table with one loaf of bread on it, holding up one bread knife. To the left, a single closed wooden door. Everything beyond the table is solid black darkness. Only one person in the picture.
+- [x] **first-entrance** (received, try 3): On a brightly lit stage one person alone, in a long shapeless knitted cardigan that comes to the knees, seen from behind, stands at a plain kitchen table with one loaf of bread on it, holding up one bread knife. To the left, a single closed wooden door. Everything beyond the table is solid black darkness. Only one person in the picture.
   - 2026-12-31, try 1: redraw: the audience is sitting in the kitchen
   - 2027-01-01, try 2: redraw: the man at the window has legs hanging in the air, there are two knives, and strange black shapes stand in the room
 - [x] **act-two-table** (ok, try 2): One small lamp on a bare wooden table makes a pool of light. A lonely figure in a long shapeless knitted cardigan that comes to the knees, seen from behind, stands at a plain closed wooden door, one hand resting on its latch. Everything else is solid black shadow.
@@ -169,7 +169,7 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 - [x] **green-door-stage** (ok, try 1): A huge bare theatre stage stripped of all scenery, seen from the auditorium: ropes, ladders, a black brick back wall, and in the very middle of the wall one ordinary house front door with a step and a letterbox, lit by a single spotlight. Far in front of it one small figure in a long cardigan beside a chair and a lamp.
 - [x] **wings-watching** (ok, try 1): In the dark side of a stage a person in a long cardigan sits on an upturned bucket, seen from behind, a sheet of paper on the knee, watching. Beyond them in bright light an elegant woman of sixty in the same long cardigan stands at a kitchen table, both hands pressed flat on it, acting with her whole heart.
 - [x] **two-harrows** (ok, try 1): On a dim stage kitchen set two people in identical long shapeless knitted cardigans: one an elegant woman of sixty cutting bread at the table, the other seen from behind by the stove, listening toward a closed door. One lamp. An astonished old man in a nightshirt looks in at the window.
-- [ ] **house-lights** (needed, try 2): The inside of a grand old theatre seen from the stage, looking out: curved balconies and rows of seats full of people, and one huge blazing chandelier above them. The people in the front rows have turned round in their seats and are talking eagerly to one another. Nobody is on the stage.
+- [x] **house-lights** (received, try 3): The inside of a grand old theatre seen from the stage, looking out: curved balconies and rows of seats full of people, and one huge blazing chandelier above them. The people in the front rows have turned round in their seats and are talking eagerly to one another. Nobody is on the stage.
   - 2026-12-31, try 1: redraw: she looks like a child, and she faces the stage from among the audience
   - 2027-01-01, try 2: redraw: she faces the curtain and looks like a child, twice. New scene that fits both endings: the audience with the lights on
 - [x] **soaked-rider** (ok, try 2): A bare dark theatre stage with one lamp on a stand. In its light a soaking wet young man in a motorcycle helmet, with a long knitted cardigan round his shoulders, sits on a kitchen chair holding a mug in both hands and gazes out in wonder. A puddle and a flat square box at his feet. Solid black behind him.
@@ -260,7 +260,7 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 **Model:** flux
 
 - [x] **unclaimed-cover** (ok, try 1): A slim young clerk in a buttoned waistcoat and shirtsleeves, seen from behind, stands at the end of an immensely long aisle of towering shelves crammed with lost hats, umbrellas, trunks and clocks, holding a round striped hatbox with bright light shining out from under its lid. The light from the box streams along the dark shelves.
-- [ ] **unclaimed-counter** (needed, try 1): Close view across a long polished wooden counter with one small round bell on it. On the near side a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind. On the far side an old gentleman in a top hat hugs a closed umbrella tenderly in both arms like a baby. Behind him a few travellers in hats and coats wait in line. Plain dark background, no signs, no posters.
+- [x] **unclaimed-counter** (received, try 2): Close view across a long polished wooden counter with one small round bell on it. On the near side a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind. On the far side an old gentleman in a top hat hugs a closed umbrella tenderly in both arms like a baby. Behind him a few travellers in hats and coats wait in line. Plain dark background, no signs, no posters.
   - 2027-01-01, try 1: redraw: signs full of lettering everywhere, and the clerk is not behind the counter
 - [ ] **unclaimed-hatbox** (needed, try 1): Close view of a small round striped hatbox on a wooden counter, no bigger than a cake. Two hands lift the flat lid a little at one side, and strong white rays of light burst out of the gap into the black darkness all round. Behind it the round belly of a tea urn. Only the hands are seen, no people.
   - 2027-01-01, try 1: redraw: the clerk seems to have no head, the box is as big as a barrel, and no light comes out

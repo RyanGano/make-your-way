@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2027-01-01": 30
+    "2027-01-02": 10
   },
   "sets": {
     "winter-post": {
@@ -526,7 +526,7 @@
           "tries": 2
         },
         "lamp-walk": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Solid black night sky fills the whole background. Seen from the side: a high thin iron railway bridge over a deep river. A small person in a long coat walks along the rails holding one bright lantern out in front, and an old steam train with glowing windows creeps along close behind. Stars all round.",
           "notes": [
             {
@@ -535,8 +535,8 @@
               "text": "redraw: reads as daylight, with a solid stone bridge and stray lamps"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "halt-dawn": {
           "status": "ok",
@@ -546,7 +546,7 @@
           "tries": 1
         },
         "two-socks": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A pair of thick grey hand-knitted socks, just finished, lying side by side on a wooden bench, one a little paler at the heel. Next to them a ball of wool, four knitting needles, a small mouth-organ and a black straw hat decorated with cherries. No people.",
           "notes": [
             {
@@ -555,11 +555,11 @@
               "text": "redraw: the sock and foot are mangled"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "cord-meadow": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Solid black night sky fills the whole background. A full moon over a meadow with a winding stream. Victorian gentlemen with rolled-up trousers and ladies holding up their long skirts paddle in the stream, laughing. Two astonished sheep watch. Behind them a line of railway carriages with lit windows stands in the grass.",
           "notes": [
             {
@@ -568,11 +568,11 @@
               "text": "redraw: a number on the engine, and none of the passengers"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "river-morning": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In front, large, a small old square railway hand-lantern with a round lens and a wire handle stands in the wet grass on a river bank, its flame still burning. Behind it a wide calm river in the early morning, a row of old broken stone piers standing in the water with a gull on each, and one heron.",
           "notes": [
             {
@@ -581,11 +581,11 @@
               "text": "redraw: a street lamp instead of the hand-lamp, which is the point of the scene"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "newspaper-lamp": {
-          "status": "needed",
+          "status": "received",
           "prompt": "In front, large, a small old square railway hand-lantern with a round lens and a wire handle stands burning on the stone kerb of a simple grave. Behind it a smooth plain headstone, long grass, dark yew trees and a church tower. Dense careful pen hatching. No people.",
           "notes": [
             {
@@ -599,11 +599,11 @@
               "text": "redraw: a hand without an arm, thin and unfinished beside the rest of the set"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "marrowby-station": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Early morning on a small country railway station. A joyful crowd in Edwardian best clothes embraces the passengers getting down from an old wooden railway carriage; flat caps and straw hats fly in the air. In the middle, larger, a small white-haired old man in a dark suit holds his hat in his hand and looks about him in wonder.",
           "notes": [
             {
@@ -612,8 +612,8 @@
               "text": "redraw: a modern train, with a man sitting on its roof"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         }
       }
     },
@@ -691,7 +691,7 @@
           "tries": 1
         },
         "grey-cardigan": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A theatre wardrobe room. In the middle stands a tailor's dummy on a pole, wearing a long shapeless knitted cardigan that comes down to the knees, covered with darns and patches. Beside it an ironing board with an iron, a round tin of pins and a hanging tape measure. Behind, one rail of old costumes. No people.",
           "notes": [
             {
@@ -705,8 +705,8 @@
               "text": "redraw: Bev is a different person from the corridor picture, and the wearer is a giant; the cardigan alone is the point"
             }
           ],
-          "current": 2,
-          "tries": 2
+          "current": 3,
+          "tries": 3
         },
         "satsuma-director": {
           "status": "ok",
@@ -797,7 +797,7 @@
           "tries": 1
         },
         "first-entrance": {
-          "status": "needed",
+          "status": "received",
           "prompt": "On a brightly lit stage one person alone, in a long shapeless knitted cardigan that comes to the knees, seen from behind, stands at a plain kitchen table with one loaf of bread on it, holding up one bread knife. To the left, a single closed wooden door. Everything beyond the table is solid black darkness. Only one person in the picture.",
           "notes": [
             {
@@ -811,8 +811,8 @@
               "text": "redraw: the man at the window has legs hanging in the air, there are two knives, and strange black shapes stand in the room"
             }
           ],
-          "current": 2,
-          "tries": 2
+          "current": 3,
+          "tries": 3
         },
         "act-two-table": {
           "status": "ok",
@@ -869,7 +869,7 @@
           "tries": 1
         },
         "house-lights": {
-          "status": "needed",
+          "status": "received",
           "prompt": "The inside of a grand old theatre seen from the stage, looking out: curved balconies and rows of seats full of people, and one huge blazing chandelier above them. The people in the front rows have turned round in their seats and are talking eagerly to one another. Nobody is on the stage.",
           "notes": [
             {
@@ -883,8 +883,8 @@
               "text": "redraw: she faces the curtain and looks like a child, twice. New scene that fits both endings: the audience with the lights on"
             }
           ],
-          "current": 2,
-          "tries": 2
+          "current": 3,
+          "tries": 3
         },
         "soaked-rider": {
           "status": "ok",
@@ -1255,7 +1255,7 @@
           "tries": 1
         },
         "unclaimed-counter": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Close view across a long polished wooden counter with one small round bell on it. On the near side a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind. On the far side an old gentleman in a top hat hugs a closed umbrella tenderly in both arms like a baby. Behind him a few travellers in hats and coats wait in line. Plain dark background, no signs, no posters.",
           "notes": [
             {
@@ -1264,8 +1264,8 @@
               "text": "redraw: signs full of lettering everywhere, and the clerk is not behind the counter"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "unclaimed-hatbox": {
           "status": "needed",

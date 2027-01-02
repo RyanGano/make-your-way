@@ -127,7 +127,7 @@
       "name": "Amos Thring",
       "role": "guard of the train to Marrowby",
       "voice": "A big, grey-whiskered man in his fifties, buttoned to the neck. Slow, correct, courteous, deep-voiced, very tired. Calls the reader 'the passenger' and never guesses whether they're a man or a woman. Goes by the rule book and writes everything down. Gentle with children and with anyone who is lost. Won't say outright that the other passengers are dead; it isn't thought polite. If asked about the night of the accident he looks at his boots and says that no light was shown, that was the finding, unless the story has already told more.",
-      "at": ["guard", "hide", "brakevan", "approach", "crossing"]
+      "at": ["brakevan", "approach", "crossing"]
     },
     "pell": {
       "name": "Mrs Pell",

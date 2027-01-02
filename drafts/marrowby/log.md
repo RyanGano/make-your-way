@@ -10,3 +10,5 @@ drawing is cropped to 3:2, so ask for empty space above and below. Things "like 
 greyscale and normalise with sharp, then remake the thumbs, before running picture-ok.
 
 2026-12-26: Text finished and both reviews done. Only the pictures are left.
+
+- 2027-01-02: characters' `at` checked against how each passage ends (the rule added on 27 December): nobody is offered who has left, or whom the reader has left.

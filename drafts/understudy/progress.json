@@ -3,5 +3,79 @@
     "plan": true,
     "continuity": true,
     "prose": true
+  },
+  "pictures": {
+    "understudy-cover": {
+      "hash": "3efdf7234c822216"
+    },
+    "dressing-corridor": {
+      "hash": "d5e9333daba8fb5f"
+    },
+    "judith-mirror": {
+      "hash": "f8ac7dbc35ca5116"
+    },
+    "stage-door-keeper": {
+      "hash": "22164f4d72654166"
+    },
+    "prompt-desk": {
+      "hash": "a57e573bda353d33"
+    },
+    "grey-cardigan": {
+      "hash": "31a04b6d9f96087d"
+    },
+    "satsuma-director": {
+      "hash": "10e9f1fe3096e6df"
+    },
+    "gideon-sandwich": {
+      "hash": "9cedf4a4c0ecda26"
+    },
+    "foyer-chair": {
+      "hash": "80c2a6dd915288d4"
+    },
+    "back-wall": {
+      "hash": "623b8285f64cfa0f"
+    },
+    "green-door": {
+      "hash": "18d9f0b01d9f7793"
+    },
+    "wings-dark": {
+      "hash": "71a5893867effd3d"
+    },
+    "first-entrance": {
+      "hash": "454bcb4ff25b48e2"
+    },
+    "act-two-table": {
+      "hash": "21228b1b9f28a51b"
+    },
+    "last-page": {
+      "hash": "ec5de444b8b53f73"
+    },
+    "act-three-latch": {
+      "hash": "3a246c5c81eae416"
+    },
+    "green-door-stage": {
+      "hash": "2113e16e5c9dd8ad"
+    },
+    "wings-watching": {
+      "hash": "70b1015b74646c06"
+    },
+    "two-harrows": {
+      "hash": "6c8c518597edacf0"
+    },
+    "house-lights": {
+      "hash": "46f48d6e3cca364a"
+    },
+    "soaked-rider": {
+      "hash": "7c6c4549f9301f6c"
+    },
+    "winslow-latch": {
+      "hash": "b2f01c2ff3030b9b"
+    },
+    "crew-ropes": {
+      "hash": "4a5b07a43d08abc1"
+    },
+    "paradise-row": {
+      "hash": "c7074213626db6e7"
+    }
   }
 }

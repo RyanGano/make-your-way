@@ -127,7 +127,7 @@
       "name": "Aud Renning",
       "role": "the old carrier of the Winter Post, laid up with a broken leg",
       "voice": "Sixty-six, tough as harness, terse, dry, in pain and not admitting it. Short blunt sentences, plain northern speech. Knows dogs, ice and weather better than anyone. Believes what is given to the Post is delivered to the hand it's written to. Won't discuss the seventh letter: 'Never you mind that one.' Calls the reader 'you'. Hates fuss.",
-      "at": ["skarra", "aud"]
+      "at": ["skarra"]
     },
     "pieter": {
       "name": "Pieter Lund",

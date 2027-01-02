@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2027-01-02": 10
+    "2027-01-02": 20
   },
   "sets": {
     "winter-post": {
@@ -1268,7 +1268,7 @@
           "tries": 2
         },
         "unclaimed-hatbox": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Close view of a small round striped hatbox on a wooden counter, no bigger than a cake. Two hands lift the flat lid a little at one side, and strong white rays of light burst out of the gap into the black darkness all round. Behind it the round belly of a tea urn. Only the hands are seen, no people.",
           "notes": [
             {
@@ -1277,11 +1277,11 @@
               "text": "redraw: the clerk seems to have no head, the box is as big as a barrel, and no light comes out"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "index-drawers": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Indoors, a dark wall. One tall old wooden cabinet made of hundreds of tiny drawers fills the picture. Several drawers have slid open. From a small slot in the middle a very long blank strip of paper pours out and lies in curls on the floor. In front stands a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind, holding the end of the strip. Nobody else.",
           "notes": [
             {
@@ -1295,8 +1295,8 @@
               "text": "redraw: a street with a train, children and lettering, and no cards coming out"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "unclaimed-queue": {
           "status": "ok",
@@ -1325,7 +1325,7 @@
           "tries": 1
         },
         "madam-orsolo": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Indoors, a plain black background. A magpie as tall as a person, with a smooth black head, white breast, long pointed beak and one bright round eye, wears an elegant long evening coat and many strings of beads. She leans with both elbows on a wooden counter and stares greedily at a small round striped hatbox standing on it. Nobody else, no ears on the bird.",
           "notes": [
             {
@@ -1334,11 +1334,11 @@
               "text": "redraw: a bird with ears, and robots and a headless suit behind the counter"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "miss-ply": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A tall thin lady folded entirely out of white paper, like an origami figure: her face, hands and long dress are all flat sharp folds and creases. On her head a folded paper boat as a hat. She sits very upright on a plain wooden chair with a big closed black book on her knees. Plain white background. Nobody else, no signs.",
           "notes": [
             {
@@ -1352,8 +1352,8 @@
               "text": "redraw: a big sign with lettering, and the lady has a human face instead of a paper one"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "platform-nought": {
           "status": "ok",
@@ -1396,7 +1396,7 @@
           "tries": 1
         },
         "pim-queue": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Two figures sit side by side on a stone floor: a very small human boy with short dark hair, a round human face and big dark eyes, wrapped in a huge shaggy fur coat much too big for him, holding up a sheet of paper with a simple drawing of a sun on it, and next to him a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind. Between them a small round striped hatbox with a closed flat lid, thin rays of light coming out under the lid. Behind them only the long coats and boots of people standing. No signs.",
           "notes": [
             {
@@ -1405,8 +1405,8 @@
               "text": "redraw: Pim came out as an animal, the clerk wears a skirt, the hatbox is an open bucket, and there is a sign"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "orsolo-gallery": {
           "status": "ok",
@@ -1422,7 +1422,7 @@
           "tries": 1
         },
         "griselda-engine": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Inside a dark iron ship. A gigantic machine shaped like a real human heart, made of folded metal and pipes, hangs from iron ribs, covered with frost and long icicles. Small in front of it stands a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind, lifting a small round striped hatbox up towards it with both hands; bright rays shine out of the box and water drips from the icicles. Nobody else.",
           "notes": [
             {
@@ -1431,8 +1431,8 @@
               "text": "redraw: a straw hat floats in the air instead of the hatbox, and the engine is half a harp"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "concourse-tea": {
           "status": "ok",
@@ -1448,7 +1448,7 @@
           "tries": 1
         },
         "dolly-stairs": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A narrow dark passage full of fat pipes and ladders. In the middle a small brown rat, standing upright like a person, in an apron and a headscarf with a short burning candle stuck on top, proudly holds up one round button. A bucket stands at her feet, and a neat row of buttons and one marble lies along a pipe beside her. Nobody else.",
           "notes": [
             {
@@ -1457,8 +1457,8 @@
               "text": "redraw: Dolly came out as three little girls, and the clerk as the rat"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "great-roof": {
           "status": "ok",
@@ -1474,7 +1474,7 @@
           "tries": 1
         },
         "thrip-envelope": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Close view of a very old tortoise, upright like a person, in a knitted cardigan and waistcoat and round spectacles, with a big tear on his cheek. He stands before a plain dark fireplace and holds out one small plain blank envelope in both hands. Plain walls, no books, no signs, no mug, nobody else.",
           "notes": [
             {
@@ -1487,11 +1487,11 @@
               "text": "redraw: lettering on everything, and a small woman standing on the sideboard"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "unclaimed-hearing": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A clockwork tin soldier as big as a man, with a tall cylinder hat, a square metal face with a painted black moustache, and a clock in his chest, kneels on one knee. On his knee stands a very small human boy with short dark hair, a round human face and big dark eyes, wrapped in a huge shaggy fur coat much too big for him, holding on to the edge of a high wooden counter and peeping over it. Plain black background, nobody else.",
           "notes": [
             {
@@ -1504,11 +1504,11 @@
               "text": "redraw: Pim came out as a dog, on the counter, and the Sergeant looks different from his other picture"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "brass-chute": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A great round thick metal door like a bank vault stands wide open in a plain wall. The round hole behind it is solid black, and a smooth metal slide goes down into it. On the floor in front of the hole stands a small round striped hatbox, thin rays of light coming out under its lid and falling a little way down the slide. No people, no animals.",
           "notes": [
             {
@@ -1521,8 +1521,8 @@
               "text": "redraw: two animals in coats grown together; the door is a square one"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "twentieth-bell": {
           "status": "needed",

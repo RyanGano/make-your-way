@@ -333,7 +333,7 @@
           "tries": 1
         },
         "thornley-platform": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Solid black night sky fills the whole background. An empty railway platform seen from one end: one old lamp post shining, one empty wooden bench under it, thick white fog hiding the rails. At the platform edge a person in a long dark coat and a brimmed hat, seen from behind, alone, a bag beside the feet.",
           "notes": [
             {
@@ -353,7 +353,7 @@
           "tries": 1
         },
         "chairman-watch": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A large, handsome, white-haired Victorian gentleman in a heavy overcoat with a thick fur collar, a white flower in his buttonhole, stands holding up a big round pocket watch on a long chain. Behind him a buttoned plush seat and a black train window.",
           "notes": [
             {
@@ -380,7 +380,7 @@
           "tries": 1
         },
         "candle-clock": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Solid black night sky fills the whole background. A small wooden country platform with a hedge behind. Under one shining lamp post a shy young Victorian man, in a bowler hat much too big for him, his collar turned up, holds a small plain paper cone of roasted chestnuts and waits. Nobody else.",
           "notes": [
             {
@@ -400,16 +400,21 @@
           "tries": 1
         },
         "lowmoor-soldiers": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Solid black night sky fills the whole background. Four young British soldiers of the First World War in caps and long greatcoats sit close together on their kitbags round an iron brazier full of glowing coals, singing, with steaming tin mugs. Behind them a row of wooden huts with lit windows.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: a good scene, but with a signature in the corner"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "lettering painted out while reviewing"
             }
           ],
-          "current": 2,
+          "current": 1,
           "tries": 2
         },
         "guards-van": {
@@ -420,7 +425,7 @@
           "tries": 1
         },
         "hiding-girl": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A little Edwardian girl of eight in a white pinafore, one plait come undone, squeezed into the dark narrow gap between a big old trunk and a wooden wall, knees up to her chin, both hands clapped over her mouth to stop herself laughing, eyes bright and merry. Loose straw all round her. Solid black shadow behind.",
           "notes": [
             {
@@ -438,8 +443,8 @@
           "tries": 2
         },
         "footplate-fire": {
-          "status": "received",
-          "prompt": "Inside the cab of an old steam locomotive at night. A cheerful teenage boy with a sooty face and rolled sleeves swings a shovel of coal towards the open round door of the firebox, which blazes pure white and lights him up. Black shadows, brass pipes, flying sparks.",
+          "status": "needed",
+          "prompt": "Inside the dark cab of an old steam locomotive. A grinning lad of sixteen in a cap, his face and arms black with soot, sleeves rolled up, holds a long-handled flat coal shovel full of coal in both hands in front of a small open furnace door low in the black iron wall. The fire inside blazes pure white and throws hard light on him and long black shadows behind. Pipes and round dials with no markings above. No window, no sky.",
           "notes": [
             {
               "date": "2026-12-30",
@@ -450,52 +455,72 @@
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: wrong scene (outside the engine) and lettering"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "redraw: Kit looks about six, clean, with a soup ladle, and there are three moons. If try 3 is no better, go back to try 2 and paint out two moons"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "drawn-blinds": {
-          "status": "received",
+          "status": "ok",
           "prompt": "In the corner seat of a dim old railway compartment sits a small, gentle, white-haired old man in a dark suit and knitted gloves, holding his hat on his knees with both hands, bareheaded, smiling shyly. Next to him the window is covered by a plain dark blind pulled right down. One small lamp above. Deep black shadows.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: most of the picture is empty, there is no compartment, and the hat should be on his knees"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "the blind painted down over the window while reviewing"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "arle-box": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Solid black night sky fills the whole background. A full moon. An old railway signal box, a small wooden house full of shining windows, stands high on brick legs beside a single track, with a long steep outside staircase. Behind it, black against the moonlight, an iron bridge begins over a wide river.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: reads as daylight, and has a sign with letters"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "a second moon painted out while reviewing"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "broken-bridge": {
-          "status": "received",
-          "prompt": "Solid black night sky fills the whole background. A wide moonlit river. From the left bank half an iron railway bridge on tall thin legs sticks out over the water and ends suddenly in jagged broken girders. Far away on the right bank stands the other broken half. Between them nothing but stars and open sky.",
+          "status": "needed",
+          "prompt": "Night, a black sky full of stars and a small full moon. An iron railway bridge on tall thin iron legs runs straight out from the left over a wide black river, and stops short in the middle of the picture with bent rails hanging down over the water. To the right of the broken end only stars and black sky down to the water. Far off at the right edge the other broken end, small. Flat iron girders, no towers, no cables. No people.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: the bridge is whole; the missing middle is the point"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "redraw: a white daylight sky, and a suspension bridge with its far half whole"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "red-lamp": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Solid black night sky fills the whole background. A person in a long dark coat and a brimmed hat, seen from behind, stands between the rails holding a small square lantern high above the head. Straight ahead the huge plain black round front of an old steam locomotive towers over them, wrapped in white steam, sparks flying from its wheels.",
           "notes": [
             {
@@ -507,32 +532,47 @@
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: numbers on the engine, and a white sky"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "lettering painted out while reviewing"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "stopped-train": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Solid black night sky fills the whole background. In front, large, a big grey-whiskered railway guard in a long buttoned coat stands with bowed bare head, holding his peaked cap against his chest. Behind him, small, a quiet crowd of people in old-fashioned hats stands on the grass before the lit windows of a train.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: Thring should be the focus, with his whiskers and his cap in his hands; letters on the engine"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "lettering painted out while reviewing"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "lamp-walk": {
-          "status": "received",
-          "prompt": "Solid black night sky fills the whole background. Seen from the side: a high thin iron railway bridge over a deep river. A small person in a long coat walks along the rails holding one bright lantern out in front, and an old steam train with glowing windows creeps along close behind. Stars all round.",
+          "status": "needed",
+          "prompt": "Night, a black sky full of stars. Seen from in front, on a narrow iron railway bridge: a person in a long dark coat and a brimmed hat, face in shadow, walks toward the viewer along the middle of the rails, holding up a small square lantern that shines brightly. Close behind the person, following, comes the big dark round front of an old steam locomotive with soft steam about it. Black empty darkness on both sides of the bridge.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: reads as daylight, with a solid stone bridge and stray lamps"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "redraw: the walker follows the train instead of leading it, and the lower half is white"
             }
           ],
           "current": 2,
@@ -546,7 +586,7 @@
           "tries": 1
         },
         "two-socks": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A pair of thick grey hand-knitted socks, just finished, lying side by side on a wooden bench, one a little paler at the heel. Next to them a ball of wool, four knitting needles, a small mouth-organ and a black straw hat decorated with cherries. No people.",
           "notes": [
             {
@@ -559,33 +599,43 @@
           "tries": 2
         },
         "cord-meadow": {
-          "status": "received",
-          "prompt": "Solid black night sky fills the whole background. A full moon over a meadow with a winding stream. Victorian gentlemen with rolled-up trousers and ladies holding up their long skirts paddle in the stream, laughing. Two astonished sheep watch. Behind them a line of railway carriages with lit windows stands in the grass.",
+          "status": "needed",
+          "prompt": "Night, a black sky with one small full moon. In the middle, large, three cheerful people stand ankle-deep in a shallow stream: a stout Victorian gentleman in a top hat with his trousers rolled up to the knees, a lady holding up her long skirts, and a little girl in a white pinafore. One astonished sheep watches from the bank. Far behind them a row of small old wooden railway carriages with bright windows stands in the grass.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: a number on the engine, and none of the passengers"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "redraw: daylight, a shepherd with a crook, a modern train, and none of the passengers paddling"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "river-morning": {
-          "status": "received",
-          "prompt": "In front, large, a small old square railway hand-lantern with a round lens and a wire handle stands in the wet grass on a river bank, its flame still burning. Behind it a wide calm river in the early morning, a row of old broken stone piers standing in the water with a gull on each, and one heron.",
+          "status": "needed",
+          "prompt": "Early morning, a clear white sky with a low rising sun. In front, large, a small old square railway hand-lantern with one round lens and a wire handle stands firmly in long wet grass on a river bank, grass blades in front of its base. Behind it a wide calm shining river with a row of four old broken stone bridge piers standing in the water, one seagull on each, and a heron in the shallows. No people.",
           "notes": [
             {
               "date": "2026-12-31",
               "try": 1,
               "text": "redraw: a street lamp instead of the hand-lamp, which is the point of the scene"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "redraw: a night sky, where the text has a clear morning; and the lamp seems to float"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "newspaper-lamp": {
-          "status": "received",
+          "status": "ok",
           "prompt": "In front, large, a small old square railway hand-lantern with a round lens and a wire handle stands burning on the stone kerb of a simple grave. Behind it a smooth plain headstone, long grass, dark yew trees and a church tower. Dense careful pen hatching. No people.",
           "notes": [
             {
@@ -603,7 +653,7 @@
           "tries": 2
         },
         "marrowby-station": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Early morning on a small country railway station. A joyful crowd in Edwardian best clothes embraces the passengers getting down from an old wooden railway carriage; flat caps and straw hats fly in the air. In the middle, larger, a small white-haired old man in a dark suit holds his hat in his hand and looks about him in wonder.",
           "notes": [
             {
@@ -939,7 +989,7 @@
           "tries": 1
         },
         "unclaimed-counter": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Close view across a long polished wooden counter with one small round bell on it. On the near side a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind. On the far side an old gentleman in a top hat hugs a closed umbrella tenderly in both arms like a baby. Behind him a few travellers in hats and coats wait in line. Plain dark background, no signs, no posters.",
           "notes": [
             {
@@ -952,20 +1002,25 @@
           "tries": 2
         },
         "unclaimed-hatbox": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Close view of a small round striped hatbox on a wooden counter, no bigger than a cake. Two hands lift the flat lid a little at one side, and strong white rays of light burst out of the gap into the black darkness all round. Behind it the round belly of a tea urn. Only the hands are seen, no people.",
           "notes": [
             {
               "date": "2027-01-01",
               "try": 1,
               "text": "redraw: the clerk seems to have no head, the box is as big as a barrel, and no light comes out"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "small lettering painted out, and made black and white, while reviewing"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "index-drawers": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Indoors, a dark wall. One tall old wooden cabinet made of hundreds of tiny drawers fills the picture. Several drawers have slid open. From a small slot in the middle a very long blank strip of paper pours out and lies in curls on the floor. In front stands a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind, holding the end of the strip. Nobody else.",
           "notes": [
             {
@@ -1009,7 +1064,7 @@
           "tries": 1
         },
         "madam-orsolo": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Indoors, a plain black background. A magpie as tall as a person, with a smooth black head, white breast, long pointed beak and one bright round eye, wears an elegant long evening coat and many strings of beads. She leans with both elbows on a wooden counter and stares greedily at a small round striped hatbox standing on it. Nobody else, no ears on the bird.",
           "notes": [
             {
@@ -1022,8 +1077,8 @@
           "tries": 2
         },
         "miss-ply": {
-          "status": "received",
-          "prompt": "A tall thin lady folded entirely out of white paper, like an origami figure: her face, hands and long dress are all flat sharp folds and creases. On her head a folded paper boat as a hat. She sits very upright on a plain wooden chair with a big closed black book on her knees. Plain white background. Nobody else, no signs.",
+          "status": "needed",
+          "prompt": "A large origami figure of a lady, folded from one sheet of plain paper, sits upright on a plain wooden chair. Her head is a simple folded paper shape of flat sharp triangles, with two small creases for eyes. Her long dress is stiff pleated paper. On her head, whole and well below the top of the picture, a folded paper boat. A big closed black book lies on her knees. Plain dark hatched wall behind. Nothing else.",
           "notes": [
             {
               "date": "2026-12-31",
@@ -1034,6 +1089,11 @@
               "date": "2027-01-01",
               "try": 1,
               "text": "redraw: a big sign with lettering, and the lady has a human face instead of a paper one"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "redraw: she has a human face, the hat is cut off, and there's a modern train; she should be folded paper all through"
             }
           ],
           "current": 2,
@@ -1080,13 +1140,18 @@
           "tries": 1
         },
         "pim-queue": {
-          "status": "received",
-          "prompt": "Two figures sit side by side on a stone floor: a very small human boy with short dark hair, a round human face and big dark eyes, wrapped in a huge shaggy fur coat much too big for him, holding up a sheet of paper with a simple drawing of a sun on it, and next to him a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind. Between them a small round striped hatbox with a closed flat lid, thin rays of light coming out under the lid. Behind them only the long coats and boots of people standing. No signs.",
+          "status": "needed",
+          "prompt": "Close view, sitting on a stone floor against a plain black background: a very small human boy with short dark hair and big dark eyes, in a huge shaggy fur coat much too big for him, holds up a sheet of paper with a simple drawing of a sun on it. Beside him stands a small round drum-shaped hatbox with broad black and white vertical stripes and a flat round lid, thin rays of light coming out under the lid. On the other side of the hatbox a slim young clerk in a dark waistcoat and white shirtsleeves, seen from behind. No building.",
           "notes": [
             {
               "date": "2027-01-01",
               "try": 1,
               "text": "redraw: Pim came out as an animal, the clerk wears a skirt, the hatbox is an open bucket, and there is a sign"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "redraw: signs with big lettering, and the hatbox is a square trunk. If try 3 is no better, go back to try 2 and paint out the lettering"
             }
           ],
           "current": 2,
@@ -1106,13 +1171,18 @@
           "tries": 1
         },
         "griselda-engine": {
-          "status": "received",
-          "prompt": "Inside a dark iron ship. A gigantic machine shaped like a real human heart, made of folded metal and pipes, hangs from iron ribs, covered with frost and long icicles. Small in front of it stands a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind, lifting a small round striped hatbox up towards it with both hands; bright rays shine out of the box and water drips from the icicles. Nobody else.",
+          "status": "needed",
+          "prompt": "A gigantic human heart made of riveted metal plates and thick pipes hangs in black darkness, covered with frost and long icicles dripping water. Far below it, small, a slim young clerk in a dark waistcoat and white shirtsleeves, seen from behind, stands beside a small round drum-shaped hatbox with broad black and white vertical stripes, its flat lid off. Bright straight rays shine up out of the hatbox on to the frozen heart. Nothing else.",
           "notes": [
             {
               "date": "2027-01-01",
               "try": 1,
               "text": "redraw: a straw hat floats in the air instead of the hatbox, and the engine is half a harp"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "redraw: the clerk holds up a striped balloon instead of the round hatbox, and there are number plates"
             }
           ],
           "current": 2,
@@ -1132,13 +1202,18 @@
           "tries": 1
         },
         "dolly-stairs": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A narrow dark passage full of fat pipes and ladders. In the middle a small brown rat, standing upright like a person, in an apron and a headscarf with a short burning candle stuck on top, proudly holds up one round button. A bucket stands at her feet, and a neat row of buttons and one marble lies along a pipe beside her. Nobody else.",
           "notes": [
             {
               "date": "2027-01-01",
               "try": 1,
               "text": "redraw: Dolly came out as three little girls, and the clerk as the rat"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "small lettering painted out, and made black and white, while reviewing"
             }
           ],
           "current": 2,
@@ -1158,7 +1233,7 @@
           "tries": 1
         },
         "thrip-envelope": {
-          "status": "received",
+          "status": "ok",
           "prompt": "Close view of a very old tortoise, upright like a person, in a knitted cardigan and waistcoat and round spectacles, with a big tear on his cheek. He stands before a plain dark fireplace and holds out one small plain blank envelope in both hands. Plain walls, no books, no signs, no mug, nobody else.",
           "notes": [
             {
@@ -1169,14 +1244,19 @@
               "date": "2027-01-01",
               "try": 1,
               "text": "redraw: lettering on everything, and a small woman standing on the sideboard"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "small lettering painted out, and made black and white, while reviewing"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "unclaimed-hearing": {
-          "status": "received",
-          "prompt": "A clockwork tin soldier as big as a man, with a tall cylinder hat, a square metal face with a painted black moustache, and a clock in his chest, kneels on one knee. On his knee stands a very small human boy with short dark hair, a round human face and big dark eyes, wrapped in a huge shaggy fur coat much too big for him, holding on to the edge of a high wooden counter and peeping over it. Plain black background, nobody else.",
+          "status": "needed",
+          "prompt": "A very high plain wooden counter seen from the side of the clerks. A very small human boy with short dark hair and big dark eyes, in a huge shaggy fur coat, only just peeps over the far edge of the counter, holding on with both hands: only his head, his furry collar and his fingers are seen. On the counter in front of him lie a big open book with empty pages and a small round drum-shaped hatbox with broad black and white vertical stripes. Solid black behind him. Nobody else.",
           "notes": [
             {
               "date": "2026-12-31",
@@ -1186,13 +1266,18 @@
               "date": "2027-01-01",
               "try": 1,
               "text": "redraw: Pim came out as a dog, on the counter, and the Sergeant looks different from his other picture"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "redraw: Pim is a girl sitting on the counter, and the Sergeant has a snout. Simpler scene that fits both passages: no Sergeant"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "brass-chute": {
-          "status": "received",
+          "status": "ok",
           "prompt": "A great round thick metal door like a bank vault stands wide open in a plain wall. The round hole behind it is solid black, and a smooth metal slide goes down into it. On the floor in front of the hole stands a small round striped hatbox, thin rays of light coming out under its lid and falling a little way down the slide. No people, no animals.",
           "notes": [
             {
@@ -1203,14 +1288,19 @@
               "date": "2027-01-01",
               "try": 1,
               "text": "redraw: two animals in coats grown together; the door is a square one"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "a stray animal and some rails painted out while reviewing"
             }
           ],
           "current": 2,
           "tries": 2
         },
         "twentieth-bell": {
-          "status": "received",
-          "prompt": "A colossal plain smooth bell hangs high in a great dark hall, moving, with curved lines of sound round it. Far below, small, two figures stand hand in hand, seen from behind: a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind, and a much smaller boy in a huge shaggy fur coat. In the clerk's other hand a small round striped hatbox, bright rays coming out under its lid. Solid black behind them. Nothing on the bell.",
+          "status": "needed",
+          "prompt": "A colossal plain smooth bell hangs in black darkness and fills most of the picture, swinging to one side, with curved lines of sound round it. Far below it on a wide empty floor, very small, seen from behind, stand two people side by side: a slim young clerk in a dark waistcoat and white shirtsleeves, and a little child in a big shaggy fur coat. Long shadows stretch behind them. Only two people. Nothing on the bell.",
           "notes": [
             {
               "date": "2026-12-31",
@@ -1220,6 +1310,11 @@
               "date": "2027-01-01",
               "try": 1,
               "text": "redraw: lettering on the bell, three figures, and the fur coat walks without a head"
+            },
+            {
+              "date": "2027-01-02",
+              "try": 2,
+              "text": "redraw: four people, one with cat's ears, and no hatbox. Simpler scene: the bell, and two tiny figures"
             }
           ],
           "current": 2,

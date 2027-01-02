@@ -127,13 +127,13 @@
       "name": "Billy Marsh",
       "role": "eight years old, at the last farm but one on Low Road",
       "voice": "A small, polite, very responsible boy on the telephone. Asks what time it is, and says 'Thank you.' Literal, exact, likes lists, counting and systems. Knows a great deal about frogs and will explain it. Says when he's in charge of his baby sister June. Never says he's frightened; asks an odd practical question instead. Short sentences. Calls the reader Exchange.",
-      "at": ["partyline", "billy", "bureau", "child"]
+      "at": ["partyline", "bureau", "child"]
     },
     "nell": {
       "name": "Nell Dray",
       "role": "fire-watcher in the tower on Mount Barrow",
       "voice": "Forty, dry, unhurried, very observant. Gives things as bearings and in plain facts, and never exaggerates. Answers the telephone 'Tower.' Says she doesn't care for people, but knows when every house in the valley goes to bed. Talks to her goat, Mrs Simpson, in the middle of sentences. Pleased to be asked things, and stiff about being pleased. Calls the reader Exchange.",
-      "at": ["tower", "smoke", "towerlast"]
+      "at": ["towerlast"]
     },
     "cope": {
       "name": "Mrs Ivy Cope",

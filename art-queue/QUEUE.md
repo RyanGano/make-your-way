@@ -6,7 +6,6 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 | --- | --- | --- | --- | --- |
 | The Winter Post (`winter-post`) | being drawn | 9 | 9 | 5 |
 | The Last Train to Marrowby (`marrowby`) | READY TO REVIEW | 0 | 17 | 7 |
-| The Understudy (`understudy`) | READY TO REVIEW | 0 | 3 | 21 |
 | A Small Matter of Dragons (`dragons`) | being drawn | 25 | 0 | 0 |
 | Seven Bells at Saltpan (`saltpan`) | being drawn | 26 | 0 | 0 |
 | Unclaimed (`lostproperty`) | READY TO REVIEW | 0 | 12 | 12 |
@@ -123,62 +122,6 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
   - 2026-12-31, try 1: redraw: a hand without an arm, thin and unfinished beside the rest of the set
 - [x] **marrowby-station** (received, try 2): Early morning on a small country railway station. A joyful crowd in Edwardian best clothes embraces the passengers getting down from an old wooden railway carriage; flat caps and straw hats fly in the air. In the middle, larger, a small white-haired old man in a dark suit holds his hat in his hand and looks about him in wonder.
   - 2026-12-31, try 1: redraw: a modern train, with a man sitting on its roof
-
-## The Understudy (`understudy`)
-
-**Style:** Wordless quick lively black ink pen drawing on a pure bright white background, by a witty modern reportage illustrator sketching backstage in a theatre. Energetic loose line, strong stage light against deep black shadow, expressive faces. One simple clear scene, the main subject complete in the middle of the picture with empty space above and below it. Strictly black and white, no colour, no cream or tinted paper, no gray wash, no border. Nothing has writing on it.
-
-**Model:** flux
-
-- [x] **understudy-cover** (ok, try 1): Seen from the dark wings of a theatre: a single person in a long shapeless knitted cardigan, seen from behind, stands at the edge of a brightly lit stage, one hand holding the curtain, about to step out. On the stage stands a simple kitchen table and, behind it, one closed door.
-  - 2026-12-30: couldn't be drawn: Workers AI 400: {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (19db5bfe-4d98-4e10-9d7b-b35b8a110d01)","code":8007}],"success":false,"result":{},"messages":[]}
-- [x] **dressing-corridor** (ok, try 2): A narrow shabby backstage corridor with a row of dressing-room doors. A plump woman with a tape measure round her neck, two young stagehands in black and a young woman in a hoodie lean against the walls, all pretending to be calm and all looking the same way, at one half-open door. An old upright vacuum cleaner stands in front.
-  - 2026-12-31, try 1: redraw: the headset microphone looks like a cigar in her mouth
-  - 2027-01-01, try 2: small lettering painted out, and made black and white, while reviewing
-- [x] **judith-mirror** (ok, try 1): A theatre dressing table with a big mirror framed with round light bulbs, vases of roses, sticks of make-up in a row, a folded newspaper crossword with a pen, a mug, and one long curl of orange peel. An empty chair with a handbag on it. A coat on a hook. No people.
-  - 2026-12-31, try 1: had small spots of colour; made black and white while reviewing
-- [x] **stage-door-keeper** (ok, try 2): A tiny cosy cubbyhole. A gentle old man of seventy-eight in a worn knitted cardigan sits holding a mug of tea beside a small glowing gas fire. By him a birdcage with a budgerigar and a steaming kettle. The wall behind him is covered with rows of keys on hooks.
-  - 2026-12-31, try 1: redraw: two signs full of lettering, and no fire
-  - 2027-01-01, try 2: small lettering painted out, and made black and white, while reviewing
-- [x] **prompt-desk** (ok, try 1): In the dark wings of a theatre a square woman of fifty in black with a headset sits at a glowing desk covered in switches and small screens, a thick ring binder open in front of her, a pencil behind each ear. She moves two mugs and a stapler about on the desk. Behind her ropes and the raw wooden back of a stage set.
-- [x] **grey-cardigan** (received, try 3): A theatre wardrobe room. In the middle stands a tailor's dummy on a pole, wearing a long shapeless knitted cardigan that comes down to the knees, covered with darns and patches. Beside it an ironing board with an iron, a round tin of pins and a hanging tape measure. Behind, one rail of old costumes. No people.
-  - 2026-12-31, try 1: redraw: the arms of the two people run into each other
-  - 2027-01-01, try 2: redraw: Bev is a different person from the corridor picture, and the wearer is a giant; the cardigan alone is the point
-- [x] **satsuma-director** (ok, try 1): A brilliant, exhausted woman of forty with wild hair and two odd shoes sits on the floor of a tiny attic office, back against a filing cabinet, laptop on her knees, waving half a peeled satsuma. Orange peel all around her on the floor, a printer with a sheet of paper in it.
-  - 2026-12-31, try 1: had small spots of colour; made black and white while reviewing
-- [x] **gideon-sandwich** (ok, try 2): A huge splendid old actor of seventy in a waistcoat, a tea towel tucked into his collar like a bib, sits in front of a mirror framed with round light bulbs. In one hand he holds up a very big half-eaten sandwich; the other arm is flung out grandly.
-  - 2026-12-31, try 1: redraw: a sign with lettering, and no sandwich
-  - 2027-01-01, try 2: had a spot of colour; made black and white while reviewing
-- [x] **foyer-chair** (ok, try 1): The faded grand bar of an old theatre. A polite, worried man of fifty-five in a very good suit stands with a small glass beside a mantelpiece. Above him hangs an oil portrait of a sad man with a big moustache and the same nose. A bucket on the carpet catches a drip from the ceiling. A glass case holds a claw hammer.
-  - 2026-12-31, try 1: had small spots of colour; made black and white while reviewing
-- [x] **back-wall** (ok, try 2): Darkness. A person seen from behind kneels on the floor and shines a flashlight on a black-painted brick wall. The round beam lights up the lower half of an old closed panelled house door with a letterbox, set in the wall. Tall leaning canvas scenery painted with trees looms on both sides.
-  - 2026-12-31, try 1: redraw: the hidden door, the point of the scene, is missing; it shows an open doorway
-  - 2027-01-01, try 2: had a spot of colour; made black and white while reviewing
-- [x] **green-door** (ok, try 2): A single old panelled house front door stands wide open in a black brick wall. Inside, in a bare dark cupboard, an elegant woman of sixty with cobwebs in her short hair, in a long shapeless knitted cardigan that comes to the knees, sits on an upturned bucket with a switched-off flashlight in her lap, smiling wryly.
-  - 2026-12-31, try 1: redraw: she holds a burning torch, in glasses, between double doors
-- [x] **wings-dark** (ok, try 1): The dark crowded wings of a theatre just before the show. In the middle, seen from behind, a person in a long cardigan holds a glass of water and a banana, facing the glowing edge of a closed curtain. On either side stagehands stand like people in a bus queue. A woman at a glowing desk raises one finger.
-  - 2026-12-31, try 1: had small spots of colour; made black and white while reviewing
-- [x] **first-entrance** (received, try 3): On a brightly lit stage one person alone, in a long shapeless knitted cardigan that comes to the knees, seen from behind, stands at a plain kitchen table with one loaf of bread on it, holding up one bread knife. To the left, a single closed wooden door. Everything beyond the table is solid black darkness. Only one person in the picture.
-  - 2026-12-31, try 1: redraw: the audience is sitting in the kitchen
-  - 2027-01-01, try 2: redraw: the man at the window has legs hanging in the air, there are two knives, and strange black shapes stand in the room
-- [x] **act-two-table** (ok, try 2): One small lamp on a bare wooden table makes a pool of light. A lonely figure in a long shapeless knitted cardigan that comes to the knees, seen from behind, stands at a plain closed wooden door, one hand resting on its latch. Everything else is solid black shadow.
-  - 2026-12-31, try 1: redraw: lettering on the wall
-- [x] **last-page** (ok, try 2): Close view of a small table in lamplight: an old open tin full of birdseed, spilled seeds all round it, and a plain sheet of paper folded in four, soft and worn at the folds, half pulled out of the tin by an old man's wrinkled hand. A small budgerigar stands on the rim of the tin, watching.
-  - 2026-12-31, try 1: redraw: lettering on the page, and the budgerigar is in a tin
-- [x] **act-three-latch** (ok, try 1): Close view from the side: a hand from a knitted sleeve rests on the simple metal latch of a wooden door on a stage set. The back of the door is seen to be only canvas and thin wood held up by a brace and a weight. Beyond the lamp-light, rows of tense faces in the dark.
-- [x] **green-door-stage** (ok, try 1): A huge bare theatre stage stripped of all scenery, seen from the auditorium: ropes, ladders, a black brick back wall, and in the very middle of the wall one ordinary house front door with a step and a letterbox, lit by a single spotlight. Far in front of it one small figure in a long cardigan beside a chair and a lamp.
-- [x] **wings-watching** (ok, try 1): In the dark side of a stage a person in a long cardigan sits on an upturned bucket, seen from behind, a sheet of paper on the knee, watching. Beyond them in bright light an elegant woman of sixty in the same long cardigan stands at a kitchen table, both hands pressed flat on it, acting with her whole heart.
-- [x] **two-harrows** (ok, try 1): On a dim stage kitchen set two people in identical long shapeless knitted cardigans: one an elegant woman of sixty cutting bread at the table, the other seen from behind by the stove, listening toward a closed door. One lamp. An astonished old man in a nightshirt looks in at the window.
-- [x] **house-lights** (received, try 3): The inside of a grand old theatre seen from the stage, looking out: curved balconies and rows of seats full of people, and one huge blazing chandelier above them. The people in the front rows have turned round in their seats and are talking eagerly to one another. Nobody is on the stage.
-  - 2026-12-31, try 1: redraw: she looks like a child, and she faces the stage from among the audience
-  - 2027-01-01, try 2: redraw: she faces the curtain and looks like a child, twice. New scene that fits both endings: the audience with the lights on
-- [x] **soaked-rider** (ok, try 2): A bare dark theatre stage with one lamp on a stand. In its light a soaking wet young man in a motorcycle helmet, with a long knitted cardigan round his shoulders, sits on a kitchen chair holding a mug in both hands and gazes out in wonder. A puddle and a flat square box at his feet. Solid black behind him.
-  - 2026-12-31, try 1: redraw: question marks over his head, and the bare stage and dark theatre are missing
-  - 2027-01-01, try 2: small lettering painted out, and made black and white, while reviewing
-- [x] **winslow-latch** (ok, try 1): An old man of seventy-eight in a wet cardigan holds open an ordinary house door in a black brick wall, his free hand stretched out, palm up, into the rain. Beyond the door a quiet night street with a street lamp, a hedge and a parked van. Warm stage light behind him.
-  - 2026-12-31, try 1: had small spots of colour; made black and white while reviewing
-- [x] **crew-ropes** (ok, try 1): The whole wall of a stage kitchen, with its window and door, rises on ropes into the dark above a theatre stage. Underneath it, caught by the bright light, a dozen surprised stagehands and helpers stand in their socks in a row, one holding a painted tree. An actress in a long cardigan stares at them.
-- [x] **paradise-row** (ok, try 1): Night, heavy rain. A big crowd of theatre-goers with coats over their heads stands in a narrow back street under a street lamp, facing the plain brick back of a theatre. A steel door stands open in the wall, bright light streaming out, and an elegant woman in a long cardigan with a raised fist stands on the sill.
 
 ## A Small Matter of Dragons (`dragons`)
 

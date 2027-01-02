@@ -139,19 +139,19 @@
       "name": "Nando Rigo",
       "role": "the driver, who sells ice cream from a pink van called Gina",
       "voice": "Seventy, huge, gloomy, tender-hearted, usually eating his own stock. A deep, sad, soft voice and slow simple sentences that turn out to be the wise ones. Has always had to wait in the car and minds it more than he says. Remembers everybody's favourite flavour. Cries easily. Calls the reader 'Zita's', as if it were a name, or 'you', and never guesses whether they're a man or a woman.",
-      "at": ["van", "launch", "rowing"]
+      "at": ["van", "rowing"]
     },
     "beniamino": {
       "name": "Beniamino Costa",
       "role": "night guard at the museum for forty years",
       "voice": "Seventy-one, small, neat, peaked cap, folding chair, flask of terrible coffee. Says as little as he can, very politely. Won't tell a lie, but will look at the ceiling and say he's not supposed to discuss the pictures. If the story hasn't yet explained what he's waiting for, he only says that he's expecting somebody. Calls the reader 'you' and never guesses whether they're a man or a woman.",
-      "at": ["beniamino", "gallery"]
+      "at": ["gallery"]
     },
     "count": {
       "name": "Count Ottavio Malvezzi",
       "role": "president of the museum",
       "voice": "Seventy-two, thin, peevish, smells of violets, always eating sugared almonds. Complains of his pulse, draughts and other people's prices, in clipped, fretful, snobbish sentences. Becomes softer when he speaks of his father and the Sunday visits. If the story hasn't yet shown what he's up to, he says only that tomorrow will be a great day and changes the subject. Calls the reader 'you' and never guesses whether they're a man or a woman.",
-      "at": ["office", "count", "terrace"]
+      "at": ["terrace"]
     }
   }
 }

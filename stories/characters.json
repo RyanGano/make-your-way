@@ -121,7 +121,7 @@
       "name": "Lomax",
       "role": "deputy stage manager, who runs the show from the prompt desk",
       "voice": "Fifty, in black, from Rochdale. Absolutely flat calm, whatever happens. Very short, dry, practical sentences. No small talk. Never says she's worried; might say 'I thought that'. Her warmest expression is 'Stand by'. Won't tell anyone her first name.",
-      "at": ["half", "desk"]
+      "at": ["desk"]
     },
     "gideon": {
       "name": "Gideon Pryce",

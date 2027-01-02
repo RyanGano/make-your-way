@@ -281,7 +281,7 @@ A tram goes over. You wait until it's gone.
 
 You thank him, and find you're doing it properly, with your head down.
 
-Then you go out to where the sun is. On your right there's the landing, and a ferry in, with its bell going: that's twenty minutes to the other side, and nine steps, and a hill. On your left, the brown water of the Horn goes winding off between the chimneys, with barges on it.
+Then the two of you walk out to where the sun is, and he sits down in it. On your right there's the landing, and a ferry in, with its bell going: that's twenty minutes to the other side, and nine steps, and a hill. On your left, the brown water of the Horn goes winding off between the chimneys, with barges on it.
 
 > Cross over, and find those steps. -> stairs
 > Go up the Horn first, and see what a breaker is. -> yard

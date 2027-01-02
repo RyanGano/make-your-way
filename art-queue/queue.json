@@ -1,6 +1,6 @@
 {
   "drawn": {
-    "2027-01-02": 20
+    "2027-01-02": 30
   },
   "sets": {
     "winter-post": {
@@ -40,7 +40,7 @@
           "tries": 2
         },
         "seven-letters": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Close view of a dark wooden table top in the light of one oil lamp. An old black leather mail bag with a buckle lies on its side with its flap open, and a loose heap of sealed envelopes slides half out of it, overlapping, face down, with round wax seals. No books, no people, nothing else on the table.",
           "notes": [
             {
@@ -59,11 +59,11 @@
               "text": "redraw: six letters, not seven, twice over, and lettering on the books; a picture that doesn't have to be counted"
             }
           ],
-          "current": 2,
-          "tries": 2
+          "current": 3,
+          "tries": 3
         },
         "aud-chair": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A tough, lean old woman with a weathered face and grey hair in a knot sits in a big armchair beside an iron stove, one bandaged leg stretched out on a small barrel, holding a glass in both hands and looking hard at us. Firelight and deep black shadows.",
           "notes": [
             {
@@ -72,11 +72,11 @@
               "text": "redraw: it shows a bearded man, sitting outdoors in the snow"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "shore-ice": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night. A sled dog has fallen through the ice: only its head and front paws show above a round hole of black water. In front of it a person in a hooded fur coat lies flat on the white ice and grips its collar with both hands. Dark cliffs behind.",
           "notes": [
             {
@@ -85,11 +85,11 @@
               "text": "redraw: the dog lies on the hole looking pleased, and nobody is holding it"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "halfway-house": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A thin, tidy man of forty-five in an apron, with floury forearms, stands close to a lamp holding a sheet of plain paper by its edges, wonder on his face. Behind him an iron stove, two loaves of bread, and a shelf with four cups.",
           "notes": [
             {
@@ -98,11 +98,11 @@
               "text": "redraw: nearly right, but there is lettering on the towel, and stars on the ceiling"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "hask-sled": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night on wide white ice, plain black sky. A stiff, upright, clean-shaven man of fifty in a splendid long fur coat and fur hat stands and looks at a round pocket watch in his palm. Beside him nine identical dogs sit in two neat straight rows in front of a long low sled.",
           "notes": [
             {
@@ -111,11 +111,11 @@
               "text": "redraw: a ship with lettering in the sky, and he has a beard and a light bulb"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "snow-camp": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Inside a small round cave dug in the snow, lit by one candle: a person in a hooded fur coat sits asleep against the curved white wall, half buried under a heap of sleeping sled dogs curled round each other. A leather satchel hangs beside them. Black shadows.",
           "notes": [
             {
@@ -124,11 +124,11 @@
               "text": "redraw: the mail bag looks like a pig, and the lantern hangs from nothing"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "aud-letter": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A person in a fur coat, seen from behind, sits on a bale of straw in a dark stable under a hanging lantern, head bent over an old, much-folded sheet of paper. Beside them lies a grey sled dog with only one ear, watching.",
           "notes": [
             {
@@ -137,11 +137,11 @@
               "text": "redraw: the page is covered with lettering"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "the-fork": {
-          "status": "needed",
+          "status": "received",
           "prompt": "Night, blowing snow. Two tall cairns of piled stones stand side by side like gateposts in the middle of a white plain. Between them, small, a dog sled has stopped. On the right the land is perfectly flat; on the left rise steep jagged mountains.",
           "notes": [
             {
@@ -150,8 +150,8 @@
               "text": "redraw: only one cairn, and the two ways cannot be told apart"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "sea-ice": {
           "status": "ok",
@@ -167,7 +167,7 @@
           "tries": 1
         },
         "the-comb": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A blizzard at night in a steep mountain pass between jagged black rocks. A person in a hooded fur coat, bent double against the wind, clings with one arm to a leaning telegraph pole. Snow streams sideways in long white lines across the black sky. Far off, the next pole.",
           "notes": [
             {
@@ -176,8 +176,8 @@
               "text": "redraw: two people, and the dogs are not pulling the sled"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "pole-wire": {
           "status": "ok",
@@ -1525,7 +1525,7 @@
           "tries": 2
         },
         "twentieth-bell": {
-          "status": "needed",
+          "status": "received",
           "prompt": "A colossal plain smooth bell hangs high in a great dark hall, moving, with curved lines of sound round it. Far below, small, two figures stand hand in hand, seen from behind: a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind, and a much smaller boy in a huge shaggy fur coat. In the clerk's other hand a small round striped hatbox, bright rays coming out under its lid. Solid black behind them. Nothing on the bell.",
           "notes": [
             {
@@ -1538,8 +1538,8 @@
               "text": "redraw: lettering on the bell, three figures, and the fur coat walks without a head"
             }
           ],
-          "current": 1,
-          "tries": 1
+          "current": 2,
+          "tries": 2
         },
         "the-heath": {
           "status": "ok",

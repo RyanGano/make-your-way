@@ -4,12 +4,12 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 
 | Story | Stage | Needed | Received | Approved |
 | --- | --- | --- | --- | --- |
-| The Winter Post (`winter-post`) | being drawn | 18 | 0 | 5 |
+| The Winter Post (`winter-post`) | being drawn | 9 | 9 | 5 |
 | The Last Train to Marrowby (`marrowby`) | READY TO REVIEW | 0 | 17 | 7 |
 | The Understudy (`understudy`) | READY TO REVIEW | 0 | 3 | 21 |
 | A Small Matter of Dragons (`dragons`) | being drawn | 25 | 0 | 0 |
 | Seven Bells at Saltpan (`saltpan`) | being drawn | 26 | 0 | 0 |
-| Unclaimed (`lostproperty`) | being drawn | 1 | 11 | 12 |
+| Unclaimed (`lostproperty`) | READY TO REVIEW | 0 | 12 | 12 |
 | Telling the Bees (`beeward`) | being drawn | 24 | 0 | 0 |
 | The Ferry Cat (`ferrycat`) | being drawn | 27 | 0 | 0 |
 | Number, Please (`exchange`) | being drawn | 27 | 0 | 0 |
@@ -29,27 +29,27 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 - [x] **skarra-hut** (ok, try 2): Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A tough, lean old woman with a weathered face and grey hair in a knot lies on her back on a long table under a blanket, propped on one elbow, holding out a plump leather mail bag by its strap. An oil lamp hangs over her. A small window shows black night.
   - 2026-12-31, try 1: redraw: the woman has three legs, and the room has no walls
   - 2027-01-01, try 2: a star on the floor painted out while reviewing
-- [ ] **seven-letters** (needed, try 2): Close view of a dark wooden table top in the light of one oil lamp. An old black leather mail bag with a buckle lies on its side with its flap open, and a loose heap of sealed envelopes slides half out of it, overlapping, face down, with round wax seals. No books, no people, nothing else on the table.
+- [x] **seven-letters** (received, try 3): Close view of a dark wooden table top in the light of one oil lamp. An old black leather mail bag with a buckle lies on its side with its flap open, and a loose heap of sealed envelopes slides half out of it, overlapping, face down, with round wax seals. No books, no people, nothing else on the table.
   - 2026-12-29, try 1: came out in colour or on tinted paper; made black and white
   - 2026-12-31, try 1: redraw: lettering, and not seven letters
   - 2027-01-01, try 2: redraw: six letters, not seven, twice over, and lettering on the books; a picture that doesn't have to be counted
-- [ ] **aud-chair** (needed, try 1): Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A tough, lean old woman with a weathered face and grey hair in a knot sits in a big armchair beside an iron stove, one bandaged leg stretched out on a small barrel, holding a glass in both hands and looking hard at us. Firelight and deep black shadows.
+- [x] **aud-chair** (received, try 2): Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A tough, lean old woman with a weathered face and grey hair in a knot sits in a big armchair beside an iron stove, one bandaged leg stretched out on a small barrel, holding a glass in both hands and looking hard at us. Firelight and deep black shadows.
   - 2026-12-31, try 1: redraw: it shows a bearded man, sitting outdoors in the snow
-- [ ] **shore-ice** (needed, try 1): Night. A sled dog has fallen through the ice: only its head and front paws show above a round hole of black water. In front of it a person in a hooded fur coat lies flat on the white ice and grips its collar with both hands. Dark cliffs behind.
+- [x] **shore-ice** (received, try 2): Night. A sled dog has fallen through the ice: only its head and front paws show above a round hole of black water. In front of it a person in a hooded fur coat lies flat on the white ice and grips its collar with both hands. Dark cliffs behind.
   - 2026-12-31, try 1: redraw: the dog lies on the hole looking pleased, and nobody is holding it
-- [ ] **halfway-house** (needed, try 1): Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A thin, tidy man of forty-five in an apron, with floury forearms, stands close to a lamp holding a sheet of plain paper by its edges, wonder on his face. Behind him an iron stove, two loaves of bread, and a shelf with four cups.
+- [x] **halfway-house** (received, try 2): Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A thin, tidy man of forty-five in an apron, with floury forearms, stands close to a lamp holding a sheet of plain paper by its edges, wonder on his face. Behind him an iron stove, two loaves of bread, and a shelf with four cups.
   - 2026-12-31, try 1: redraw: nearly right, but there is lettering on the towel, and stars on the ceiling
-- [ ] **hask-sled** (needed, try 1): Night on wide white ice, plain black sky. A stiff, upright, clean-shaven man of fifty in a splendid long fur coat and fur hat stands and looks at a round pocket watch in his palm. Beside him nine identical dogs sit in two neat straight rows in front of a long low sled.
+- [x] **hask-sled** (received, try 2): Night on wide white ice, plain black sky. A stiff, upright, clean-shaven man of fifty in a splendid long fur coat and fur hat stands and looks at a round pocket watch in his palm. Beside him nine identical dogs sit in two neat straight rows in front of a long low sled.
   - 2026-12-31, try 1: redraw: a ship with lettering in the sky, and he has a beard and a light bulb
-- [ ] **snow-camp** (needed, try 1): Inside a small round cave dug in the snow, lit by one candle: a person in a hooded fur coat sits asleep against the curved white wall, half buried under a heap of sleeping sled dogs curled round each other. A leather satchel hangs beside them. Black shadows.
+- [x] **snow-camp** (received, try 2): Inside a small round cave dug in the snow, lit by one candle: a person in a hooded fur coat sits asleep against the curved white wall, half buried under a heap of sleeping sled dogs curled round each other. A leather satchel hangs beside them. Black shadows.
   - 2026-12-31, try 1: redraw: the mail bag looks like a pig, and the lantern hangs from nothing
-- [ ] **aud-letter** (needed, try 1): Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A person in a fur coat, seen from behind, sits on a bale of straw in a dark stable under a hanging lantern, head bent over an old, much-folded sheet of paper. Beside them lies a grey sled dog with only one ear, watching.
+- [x] **aud-letter** (received, try 2): Indoors, inside a small wooden room with plank walls and a low beamed ceiling. A person in a fur coat, seen from behind, sits on a bale of straw in a dark stable under a hanging lantern, head bent over an old, much-folded sheet of paper. Beside them lies a grey sled dog with only one ear, watching.
   - 2026-12-31, try 1: redraw: the page is covered with lettering
-- [ ] **the-fork** (needed, try 1): Night, blowing snow. Two tall cairns of piled stones stand side by side like gateposts in the middle of a white plain. Between them, small, a dog sled has stopped. On the right the land is perfectly flat; on the left rise steep jagged mountains.
+- [x] **the-fork** (received, try 2): Night, blowing snow. Two tall cairns of piled stones stand side by side like gateposts in the middle of a white plain. Between them, small, a dog sled has stopped. On the right the land is perfectly flat; on the left rise steep jagged mountains.
   - 2026-12-31, try 1: redraw: only one cairn, and the two ways cannot be told apart
 - [x] **sea-ice** (ok, try 1): A wide sheet of sea ice under the moon, split by a long black crack of open water. A dog sled tips backward into the crack, two dogs swimming, while on the far side the lead dogs lie flat on the ice, hauling with all their strength. The driver clings to the sled.
   - 2026-12-31, try 1: had small spots of colour; made black and white while reviewing
-- [ ] **the-comb** (needed, try 1): A blizzard at night in a steep mountain pass between jagged black rocks. A person in a hooded fur coat, bent double against the wind, clings with one arm to a leaning telegraph pole. Snow streams sideways in long white lines across the black sky. Far off, the next pole.
+- [x] **the-comb** (received, try 2): A blizzard at night in a steep mountain pass between jagged black rocks. A person in a hooded fur coat, bent double against the wind, clings with one arm to a leaning telegraph pole. Snow streams sideways in long white lines across the black sky. Far off, the next pole.
   - 2026-12-31, try 1: redraw: two people, and the dogs are not pulling the sled
 - [x] **pole-wire** (ok, try 1): A person in furs kneels in deep snow beside a fallen telegraph pole, holding two ends of broken wire together with bare hands, sparks flying, ear bent to a tiny brass instrument. Curtains of northern lights pour down the sky and run along the wire.
 - [x] **shore-night** (ok, try 1): Night on a frozen shore. A dog sled runs along a narrow strip of ice beside smoking black open water. Far ahead across a bay one single lamp shines low in the window of a small house.
@@ -303,7 +303,7 @@ Written by `tools/art-queue.cjs`. Don't edit it by hand; see that file for the c
 - [x] **brass-chute** (received, try 2): A great round thick metal door like a bank vault stands wide open in a plain wall. The round hole behind it is solid black, and a smooth metal slide goes down into it. On the floor in front of the hole stands a small round striped hatbox, thin rays of light coming out under its lid and falling a little way down the slide. No people, no animals.
   - 2026-12-31: prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets
   - 2027-01-01, try 1: redraw: two animals in coats grown together; the door is a square one
-- [ ] **twentieth-bell** (needed, try 1): A colossal plain smooth bell hangs high in a great dark hall, moving, with curved lines of sound round it. Far below, small, two figures stand hand in hand, seen from behind: a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind, and a much smaller boy in a huge shaggy fur coat. In the clerk's other hand a small round striped hatbox, bright rays coming out under its lid. Solid black behind them. Nothing on the bell.
+- [x] **twentieth-bell** (received, try 2): A colossal plain smooth bell hangs high in a great dark hall, moving, with curved lines of sound round it. Far below, small, two figures stand hand in hand, seen from behind: a slim young clerk in a dark buttoned waistcoat and white shirtsleeves, seen from behind, and a much smaller boy in a huge shaggy fur coat. In the clerk's other hand a small round striped hatbox, bright rays coming out under its lid. Solid black behind them. Nothing on the bell.
   - 2026-12-31: prompt simplified before drawing: crowded scenes and papers with writing went wrong in the first three sets
   - 2027-01-01, try 1: redraw: lettering on the bell, three figures, and the fur coat walks without a head
 - [x] **the-heath** (ok, try 1): A great grassy hill at dusk under a small cracked moon, scattered with lost things: a piano with hens in it, a hedge of blossoming open umbrellas, houses built out of trunks. Cheerful people in odd hats eat supper at one long table, waving.
